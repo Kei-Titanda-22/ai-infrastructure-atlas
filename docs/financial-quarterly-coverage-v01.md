@@ -1,9 +1,9 @@
 # Financial quarterly coverage v0.1
 
 - Checked at: 2026-12-01
-- Registry companies: 143
+- Registry companies: 146
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
-- Complete six quarters: 123
+- Complete six quarters: 126
 - Partial quarterly (1–5): 2
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
@@ -44,6 +44,7 @@
 - coherent
 - corning
 - credo
+- dai-nippon-printing
 - daikin
 - dell-technologies
 - denka
@@ -55,6 +56,7 @@
 - equinix
 - ericsson
 - fanuc
+- flex
 - fujifilm
 - fujikura
 - furukawa-electric
@@ -93,6 +95,7 @@
 - nan-ya-pcb
 - nikon
 - nitto-denko
+- nlight
 - nvent
 - nvidia
 - nxp
@@ -179,6 +182,7 @@
 | compal | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
 | corning | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/24741/000002474126000273/glw-20261027xex99xq32026.htm) |
 | credo | quarterly | 7 / 6 | Q1 FY2027 (2026-08-01) | complete-six-quarters | — | [official](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx) |
+| dai-nippon-printing | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.global.dnp/content/dam/dnp-global/pdf/en/ir/library/result/dnp_e_26Q2fin.pdf) |
 | daikin | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.daikin.com/-/media/Project/Daikin/daikin_com/investor/data/kessan/2027/2Q_brief_report_en_full-pdf.pdf?rev=-1&hash=0C29537BF242CF57CB182372CCFF4436) |
 | dell-technologies | quarterly | 6 / 6 | FY2027 Q3 (2026-10-30) | complete-six-quarters | — | [official](https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results) |
 | delta-electronics | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
@@ -191,6 +195,7 @@
 | equinix | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000178/a991eqix-q326xpr.htm) |
 | ericsson | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.ericsson.com/4a91e2/assets/local/investors/documents/financial-reports-and-filings/interim-reports-archive/2026/9month26-en.pdf) |
 | fanuc | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.fanuc.co.jp/en/ir/announce/pdf/2026/financialresult202609_e.pdf) |
+| flex | quarterly | 6 / 6 | FY2027 Q2 (2026-09-25) | complete-six-quarters | — | [official](https://s202.q4cdn.com/732614612/files/content_files/3ee3bcfb-53b1-4005-9498-11ff9e54d92b.pdf) |
 | fujifilm | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://ir.fujifilm.com/en/investors/ir-news/auto_20261104564498/pdfFile.pdf) |
 | fujikura | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://ssl4.eir-parts.net/doc/5803/tdnet/2909047/00.pdf) |
 | furukawa-electric | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.furukawaelectric.com/ir/library/finalreport/pdf/2027/20261109.pdf) |
@@ -235,6 +240,7 @@
 | nan-ya-pcb | quarterly | 8 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.nanyapcb.com.tw/nypcb/images/InvestorRelations/FinancialReport/115Q3.pdf) |
 | nikon | quarterly | 7 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.jp.nikon.com/content/dam/web-assets/nikoncom/company/local/jp/ja/ir/ir_library/result/pdf/2027/27_2qf_c_j.pdf) |
 | nitto-denko | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://pdf.irpocket.com/C6988/xoA3/f6yw/HxgL/axdO.pdf) |
+| nlight | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://s23.q4cdn.com/868502988/files/content_files/Q3-26-Earnings-Release-FINAL.pdf) |
 | nvent | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/1720635/000162828026068391/q32026nvtpressrelease.htm) |
 | nvidia | quarterly | 7 / 6 | Q3 FY2027 (2026-10-25) | complete-six-quarters | — | [official](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx) |
 | nxp | quarterly | 7 / 6 | Q3 2026 (2026-09-27) | complete-six-quarters | — | [official](https://investors.nxp.com/news-releases/news-release-details/nxp-semiconductors-reports-third-quarter-2026-results) |

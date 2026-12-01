@@ -918,11 +918,13 @@
     "chipmos",
     "cognex",
     "compal",
+    "dai-nippon-printing",
     "daikin",
     "dell-technologies",
     "delta-electronics",
     "denka",
     "ericsson",
+    "flex",
     "fujifilm",
     "gigabyte",
     "hamamatsu-photonics",
@@ -937,6 +939,7 @@
     "mitsubishi-chemical-group",
     "mitsui-chemicals",
     "nitto-denko",
+    "nlight",
     "onto-innovation",
     "pegatron",
     "powertech-technology",
@@ -1009,6 +1012,14 @@
     "cognex-quarterly-2026-04-05-expansion-v01",
     "cognex-quarterly-2026-07-05-expansion-v01",
     "cognex-quarterly-2026-10-04-expansion-v01",
+    "dai-nippon-printing-annual-2025-03-31-expansion-v01",
+    "dai-nippon-printing-quarterly-2025-06-30-expansion-v01",
+    "dai-nippon-printing-quarterly-2025-09-30-expansion-v01",
+    "dai-nippon-printing-quarterly-2025-12-31-expansion-v01",
+    "dai-nippon-printing-annual-2026-03-31-expansion-v01",
+    "dai-nippon-printing-quarterly-2026-03-31-expansion-v01",
+    "dai-nippon-printing-quarterly-2026-06-30-expansion-v01",
+    "dai-nippon-printing-quarterly-2026-09-30-expansion-v01",
     "daikin-annual-2025-03-31-expansion-v01",
     "daikin-quarterly-2025-06-30-expansion-v01",
     "daikin-quarterly-2025-09-30-expansion-v01",
@@ -1042,6 +1053,14 @@
     "ericsson-quarterly-2026-03-31-expansion-v01",
     "ericsson-quarterly-2026-06-30-expansion-v01",
     "ericsson-quarterly-2026-09-30-expansion-v01",
+    "flex-annual-2025-03-31-expansion-v01",
+    "flex-quarterly-2025-06-27-expansion-v01",
+    "flex-quarterly-2025-09-26-expansion-v01",
+    "flex-quarterly-2025-12-31-expansion-v01",
+    "flex-annual-2026-03-31-expansion-v01",
+    "flex-quarterly-2026-03-31-expansion-v01",
+    "flex-quarterly-2026-06-26-expansion-v01",
+    "flex-quarterly-2026-09-25-expansion-v01",
     "fujifilm-annual-2025-03-31-expansion-v01",
     "fujifilm-quarterly-2025-06-30-expansion-v01",
     "fujifilm-quarterly-2025-09-30-expansion-v01",
@@ -1110,6 +1129,15 @@
     "nitto-denko-quarterly-2026-03-31-expansion-v01",
     "nitto-denko-quarterly-2026-06-30-expansion-v01",
     "nitto-denko-quarterly-2026-09-30-expansion-v01",
+    "nlight-annual-2024-12-31-expansion-v01",
+    "nlight-quarterly-2025-03-31-expansion-v01",
+    "nlight-quarterly-2025-06-30-expansion-v01",
+    "nlight-quarterly-2025-09-30-expansion-v01",
+    "nlight-annual-2025-12-31-expansion-v01",
+    "nlight-quarterly-2025-12-31-expansion-v01",
+    "nlight-quarterly-2026-03-31-expansion-v01",
+    "nlight-quarterly-2026-06-30-expansion-v01",
+    "nlight-quarterly-2026-09-30-expansion-v01",
     "onto-innovation-annual-2024-12-28-expansion-v01",
     "onto-innovation-quarterly-2025-03-29-expansion-v01",
     "onto-innovation-quarterly-2025-06-28-expansion-v01",
@@ -18903,6 +18931,1115 @@
         "tableTitle": "Discontinued Operations",
         "explanation": "Transfer completed July 1, 2025; MTPC operations classified discontinued in six months ended September 30, 2025. Annual FY2025 report also separately represents FY2024 continuing operations."
       }
+    },
+    {
+      "recordId": "dai-nippon-printing-quarterly-2025-06-30-expansion-v01",
+      "originalRevenue": "366140",
+      "originalOperatingIncome": "22978",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "DNP Group consolidated J-GAAP as reported; not ordinary income, extraordinary investment gains or segment income.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three months ended June 30, 2025",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-26q1-v3",
+          "originalSha256": "5dfb08c907b4a46ce77a9b97a27a3e47dd972bc62496a130ca1f8c73e54da0a1",
+          "position": {
+            "pdfPhysicalPage": 10,
+            "printedPage": 8,
+            "tableTitle": "Quarterly consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Three months ended June 30, 2025"
+          },
+          "originalValues": {
+            "revenue": 366140,
+            "operatingProfit": 22978
+          }
+        }
+      ],
+      "japaneseOriginalCorroboration": {
+        "path": "sources/dai-nippon-printing/japanese-2026-h1-v3/original.pdf",
+        "physicalPage": 9,
+        "printedPage": 7,
+        "unit": "百万円",
+        "periodColumns": [
+          "自2025-04-01至2025-09-30",
+          "自2026-04-01至2026-09-30"
+        ],
+        "revenue": [
+          738701,
+          762800
+        ],
+        "operatingIncome": [
+          46648,
+          55253
+        ]
+      }
+    },
+    {
+      "recordId": "dai-nippon-printing-quarterly-2025-09-30-expansion-v01",
+      "originalRevenue": "372561",
+      "originalOperatingIncome": "23670",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "DNP Group consolidated J-GAAP as reported; not ordinary income, extraordinary investment gains or segment income.",
+      "method": "same-year-cumulative-difference",
+      "adoptedColumn": "Six months ended September 30, 2025",
+      "calculation": {
+        "revenue": {
+          "upper": 738701,
+          "lower": 366140,
+          "expression": "738701-366140=372561"
+        },
+        "operatingProfit": {
+          "upper": 46648,
+          "lower": 22978,
+          "expression": "46648-22978=23670"
+        },
+        "upperEndpoint": "25h1",
+        "lowerEndpoint": "25q1",
+        "sameYearBasisScopeUnit": true
+      },
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-26q2-v3",
+          "originalSha256": "6bb0bdbbdcb2dfd0ba8c68d9d3688e1530858624bffee1c4603b400ea97e3664",
+          "position": {
+            "pdfPhysicalPage": 10,
+            "printedPage": 8,
+            "tableTitle": "Interim consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Six months ended September 30, 2025"
+          },
+          "originalValues": {
+            "revenue": 738701,
+            "operatingProfit": 46648
+          }
+        },
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-26q1-v3",
+          "originalSha256": "5dfb08c907b4a46ce77a9b97a27a3e47dd972bc62496a130ca1f8c73e54da0a1",
+          "position": {
+            "pdfPhysicalPage": 10,
+            "printedPage": 8,
+            "tableTitle": "Quarterly consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Three months ended June 30, 2025"
+          },
+          "originalValues": {
+            "revenue": 366140,
+            "operatingProfit": 22978
+          }
+        }
+      ],
+      "japaneseOriginalCorroboration": {
+        "path": "sources/dai-nippon-printing/japanese-2026-h1-v3/original.pdf",
+        "physicalPage": 9,
+        "printedPage": 7,
+        "unit": "百万円",
+        "periodColumns": [
+          "自2025-04-01至2025-09-30",
+          "自2026-04-01至2026-09-30"
+        ],
+        "revenue": [
+          738701,
+          762800
+        ],
+        "operatingIncome": [
+          46648,
+          55253
+        ]
+      }
+    },
+    {
+      "recordId": "dai-nippon-printing-quarterly-2025-12-31-expansion-v01",
+      "originalRevenue": "389518",
+      "originalOperatingIncome": "29680",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "DNP Group consolidated J-GAAP as reported; not ordinary income, extraordinary investment gains or segment income.",
+      "method": "same-year-cumulative-difference",
+      "adoptedColumn": "Nine months ended December 31, 2025",
+      "calculation": {
+        "revenue": {
+          "upper": 1128219,
+          "lower": 738701,
+          "expression": "1128219-738701=389518"
+        },
+        "operatingProfit": {
+          "upper": 76328,
+          "lower": 46648,
+          "expression": "76328-46648=29680"
+        },
+        "upperEndpoint": "25m9",
+        "lowerEndpoint": "25h1",
+        "sameYearBasisScopeUnit": true
+      },
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-25q3-v3",
+          "originalSha256": "b4aad0395cb1c73c598da4ae9403611eb41cc38abd57b210ffd04c4523a76ef7",
+          "position": {
+            "pdfPhysicalPage": 11,
+            "printedPage": 8,
+            "tableTitle": "Quarterly consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Nine months ended December 31, 2025"
+          },
+          "originalValues": {
+            "revenue": 1128219,
+            "operatingProfit": 76328
+          }
+        },
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-26q2-v3",
+          "originalSha256": "6bb0bdbbdcb2dfd0ba8c68d9d3688e1530858624bffee1c4603b400ea97e3664",
+          "position": {
+            "pdfPhysicalPage": 10,
+            "printedPage": 8,
+            "tableTitle": "Interim consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Six months ended September 30, 2025"
+          },
+          "originalValues": {
+            "revenue": 738701,
+            "operatingProfit": 46648
+          }
+        }
+      ],
+      "japaneseOriginalCorroboration": {
+        "path": "sources/dai-nippon-printing/japanese-2026-h1-v3/original.pdf",
+        "physicalPage": 9,
+        "printedPage": 7,
+        "unit": "百万円",
+        "periodColumns": [
+          "自2025-04-01至2025-09-30",
+          "自2026-04-01至2026-09-30"
+        ],
+        "revenue": [
+          738701,
+          762800
+        ],
+        "operatingIncome": [
+          46648,
+          55253
+        ]
+      }
+    },
+    {
+      "recordId": "dai-nippon-printing-quarterly-2026-03-31-expansion-v01",
+      "originalRevenue": "384352",
+      "originalOperatingIncome": "24711",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "DNP Group consolidated J-GAAP as reported; not ordinary income, extraordinary investment gains or segment income.",
+      "method": "same-year-cumulative-difference",
+      "adoptedColumn": "Year ended March 31, 2026",
+      "calculation": {
+        "revenue": {
+          "upper": 1512571,
+          "lower": 1128219,
+          "expression": "1512571-1128219=384352"
+        },
+        "operatingProfit": {
+          "upper": 101039,
+          "lower": 76328,
+          "expression": "101039-76328=24711"
+        },
+        "upperEndpoint": "25fy",
+        "lowerEndpoint": "25m9",
+        "sameYearBasisScopeUnit": true
+      },
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-25q4-v3",
+          "originalSha256": "a50464d7636b886ecbee964e90773f01d41f1f0460f018b35224b01d9db99ee4",
+          "position": {
+            "pdfPhysicalPage": 24,
+            "printedPage": 21,
+            "tableTitle": "Consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Year ended March 31, 2026"
+          },
+          "originalValues": {
+            "revenue": 1512571,
+            "operatingProfit": 101039
+          }
+        },
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-25q3-v3",
+          "originalSha256": "b4aad0395cb1c73c598da4ae9403611eb41cc38abd57b210ffd04c4523a76ef7",
+          "position": {
+            "pdfPhysicalPage": 11,
+            "printedPage": 8,
+            "tableTitle": "Quarterly consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Nine months ended December 31, 2025"
+          },
+          "originalValues": {
+            "revenue": 1128219,
+            "operatingProfit": 76328
+          }
+        }
+      ],
+      "japaneseOriginalCorroboration": {
+        "path": "sources/dai-nippon-printing/japanese-2026-h1-v3/original.pdf",
+        "physicalPage": 9,
+        "printedPage": 7,
+        "unit": "百万円",
+        "periodColumns": [
+          "自2025-04-01至2025-09-30",
+          "自2026-04-01至2026-09-30"
+        ],
+        "revenue": [
+          738701,
+          762800
+        ],
+        "operatingIncome": [
+          46648,
+          55253
+        ]
+      }
+    },
+    {
+      "recordId": "dai-nippon-printing-quarterly-2026-06-30-expansion-v01",
+      "originalRevenue": "372946",
+      "originalOperatingIncome": "27876",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "DNP Group consolidated J-GAAP as reported; not ordinary income, extraordinary investment gains or segment income.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three months ended June 30, 2026",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-26q1-v3",
+          "originalSha256": "5dfb08c907b4a46ce77a9b97a27a3e47dd972bc62496a130ca1f8c73e54da0a1",
+          "position": {
+            "pdfPhysicalPage": 10,
+            "printedPage": 8,
+            "tableTitle": "Quarterly consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Three months ended June 30, 2026"
+          },
+          "originalValues": {
+            "revenue": 372946,
+            "operatingProfit": 27876
+          }
+        }
+      ],
+      "japaneseOriginalCorroboration": {
+        "path": "sources/dai-nippon-printing/japanese-2026-h1-v3/original.pdf",
+        "physicalPage": 9,
+        "printedPage": 7,
+        "unit": "百万円",
+        "periodColumns": [
+          "自2025-04-01至2025-09-30",
+          "自2026-04-01至2026-09-30"
+        ],
+        "revenue": [
+          738701,
+          762800
+        ],
+        "operatingIncome": [
+          46648,
+          55253
+        ]
+      }
+    },
+    {
+      "recordId": "dai-nippon-printing-quarterly-2026-09-30-expansion-v01",
+      "originalRevenue": "389854",
+      "originalOperatingIncome": "27377",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "DNP Group consolidated J-GAAP as reported; not ordinary income, extraordinary investment gains or segment income.",
+      "method": "same-year-cumulative-difference",
+      "adoptedColumn": "Six months ended September 30, 2026",
+      "calculation": {
+        "revenue": {
+          "upper": 762800,
+          "lower": 372946,
+          "expression": "762800-372946=389854"
+        },
+        "operatingProfit": {
+          "upper": 55253,
+          "lower": 27876,
+          "expression": "55253-27876=27377"
+        },
+        "upperEndpoint": "26h1",
+        "lowerEndpoint": "26q1",
+        "sameYearBasisScopeUnit": true
+      },
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-26q2-v3",
+          "originalSha256": "6bb0bdbbdcb2dfd0ba8c68d9d3688e1530858624bffee1c4603b400ea97e3664",
+          "position": {
+            "pdfPhysicalPage": 10,
+            "printedPage": 8,
+            "tableTitle": "Interim consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Six months ended September 30, 2026"
+          },
+          "originalValues": {
+            "revenue": 762800,
+            "operatingProfit": 55253
+          }
+        },
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-26q1-v3",
+          "originalSha256": "5dfb08c907b4a46ce77a9b97a27a3e47dd972bc62496a130ca1f8c73e54da0a1",
+          "position": {
+            "pdfPhysicalPage": 10,
+            "printedPage": 8,
+            "tableTitle": "Quarterly consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Three months ended June 30, 2026"
+          },
+          "originalValues": {
+            "revenue": 372946,
+            "operatingProfit": 27876
+          }
+        }
+      ],
+      "japaneseOriginalCorroboration": {
+        "path": "sources/dai-nippon-printing/japanese-2026-h1-v3/original.pdf",
+        "physicalPage": 9,
+        "printedPage": 7,
+        "unit": "百万円",
+        "periodColumns": [
+          "自2025-04-01至2025-09-30",
+          "自2026-04-01至2026-09-30"
+        ],
+        "revenue": [
+          738701,
+          762800
+        ],
+        "operatingIncome": [
+          46648,
+          55253
+        ]
+      }
+    },
+    {
+      "recordId": "dai-nippon-printing-annual-2026-03-31-expansion-v01",
+      "originalRevenue": "1512571",
+      "originalOperatingIncome": "101039",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "DNP Group consolidated J-GAAP as reported; not ordinary income, extraordinary investment gains or segment income.",
+      "method": "standalone-annual-column",
+      "adoptedColumn": "Year ended March 31, 2026",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-25q4-v3",
+          "originalSha256": "a50464d7636b886ecbee964e90773f01d41f1f0460f018b35224b01d9db99ee4",
+          "position": {
+            "pdfPhysicalPage": 24,
+            "printedPage": 21,
+            "tableTitle": "Consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Year ended March 31, 2026"
+          },
+          "originalValues": {
+            "revenue": 1512571,
+            "operatingProfit": 101039
+          }
+        }
+      ],
+      "japaneseOriginalCorroboration": {
+        "path": "sources/dai-nippon-printing/japanese-2026-h1-v3/original.pdf",
+        "physicalPage": 9,
+        "printedPage": 7,
+        "unit": "百万円",
+        "periodColumns": [
+          "自2025-04-01至2025-09-30",
+          "自2026-04-01至2026-09-30"
+        ],
+        "revenue": [
+          738701,
+          762800
+        ],
+        "operatingIncome": [
+          46648,
+          55253
+        ]
+      }
+    },
+    {
+      "recordId": "dai-nippon-printing-annual-2025-03-31-expansion-v01",
+      "originalRevenue": "1457609",
+      "originalOperatingIncome": "93612",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "DNP Group consolidated J-GAAP as reported; not ordinary income, extraordinary investment gains or segment income.",
+      "method": "standalone-annual-column",
+      "adoptedColumn": "Year ended March 31, 2025",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-25q4-v3",
+          "originalSha256": "a50464d7636b886ecbee964e90773f01d41f1f0460f018b35224b01d9db99ee4",
+          "position": {
+            "pdfPhysicalPage": 24,
+            "printedPage": 21,
+            "tableTitle": "Consolidated statements of income",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Year ended March 31, 2025"
+          },
+          "originalValues": {
+            "revenue": 1457609,
+            "operatingProfit": 93612
+          }
+        }
+      ],
+      "japaneseOriginalCorroboration": {
+        "path": "sources/dai-nippon-printing/japanese-2026-h1-v3/original.pdf",
+        "physicalPage": 9,
+        "printedPage": 7,
+        "unit": "百万円",
+        "periodColumns": [
+          "自2025-04-01至2025-09-30",
+          "自2026-04-01至2026-09-30"
+        ],
+        "revenue": [
+          738701,
+          762800
+        ],
+        "operatingIncome": [
+          46648,
+          55253
+        ]
+      }
+    },
+    {
+      "recordId": "flex-quarterly-2025-06-27-expansion-v01",
+      "originalRevenue": "6575",
+      "originalOperatingIncome": "311",
+      "originalUnit": "USD million",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "Consolidated Flex continuing operations excluding Nextracker discontinued operations. Planned CPI/Axiom spin-off remains prospective in adopted2026 statements; no post-spin recast mixed. Legal domicile Singapore is distinct from Austin principal executive/IR location.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three-Month Periods Ended / June 27, 2025",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "flex-expansion-v01-fy2027-q1-release-v3",
+          "originalSha256": "8e4858af0d5cdba103e910c7c876ea888521cb4ea308af4d6362c6874cfccfc3",
+          "position": {
+            "pdfPhysicalPage": 4,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Three-Month Periods Ended / June 27, 2025"
+          },
+          "originalValues": {
+            "revenue": 6575,
+            "operatingProfit": 311
+          }
+        }
+      ],
+      "periodStartDerivation": "Year starts April1. Q1 ends on the specific June date in the release; Q2 begins next day. Q3 and Q4 begin the day after the prior reported quarter end; third quarter ends December31 and annual ends March31, corroborated by annual FY2025 Note24 physical98."
+    },
+    {
+      "recordId": "flex-quarterly-2025-09-26-expansion-v01",
+      "originalRevenue": "6804",
+      "originalOperatingIncome": "296",
+      "originalUnit": "USD million",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "Consolidated Flex continuing operations excluding Nextracker discontinued operations. Planned CPI/Axiom spin-off remains prospective in adopted2026 statements; no post-spin recast mixed. Legal domicile Singapore is distinct from Austin principal executive/IR location.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three-Month Periods Ended / September 26, 2025",
+      "calculation": null,
+      "uncertainties": [
+        "Flex10Q first public filing date has not been independently confirmed; source publishedAt stays null. Dated Q2 earnings release October28,2026 corroborates current and prior-quarter values."
+      ],
+      "references": [
+        {
+          "sourceId": "flex-expansion-v01-fy2027-q2-form10q-v3",
+          "originalSha256": "381ab2a82f7c2192732ee76994e525da65dc9e43b9783589ed04b967345b332d",
+          "position": {
+            "pdfPhysicalPage": 5,
+            "printedPage": 5,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Three-Month Periods Ended / September 26, 2025"
+          },
+          "originalValues": {
+            "revenue": 6804,
+            "operatingProfit": 296
+          }
+        }
+      ],
+      "periodStartDerivation": "Year starts April1. Q1 ends on the specific June date in the release; Q2 begins next day. Q3 and Q4 begin the day after the prior reported quarter end; third quarter ends December31 and annual ends March31, corroborated by annual FY2025 Note24 physical98."
+    },
+    {
+      "recordId": "flex-quarterly-2025-12-31-expansion-v01",
+      "originalRevenue": "7058",
+      "originalOperatingIncome": "389",
+      "originalUnit": "USD million",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "Consolidated Flex continuing operations excluding Nextracker discontinued operations. Planned CPI/Axiom spin-off remains prospective in adopted2026 statements; no post-spin recast mixed. Legal domicile Singapore is distinct from Austin principal executive/IR location.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three-Month Periods Ended / December 31, 2025",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "flex-expansion-v01-fy2026-q3-release-v3",
+          "originalSha256": "0c98b208a00b03c45b18e6f3c2af1b59aa925133d3ae66f9e36ba0b14dc7d54a",
+          "position": {
+            "pdfPhysicalPage": 6,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Three-Month Periods Ended / December 31, 2025"
+          },
+          "originalValues": {
+            "revenue": 7058,
+            "operatingProfit": 389
+          }
+        }
+      ],
+      "periodStartDerivation": "Year starts April1. Q1 ends on the specific June date in the release; Q2 begins next day. Q3 and Q4 begin the day after the prior reported quarter end; third quarter ends December31 and annual ends March31, corroborated by annual FY2025 Note24 physical98."
+    },
+    {
+      "recordId": "flex-quarterly-2026-03-31-expansion-v01",
+      "originalRevenue": "7477",
+      "originalOperatingIncome": "372",
+      "originalUnit": "USD million",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "Consolidated Flex continuing operations excluding Nextracker discontinued operations. Planned CPI/Axiom spin-off remains prospective in adopted2026 statements; no post-spin recast mixed. Legal domicile Singapore is distinct from Austin principal executive/IR location.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three-Month Periods Ended / March 31, 2026",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "flex-expansion-v01-fy2026-q4-release-v3",
+          "originalSha256": "cfd33ad5dfcb2063f0c53387af1af6fa1f86cf4e44357dac1b275e6473e421fd",
+          "position": {
+            "pdfPhysicalPage": 5,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Three-Month Periods Ended / March 31, 2026"
+          },
+          "originalValues": {
+            "revenue": 7477,
+            "operatingProfit": 372
+          }
+        }
+      ],
+      "periodStartDerivation": "Year starts April1. Q1 ends on the specific June date in the release; Q2 begins next day. Q3 and Q4 begin the day after the prior reported quarter end; third quarter ends December31 and annual ends March31, corroborated by annual FY2025 Note24 physical98."
+    },
+    {
+      "recordId": "flex-quarterly-2026-06-26-expansion-v01",
+      "originalRevenue": "7928",
+      "originalOperatingIncome": "392",
+      "originalUnit": "USD million",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "Consolidated Flex continuing operations excluding Nextracker discontinued operations. Planned CPI/Axiom spin-off remains prospective in adopted2026 statements; no post-spin recast mixed. Legal domicile Singapore is distinct from Austin principal executive/IR location.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three-Month Periods Ended / June 26, 2026",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "flex-expansion-v01-fy2027-q1-release-v3",
+          "originalSha256": "8e4858af0d5cdba103e910c7c876ea888521cb4ea308af4d6362c6874cfccfc3",
+          "position": {
+            "pdfPhysicalPage": 4,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Three-Month Periods Ended / June 26, 2026"
+          },
+          "originalValues": {
+            "revenue": 7928,
+            "operatingProfit": 392
+          }
+        }
+      ],
+      "periodStartDerivation": "Year starts April1. Q1 ends on the specific June date in the release; Q2 begins next day. Q3 and Q4 begin the day after the prior reported quarter end; third quarter ends December31 and annual ends March31, corroborated by annual FY2025 Note24 physical98."
+    },
+    {
+      "recordId": "flex-quarterly-2026-09-25-expansion-v01",
+      "originalRevenue": "8491",
+      "originalOperatingIncome": "414",
+      "originalUnit": "USD million",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "Consolidated Flex continuing operations excluding Nextracker discontinued operations. Planned CPI/Axiom spin-off remains prospective in adopted2026 statements; no post-spin recast mixed. Legal domicile Singapore is distinct from Austin principal executive/IR location.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three-Month Periods Ended / September 25, 2026",
+      "calculation": null,
+      "uncertainties": [
+        "Flex10Q first public filing date has not been independently confirmed; source publishedAt stays null. Dated Q2 earnings release October28,2026 corroborates current and prior-quarter values."
+      ],
+      "references": [
+        {
+          "sourceId": "flex-expansion-v01-fy2027-q2-form10q-v3",
+          "originalSha256": "381ab2a82f7c2192732ee76994e525da65dc9e43b9783589ed04b967345b332d",
+          "position": {
+            "pdfPhysicalPage": 5,
+            "printedPage": 5,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Three-Month Periods Ended / September 25, 2026"
+          },
+          "originalValues": {
+            "revenue": 8491,
+            "operatingProfit": 414
+          }
+        }
+      ],
+      "periodStartDerivation": "Year starts April1. Q1 ends on the specific June date in the release; Q2 begins next day. Q3 and Q4 begin the day after the prior reported quarter end; third quarter ends December31 and annual ends March31, corroborated by annual FY2025 Note24 physical98."
+    },
+    {
+      "recordId": "flex-annual-2026-03-31-expansion-v01",
+      "originalRevenue": "27914",
+      "originalOperatingIncome": "1368",
+      "originalUnit": "USD million",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "Consolidated Flex continuing operations excluding Nextracker discontinued operations. Planned CPI/Axiom spin-off remains prospective in adopted2026 statements; no post-spin recast mixed. Legal domicile Singapore is distinct from Austin principal executive/IR location.",
+      "method": "standalone-annual-column",
+      "adoptedColumn": "Twelve-Month Periods Ended / March 31, 2026",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "flex-expansion-v01-fy2026-q4-release-v3",
+          "originalSha256": "cfd33ad5dfcb2063f0c53387af1af6fa1f86cf4e44357dac1b275e6473e421fd",
+          "position": {
+            "pdfPhysicalPage": 6,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Twelve-Month Periods Ended / March 31, 2026"
+          },
+          "originalValues": {
+            "revenue": 27914,
+            "operatingProfit": 1368
+          }
+        }
+      ],
+      "periodStartDerivation": "Year starts April1. Q1 ends on the specific June date in the release; Q2 begins next day. Q3 and Q4 begin the day after the prior reported quarter end; third quarter ends December31 and annual ends March31, corroborated by annual FY2025 Note24 physical98."
+    },
+    {
+      "recordId": "flex-annual-2025-03-31-expansion-v01",
+      "originalRevenue": "25813",
+      "originalOperatingIncome": "1169",
+      "originalUnit": "USD million",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "Consolidated Flex continuing operations excluding Nextracker discontinued operations. Planned CPI/Axiom spin-off remains prospective in adopted2026 statements; no post-spin recast mixed. Legal domicile Singapore is distinct from Austin principal executive/IR location.",
+      "method": "standalone-annual-column",
+      "adoptedColumn": "Twelve-Month Periods Ended / March 31, 2025",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "flex-expansion-v01-fy2026-q4-release-v3",
+          "originalSha256": "cfd33ad5dfcb2063f0c53387af1af6fa1f86cf4e44357dac1b275e6473e421fd",
+          "position": {
+            "pdfPhysicalPage": 6,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Net sales",
+              "Operating income"
+            ],
+            "exactAdoptedColumn": "Twelve-Month Periods Ended / March 31, 2025"
+          },
+          "originalValues": {
+            "revenue": 25813,
+            "operatingProfit": 1169
+          }
+        }
+      ],
+      "periodStartDerivation": "Year starts April1. Q1 ends on the specific June date in the release; Q2 begins next day. Q3 and Q4 begin the day after the prior reported quarter end; third quarter ends December31 and annual ends March31, corroborated by annual FY2025 Note24 physical98."
+    },
+    {
+      "recordId": "nlight-quarterly-2025-03-31-expansion-v01",
+      "originalRevenue": "51668",
+      "originalOperatingIncome": "-9610",
+      "originalUnit": "USD thousand",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "nLIGHT and consolidated subsidiaries, reported US GAAP loss before other income/interest/tax. Market-presentation regrouping in Q3 does not change total revenue/segment reporting per10Q Note1.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three Months Ended March 31, 2025",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "nlight-expansion-v01-2026-q1-release-v3",
+          "originalSha256": "3a89ae106f27af533b8f56998433ea95d916d182db3acc25d5120a5d1ea7357d",
+          "position": {
+            "pdfPhysicalPage": 4,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Total revenue",
+              "Loss from operations"
+            ],
+            "exactAdoptedColumn": "Three Months Ended March 31, 2025"
+          },
+          "originalValues": {
+            "revenue": 51668,
+            "operatingProfit": -9610
+          }
+        }
+      ]
+    },
+    {
+      "recordId": "nlight-quarterly-2025-06-30-expansion-v01",
+      "originalRevenue": "61735",
+      "originalOperatingIncome": "-4236",
+      "originalUnit": "USD thousand",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "nLIGHT and consolidated subsidiaries, reported US GAAP loss before other income/interest/tax. Market-presentation regrouping in Q3 does not change total revenue/segment reporting per10Q Note1.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three Months Ended June 30, 2025",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "nlight-expansion-v01-2026-q2-release-v3",
+          "originalSha256": "0ce7f5bdb2dcded84aa9928f2e72832ec218d43d683af0e59d67b592c317171c",
+          "position": {
+            "pdfPhysicalPage": 4,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Total revenue",
+              "Loss from operations"
+            ],
+            "exactAdoptedColumn": "Three Months Ended June 30, 2025"
+          },
+          "originalValues": {
+            "revenue": 61735,
+            "operatingProfit": -4236
+          }
+        }
+      ]
+    },
+    {
+      "recordId": "nlight-quarterly-2025-09-30-expansion-v01",
+      "originalRevenue": "66742",
+      "originalOperatingIncome": "-7299",
+      "originalUnit": "USD thousand",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "nLIGHT and consolidated subsidiaries, reported US GAAP loss before other income/interest/tax. Market-presentation regrouping in Q3 does not change total revenue/segment reporting per10Q Note1.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three Months Ended September 30, 2025",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "nlight-expansion-v01-2026-q3-release-v3",
+          "originalSha256": "6799f8da28678a7b3c46e3a3a9ebc3e4543a015e19fcad2272c0ac11da820ff3",
+          "position": {
+            "pdfPhysicalPage": 4,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Total revenue",
+              "Loss from operations"
+            ],
+            "exactAdoptedColumn": "Three Months Ended September 30, 2025"
+          },
+          "originalValues": {
+            "revenue": 66742,
+            "operatingProfit": -7299
+          }
+        }
+      ]
+    },
+    {
+      "recordId": "nlight-quarterly-2025-12-31-expansion-v01",
+      "originalRevenue": "81185",
+      "originalOperatingIncome": "-5405",
+      "originalUnit": "USD thousand",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "nLIGHT and consolidated subsidiaries, reported US GAAP loss before other income/interest/tax. Market-presentation regrouping in Q3 does not change total revenue/segment reporting per10Q Note1.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three Months Ended December 31, 2025",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "nlight-expansion-v01-2025-q4-release-v3",
+          "originalSha256": "ae2346b9e7293494fbc201a77faadea9a85f8b76d444f1dd9c087c8e1c46e4c0",
+          "position": {
+            "pdfPhysicalPage": 4,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Total revenue",
+              "Loss from operations"
+            ],
+            "exactAdoptedColumn": "Three Months Ended December 31, 2025"
+          },
+          "originalValues": {
+            "revenue": 81185,
+            "operatingProfit": -5405
+          }
+        }
+      ]
+    },
+    {
+      "recordId": "nlight-quarterly-2026-03-31-expansion-v01",
+      "originalRevenue": "80181",
+      "originalOperatingIncome": "-719",
+      "originalUnit": "USD thousand",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "nLIGHT and consolidated subsidiaries, reported US GAAP loss before other income/interest/tax. Market-presentation regrouping in Q3 does not change total revenue/segment reporting per10Q Note1.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three Months Ended March 31, 2026",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "nlight-expansion-v01-2026-q1-release-v3",
+          "originalSha256": "3a89ae106f27af533b8f56998433ea95d916d182db3acc25d5120a5d1ea7357d",
+          "position": {
+            "pdfPhysicalPage": 4,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Total revenue",
+              "Loss from operations"
+            ],
+            "exactAdoptedColumn": "Three Months Ended March 31, 2026"
+          },
+          "originalValues": {
+            "revenue": 80181,
+            "operatingProfit": -719
+          }
+        }
+      ]
+    },
+    {
+      "recordId": "nlight-quarterly-2026-06-30-expansion-v01",
+      "originalRevenue": "82591",
+      "originalOperatingIncome": "-3567",
+      "originalUnit": "USD thousand",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "nLIGHT and consolidated subsidiaries, reported US GAAP loss before other income/interest/tax. Market-presentation regrouping in Q3 does not change total revenue/segment reporting per10Q Note1.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three Months Ended June 30, 2026",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "nlight-expansion-v01-2026-q2-release-v3",
+          "originalSha256": "0ce7f5bdb2dcded84aa9928f2e72832ec218d43d683af0e59d67b592c317171c",
+          "position": {
+            "pdfPhysicalPage": 4,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Total revenue",
+              "Loss from operations"
+            ],
+            "exactAdoptedColumn": "Three Months Ended June 30, 2026"
+          },
+          "originalValues": {
+            "revenue": 82591,
+            "operatingProfit": -3567
+          }
+        }
+      ]
+    },
+    {
+      "recordId": "nlight-quarterly-2026-09-30-expansion-v01",
+      "originalRevenue": "73763",
+      "originalOperatingIncome": "-9219",
+      "originalUnit": "USD thousand",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "nLIGHT and consolidated subsidiaries, reported US GAAP loss before other income/interest/tax. Market-presentation regrouping in Q3 does not change total revenue/segment reporting per10Q Note1.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "Three Months Ended September 30, 2026",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "nlight-expansion-v01-2026-q3-release-v3",
+          "originalSha256": "6799f8da28678a7b3c46e3a3a9ebc3e4543a015e19fcad2272c0ac11da820ff3",
+          "position": {
+            "pdfPhysicalPage": 4,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Total revenue",
+              "Loss from operations"
+            ],
+            "exactAdoptedColumn": "Three Months Ended September 30, 2026"
+          },
+          "originalValues": {
+            "revenue": 73763,
+            "operatingProfit": -9219
+          }
+        }
+      ]
+    },
+    {
+      "recordId": "nlight-annual-2025-12-31-expansion-v01",
+      "originalRevenue": "261330",
+      "originalOperatingIncome": "-26550",
+      "originalUnit": "USD thousand",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "nLIGHT and consolidated subsidiaries, reported US GAAP loss before other income/interest/tax. Market-presentation regrouping in Q3 does not change total revenue/segment reporting per10Q Note1.",
+      "method": "standalone-annual-column",
+      "adoptedColumn": "Year Ended December 31, 2025",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "nlight-expansion-v01-2025-q4-release-v3",
+          "originalSha256": "ae2346b9e7293494fbc201a77faadea9a85f8b76d444f1dd9c087c8e1c46e4c0",
+          "position": {
+            "pdfPhysicalPage": 4,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Total revenue",
+              "Loss from operations"
+            ],
+            "exactAdoptedColumn": "Year Ended December 31, 2025"
+          },
+          "originalValues": {
+            "revenue": 261330,
+            "operatingProfit": -26550
+          }
+        }
+      ]
+    },
+    {
+      "recordId": "nlight-annual-2024-12-31-expansion-v01",
+      "originalRevenue": "198548",
+      "originalOperatingIncome": "-65636",
+      "originalUnit": "USD thousand",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "nLIGHT and consolidated subsidiaries, reported US GAAP loss before other income/interest/tax. Market-presentation regrouping in Q3 does not change total revenue/segment reporting per10Q Note1.",
+      "method": "standalone-annual-column",
+      "adoptedColumn": "Year Ended December 31, 2024",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "nlight-expansion-v01-2025-q4-release-v3",
+          "originalSha256": "ae2346b9e7293494fbc201a77faadea9a85f8b76d444f1dd9c087c8e1c46e4c0",
+          "position": {
+            "pdfPhysicalPage": 4,
+            "printedPage": null,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Total revenue",
+              "Loss from operations"
+            ],
+            "exactAdoptedColumn": "Year Ended December 31, 2024"
+          },
+          "originalValues": {
+            "revenue": 198548,
+            "operatingProfit": -65636
+          }
+        }
+      ]
     }
   ],
   "baselineFinancialShardSha256": {
@@ -18992,10 +20129,12 @@
     "applied-optoelectronics",
     "at-and-s",
     "cognex",
+    "dai-nippon-printing",
     "daikin",
     "dell-technologies",
     "denka",
     "ericsson",
+    "flex",
     "fujifilm",
     "hamamatsu-photonics",
     "hewlett-packard-enterprise",
@@ -19005,6 +20144,7 @@
     "mitsubishi-chemical-group",
     "mitsui-chemicals",
     "nitto-denko",
+    "nlight",
     "onto-innovation",
     "sanmina",
     "sumitomo-bakelite",

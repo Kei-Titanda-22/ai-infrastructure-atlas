@@ -1987,7 +1987,7 @@ if (process.argv.includes('--dist')) {
   };
   const previousDiagnosticHtml = restoreDiagnosticRegistryAttribute(compareHtml);
   const previousDiagnosticBytes = Buffer.byteLength(previousDiagnosticHtml);
-    assert.equal(registryAttribute.byteIncrease, 389);
+    assert.equal(registryAttribute.byteIncrease, 421);
   assert.equal(Buffer.byteLength(compareHtml) - Buffer.byteLength(previousDiagnosticHtml), registryAttribute.byteIncrease);
   for (const changed of [
     compareHtml.replace(registryAttribute.afterHtml, ''),

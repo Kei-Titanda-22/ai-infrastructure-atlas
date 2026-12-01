@@ -22,11 +22,11 @@ assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
 for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
-assert.equal(companies.length, 143);
-assert.equal(batch.length, 231);
-assert.equal(financialHistory.length, 1028);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 129);
-assert.equal(coverage.length, 143);
+assert.equal(companies.length, 146);
+assert.equal(batch.length, 256);
+assert.equal(financialHistory.length, 1053);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 132);
+assert.equal(coverage.length, 146);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
 assert.equal(contract.identityOnlyCompanyIds.length, 14);
@@ -161,7 +161,37 @@ for (const row of teradyne) {
 const teradyne2025 = teradyne.filter(r => r.periodType === 'quarterly' && r.periodLabel.startsWith('2025'));
 assert.equal(teradyne2025.reduce((sum, r) => sum + Math.round(r.metrics.operatingProfit.value * 1000), 0), 650050);
 assert.equal(teradyne.find(r => r.periodLabel === 'FY2025').metrics.operatingProfit.value, 650.051, 'reported annual and 1-thousand residual are preserved');
-console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 43 registered, 29 with 231 financial records, 14 identity-only; Compare support unchanged.');
+for (const [id, expected] of [
+  ['dai-nippon-printing', [[366140,22978],[372561,23670],[389518,29680],[384352,24711],[372946,27876],[389854,27377]]],
+  ['flex', [[6575,311],[6804,296],[7058,389],[7477,372],[7928,392],[8491,414]]],
+  ['nlight', [[51668,-9610],[61735,-4236],[66742,-7299],[81185,-5405],[80181,-719],[82591,-3567],[73763,-9219]]],
+]) {
+  const divisor = id === 'nlight' ? 1000 : 1;
+  const rows = batch.filter(r => r.companyId === id);
+  const quarters = rows.filter(r => r.periodType === 'quarterly').sort((a,b) => a.endDate.localeCompare(b.endDate));
+  assert.deepEqual(quarters.map(r => [Math.round(r.metrics.revenue.value * divisor), Math.round(r.metrics.operatingProfit.value * divisor)]), expected, id + ': precise unadjusted primary columns');
+  assert.equal(rows.filter(r => r.periodType === 'annual').length, 2);
+  for (const row of rows) {
+    const proof = contract.financialProvenance.find(p => p.recordId === row.id);
+    if (row.periodType === 'annual') assert.match(proof.adoptedColumn, /^(Year ended|Year Ended|Twelve-Month Periods Ended)/, id + ': annual column is distinct');
+    if (proof.calculation) {
+      assert.equal(proof.calculation.revenue.upper - proof.calculation.revenue.lower, Number(proof.originalRevenue));
+      assert.equal(proof.calculation.operatingProfit.upper - proof.calculation.operatingProfit.lower, Number(proof.originalOperatingIncome));
+      assert.equal(proof.references.length, 2);
+    }
+  }
+}
+for (const [id, prefix, annualLabel] of [['dai-nippon-printing','FY2025','FY2025'],['flex','FY2026','FY2026'],['nlight','2025','FY2025']]) {
+  const rows = batch.filter(r => r.companyId === id);
+  const divisor = id === 'nlight' ? 1000 : 1;
+  const quarters = rows.filter(r => r.periodType === 'quarterly' && r.periodLabel.startsWith(prefix));
+  const annual = rows.find(r => r.periodType === 'annual' && r.periodLabel === annualLabel);
+  assert.equal(quarters.length, 4);
+  for (const metric of ['revenue','operatingProfit']) assert.equal(quarters.reduce((sum,r) => sum + Math.round(r.metrics[metric].value * divisor),0), Math.round(annual.metrics[metric].value * divisor));
+}
+const flexTenQ = sources.find(s => s.id === 'flex-expansion-v01-fy2027-q2-form10q-v3');
+assert.equal(flexTenQ.publishedAt, null, 'signature/report dates are not invented first publication dates');
+console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 46 registered, 32 with 256 financial records, 14 identity-only; Compare support unchanged.');
 
 if (process.argv.includes('--dist')) {
   const financialsHtml = await readFile(resolve(root, 'dist/financials/index.html'), 'utf8');

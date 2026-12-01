@@ -1359,5 +1359,413 @@
         "sha256": "70ae40c95aec7d6fef40762c259fc0518ef307360dfefd0ff36788deee568756"
       }
     ]
+  },
+  "activeResultSection": "secondRegistrationCohort",
+  "secondRegistrationCohort": {
+    "recordedAt": "2026-12-01T03:19:39.349406+00:00",
+    "supersedesFinalProductResults": true,
+    "priorTopLevelResults": "First registration commit395d06c, retained historical43 profiles/231 records and its actual build inputs. The final results for this follow-up are in secondRegistrationCohort.",
+    "registration": {
+      "addedCompanies": [
+        "dai-nippon-printing",
+        "flex",
+        "nlight"
+      ],
+      "addedRecords": 25,
+      "registered": 46,
+      "financiallyRegistered": 32,
+      "identityOnly": 14,
+      "adoptedFinancialRecords": 256,
+      "quarterly": 195,
+      "annual": 61,
+      "totalCompanies": 146,
+      "totalFinancialRecords": 1053,
+      "coverage": {
+        "complete": 126,
+        "partial": 2,
+        "awaiting": 0,
+        "needsReview": 18
+      }
+    },
+    "sourceCorpus": {
+      "companies": 34,
+      "documents": 209,
+      "formats": {
+        "original-pdf": 175,
+        "official-original-html": 34
+      },
+      "uniqueOriginalSha256": 209,
+      "uniqueOriginalBytes": 161650817
+    },
+    "build": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "lockfileSha256": "68bccf4cd414b45c7f99b582c6eb46457afd002087e70994ca2e085838997f4b",
+      "kind": "Two successful clean pipelines; Pagefind output subdirectories precreated after Astro, not two standard npm run build successes.",
+      "inputCount": 534,
+      "inputDigest": "c9aa23a5fb9af4913aed985f6e215e7361c21c3a5b775c5c08e7fd73e4784a20",
+      "gateInputDigest": "5da6889fc5d056c14ae7bdd54b2b188aaace6d4bedd540f339fb2bafac7a0f30",
+      "maps": [
+        "continuation-v01/validation-v04/pipeline-1-map.json",
+        "continuation-v01/validation-v04/pipeline-2-map.json"
+      ],
+      "freeze": 101,
+      "companyDetails": 146,
+      "routes": 256,
+      "pagefindUrls": 151,
+      "commonJsCss": 14,
+      "distFiles": 460,
+      "compareBytes": 1323951,
+      "compareSha256": "4e3cc53d0c3484f2831e53fbd07a108247cb5cea46b690f036ad73f48f7774db",
+      "compareLimit": 1387986
+    },
+    "validation": {
+      "formalValidate": "success",
+      "formalSecretScan": "success through unchanged formal validate scanner",
+      "generatedHtml": "All32 new financial companies,256 new rows, and14 identity-only profiles mechanically checked; original100 tests retained.",
+      "triage": "779 judgments and87 ordered samples unchanged",
+      "preview": "Three added companies at1024/390/360; visible latest6 points, full8/8/9 histories, corresponding source links. No external source targets opened in this Preview QA. Previous main-operation QA inherited only within raw-identical common14 JS/CSS, unchanged charts and existing Compare101 scope."
+    },
+    "differences": {
+      "compareOnDemand": "All101 raw identical to first registration cohort. Its two freshness transitions and v17 shell restoration gates retained.",
+      "diagnostic": "Only financial-company-ID registry attribute grows32 bytes versus first cohort,421 bytes versus baseline. Exact restoration reproduces predecessor whole raw SHA; payload unchanged.",
+      "oldCompanyDetails": "Single421-byte financial registry attribute plus exact unchanged-deadline freshness span for Fujikura/TSMC. All100 restored whole HTML raw SHAs match baseline.",
+      "commonJsCss": "14/14 byte identical to baseline",
+      "pagefind": "151 URL and decoded search-fragment contents match;1 same-name raw entry JSON and3 side-only auxiliary files each remain."
+    },
+    "limitations": [
+      "200-company expansion remains incomplete;54 selected issuers unregistered.",
+      "Full100 legal/former-name/parent/business Evidence audit remains incomplete. No subjective scores fabricated.",
+      "New Compare Evidence support remains0; original100 support set maintained.",
+      "Flex Form10Q first-publication date remains null; separately dated release corroborates adopted quarter values.",
+      "Old indexed Python cache changed after import; original-index-preservation-v02 retains the mismatch and old expected SHA. Original PDFs/HTML and old index/sidecar remain unchanged."
+    ],
+    "evidenceFiles": [
+      {
+        "path": "continuation-v01/diagnostic-registration-exact-diff-v04.json",
+        "bytes": 3266,
+        "sha256": "b94a0c54ca4615d9b30fef361b4b3da10871cea3aed9adf82c38a0fc5078b302"
+      },
+      {
+        "path": "continuation-v01/final-pipeline-independent-comparison-v04.json",
+        "bytes": 4701,
+        "sha256": "3466b75654e11b0c02ffa9968ffd983ef9b42689258c097615ae8d62e4140891"
+      },
+      {
+        "path": "continuation-v01/old-100-detail-exact-restoration-v03.json",
+        "bytes": 59320,
+        "sha256": "16240e68708981e28ebb1fc1b70bb526d56e2ab2a2756207b97aeb321b9dc35e"
+      },
+      {
+        "path": "continuation-v01/preview-byte-verification-v03.json",
+        "bytes": 192242,
+        "sha256": "ab497217e0b7b8759c46691d40f33613f263944a81dfde80071d6c4fc76421e7"
+      },
+      {
+        "path": "continuation-v01/preview-qa-second-cohort-v04.json",
+        "bytes": 13225,
+        "sha256": "0bdc6e6ab5481524e2ca823b8a448bea8074cec9013911161d61454530c993cf"
+      },
+      {
+        "path": "continuation-v01/second-cohort-25-period-adoption-v01.json",
+        "bytes": 131448,
+        "sha256": "b98b42fbb5761b8ceb89aaee68e601580c5bffc57393f47454be49165f69a90e"
+      },
+      {
+        "path": "continuation-v01/second-cohort-atlas-v04.log",
+        "bytes": 200,
+        "sha256": "1aa742932c9b0f13af85ac217dd59bfb2c0bbecadfb19f2accc843a9e6074e90"
+      },
+      {
+        "path": "continuation-v01/second-cohort-chart-label-v04.log",
+        "bytes": 92,
+        "sha256": "d338df7596dfc3d79c6420453075503bf100671169ead6b30d7a0762e26da261"
+      },
+      {
+        "path": "continuation-v01/second-cohort-focused-v04.log",
+        "bytes": 344,
+        "sha256": "57b03681767984c6689999fe93e0709f2940f31ed2d4598443c689a918d00e3c"
+      },
+      {
+        "path": "continuation-v01/second-cohort-formal-validate-v04.log",
+        "bytes": 9774,
+        "sha256": "95a10581e06f745cd3a339ff96d54bf018762dfe838640eabf26b51414db0540"
+      },
+      {
+        "path": "continuation-v01/second-cohort-generated-html-v04.log",
+        "bytes": 516,
+        "sha256": "9a8b130260ebf6d9430ea897d54808087e8833c549b3e32cbca9ceb5a1295ed1"
+      },
+      {
+        "path": "continuation-v01/second-cohort-search-v04.log",
+        "bytes": 382,
+        "sha256": "a92d6d7e8eb4af454a206794118a4c872365c2b82a7ff110aba800770e80aba1"
+      },
+      {
+        "path": "continuation-v01/source-catalogue-v06.json",
+        "bytes": 513233,
+        "sha256": "3cbf38b3bf9bb45d29d9bbaf361fde300de3370bc5c0bdcff40e4142e6ce15a8"
+      },
+      {
+        "path": "continuation-v01/triage-decision-preservation-v05.json",
+        "bytes": 387,
+        "sha256": "344172d4e40468bf4e899cd44774cd45ab0d92cffd6dc1ffddaf0fcf91d0e906"
+      },
+      {
+        "path": "continuation-v01/validation-v04/environment-stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/validation-v04/environment.json",
+        "bytes": 1217,
+        "sha256": "b64412faacf507bd5c17d83e87502f177fece63c9e4ad6b74003faa90852ae92"
+      },
+      {
+        "path": "continuation-v01/validation-v04/final-gate-input.json",
+        "bytes": 7552,
+        "sha256": "98894cf8cd157da8b5d3a47f75e1de537c24bbefb7e2ea0d7d2ac6a80587ee14"
+      },
+      {
+        "path": "continuation-v01/validation-v04/final-input.json",
+        "bytes": 62431,
+        "sha256": "82dc28c87cce6a02b555381d3e6f59a5decbe7f8ccaa1cc6128d17ecbe8edf9c"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-1-astro.log",
+        "bytes": 19963,
+        "sha256": "09b50f6ea21a469997664376141fdf384f34952f18595febb2d5827bdd896f25"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-1-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "81e213b5330a97363e6405164b4226e29d5728031351be68ead38b56bfb201ea"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-1-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-1-map.json",
+        "bytes": 177542,
+        "sha256": "f9018a3250381c9e82cac0836077e2a1e32ab5f65c0ee8074aeb7a7a0477947c"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-1-pagefind-fragments.json",
+        "bytes": 4270813,
+        "sha256": "c43fe2cb549a09f88cb4891eb65a543bb356b3bc290f7d7769c87943db02a590"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-1-pagefind.log",
+        "bytes": 10121,
+        "sha256": "fb1540b3c165fd19c257c80a41a90fa0e24d0e55af37e28d0cb2fbd0d00f9f7a"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-1-stages.json",
+        "bytes": 612,
+        "sha256": "bb476a1da54247cc59b951273e6515be6bc355f88568b210f9cac3fa7fef3f5c"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-2-astro.log",
+        "bytes": 19956,
+        "sha256": "c1d3bda6e2426cb0b8e96f119b0f50994493c5c88eb303e795e2247015fa00be"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-2-compare-dist.log",
+        "bytes": 1339,
+        "sha256": "9a84b7d5978e8b12d8e77653d8c1a54d8f46ae2f26ca18c9239d37708ce2c09c"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-2-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-2-map.json",
+        "bytes": 177542,
+        "sha256": "5192cbc72ec1ae3941b7647f29379024ed8c2966206450c4774e8c6ecd7c9b1e"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-2-pagefind-fragments.json",
+        "bytes": 4270813,
+        "sha256": "c43fe2cb549a09f88cb4891eb65a543bb356b3bc290f7d7769c87943db02a590"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-2-pagefind.log",
+        "bytes": 10121,
+        "sha256": "b6f27cb08d5074180590eb3a99b8f6a5a15bd8c524fdcc63a66fd8ac666d0717"
+      },
+      {
+        "path": "continuation-v01/validation-v04/pipeline-2-stages.json",
+        "bytes": 612,
+        "sha256": "e506aa34106b346c891fb99b06339b6c6a426be47ab0552f438009bf78e89d2d"
+      },
+      {
+        "path": "review-images/dai-nippon-printing-financial-25q3-v3-p11-v3.png",
+        "bytes": 210582,
+        "sha256": "ab7d50dc87c228178c8f95e2ae383e83239368efe0d55bfde91e9fcc52cd3f30"
+      },
+      {
+        "path": "review-images/dai-nippon-printing-financial-25q4-v3-p24-v3.png",
+        "bytes": 207976,
+        "sha256": "b10ff47cc08ef25db3f4356da039952481cddf955345efe9f106c4726dae6b3f"
+      },
+      {
+        "path": "review-images/dai-nippon-printing-financial-26q1-v3-p10-v3.png",
+        "bytes": 206786,
+        "sha256": "06f73e992b149e24dff78d3682f40e92a80ae8a6686c5e10b540d5f7949ed7b9"
+      },
+      {
+        "path": "review-images/dai-nippon-printing-financial-26q2-v3-p10-v3.png",
+        "bytes": 209668,
+        "sha256": "425c301f0b259b1c67e01b6e4c788b5b6c601448364926f353f75826e1641c1f"
+      },
+      {
+        "path": "review-images/dai-nippon-printing-japanese-2026-h1-v3-p9-v3.png",
+        "bytes": 161776,
+        "sha256": "9d1a53fcd1d56a8743828fb17623f6c250eaa63d11430233c68c51bba444bdc8"
+      },
+      {
+        "path": "review-images/flex-fy2026-form10k-v2-p56-v3.png",
+        "bytes": 212863,
+        "sha256": "f7128a551799a25897839b33a6c17f218ddd86948e607cfff81d0ba4ea612aa9"
+      },
+      {
+        "path": "review-images/flex-fy2027-q2-form10q-v3-p5-v3.png",
+        "bytes": 136197,
+        "sha256": "092479c84b0c6e198f50d7b3306ba483d3df61dfa9621a7b7df802cf4deaa3c3"
+      },
+      {
+        "path": "review-images/nlight-2025-q4-release-v3-p4-v3.png",
+        "bytes": 236557,
+        "sha256": "7ade9dd4ef06f1097a94e77c3a3da2bfb1b4aa55969a803ef1c6a56a07c713e9"
+      },
+      {
+        "path": "review-images/nlight-2026-q2-release-v3-p4-v3.png",
+        "bytes": 215555,
+        "sha256": "99701fe77f51b5cbab31612795b63a259985fbe4ff66e7e613b6061eb5af4b95"
+      },
+      {
+        "path": "sources/dai-nippon-printing/financial-25q3-v3/metadata.json",
+        "bytes": 1586,
+        "sha256": "e9f8253ef3e98cb6046b5ce7c146ddd14f9b2fa54917947ae0eeadcf8f64dbac"
+      },
+      {
+        "path": "sources/dai-nippon-printing/financial-25q3-v3/original.pdf",
+        "bytes": 342003,
+        "sha256": "b4aad0395cb1c73c598da4ae9403611eb41cc38abd57b210ffd04c4523a76ef7"
+      },
+      {
+        "path": "sources/dai-nippon-printing/financial-25q4-v3/metadata.json",
+        "bytes": 1586,
+        "sha256": "430a799421f43fd8c45d072351cae9fa42a00e421b254d01c6fcc7a59503888b"
+      },
+      {
+        "path": "sources/dai-nippon-printing/financial-25q4-v3/original.pdf",
+        "bytes": 749801,
+        "sha256": "a50464d7636b886ecbee964e90773f01d41f1f0460f018b35224b01d9db99ee4"
+      },
+      {
+        "path": "sources/dai-nippon-printing/financial-26q1-v3/metadata.json",
+        "bytes": 1587,
+        "sha256": "eea8e9696bf984a4dd4edc65aa4130ae636aba20aebd15ceaef10ee3277d3a5e"
+      },
+      {
+        "path": "sources/dai-nippon-printing/financial-26q1-v3/original.pdf",
+        "bytes": 333832,
+        "sha256": "5dfb08c907b4a46ce77a9b97a27a3e47dd972bc62496a130ca1f8c73e54da0a1"
+      },
+      {
+        "path": "sources/dai-nippon-printing/financial-26q2-v3/metadata.json",
+        "bytes": 1587,
+        "sha256": "baec4c234c2e86b9678b6b2047bc6f054b5b27b1f0a663af79316cfcdb598f34"
+      },
+      {
+        "path": "sources/dai-nippon-printing/financial-26q2-v3/original.pdf",
+        "bytes": 284616,
+        "sha256": "6bb0bdbbdcb2dfd0ba8c68d9d3688e1530858624bffee1c4603b400ea97e3664"
+      },
+      {
+        "path": "sources/flex/fy2026-q3-release-v3/metadata.json",
+        "bytes": 1353,
+        "sha256": "11a85920a14b20dfd07915a16bb379a4914e3b3f97b7aad6aaf519982da45cfd"
+      },
+      {
+        "path": "sources/flex/fy2026-q3-release-v3/original.pdf",
+        "bytes": 415907,
+        "sha256": "0c98b208a00b03c45b18e6f3c2af1b59aa925133d3ae66f9e36ba0b14dc7d54a"
+      },
+      {
+        "path": "sources/flex/fy2026-q4-release-v3/metadata.json",
+        "bytes": 1354,
+        "sha256": "9d524d81782bcc942edd137c06c0683df90134df09933ffada0e5133ae76e6f6"
+      },
+      {
+        "path": "sources/flex/fy2026-q4-release-v3/original.pdf",
+        "bytes": 1168848,
+        "sha256": "cfd33ad5dfcb2063f0c53387af1af6fa1f86cf4e44357dac1b275e6473e421fd"
+      },
+      {
+        "path": "sources/flex/fy2027-q1-release-v3/metadata.json",
+        "bytes": 1353,
+        "sha256": "c1a72f4385e9740394db18af90f251dd11f698343f8062b2054e9023ffff0aae"
+      },
+      {
+        "path": "sources/flex/fy2027-q1-release-v3/original.pdf",
+        "bytes": 379677,
+        "sha256": "8e4858af0d5cdba103e910c7c876ea888521cb4ea308af4d6362c6874cfccfc3"
+      },
+      {
+        "path": "sources/flex/fy2027-q2-form10q-v3/metadata.json",
+        "bytes": 1360,
+        "sha256": "7b493658ad84397a3baf0e9b501bcefc8e88b9732e41bebaafaeac2bffa9140f"
+      },
+      {
+        "path": "sources/flex/fy2027-q2-form10q-v3/original.pdf",
+        "bytes": 480294,
+        "sha256": "381ab2a82f7c2192732ee76994e525da65dc9e43b9783589ed04b967345b332d"
+      },
+      {
+        "path": "sources/nlight/2025-q4-release-v3/metadata.json",
+        "bytes": 1361,
+        "sha256": "1b2bc5f7b605931eba70965864294b6b24c206866e4912d219596620a6006278"
+      },
+      {
+        "path": "sources/nlight/2025-q4-release-v3/original.pdf",
+        "bytes": 322404,
+        "sha256": "ae2346b9e7293494fbc201a77faadea9a85f8b76d444f1dd9c087c8e1c46e4c0"
+      },
+      {
+        "path": "sources/nlight/2026-q1-release-v3/metadata.json",
+        "bytes": 1379,
+        "sha256": "9668c444ea65cd9fbb63bbd90a14b8b8b82da3c56a1c48d31a560ad31d42e58f"
+      },
+      {
+        "path": "sources/nlight/2026-q1-release-v3/original.pdf",
+        "bytes": 337131,
+        "sha256": "3a89ae106f27af533b8f56998433ea95d916d182db3acc25d5120a5d1ea7357d"
+      },
+      {
+        "path": "sources/nlight/2026-q2-release-v3/metadata.json",
+        "bytes": 1371,
+        "sha256": "730efb479f83ceee3cdbe7182c66c61ab5f6e4dc9f980234e3ef39255695413f"
+      },
+      {
+        "path": "sources/nlight/2026-q2-release-v3/original.pdf",
+        "bytes": 371380,
+        "sha256": "0ce7f5bdb2dcded84aa9928f2e72832ec218d43d683af0e59d67b592c317171c"
+      },
+      {
+        "path": "sources/nlight/2026-q3-release-v3/metadata.json",
+        "bytes": 1291,
+        "sha256": "7a9067749ec08941359f35c0ab69074ac44d86b68b2ff8eca0aedb0e69ad8c99"
+      },
+      {
+        "path": "sources/nlight/2026-q3-release-v3/original.pdf",
+        "bytes": 361744,
+        "sha256": "6799f8da28678a7b3c46e3a3a9ebc3e4543a015e19fcad2272c0ac11da820ff3"
+      }
+    ]
   }
 }
