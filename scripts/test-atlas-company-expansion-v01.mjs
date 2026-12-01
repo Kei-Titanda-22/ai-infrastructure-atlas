@@ -22,11 +22,11 @@ assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
 for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
-assert.equal(companies.length, 166);
-assert.equal(batch.length, 352);
-assert.equal(financialHistory.length, 1149);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 150);
-assert.equal(coverage.length, 166);
+assert.equal(companies.length, 167);
+assert.equal(batch.length, 361);
+assert.equal(financialHistory.length, 1158);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 151);
+assert.equal(coverage.length, 167);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
 assert.equal(contract.identityOnlyCompanyIds.length, 16);
@@ -330,7 +330,17 @@ const tp=batch.find(r=>r.companyId==='toppan'&&r.periodLabel==='FY2025');assert.
 const tpProof=contract.financialProvenance.find(p=>p.recordId===tp.id);assert.equal(tpProof.restatement.oldReportedRevenue+1551,tp.metrics.revenue.value);assert.equal(tpProof.restatement.oldReportedOperatingProfit+980,tp.metrics.operatingProfit.value);
 assert.equal((await read('src/data/companies/ferrotec.json')).officialName,'株式会社フェローテック','former holding name is not current issuer name');
 
-console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 66 registered, 50 with 352 financial records, 16 identity-only; Compare support unchanged.');
+
+const meta=batch.filter(r=>r.companyId==='meta-platforms');assert.equal(meta.length,9);
+const metaQ=meta.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate));
+assert.deepEqual(metaQ.map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[42314,17555],[47516,20441],[51242,20535],[59893,24745],[56311,22872],[60801,18775],[64601,12988]]);
+assert.equal(meta.find(r=>r.periodLabel==='FY2025').metrics.revenue.value-metaQ.slice(0,4).reduce((s,r)=>s+r.metrics.revenue.value,0),1,'reported directquarters retained without forcing one-million sales residual');
+assert.equal(meta.find(r=>r.periodLabel==='FY2025').metrics.operatingProfit.value,metaQ.slice(0,4).reduce((s,r)=>s+r.metrics.operatingProfit.value,0));
+for(const r of meta){const p=contract.financialProvenance.find(p=>p.recordId===r.id);assert.equal(p.sourceDirectoryAlias,'meta');assert.equal(r.accountingBasis,'US GAAP consolidated');assert.match(p.adoptedColumn,r.periodType==='annual'?/^Year Ended/:/^Three Months Ended/);}
+const metaFY25=meta.find(r=>r.periodLabel==='FY2025');assert.equal(financialSourceById.get(metaFY25.sourceId).publishedAt,'2026-01-29','10K fiscalend is not publicationdate');
+assert.equal(metaQ.at(-1).metrics.operatingProfit.value,12988,'9.89B legalcharge remains in GAAP; no ex-charge adjusted substitution');
+
+console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 67 registered, 51 with 361 financial records, 16 identity-only; Compare support unchanged.');
 
 if (process.argv.includes('--dist')) {
   const financialsHtml = await readFile(resolve(root, 'dist/financials/index.html'), 'utf8');

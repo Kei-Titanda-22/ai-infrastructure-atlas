@@ -1,9 +1,9 @@
 # Financial quarterly coverage v0.1
 
 - Checked at: 2026-12-02
-- Registry companies: 166
+- Registry companies: 167
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
-- Complete six quarters: 135
+- Complete six quarters: 136
 - Partial quarterly (1–5): 2
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
@@ -93,6 +93,7 @@
 - lumentum
 - marvell
 - mediatek
+- meta-platforms
 - micron
 - microsoft
 - mitsubishi-chemical-group
@@ -252,6 +253,7 @@
 | lumentum | quarterly | 7 / 6 | Q1 FY2027 (2026-09-26) | complete-six-quarters | — | [official](https://www.investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx) |
 | marvell | quarterly | 6 / 6 | Q2 FY2027 (2026-08-01) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm) |
 | mediatek | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Financial%20Reports/2026/Q3%20Consolidated%20Report.pdf) |
+| meta-platforms | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://s21.q4cdn.com/399680738/files/content_files/Meta-09-30-2026-Exhibit-99-1_FINAL.pdf) |
 | micron | quarterly | 7 / 6 | Q4 FY2026 (2026-09-03) | complete-six-quarters | — | [official](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx) |
 | microsoft | quarterly | 6 / 6 | FY2027 Q1 (2026-09-30) | complete-six-quarters | — | [official](https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast) |
 | mitsubishi-chemical-group | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.mcgc.com/english/ir/pdf/02778/03022.pdf) |
