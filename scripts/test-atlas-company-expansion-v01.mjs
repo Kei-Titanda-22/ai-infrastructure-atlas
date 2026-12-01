@@ -22,14 +22,14 @@ assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
 for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
-assert.equal(companies.length, 167);
+assert.equal(companies.length, 175);
 assert.equal(batch.length, 361);
 assert.equal(financialHistory.length, 1158);
 assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 151);
-assert.equal(coverage.length, 167);
+assert.equal(coverage.length, 175);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
-assert.equal(contract.identityOnlyCompanyIds.length, 16);
+assert.equal(contract.identityOnlyCompanyIds.length, 24);
 assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply complete Compare Evidence');
 assert.deepEqual(new Set(evidenceCompareSupportedCompanyIds), new Set(Object.keys(contract.baselineCompanySha256)), 'Compare retains its reviewed original 100-company support set');
 for (const file of ['src/pages/compare.astro', 'src/components/FinancialCompareBridge.astro']) {
@@ -63,6 +63,19 @@ for (const id of contract.registeredCompanyIds) {
       assert.ok(proof.legalReference.registeredAs && proof.position);
       assert.equal(proof.exchange,company.exchange);
       assert.ok(contract.quarterlyBlockerReasons[id]);
+    } else if(proof.kind === 'legal-reference-with-issuer-view') {
+      assert.ok(['oracle','ibm','hp-inc','jabil','celestica','formfactor','cohu','hubbell'].includes(id));
+      assert.match(proof.legalReference.lei,/^[A-Z0-9]{20}$/);
+      assert.equal(proof.legalReference.sourceSha256,proof.originalSha256);
+      assert.equal(proof.originalRole,'NativeGLEIFlegalreferencequery, not a financial original.');
+      assert.equal(proof.issuerView.rawOriginalSaved,false,'viewedissuerbody is not a savedfinancialoriginal');
+      assert.equal(proof.issuerView.identityAndTickerVerified,true);
+      assert.equal(proof.issuerView.businessVerified,true);
+      assert.ok(proof.issuerView.url && proof.issuerView.position && proof.issuerView.viewedAt);
+      assert.equal(proof.securityCode,company.ticker);
+      assert.equal(proof.exchange,company.exchange);
+      assert.ok(contract.quarterlyBlockerReasons[id]);
+      assert.equal(proof.formerNames,'not-yet-exhaustively-confirmed');
     } else {
       assert.equal(proof.unifiedBusinessNo.length, 8, 'existing14 Taiwan exchange identity contract retained');
     }
@@ -340,9 +353,18 @@ for(const r of meta){const p=contract.financialProvenance.find(p=>p.recordId===r
 const metaFY25=meta.find(r=>r.periodLabel==='FY2025');assert.equal(financialSourceById.get(metaFY25.sourceId).publishedAt,'2026-01-29','10K fiscalend is not publicationdate');
 assert.equal(metaQ.at(-1).metrics.operatingProfit.value,12988,'9.89B legalcharge remains in GAAP; no ex-charge adjusted substitution');
 
-console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 67 registered, 51 with 361 financial records, 16 identity-only; Compare support unchanged.');
+
+const countryContract=await read('src/data/company-filter-contract.json');
+assert.deepEqual(countryContract.canonicalCountries,['Austria','Canada','China','France','Germany','Ireland','Israel','Japan','Netherlands','Singapore','South Korea','Sweden','Switzerland','Taiwan','United Kingdom','United States'],'existing15countrycontractpreserved; Canadaonlynewcountry');
+assert.equal((await read('src/data/companies/celestica.json')).country,'Canada','CanadianissuerisnotrelabelledUS');
+
+console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 75 registered, 51 with 361 financial records, 24 identity-only; Compare support unchanged.');
 
 if (process.argv.includes('--dist')) {
+  const directoryHtml=await readFile(resolve(root,'dist/companies/index.html'),'utf8');
+  assert.match(directoryHtml, /<option value="Canada"[^>]*>カナダ<\/option>/,'newCanadianfilterhasJapaneseLabel');
+  const celesticaHtml=await readFile(resolve(root,'dist/companies/celestica/index.html'),'utf8');
+  assert.match(celesticaHtml, /country=Canada[^>]*>カナダ<\/a>/,'CanadianissuerdetailusesactualCanadaLabel');
   const financialsHtml = await readFile(resolve(root, 'dist/financials/index.html'), 'utf8');
   const decode = value => value.replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
   const escape = value => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');

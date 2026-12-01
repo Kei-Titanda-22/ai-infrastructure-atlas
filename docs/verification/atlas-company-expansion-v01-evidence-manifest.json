@@ -1360,7 +1360,7 @@
       }
     ]
   },
-  "activeResultSection": "ninthRegistrationCohort",
+  "activeResultSection": "tenthRegistrationCohort",
   "secondRegistrationCohort": {
     "recordedAt": "2026-12-01T03:19:39.349406+00:00",
     "supersedesFinalProductResults": true,
@@ -6284,6 +6284,657 @@
         "path": "supplemental-navigation/tencent/current-results-library-v14/text.txt",
         "bytes": 25036,
         "sha256": "546551af3d74291cf4e2f9088807b18f76632f3f742ca3153222a0b8d973a30c"
+      }
+    ]
+  },
+  "tenthRegistrationCohort": {
+    "recordedAt": "2026-12-01T19:35:34.756001+00:00",
+    "researchCutoffJst": "2026-12-01T07:01:09+09:00",
+    "registration": {
+      "addedCompanies": [
+        "oracle",
+        "ibm",
+        "hp-inc",
+        "jabil",
+        "celestica",
+        "formfactor",
+        "cohu",
+        "hubbell"
+      ],
+      "addedFinancialRecords": 0,
+      "totalCompanies": 175,
+      "newCompanies": 75,
+      "financialCompanies": 151,
+      "newFinancialCompanies": 51,
+      "newIdentityOnly": 24,
+      "totalRecords": 1158,
+      "newRecords": 361,
+      "quarterlyAddedOverall": 262,
+      "annualAddedOverall": 99,
+      "coverage": {
+        "complete-six-quarters": 136,
+        "needs-review": 37,
+        "partial-quarterly": 2
+      }
+    },
+    "identity": "Exact official native GLEIF legal references plus actually read issuer primary bodies support entity/ticker/business; Celestica NYSE/TSX is one Canadian issuer, HP Inc distinct from HPE. Viewed issuer documents are not falsely counted as saved financial originals. GLEIF parent exceptions do not prove no controlling parent.",
+    "build": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "kind": "Two final clean pipelines with Pagefind output-directory precreation, not two successful standard npm run build calls.",
+      "inputCount": 563,
+      "inputDigest": "978b0e97c4e86d2d49e0d2f63fa873c17ea9b6ffb62164c68a604cb23441b5fd",
+      "gateInputDigest": "ee2f6fc5819ab864d1a40c18050e779d219b266b8e9fea05fc06c60634a934b9",
+      "maps": [
+        "continuation-v01/validation-v15b/pipeline-1-map.json",
+        "continuation-v01/validation-v15b/pipeline-2-map.json"
+      ],
+      "freeze": 101,
+      "details": 175,
+      "routes": 285,
+      "pagefindUrls": 180,
+      "distFiles": 520,
+      "commonJsCss": 14,
+      "compareBytes": 1324169,
+      "compareSha256": "56889a59063c3d207737676f3ba486fdf6fc32689c6d5e2820ac2360af03ac27",
+      "compareLimit": 1387986
+    },
+    "validation": {
+      "formalValidate": "Final success including unchanged formal secret scan.",
+      "focused": "Final generatedHTML/search/Atlas/chart plus preservation gates success.",
+      "preview": "520/520 served files HTTP200/raw match; actual Celestica/FormFactor 1024/390/360px and Canada filter/URL restore checked. No detected paragraph-heading clipping/document overflow/site console error; screenshots viewed, no saved image claim.",
+      "failures": "Initial formal validate rejected noncanonical Canada; then a focused-test implementation bug treated company filenames as objects. Both original failure logs preserved. Added exact Canada enum/server label and corrected test read; final product inputs fixed before final v15b two pipelines. Prior v15 pipelines precede this correction and are historical only."
+    },
+    "differences": {
+      "priorDetailsRawUnchanged": 167,
+      "onDemandCompareRawUnchanged": 101,
+      "commonRawUnchanged": 14,
+      "diagnosticRawUnchanged": true,
+      "changes": "8 identity-only details, directory/filter and other company-set derived pages/search. Original100 exact-restoration gate retained; financial payload/records/source prior histories unchanged.",
+      "pagefind": "180 URL sets/decoded fragments match; one same-name raw change and three side-only files per pipeline separately retained."
+    },
+    "limitations": [
+      "25 profiles remain unregistered and46 issuers have no saved financial originals; expansion incomplete.",
+      "No new financial adoption or full new Compare Evidence claim in this cohort.",
+      "Issuer copyright/automatic collection restrictions remain; no403/security-control bypass.",
+      "FCF/capex not invented; old100/797 histories preserved.",
+      "No push/PR/LinuxCI/publication."
+    ],
+    "evidenceFiles": [
+      {
+        "path": "continuation-v01/capture-expansion-build-map-tenth-cohort-v15.py",
+        "bytes": 4442,
+        "sha256": "677de5631fbdfd76e34a6307fdadde83958c861293da46bc0031369aaae7785a"
+      },
+      {
+        "path": "continuation-v01/confirm-eight-issuer-identity-v15.py",
+        "bytes": 9392,
+        "sha256": "b38fc879e39765d99bd0810ceace1287d8b255600c94103820994529eb502684"
+      },
+      {
+        "path": "continuation-v01/declared-tenth-cohort-exact-paths-final-v15.json",
+        "bytes": 1608,
+        "sha256": "0afcc34feeedfd80d90aaf4340734b349ba5fca407ce6309b63ac02878883efa"
+      },
+      {
+        "path": "continuation-v01/declared-tenth-cohort-exact-paths-v15.json",
+        "bytes": 1277,
+        "sha256": "afa6d44b3485145c5221929c0f26e997650976cd5d52b69cd063165406ef6cd8"
+      },
+      {
+        "path": "continuation-v01/eight-issuer-identity-business-audit-v15.json",
+        "bytes": 21410,
+        "sha256": "be6577a27e5ea797148faf7d8b21d5bdc2106efee74bfcd647139b5860cf948f"
+      },
+      {
+        "path": "continuation-v01/final-pipeline-independent-comparison-v15.json",
+        "bytes": 1272,
+        "sha256": "f12c0f2fca10d685f3cb95d001e85b7f3304e43f3541a67b0581729c8a84643a"
+      },
+      {
+        "path": "continuation-v01/final-pipeline-independent-comparison-v15b.json",
+        "bytes": 1272,
+        "sha256": "e0b02e5a29a57b1893a99cd2f4a589b19bba2d36272ffead66b638424192addb"
+      },
+      {
+        "path": "continuation-v01/finalize-tenth-cohort-v15b.py",
+        "bytes": 9610,
+        "sha256": "757a93cae935c2be2712ff5ee9582fab567b46e83cb2740b2d9b622dda2a4863"
+      },
+      {
+        "path": "continuation-v01/formfactor-official-browser-download-outcome-v15.json",
+        "bytes": 809,
+        "sha256": "19955583c1f9b373742ae8420ed3dbda568497a0289413770dc262b99b45902e"
+      },
+      {
+        "path": "continuation-v01/formfactor-official-distribution-original-v15.log",
+        "bytes": 335,
+        "sha256": "798aae528c422f83769bf405363adaae7ceb858f0502982dc160e80b472c4830"
+      },
+      {
+        "path": "continuation-v01/formfactor-specific-official-distribution-copy-review-v15.json",
+        "bytes": 1257,
+        "sha256": "82878a1422edc681667710ac0f01ef830004a65c25fe5f44795073bcebc10489"
+      },
+      {
+        "path": "continuation-v01/formfactor-view-only-original-income-candidates-final-v15.json",
+        "bytes": 1830,
+        "sha256": "a1c9329053f3a009a0ef37e68bfc29913c5c6924236759cb18b5cb735c305e86"
+      },
+      {
+        "path": "continuation-v01/formfactor-view-only-original-income-candidates-v15.json",
+        "bytes": 1686,
+        "sha256": "c5fc61e8d35eaffeb3005d36bd5be31373943454223353b3baa911154a94a7c5"
+      },
+      {
+        "path": "continuation-v01/old-100-detail-exact-restoration-v15.json",
+        "bytes": 59320,
+        "sha256": "14cffc4d07049a8bbfe2578e2179ce14d01672792aaae060aabf3a180dc3d1fb"
+      },
+      {
+        "path": "continuation-v01/old-100-detail-exact-restoration-v15b.json",
+        "bytes": 59320,
+        "sha256": "f86b0776c2f4025596c406331b19c95e6814a630245a30f4bbfab55aa6e36917"
+      },
+      {
+        "path": "continuation-v01/preview-byte-verification-v15b.json",
+        "bytes": 275426,
+        "sha256": "ab4679e564e958d8158fceba3097242b7515a5f19b4edbf71b92323f124aafb6"
+      },
+      {
+        "path": "continuation-v01/preview-qa-tenth-cohort-v15b.json",
+        "bytes": 2570,
+        "sha256": "0b9883208833a44e88cb4df657756ea55be8ee4c2c7d4a10d2847950c5593519"
+      },
+      {
+        "path": "continuation-v01/register-tenth-cohort-v15.py",
+        "bytes": 7147,
+        "sha256": "3e1dff634bd15d4c9e4763b828a504e0db6449ce56fd89e4cfc59aaab4818d92"
+      },
+      {
+        "path": "continuation-v01/run-tenth-cohort-clean-pipelines-v15.ps1",
+        "bytes": 4264,
+        "sha256": "297c144d2995f03b3f46e6cca9991861b0b15a9e337bb67105e69e15a37589ff"
+      },
+      {
+        "path": "continuation-v01/run-tenth-cohort-final-gates-v15.py",
+        "bytes": 1560,
+        "sha256": "839c59abe067ec9e076408bff9b6665ee9caa8af43d6d04b0370c718da1f01c5"
+      },
+      {
+        "path": "continuation-v01/run-tenth-cohort-final-gates-v15b.py",
+        "bytes": 1562,
+        "sha256": "e020f187152050bfbe3d93468a0c936740c449e148a2af960cbef1d293390914"
+      },
+      {
+        "path": "continuation-v01/run-tenth-cohort-generators-v15.py",
+        "bytes": 1611,
+        "sha256": "b1d5fad745b68fe48872db6ed55d073d85599f046e1d0307bec32cfbba31d540"
+      },
+      {
+        "path": "continuation-v01/sync-triage-digest-v15.py",
+        "bytes": 1616,
+        "sha256": "404e06ac47e8ff59c72566fbb49160fe2fd8905d56413c3f2e4e163b88d3a342"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-artifact-diff-v15b.json",
+        "bytes": 813,
+        "sha256": "2f2d957c25045de44fd8d212a50beee136303fe387c5b5b7abab4983ff75e305"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-atlas-v15.log",
+        "bytes": 98,
+        "sha256": "6abf9c1d1054088fd58c446c546617858d49396ae86b3fb26e6612f906bd3ca7"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-atlas-v15b.log",
+        "bytes": 98,
+        "sha256": "6abf9c1d1054088fd58c446c546617858d49396ae86b3fb26e6612f906bd3ca7"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-chart-label-v15.log",
+        "bytes": 92,
+        "sha256": "5db0b08cca9b774f205aaf3c26c00c93babfbb92f745edbf1dbcdd788fc68d69"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-chart-label-v15b.log",
+        "bytes": 92,
+        "sha256": "5db0b08cca9b774f205aaf3c26c00c93babfbb92f745edbf1dbcdd788fc68d69"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-country-contract-correction-v15.json",
+        "bytes": 682,
+        "sha256": "93dc0ba223b7a4cb3e6889c4e74197d039410f393080521607b021c5c070be95"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-coverage-v15.log",
+        "bytes": 50,
+        "sha256": "0e19eec940ce40795410cf462713d08721ed635418988efd136100d96f83acfd"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-eight-identity-registration-v15.json",
+        "bytes": 24592,
+        "sha256": "00cfb5977f77d896e3ffa051c9dbc4eb7c133550a7a203a3a9a7e46a787d29b9"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-evidence-v15.log",
+        "bytes": 405,
+        "sha256": "1be79509d0b1fcdac2419c3997605d8760285690c7438c3e0755f723ed6d16e8"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-expansion-v15.log",
+        "bytes": 341,
+        "sha256": "d6f76d14def2500868748d30f8bc8039c4ce824b8f6810ddc4615dda4c023f78"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-final-after-country-clean-pipelines-v15.log",
+        "bytes": 1029,
+        "sha256": "2ef6aec396ae56c783182aec2e5596a432b88061873786e8b2d4ccc4c460631a"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-final-clean-pipelines-v15.log",
+        "bytes": 1029,
+        "sha256": "72eae4cc3cd2573edfc560969e53db04ea704d4d17b8693718ec59076ce0bb41"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-final-formal-validate-v15.log",
+        "bytes": 4773,
+        "sha256": "fff68cea05126083da729fc67709763c9387e873533c8f06190369859feb2ea1"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-final-formal-validate-v15b.log",
+        "bytes": 10046,
+        "sha256": "b42e6647914fd82ff9a0acf607cadde81a15ec8a068968259d157a8df738b1c2"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-final-gate-results-v15b.json",
+        "bytes": 2210,
+        "sha256": "805efc63803b0841c353a0cb959b6de4892c99dc63e27ec3ea5c04656688bd96"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-generated-html-v15.log",
+        "bytes": 513,
+        "sha256": "8522bae4c8e1f7c693560a7fad8a8f0399b6966e7b518b79f6803218653b7f51"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-generated-html-v15b.log",
+        "bytes": 513,
+        "sha256": "bd1f15f481e4fc7494de85ca70ec1166b00e7c69d3138b5fc91c92883eef5938"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-generator-gates-v15.json",
+        "bytes": 2261,
+        "sha256": "58f2f3648de64a913797d6b3b408dc536201649f584def91fdcccabc46a0fbc9"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-preview-byte-log-v15b.log",
+        "bytes": 22,
+        "sha256": "c3993cbf377b368ae8859eaedf451261dba4a5d94df8278b24ba84dc69bfcf20"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-quality-v15.log",
+        "bytes": 622,
+        "sha256": "b7d9cfd9934e5ae60b784031be7e515673b0262157c83d10d30deeed383c9a4b"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-search-v15.log",
+        "bytes": 54,
+        "sha256": "1ef596e2f57fd915afa18db9502f11e6b9b7325c8ed9318f0969a156bc5093b8"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-search-v15b.log",
+        "bytes": 54,
+        "sha256": "1ef596e2f57fd915afa18db9502f11e6b9b7325c8ed9318f0969a156bc5093b8"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-triage-preservation-v15.log",
+        "bytes": 92,
+        "sha256": "815d063f4aa1fce686a6cc6ff45bd45227e87cd8f8eb468ce3ce72d25a677f3f"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-triage-v15.log",
+        "bytes": 73,
+        "sha256": "ee012a0472a007abd82e09b5fbb584278ad647b8e573fbd7eebeb4e3eaccd6f3"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-validate-after-country-correction-v15.log",
+        "bytes": 5195,
+        "sha256": "d1ec065f23f15d933b15a5acfa3cab8efbdd6d3f1c854869647e299512dabf34"
+      },
+      {
+        "path": "continuation-v01/tenth-cohort-validate-final-country-correction-v15.log",
+        "bytes": 10094,
+        "sha256": "9f9b518ff253901dd6d0e81b4f89f42fb0da415ef0be81c059ab794981329e08"
+      },
+      {
+        "path": "continuation-v01/triage-decision-preservation-v15.json",
+        "bytes": 387,
+        "sha256": "d7631b667705aabd1f59b0d5382fb2ee3ecfa4362912b88eca23d561fc9dae2f"
+      },
+      {
+        "path": "continuation-v01/validation-v15/environment-stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/validation-v15/environment.json",
+        "bytes": 1217,
+        "sha256": "82efa7693c91913bb78f6463e8d9c839f73266e152c9f02b999ccabea6d372bb"
+      },
+      {
+        "path": "continuation-v01/validation-v15/final-gate-input.json",
+        "bytes": 7552,
+        "sha256": "fbac4061393e7f2cb912c5be9eff3aa77d1b5d3095720c019cd4b559b9a01835"
+      },
+      {
+        "path": "continuation-v01/validation-v15/final-input.json",
+        "bytes": 65591,
+        "sha256": "7acfa8cd062ec19001bd7d96243be33da6c29f3e02bc497dc772a7b4e6b92897"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-1-astro.log",
+        "bytes": 21665,
+        "sha256": "0acafd4acfc482a05dbd69fa8ed7ee3d383de1901a6826a1996d5b8fed1e1685"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-1-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "68ae755f87dd1662a1f21099266eef3ea9686af29112631f25e7c7623cfbb68e"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-1-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-1-map.json",
+        "bytes": 195185,
+        "sha256": "d675c2891238e448a945ca7dc630fdf58da97342d4a117611273619e1575b34d"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-1-pagefind-fragments.json",
+        "bytes": 4529583,
+        "sha256": "2f3f674fc94a426f34187e5e43ff38db9b40dc3a823510290a23a6907da40fb2"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-1-pagefind.log",
+        "bytes": 10121,
+        "sha256": "ed4ccd7f52ba1de7261a32249c6457535131e22bf0fa575087ef2afdf6be3890"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-1-stages.json",
+        "bytes": 612,
+        "sha256": "2272869f1c7f02158028e4f7baaa04f5fd7b6b19a7c6f65c3d37ced5f80f39f0"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-2-astro.log",
+        "bytes": 21667,
+        "sha256": "5b85721a7e1fbd6d961e63f03881f2ccd8b31b71b01d58dcf93de502f86fe605"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-2-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "41f33cf1f9ca91a2c7cecf994d1417e2c96b2e4c769f9be50352dd488d4b2263"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-2-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-2-map.json",
+        "bytes": 195185,
+        "sha256": "c0ae04c56b2e202db8636c671216cb0abaf7e1fdbb1f559d670d4b1d33f121e0"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-2-pagefind-fragments.json",
+        "bytes": 4529583,
+        "sha256": "2f3f674fc94a426f34187e5e43ff38db9b40dc3a823510290a23a6907da40fb2"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-2-pagefind.log",
+        "bytes": 10121,
+        "sha256": "d9cf0e2242a0f73fe8849b6bc11c17f5f973953bce0ee6dc437242ec5aae1ee9"
+      },
+      {
+        "path": "continuation-v01/validation-v15/pipeline-2-stages.json",
+        "bytes": 612,
+        "sha256": "4edd9692caea72c1a2759c65e7b4f8d2bf0141d3a8aff53257cfc61bbbcb8382"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/environment-stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/environment.json",
+        "bytes": 1217,
+        "sha256": "9276fe320a0def31d161c54cf38ed5c436558cc1456c690ea664fb26977c87b0"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/final-gate-input.json",
+        "bytes": 7552,
+        "sha256": "3c6a37c254718fbd2f9696046efdeff9a9a523f10b34e47a5108a310b6dfc9bf"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/final-input.json",
+        "bytes": 65591,
+        "sha256": "e85b4de0ed745dba0c9bccdafc4bba5d67217aaab7e7aeb8c47d34dc19e4a6f4"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-1-astro.log",
+        "bytes": 21670,
+        "sha256": "d33c527c39527c05f936e722b133b8718cb7b83ed936c4432aa27ae59b305b42"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-1-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "8164d998c76f849ad1b8830a143f307a04ccca74c848d94460cbd2abf485fc27"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-1-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-1-map.json",
+        "bytes": 195185,
+        "sha256": "d6a97cff0e4ab89f5d0190425462b9e2b5bd055a27f0c16f83ebd91a1db16662"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-1-pagefind-fragments.json",
+        "bytes": 4529586,
+        "sha256": "639e3bd147bffce89956a49287ae8471160c9acb4321d42bad2e3735e108153c"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-1-pagefind.log",
+        "bytes": 10121,
+        "sha256": "dcc75580cb35d4143eb026d4bd823cf4fade008503df6d09e6182dcf269a911e"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-1-stages.json",
+        "bytes": 612,
+        "sha256": "aba2b1dd701bb6f69b705b4a1827db4f3030128e9dc967029a2a1b534a9e1e26"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-2-astro.log",
+        "bytes": 21672,
+        "sha256": "16131119ab4e3dab6e74f0c9da06d4e30a37714cc28c2e3bacecfa78450fec40"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-2-compare-dist.log",
+        "bytes": 1339,
+        "sha256": "140432c979084ef701336129ecbed5626f50356d83b28a84989d3439d70d3d89"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-2-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-2-map.json",
+        "bytes": 195185,
+        "sha256": "eec9d1c1f8a7e4e1629a505e8c60b1aa4fba8d6bf5872625a0e6c306e53bf2c9"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-2-pagefind-fragments.json",
+        "bytes": 4529586,
+        "sha256": "639e3bd147bffce89956a49287ae8471160c9acb4321d42bad2e3735e108153c"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-2-pagefind.log",
+        "bytes": 10121,
+        "sha256": "071b1651755e29d1bd8ac0df47b0ee08ee208baf669a4b47bd26276e9fa94ddc"
+      },
+      {
+        "path": "continuation-v01/validation-v15b/pipeline-2-stages.json",
+        "bytes": 612,
+        "sha256": "c5ad165fa561e494b5d6d14c9357c0d139f1b77d4d536326ef62678cf7444491"
+      },
+      {
+        "path": "continuation-v01/verify-old-detail-exact-restoration-v15.py",
+        "bytes": 2113,
+        "sha256": "e1485e23a84ef6cdee117ab7df3b9cc2b752dc6092587c4d61075db4ba18f483"
+      },
+      {
+        "path": "continuation-v01/verify-old-detail-exact-restoration-v15b.py",
+        "bytes": 2114,
+        "sha256": "b98a97b839e99a7bb54f492aa5263f4650c193f87b4290e75d7f98dd51a4879b"
+      },
+      {
+        "path": "continuation-v01/verify-preview-all-bytes-v15b.py",
+        "bytes": 1198,
+        "sha256": "308458713f814c3f738c185d3112866833ec95504ef7feff03e2dcc9c7aafc36"
+      },
+      {
+        "path": "continuation-v01/verify-tenth-cohort-pipelines-v15.py",
+        "bytes": 2222,
+        "sha256": "47ac7416744b68649fec40c65dd25b98715021f50f23d4b16c46e057eb633331"
+      },
+      {
+        "path": "continuation-v01/verify-tenth-cohort-pipelines-v15b.py",
+        "bytes": 2226,
+        "sha256": "5d98622e9657bdddd433e33895fe26ae73d4dff7a5968e9c790896a24fe36ad6"
+      },
+      {
+        "path": "identity/gleif-v01/celestica/candidate-review.json",
+        "bytes": 4126,
+        "sha256": "ef84b823511964cc36c3496aead290c13ba4f56e05ae7d54558c598fc79812d2"
+      },
+      {
+        "path": "identity/gleif-v01/celestica/metadata.json",
+        "bytes": 682,
+        "sha256": "3cb0c85b5c92db4c832e3dab35944da28f6166cebb3c56d42d1ec051e8d01ef0"
+      },
+      {
+        "path": "identity/gleif-v01/celestica/original.json",
+        "bytes": 3877,
+        "sha256": "b965253f946834ba9dacb7c02a070cd4daca2929caccdd47dd3a3221f0e9e9ad"
+      },
+      {
+        "path": "identity/gleif-v01/cohu/candidate-review.json",
+        "bytes": 21578,
+        "sha256": "15bd310c9b6a73295783ca34f6de44f3804d37c811ee6e8aec9f9b7222fd860c"
+      },
+      {
+        "path": "identity/gleif-v01/cohu/metadata.json",
+        "bytes": 670,
+        "sha256": "790b270ddb040c4443e9811b997aa58e2516ac56fb3654eda1311bcc5aa94d17"
+      },
+      {
+        "path": "identity/gleif-v01/cohu/original.json",
+        "bytes": 25890,
+        "sha256": "6cc9ff2ae36fb6dd094a014b30218d91005ff413ed56f6f0a5fd3193a505a5ec"
+      },
+      {
+        "path": "identity/gleif-v01/formfactor/candidate-review.json",
+        "bytes": 19423,
+        "sha256": "afebb12578a21b671446a00c429a17441e86d0cffe3fe3a13cc1d3b918609d4c"
+      },
+      {
+        "path": "identity/gleif-v01/formfactor/metadata.json",
+        "bytes": 694,
+        "sha256": "cb75eb36b9f49b33ccfa268cffad158ffcc41b537321678deced4b5b2030d9dc"
+      },
+      {
+        "path": "identity/gleif-v01/formfactor/original.json",
+        "bytes": 24162,
+        "sha256": "59d148eef12061267c7ef0c2d393e62c8fb19a7ca29f9cbb2761b0afb6d54663"
+      },
+      {
+        "path": "identity/gleif-v01/hp-inc/candidate-review.json",
+        "bytes": 21265,
+        "sha256": "f4bbf4b29bbbf76c50ef86d41fea7a6ddc19a28381cfab6327183e345512e4cb"
+      },
+      {
+        "path": "identity/gleif-v01/hp-inc/metadata.json",
+        "bytes": 659,
+        "sha256": "1a6c320de41a67730f1b6b11942bc0fc318772589defc113116c75d71961d94b"
+      },
+      {
+        "path": "identity/gleif-v01/hp-inc/original.json",
+        "bytes": 25891,
+        "sha256": "b5320a522d1572849ba18f5d7dfa25dc79e5ab6121253faf574574d30f933b24"
+      },
+      {
+        "path": "identity/gleif-v01/hubbell/candidate-review.json",
+        "bytes": 5510,
+        "sha256": "bc9e0c284aee571312fa9d184ab9f8dfe3eafba34afda12281d4a273f154b6b9"
+      },
+      {
+        "path": "identity/gleif-v01/hubbell/metadata.json",
+        "bytes": 698,
+        "sha256": "dd57d74d6073a8f854f2b6b5cdccf250bd514b302bc6c97e99b75e3fce49e6c0"
+      },
+      {
+        "path": "identity/gleif-v01/hubbell/original.json",
+        "bytes": 6073,
+        "sha256": "c076cc2bdb10a95bb78107580f5f0cdf932a8c88fa75d62efc9f8210c0d12b4f"
+      },
+      {
+        "path": "identity/gleif-v01/ibm/candidate-review.json",
+        "bytes": 3327,
+        "sha256": "2d61f27e162232977c72f106d4a372e255be8318f94707a67cc70428e2c4ab0d"
+      },
+      {
+        "path": "identity/gleif-v01/ibm/metadata.json",
+        "bytes": 763,
+        "sha256": "75fa33b6111b35501e5636b4bf0d1dc3d8c03c76be71e800e86202ec2ee1ab98"
+      },
+      {
+        "path": "identity/gleif-v01/ibm/original.json",
+        "bytes": 3493,
+        "sha256": "b5e19bb0e2727444d20667465027fa59d293cef439a4fc3d57656bedd1748dff"
+      },
+      {
+        "path": "identity/gleif-v01/jabil/candidate-review.json",
+        "bytes": 3370,
+        "sha256": "3351042051aeeca7932f9a1c1ff926098eed6739fb49a9f9cd35370e5a407b3e"
+      },
+      {
+        "path": "identity/gleif-v01/jabil/metadata.json",
+        "bytes": 666,
+        "sha256": "3b80ae3904d220ae67c1310a18cdccea1bac5f5d9647b9dcbefcb62d01ec1a97"
+      },
+      {
+        "path": "identity/gleif-v01/jabil/original.json",
+        "bytes": 3501,
+        "sha256": "a7378033c302fe7d2e4bd212a4fd2a4e1bc15d1aeee4e557fb31a97755c0707f"
+      },
+      {
+        "path": "identity/gleif-v01/oracle/candidate-review.json",
+        "bytes": 12600,
+        "sha256": "c99e736b28f25fa40c2e63ce82aecf10e0e683d3e37ad2c892d5c4152e039486"
+      },
+      {
+        "path": "identity/gleif-v01/oracle/metadata.json",
+        "bytes": 692,
+        "sha256": "1675c5e8482f828fa6d10fde7e3af1706916e7dcae2ab5ec4d6352e964ad488c"
+      },
+      {
+        "path": "identity/gleif-v01/oracle/original.json",
+        "bytes": 14266,
+        "sha256": "f8e85f0c7e18cf4f8937c8e1191b1dea4f74debe77882dbce03b4f5544674ec5"
       }
     ]
   }

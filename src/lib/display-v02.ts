@@ -12,6 +12,7 @@ const extraLayerLabels: Record<string, string> = {
 };
 
 const extraCountryLabels: Record<string, string> = {
+  Canada: 'カナダ',
   China: '中国',
   Israel: 'イスラエル',
   Singapore: 'シンガポール',

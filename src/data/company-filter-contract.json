@@ -1,6 +1,7 @@
 {
   "canonicalCountries": [
     "Austria",
+    "Canada",
     "China",
     "France",
     "Germany",
@@ -17,19 +18,40 @@
     "United States"
   ],
   "stageLayers": {
-    "compute": ["Compute & Silicon"],
-    "memory": ["Memory"],
-    "materials": ["半導体材料・基板"],
-    "manufacturing": ["Foundry & Logic Manufacturing", "Wafer Fab Equipment"],
-    "backend": ["Test & Back-end"],
-    "interconnect": ["Network & Optical"],
-    "datacenter": ["Data Center & Facilities"],
-    "physical": ["Physical AI"]
+    "compute": [
+      "Compute & Silicon"
+    ],
+    "memory": [
+      "Memory"
+    ],
+    "materials": [
+      "半導体材料・基板"
+    ],
+    "manufacturing": [
+      "Foundry & Logic Manufacturing",
+      "Wafer Fab Equipment"
+    ],
+    "backend": [
+      "Test & Back-end"
+    ],
+    "interconnect": [
+      "Network & Optical"
+    ],
+    "datacenter": [
+      "Data Center & Facilities"
+    ],
+    "physical": [
+      "Physical AI"
+    ]
   },
   "technologyFilters": {
     "semiconductor-test": {
       "label": "半導体テスト",
-      "tags": ["半導体テスト", "SoC test", "memory test"]
+      "tags": [
+        "半導体テスト",
+        "SoC test",
+        "memory test"
+      ]
     }
   }
 }

@@ -918,9 +918,11 @@
     "at-and-s",
     "atlas-copco",
     "camtek",
+    "celestica",
     "chipbond",
     "chipmos",
     "cognex",
+    "cohu",
     "compal",
     "dai-nippon-printing",
     "daikin",
@@ -932,6 +934,7 @@
     "ericsson",
     "ferrotec",
     "flex",
+    "formfactor",
     "fujifilm",
     "gigabyte",
     "hamamatsu-photonics",
@@ -941,9 +944,13 @@
     "hon-hai",
     "horiba",
     "hoya",
+    "hp-inc",
+    "hubbell",
+    "ibm",
     "inficon",
     "inventec",
     "ipg-photonics",
+    "jabil",
     "japan-aviation-electronics",
     "kanto-denka-kogyo",
     "kyec",
@@ -956,6 +963,7 @@
     "nitto-denko",
     "nlight",
     "onto-innovation",
+    "oracle",
     "pegatron",
     "powertech-technology",
     "quanta-computer",
@@ -25379,17 +25387,25 @@
   },
   "identityOnlyCompanyIds": [
     "asustek",
+    "celestica",
     "chipmos",
+    "cohu",
     "compal",
     "delta-electronics",
     "emerson",
+    "formfactor",
     "gigabyte",
     "hitachi",
     "hon-hai",
+    "hp-inc",
+    "hubbell",
+    "ibm",
     "inventec",
+    "jabil",
     "kyec",
     "lite-on",
     "nidec",
+    "oracle",
     "pegatron",
     "powertech-technology",
     "quanta-computer",
@@ -25846,6 +25862,489 @@
       "businessScopeReview": "primary report confirmed",
       "verifiedAt": "2026-12-02T02:17:38.807299+09:00",
       "selectedOfficialIr": "https://www.nidec.com/en/ir/"
+    },
+    {
+      "companyId": "oracle",
+      "kind": "legal-reference-with-issuer-view",
+      "officialLegalName": "Oracle Corporation",
+      "securityCode": "ORCL",
+      "exchange": "NYSE",
+      "profileSourceId": "oracle-expansion-identity-gleif-v15",
+      "originalSha256": "f8e85f0c7e18cf4f8937c8e1191b1dea4f74debe77882dbce03b4f5544674ec5",
+      "originalPath": "identity/gleif-v01/oracle/original.json",
+      "originalRole": "NativeGLEIFlegalreferencequery, not a financial original.",
+      "position": {
+        "entityLei": "1Z4GXXU7ZHVWFCD8TV52",
+        "meaning": "Exactselectedlegalentityrow; ticker/business corroboration is separateissuer-viewobservation."
+      },
+      "legalReference": {
+        "lei": "1Z4GXXU7ZHVWFCD8TV52",
+        "exactEntityName": "ORACLE CORPORATION",
+        "registeredAt": {
+          "id": "RA000602",
+          "other": null
+        },
+        "registeredAs": "4028125",
+        "jurisdiction": "US-DE",
+        "legalCountry": "US",
+        "sourcePath": "identity/gleif-v01/oracle/original.json",
+        "sourceSha256": "f8e85f0c7e18cf4f8937c8e1191b1dea4f74debe77882dbce03b4f5544674ec5",
+        "url": "https://api.gleif.org/api/v1/lei-records/1Z4GXXU7ZHVWFCD8TV52",
+        "retrievedAt": "2026-12-01T19:23:56.091559+09:00",
+        "license": "CC0 1.0 via GLEIF LEI Data Terms II.3"
+      },
+      "issuerView": {
+        "sourceId": "oracle-expansion-issuer-view-v15",
+        "url": "https://investor.oracle.com/files/content_files/1q27-pressrelease-September_FINAL.pdf",
+        "viewedAt": "2026-12-01T19:21:43.514474+00:00",
+        "position": "PDF physical1 identityNYSE:ORCL;physical4 AboutOracle:integratedapplications/autonomouscloudinfrastructure",
+        "rawOriginalSaved": false,
+        "identityAndTickerVerified": true,
+        "businessVerified": true
+      },
+      "parentRelationship": {
+        "type": "accounting-consolidation-reference-not-beneficialownership-complete",
+        "currentReferences": [
+          {
+            "kind": "direct-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/oracle/parent-evidence-v1/direct-parent-reporting-exception.json",
+            "sha256": "07b78bf7043eac75696833c34f14153eae3ce2ac58ff596b919a54b7b2a06bab"
+          },
+          {
+            "kind": "ultimate-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/oracle/parent-evidence-v1/ultimate-parent-reporting-exception.json",
+            "sha256": "eb0309a2cf22a13c2d714e58463f650ef49e867b549e5c5a8b304be44cf89b72"
+          }
+        ],
+        "meaning": "ActualGLEIFparentrecords/reportingexceptions saved. They do not establish absenceofshareholders/controlparent orcurrentbeneficialownership; issuerannualcorroborationstillpending."
+      },
+      "formerNames": "not-yet-exhaustively-confirmed",
+      "businessScopeReview": "Issuerbusinessdescriptionread;individualproductEvidencepending",
+      "verifiedAt": "2026-12-02T04:22:41.909818+09:00",
+      "selectedOfficialIr": "https://investor.oracle.com/"
+    },
+    {
+      "companyId": "ibm",
+      "kind": "legal-reference-with-issuer-view",
+      "officialLegalName": "International Business Machines Corporation",
+      "securityCode": "IBM",
+      "exchange": "NYSE",
+      "profileSourceId": "ibm-expansion-identity-gleif-v15",
+      "originalSha256": "b5e19bb0e2727444d20667465027fa59d293cef439a4fc3d57656bedd1748dff",
+      "originalPath": "identity/gleif-v01/ibm/original.json",
+      "originalRole": "NativeGLEIFlegalreferencequery, not a financial original.",
+      "position": {
+        "entityLei": "VGRQXHF3J8VDLUA7XE92",
+        "meaning": "Exactselectedlegalentityrow; ticker/business corroboration is separateissuer-viewobservation."
+      },
+      "legalReference": {
+        "lei": "VGRQXHF3J8VDLUA7XE92",
+        "exactEntityName": "INTERNATIONAL BUSINESS MACHINES CORPORATION",
+        "registeredAt": {
+          "id": "RA000628",
+          "other": null
+        },
+        "registeredAs": "30059",
+        "jurisdiction": "US-NY",
+        "legalCountry": "US",
+        "sourcePath": "identity/gleif-v01/ibm/original.json",
+        "sourceSha256": "b5e19bb0e2727444d20667465027fa59d293cef439a4fc3d57656bedd1748dff",
+        "url": "https://api.gleif.org/api/v1/lei-records/VGRQXHF3J8VDLUA7XE92",
+        "retrievedAt": "2026-12-01T19:23:58.181310+09:00",
+        "license": "CC0 1.0 via GLEIF LEI Data Terms II.3"
+      },
+      "issuerView": {
+        "sourceId": "ibm-expansion-issuer-view-v15",
+        "url": "https://newsroom.ibm.com/2026-10-21-IBM-RELEASES-THIRD-QUARTER-RESULTS",
+        "viewedAt": "2026-12-01T19:21:43.514474+00:00",
+        "position": "Actualprimaryrelease opening NYSE:IBM; issuerIR strategy hybridcloud/AI, Software/Infrastructure",
+        "rawOriginalSaved": false,
+        "identityAndTickerVerified": true,
+        "businessVerified": true
+      },
+      "parentRelationship": {
+        "type": "accounting-consolidation-reference-not-beneficialownership-complete",
+        "currentReferences": [
+          {
+            "kind": "direct-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/ibm/parent-evidence-v1/direct-parent-reporting-exception.json",
+            "sha256": "91a47e528d11f7a1926e82265698b59930a7bf8ba215b10b812aac41168259fd"
+          },
+          {
+            "kind": "ultimate-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/ibm/parent-evidence-v1/ultimate-parent-reporting-exception.json",
+            "sha256": "6437fc44a578e743ac44b38420a14406cd299096197a8983187efa1146c1a769"
+          }
+        ],
+        "meaning": "ActualGLEIFparentrecords/reportingexceptions saved. They do not establish absenceofshareholders/controlparent orcurrentbeneficialownership; issuerannualcorroborationstillpending."
+      },
+      "formerNames": "not-yet-exhaustively-confirmed",
+      "businessScopeReview": "Issuerbusinessdescriptionread;individualproductEvidencepending",
+      "verifiedAt": "2026-12-02T04:22:41.909818+09:00",
+      "selectedOfficialIr": "https://www.ibm.com/investor"
+    },
+    {
+      "companyId": "hp-inc",
+      "kind": "legal-reference-with-issuer-view",
+      "officialLegalName": "HP Inc.",
+      "securityCode": "HPQ",
+      "exchange": "NYSE",
+      "profileSourceId": "hp-inc-expansion-identity-gleif-v15",
+      "originalSha256": "b5320a522d1572849ba18f5d7dfa25dc79e5ab6121253faf574574d30f933b24",
+      "originalPath": "identity/gleif-v01/hp-inc/original.json",
+      "originalRole": "NativeGLEIFlegalreferencequery, not a financial original.",
+      "position": {
+        "entityLei": "WHKXQACZ14C5XRO8LW03",
+        "meaning": "Exactselectedlegalentityrow; ticker/business corroboration is separateissuer-viewobservation."
+      },
+      "legalReference": {
+        "lei": "WHKXQACZ14C5XRO8LW03",
+        "exactEntityName": "HP INC.",
+        "registeredAt": {
+          "id": "RA000602",
+          "other": null
+        },
+        "registeredAs": "2858384",
+        "jurisdiction": "US-DE",
+        "legalCountry": "US",
+        "sourcePath": "identity/gleif-v01/hp-inc/original.json",
+        "sourceSha256": "b5320a522d1572849ba18f5d7dfa25dc79e5ab6121253faf574574d30f933b24",
+        "url": "https://api.gleif.org/api/v1/lei-records/WHKXQACZ14C5XRO8LW03",
+        "retrievedAt": "2026-12-01T19:24:09.181207+09:00",
+        "license": "CC0 1.0 via GLEIF LEI Data Terms II.3"
+      },
+      "issuerView": {
+        "sourceId": "hp-inc-expansion-issuer-view-v15",
+        "url": "https://www.hp.com/us-en/newsroom/press-releases/2026/hp-inc-reports-fiscal-2026-full-year-and-fourth-quarter-results.html",
+        "viewedAt": "2026-12-01T19:21:43.514474+00:00",
+        "position": "AboutHPInc. section explicitly NYSE:HPQ andAI-powereddevices/software/services; notHPEissuer",
+        "rawOriginalSaved": false,
+        "identityAndTickerVerified": true,
+        "businessVerified": true
+      },
+      "parentRelationship": {
+        "type": "accounting-consolidation-reference-not-beneficialownership-complete",
+        "currentReferences": [
+          {
+            "kind": "direct-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/hp-inc/parent-evidence-v1/direct-parent-reporting-exception.json",
+            "sha256": "2e4cfe5313564b9ff150e7a542d41dcf4ea2d999b6d9f14f52e4d734a28559a5"
+          },
+          {
+            "kind": "ultimate-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/hp-inc/parent-evidence-v1/ultimate-parent-reporting-exception.json",
+            "sha256": "5ed7333e18bae0f047b0a41960193f5eab2a91c0f053556b35cfd113e03820cf"
+          }
+        ],
+        "meaning": "ActualGLEIFparentrecords/reportingexceptions saved. They do not establish absenceofshareholders/controlparent orcurrentbeneficialownership; issuerannualcorroborationstillpending."
+      },
+      "formerNames": "not-yet-exhaustively-confirmed",
+      "businessScopeReview": "Issuerbusinessdescriptionread;individualproductEvidencepending",
+      "verifiedAt": "2026-12-02T04:22:41.909818+09:00",
+      "selectedOfficialIr": "https://investor.hp.com/"
+    },
+    {
+      "companyId": "jabil",
+      "kind": "legal-reference-with-issuer-view",
+      "officialLegalName": "Jabil Inc.",
+      "securityCode": "JBL",
+      "exchange": "NYSE",
+      "profileSourceId": "jabil-expansion-identity-gleif-v15",
+      "originalSha256": "a7378033c302fe7d2e4bd212a4fd2a4e1bc15d1aeee4e557fb31a97755c0707f",
+      "originalPath": "identity/gleif-v01/jabil/original.json",
+      "originalRole": "NativeGLEIFlegalreferencequery, not a financial original.",
+      "position": {
+        "entityLei": "5493000CGCQY2OQU7669",
+        "meaning": "Exactselectedlegalentityrow; ticker/business corroboration is separateissuer-viewobservation."
+      },
+      "legalReference": {
+        "lei": "5493000CGCQY2OQU7669",
+        "exactEntityName": "JABIL INC.",
+        "registeredAt": {
+          "id": "RA000602",
+          "other": null
+        },
+        "registeredAs": "2288884",
+        "jurisdiction": "US-DE",
+        "legalCountry": "US",
+        "sourcePath": "identity/gleif-v01/jabil/original.json",
+        "sourceSha256": "a7378033c302fe7d2e4bd212a4fd2a4e1bc15d1aeee4e557fb31a97755c0707f",
+        "url": "https://api.gleif.org/api/v1/lei-records/5493000CGCQY2OQU7669",
+        "retrievedAt": "2026-12-01T19:24:35.173800+09:00",
+        "license": "CC0 1.0 via GLEIF LEI Data Terms II.3"
+      },
+      "issuerView": {
+        "sourceId": "jabil-expansion-issuer-view-v15",
+        "url": "https://investors.jabil.com/news/news-details/2026/Jabil-Posts-Fourth-Quarter-and-Fiscal-Year-2026-Results/default.aspx",
+        "viewedAt": "2026-12-01T19:21:43.514474+00:00",
+        "position": "Issuerrelease opening NYSE:JBL andAIinfrastructure; currentIRoverview engineering,supplychain,manufacturing",
+        "rawOriginalSaved": false,
+        "identityAndTickerVerified": true,
+        "businessVerified": true
+      },
+      "parentRelationship": {
+        "type": "accounting-consolidation-reference-not-beneficialownership-complete",
+        "currentReferences": [
+          {
+            "kind": "direct-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/jabil/parent-evidence-v1/direct-parent-reporting-exception.json",
+            "sha256": "97175a6b8d0850eb98a1fbd9eb86f2d43918a3d41383024990553892338c59b9"
+          },
+          {
+            "kind": "ultimate-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/jabil/parent-evidence-v1/ultimate-parent-reporting-exception.json",
+            "sha256": "f320b1db0088b5bdd3c5539b77460a706cbc11c74622765306fdf1ab7d6924e8"
+          }
+        ],
+        "meaning": "ActualGLEIFparentrecords/reportingexceptions saved. They do not establish absenceofshareholders/controlparent orcurrentbeneficialownership; issuerannualcorroborationstillpending."
+      },
+      "formerNames": "not-yet-exhaustively-confirmed",
+      "businessScopeReview": "Issuerbusinessdescriptionread;individualproductEvidencepending",
+      "verifiedAt": "2026-12-02T04:22:41.909818+09:00",
+      "selectedOfficialIr": "https://investors.jabil.com/"
+    },
+    {
+      "companyId": "celestica",
+      "kind": "legal-reference-with-issuer-view",
+      "officialLegalName": "Celestica Inc.",
+      "securityCode": "CLS",
+      "exchange": "NYSE / TSX",
+      "profileSourceId": "celestica-expansion-identity-gleif-v15",
+      "originalSha256": "b965253f946834ba9dacb7c02a070cd4daca2929caccdd47dd3a3221f0e9e9ad",
+      "originalPath": "identity/gleif-v01/celestica/original.json",
+      "originalRole": "NativeGLEIFlegalreferencequery, not a financial original.",
+      "position": {
+        "entityLei": "549300J3CG5T6RZWLN53",
+        "meaning": "Exactselectedlegalentityrow; ticker/business corroboration is separateissuer-viewobservation."
+      },
+      "legalReference": {
+        "lei": "549300J3CG5T6RZWLN53",
+        "exactEntityName": "CELESTICA INC.",
+        "registeredAt": {
+          "id": "RA000079",
+          "other": null
+        },
+        "registeredAs": "1201522",
+        "jurisdiction": "CA-ON",
+        "legalCountry": "CA",
+        "sourcePath": "identity/gleif-v01/celestica/original.json",
+        "sourceSha256": "b965253f946834ba9dacb7c02a070cd4daca2929caccdd47dd3a3221f0e9e9ad",
+        "url": "https://api.gleif.org/api/v1/lei-records/549300J3CG5T6RZWLN53",
+        "retrievedAt": "2026-12-01T19:24:33.031189+09:00",
+        "license": "CC0 1.0 via GLEIF LEI Data Terms II.3"
+      },
+      "issuerView": {
+        "sourceId": "celestica-expansion-issuer-view-v15",
+        "url": "https://celestica.gcs-web.com/static-files/70534de8-8f47-4d8e-9a7d-1f1ca6ba34e8",
+        "viewedAt": "2026-12-01T19:21:43.514474+00:00",
+        "position": "PDF physical1 listsNYSE:CLS andTSX:CLS foroneCelesticaInc.;data centerinfrastructure/advancedtechnologysolutions",
+        "rawOriginalSaved": false,
+        "identityAndTickerVerified": true,
+        "businessVerified": true
+      },
+      "parentRelationship": {
+        "type": "accounting-consolidation-reference-not-beneficialownership-complete",
+        "currentReferences": [
+          {
+            "kind": "direct-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/celestica/parent-evidence-v1/direct-parent-reporting-exception.json",
+            "sha256": "b6371e06e3f79641f06dd238b6087ac7f20128b5a1c47e71563e67d5e6eb6441"
+          },
+          {
+            "kind": "ultimate-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/celestica/parent-evidence-v1/ultimate-parent-reporting-exception.json",
+            "sha256": "544b7acc9f38c556e63388a18b56abbc823ffabd4d843760f37997793e566473"
+          }
+        ],
+        "meaning": "ActualGLEIFparentrecords/reportingexceptions saved. They do not establish absenceofshareholders/controlparent orcurrentbeneficialownership; issuerannualcorroborationstillpending."
+      },
+      "formerNames": "not-yet-exhaustively-confirmed",
+      "businessScopeReview": "Issuerbusinessdescriptionread;individualproductEvidencepending",
+      "verifiedAt": "2026-12-02T04:22:41.909818+09:00",
+      "selectedOfficialIr": "https://corporate.celestica.com/investors"
+    },
+    {
+      "companyId": "formfactor",
+      "kind": "legal-reference-with-issuer-view",
+      "officialLegalName": "FormFactor, Inc.",
+      "securityCode": "FORM",
+      "exchange": "NASDAQ",
+      "profileSourceId": "formfactor-expansion-identity-gleif-v15",
+      "originalSha256": "59d148eef12061267c7ef0c2d393e62c8fb19a7ca29f9cbb2761b0afb6d54663",
+      "originalPath": "identity/gleif-v01/formfactor/original.json",
+      "originalRole": "NativeGLEIFlegalreferencequery, not a financial original.",
+      "position": {
+        "entityLei": "549300YCEEO6SZD1ZR61",
+        "meaning": "Exactselectedlegalentityrow; ticker/business corroboration is separateissuer-viewobservation."
+      },
+      "legalReference": {
+        "lei": "549300YCEEO6SZD1ZR61",
+        "exactEntityName": "Formfactor, Inc.",
+        "registeredAt": {
+          "id": "RA999999",
+          "other": null
+        },
+        "registeredAs": null,
+        "jurisdiction": "US-DE",
+        "legalCountry": "US",
+        "sourcePath": "identity/gleif-v01/formfactor/original.json",
+        "sourceSha256": "59d148eef12061267c7ef0c2d393e62c8fb19a7ca29f9cbb2761b0afb6d54663",
+        "url": "https://api.gleif.org/api/v1/lei-records/549300YCEEO6SZD1ZR61",
+        "retrievedAt": "2026-12-01T19:24:58.093931+09:00",
+        "license": "CC0 1.0 via GLEIF LEI Data Terms II.3"
+      },
+      "issuerView": {
+        "sourceId": "formfactor-expansion-issuer-view-v15",
+        "url": "https://investors.formfactor.com/news-releases/news-release-details/formfactor-inc-reports-2026-third-quarter-results/",
+        "viewedAt": "2026-12-01T19:21:43.514474+00:00",
+        "position": "Issuerrelease openingNasdaq:FORM;AboutFormFactor characterization/modeling/reliability/qualification/productiontest",
+        "rawOriginalSaved": false,
+        "identityAndTickerVerified": true,
+        "businessVerified": true
+      },
+      "parentRelationship": {
+        "type": "accounting-consolidation-reference-not-beneficialownership-complete",
+        "currentReferences": [],
+        "meaning": "ActualGLEIFparentrecords/reportingexceptions saved. They do not establish absenceofshareholders/controlparent orcurrentbeneficialownership; issuerannualcorroborationstillpending."
+      },
+      "formerNames": "not-yet-exhaustively-confirmed",
+      "businessScopeReview": "Issuerbusinessdescriptionread;individualproductEvidencepending",
+      "verifiedAt": "2026-12-02T04:22:41.909818+09:00",
+      "selectedOfficialIr": "https://investors.formfactor.com/"
+    },
+    {
+      "companyId": "cohu",
+      "kind": "legal-reference-with-issuer-view",
+      "officialLegalName": "Cohu, Inc.",
+      "securityCode": "COHU",
+      "exchange": "NASDAQ",
+      "profileSourceId": "cohu-expansion-identity-gleif-v15",
+      "originalSha256": "6cc9ff2ae36fb6dd094a014b30218d91005ff413ed56f6f0a5fd3193a505a5ec",
+      "originalPath": "identity/gleif-v01/cohu/original.json",
+      "originalRole": "NativeGLEIFlegalreferencequery, not a financial original.",
+      "position": {
+        "entityLei": "529900FJPORJ3JJ2XS33",
+        "meaning": "Exactselectedlegalentityrow; ticker/business corroboration is separateissuer-viewobservation."
+      },
+      "legalReference": {
+        "lei": "529900FJPORJ3JJ2XS33",
+        "exactEntityName": "COHU, INC.",
+        "registeredAt": {
+          "id": "RA000602",
+          "other": null
+        },
+        "registeredAs": "507527",
+        "jurisdiction": "US-DE",
+        "legalCountry": "US",
+        "sourcePath": "identity/gleif-v01/cohu/original.json",
+        "sourceSha256": "6cc9ff2ae36fb6dd094a014b30218d91005ff413ed56f6f0a5fd3193a505a5ec",
+        "url": "https://api.gleif.org/api/v1/lei-records/529900FJPORJ3JJ2XS33",
+        "retrievedAt": "2026-12-01T19:25:00.493087+09:00",
+        "license": "CC0 1.0 via GLEIF LEI Data Terms II.3"
+      },
+      "issuerView": {
+        "sourceId": "cohu-expansion-issuer-view-v15",
+        "url": "https://cohu.gcs-web.com/news-releases/news-release-details/cohu-reports-third-quarter-2026-results",
+        "viewedAt": "2026-12-01T19:21:43.514474+00:00",
+        "position": "Issuerrelease opening NASDAQ:COHU, equipment/services forsemiconductor manufacturingyield/productivity",
+        "rawOriginalSaved": false,
+        "identityAndTickerVerified": true,
+        "businessVerified": true
+      },
+      "parentRelationship": {
+        "type": "accounting-consolidation-reference-not-beneficialownership-complete",
+        "currentReferences": [
+          {
+            "kind": "direct-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/cohu/parent-evidence-v1/direct-parent-reporting-exception.json",
+            "sha256": "ca9dc665e05fa21f09a682ee58567c3e7375719bd4c7af26b4bff052cf9ea252"
+          },
+          {
+            "kind": "ultimate-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/cohu/parent-evidence-v1/ultimate-parent-reporting-exception.json",
+            "sha256": "56f738b58175c49b7f34a43dab357389f8accf85dbc211dc0008833b59641a92"
+          }
+        ],
+        "meaning": "ActualGLEIFparentrecords/reportingexceptions saved. They do not establish absenceofshareholders/controlparent orcurrentbeneficialownership; issuerannualcorroborationstillpending."
+      },
+      "formerNames": "not-yet-exhaustively-confirmed",
+      "businessScopeReview": "Issuerbusinessdescriptionread;individualproductEvidencepending",
+      "verifiedAt": "2026-12-02T04:22:41.909818+09:00",
+      "selectedOfficialIr": "https://ir.cohu.com/"
+    },
+    {
+      "companyId": "hubbell",
+      "kind": "legal-reference-with-issuer-view",
+      "officialLegalName": "Hubbell Incorporated",
+      "securityCode": "HUBB",
+      "exchange": "NYSE",
+      "profileSourceId": "hubbell-expansion-identity-gleif-v15",
+      "originalSha256": "c076cc2bdb10a95bb78107580f5f0cdf932a8c88fa75d62efc9f8210c0d12b4f",
+      "originalPath": "identity/gleif-v01/hubbell/original.json",
+      "originalRole": "NativeGLEIFlegalreferencequery, not a financial original.",
+      "position": {
+        "entityLei": "54930088VDQ6840Y6597",
+        "meaning": "Exactselectedlegalentityrow; ticker/business corroboration is separateissuer-viewobservation."
+      },
+      "legalReference": {
+        "lei": "54930088VDQ6840Y6597",
+        "exactEntityName": "HUBBELL INCORPORATED",
+        "registeredAt": {
+          "id": "RA000600",
+          "other": null
+        },
+        "registeredAs": "0069667",
+        "jurisdiction": "US-CT",
+        "legalCountry": "US",
+        "sourcePath": "identity/gleif-v01/hubbell/original.json",
+        "sourceSha256": "c076cc2bdb10a95bb78107580f5f0cdf932a8c88fa75d62efc9f8210c0d12b4f",
+        "url": "https://api.gleif.org/api/v1/lei-records/54930088VDQ6840Y6597",
+        "retrievedAt": "2026-12-01T19:26:44.401291+09:00",
+        "license": "CC0 1.0 via GLEIF LEI Data Terms II.3"
+      },
+      "issuerView": {
+        "sourceId": "hubbell-expansion-issuer-view-v15",
+        "url": "https://www.sec.gov/Archives/edgar/data/48898/000162828026067421/exhibit991_10272026.htm",
+        "viewedAt": "2026-12-01T19:21:43.514474+00:00",
+        "position": "OfficialissuerfiledExhibit99.1 openingNYSE:HUBB; utility/electricalsolutions anddatacentermarkets",
+        "rawOriginalSaved": false,
+        "identityAndTickerVerified": true,
+        "businessVerified": true
+      },
+      "parentRelationship": {
+        "type": "accounting-consolidation-reference-not-beneficialownership-complete",
+        "currentReferences": [
+          {
+            "kind": "direct-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/hubbell/parent-evidence-v1/direct-parent-reporting-exception.json",
+            "sha256": "eb848d1592cc6348e872b4a26d65dcc5b1fb57e35f8fa85f8320d48041bce423"
+          },
+          {
+            "kind": "ultimate-parent",
+            "role": "reporting-exception",
+            "path": "identity/gleif-v01/hubbell/parent-evidence-v1/ultimate-parent-reporting-exception.json",
+            "sha256": "eb2c91fce52ec31fa1ea062c793edb00ede50bed1febcfbd00d780c3f968b53a"
+          }
+        ],
+        "meaning": "ActualGLEIFparentrecords/reportingexceptions saved. They do not establish absenceofshareholders/controlparent orcurrentbeneficialownership; issuerannualcorroborationstillpending."
+      },
+      "formerNames": "not-yet-exhaustively-confirmed",
+      "businessScopeReview": "Issuerbusinessdescriptionread;individualproductEvidencepending",
+      "verifiedAt": "2026-12-02T04:22:41.909818+09:00",
+      "selectedOfficialIr": "https://ir.hubbell.com/"
     }
   ],
   "quarterlyBlockerReasons": {
@@ -25860,7 +26359,15 @@
     "ushio": "公式の2026年3月期有価証券報告書と前期比較列で連結年次2件を確認。単独四半期の原表・同年度累計差分の両端と改訂系列は未確定。年次を四半期へ配分せず、2026年の最新半期・四半期まで確認済みとは扱わない。",
     "adeka": "公式の2026年3月期有価証券報告書と前期比較列で連結年次2件を確認。単独四半期の原表・同年度累計差分の両端と改訂系列は未確定。年次を四半期へ配分せず、2026年の最新半期・四半期まで確認済みとは扱わない。",
     "toppan": "公式の2026年3月期有価証券報告書と前期比較列で連結年次2件を確認。単独四半期の原表・同年度累計差分の両端と改訂系列は未確定。年次を四半期へ配分せず、2026年の最新半期・四半期まで確認済みとは扱わない。前期は為替換算方針変更後の遡及修正値。テクセンドフォトマスクの連結除外・持分法移行も接続時に確認する。",
-    "sumitomo-chemical": "公式の2026年3月期有価証券報告書と前期比較列で連結年次2件を確認。単独四半期の原表・同年度累計差分の両端と改訂系列は未確定。年次を四半期へ配分せず、2026年の最新半期・四半期まで確認済みとは扱わない。"
+    "sumitomo-chemical": "公式の2026年3月期有価証券報告書と前期比較列で連結年次2件を確認。単独四半期の原表・同年度累計差分の両端と改訂系列は未確定。年次を四半期へ配分せず、2026年の最新半期・四半期まで確認済みとは扱わない。",
+    "oracle": "発行体サイトの自動取得制限を確認。公式決算本文は閲覧できるが、許可された原形式の保存経路・系列監査は未完了。",
+    "ibm": "公式サイトのrobot/manual-or-automatic取得制限を保持。決算閲覧と原形式保存・数値系列採用は別判定。",
+    "hp-inc": "顧客・購入利用の規約範囲と財務原資料の保存利用範囲の接続が未確定。GAAP原表の閲覧を原本保存や財務登録済みとは扱わない。",
+    "jabil": "公式サイトの体系的データベース取得制限を保持。閲覧したGAAP表を未調整のまま保存・接続できる許可経路が未確定。",
+    "celestica": "許可範囲の確認後にcorporateホストと公式gcs-web配信先を試したが403。原本未保存であり、非開示ではない。",
+    "formfactor": "公式IRと公式配信HTMLの通常取得は403。配信元の公式DownloadPDF転送先はChrome ERR_BLOCKED_BY_CLIENTで、設定を変えて回避しない。閲覧した原表と保存済み原本を区別。",
+    "cohu": "通常のIRホストと公式gcs-web代替ホストが403。原表本文は閲覧可能だが原本保存・複数期系列監査は未完了。",
+    "hubbell": "公式IR配信先403。SECの通常取得も既存403のため再試行せず、Web閲覧を原形式保存と区別。"
   },
   "profileMetadataCorrections": [
     {
