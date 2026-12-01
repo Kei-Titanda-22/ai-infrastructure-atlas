@@ -4,12 +4,12 @@
 - Registry companies: 200
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
 - Complete six quarters: 138
-- Partial quarterly (1–5): 2
+- Partial quarterly (1–5): 4
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
 - Annual only: 0
 - Private/no quarterly disclosure: 0
-- Needs review: 60
+- Needs review: 58
 
 ## Companies with six or more actual quarterly records
 
@@ -223,11 +223,11 @@
 | entegris | quarterly | 7 / 6 | Q3 2026 (2026-09-26) | complete-six-quarters | — | [official](https://investor.entegris.com/news/news-details/2026/Entegris-Reports-Results-for-Third-Quarter-of-2026/default.aspx) |
 | equinix | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000178/a991eqix-q326xpr.htm) |
 | ericsson | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.ericsson.com/4a91e2/assets/local/investors/documents/financial-reports-and-filings/interim-reports-archive/2026/9month26-en.pdf) |
-| fabrinet | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/5493004TETZ6IYF7CV44) |
+| fabrinet | quarterly | 2 / 6 | Q1 FY2027 (2026-09-25) | partial-quarterly | 一次資料で検証済みの単独四半期は6件未満。未収録期を予想・均等割り・為替換算で補完しない。 | [official](https://investor.fabrinet.com/node/13781/pdf) |
 | fanuc | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.fanuc.co.jp/en/ir/announce/pdf/2026/financialresult202609_e.pdf) |
 | ferrotec | needs-review | 0 / 6 | — (—) | needs-review | 公式の2026年3月期有価証券報告書と前期比較列で連結年次2件を確認。単独四半期の原表・同年度累計差分の両端と改訂系列は未確定。年次を四半期へ配分せず、2026年の最新半期・四半期まで確認済みとは扱わない。将来の決算期変更と過去12か月の年次は区別する。 | [official](https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100YJVG) |
 | flex | quarterly | 6 / 6 | FY2027 Q2 (2026-09-25) | complete-six-quarters | — | [official](https://s202.q4cdn.com/732614612/files/content_files/3ee3bcfb-53b1-4005-9498-11ff9e54d92b.pdf) |
-| formfactor | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=FormFactor%2C+Inc.&page%5Bsize%5D=10) |
+| formfactor | quarterly | 1 / 6 | 2026 Q3 (2026-09-26) | partial-quarterly | 一次資料で検証済みの単独四半期は6件未満。未収録期を予想・均等割り・為替換算で補完しない。 | [official](https://www.globenewswire.com/news-release/2026/10/28/3390719/0/en/formfactor-inc-reports-2026-third-quarter-results.html) |
 | fujifilm | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://ir.fujifilm.com/en/investors/ir-news/auto_20261104564498/pdfFile.pdf) |
 | fujikura | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://ssl4.eir-parts.net/doc/5803/tdnet/2909047/00.pdf) |
 | furukawa-electric | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.furukawaelectric.com/ir/library/finalreport/pdf/2027/20261109.pdf) |

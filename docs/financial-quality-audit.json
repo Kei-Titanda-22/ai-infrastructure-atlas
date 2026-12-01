@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "classificationRuleVersion": 8,
   "dataAsOf": "2026-12-02",
-  "inputDigestSha256": "322b3b0870522b601494b9de369deae02b350567d8f71f57fb14949e557e0016",
+  "inputDigestSha256": "4ec704de872ee4fcbbfc599d07ce0069db68df2f0ec8cb5d7d7c3d9c535e1a14",
   "inputs": {
     "historyFiles": [
       "src/data/financial-history.json",
@@ -133,17 +133,17 @@
     }
   },
   "summary": {
-    "companies": 153,
-    "periods": 1177,
-    "metrics": 5885,
+    "companies": 155,
+    "periods": 1182,
+    "metrics": 5910,
     "metricStatusCounts": {
-      "verified": 3888,
+      "verified": 3903,
       "source-linked": 3,
       "needs-review": 0,
-      "missing": 1994
+      "missing": 2004
     },
     "missingReasonCounts": {
-      "not-collected": 1994,
+      "not-collected": 2004,
       "primary-source-unchecked": 0,
       "not-calculable": 0,
       "not-disclosed": 0,
@@ -153,7 +153,7 @@
       "both-present": 181,
       "fcf-missing-only": 0,
       "capex-missing-only": 0,
-      "both-missing": 996
+      "both-missing": 1001
     },
     "capexDefinitions": {
       "gross-productive-assets-cash-purchases": 8,
@@ -164,11 +164,11 @@
       "broader-non-current-assets": 4,
       "net-capex": 28,
       "reit-or-real-estate-investment": 13,
-      "not-collected": 985,
+      "not-collected": 990,
       "unclassified": 0
     },
     "operatingProfitDefinitions": {
-      "direct-gaap-ifrs-operating-income": 1057,
+      "direct-gaap-ifrs-operating-income": 1062,
       "ebit": 2,
       "reconstructed-operating-income": 26,
       "source-linked": 1,
@@ -178,7 +178,7 @@
       "atlas-formula-aligned": 8,
       "atlas-definition-difference": 0,
       "unresolved": 0,
-      "not-applicable": 1169
+      "not-applicable": 1174
     },
     "specialFlags": {
       "goodwill-impairment": 10,
@@ -2735,6 +2735,50 @@
       "specialFlags": []
     },
     {
+      "companyId": "fabrinet",
+      "name": "Fabrinet",
+      "japaneseName": "ファブリネット",
+      "periods": 4,
+      "metricStatusCounts": {
+        "verified": 12,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 8
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 4
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 4,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 4,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 4
+      },
+      "specialFlags": []
+    },
+    {
       "companyId": "fanuc",
       "name": "FANUC",
       "japaneseName": "ファナック",
@@ -2870,6 +2914,50 @@
       "specialFlags": [
         "discontinued-operations"
       ]
+    },
+    {
+      "companyId": "formfactor",
+      "name": "FormFactor, Inc.",
+      "japaneseName": "フォームファクター",
+      "periods": 1,
+      "metricStatusCounts": {
+        "verified": 3,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 2
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 1
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 1,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 1,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 1
+      },
+      "specialFlags": []
     },
     {
       "companyId": "fujifilm",
@@ -17575,6 +17663,110 @@
       "specialFlags": []
     },
     {
+      "id": "fabrinet-annual-2024-06-28-expansion-v01",
+      "companyId": "fabrinet",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-06-28",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "fabrinet-annual-2025-06-27-expansion-v01",
+      "companyId": "fabrinet",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-06-27",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "fabrinet-quarterly-2025-09-26-expansion-v01",
+      "companyId": "fabrinet",
+      "periodType": "quarterly",
+      "periodLabel": "Q1 FY2026",
+      "endDate": "2025-09-26",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "fabrinet-quarterly-2026-09-25-expansion-v01",
+      "companyId": "fabrinet",
+      "periodType": "quarterly",
+      "periodLabel": "Q1 FY2027",
+      "endDate": "2026-09-25",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "fanuc-fy2024",
       "companyId": "fanuc",
       "periodType": "annual",
@@ -18093,6 +18285,32 @@
       "specialFlags": [
         "discontinued-operations"
       ]
+    },
+    {
+      "id": "formfactor-quarterly-2026-09-26-expansion-v01",
+      "companyId": "formfactor",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-26",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
     },
     {
       "id": "fujifilm-annual-2025-03-31-expansion-v01",

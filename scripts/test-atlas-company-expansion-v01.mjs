@@ -23,13 +23,13 @@ for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
 assert.equal(companies.length, 200);
-assert.equal(batch.length, 380);
-assert.equal(financialHistory.length, 1177);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 153);
+assert.equal(batch.length, 385);
+assert.equal(financialHistory.length, 1182);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 155);
 assert.equal(coverage.length, 200);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
-assert.equal(contract.identityOnlyCompanyIds.length, 47);
+assert.equal(contract.identityOnlyCompanyIds.length, 45);
 assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply complete Compare Evidence');
 assert.deepEqual(new Set(evidenceCompareSupportedCompanyIds), new Set(Object.keys(contract.baselineCompanySha256)), 'Compare retains its reviewed original 100-company support set');
 for (const file of ['src/pages/compare.astro', 'src/components/FinancialCompareBridge.astro']) {
@@ -94,7 +94,7 @@ for (const id of contract.registeredCompanyIds) {
     }
     continue;
   }
-  assert.ok(history.length >= 2);
+  assert.ok(history.length >= 2 || (id === 'formfactor' && history.length === 1 && history[0].periodLabel === '2026 Q3'), 'single verified FormFactor quarter is explicitly partial, not fabricated 2nd row');
   assert.equal(new Set(history.map(r => `${r.periodType}:${r.endDate}`)).size, history.length);
   const quarters = history.filter(r => r.periodType === 'quarterly');
   const status = coverage.find(r => r.companyId === id);
@@ -393,6 +393,14 @@ for(const key of ['revenue','operatingProfit']){
 for(const r of comfort){const p=contract.financialProvenance.find(p=>p.recordId===r.id);assert.equal(r.accountingBasis,'US GAAP consolidated');assert.equal(p.originalUnit,'USD thousand');assert.equal(p.references[0].position.operatingProfitRow,'Operating income');assert.equal(p.references[0].position.pdfPhysicalPage,2);assert.equal(p.references[0].position.printedPage,null);assert.match(p.adoptedColumn,r.periodType==='annual'?/^Twelve Months Ended/:/^Three Months Ended/);assert.ok(!/Adjusted/.test(p.adoptedColumn));}
 assert.equal(comfort.find(r=>r.periodLabel==='FY2024').metrics.revenue.value,7027.476);
 assert.equal(comfort.find(r=>r.periodLabel==='FY2025').metrics.operatingProfit.value,1314.589);
+
+
+const fnRows=batch.filter(r=>r.companyId==='fabrinet');assert.equal(fnRows.length,4);
+assert.deepEqual(fnRows.filter(r=>r.periodType==='quarterly').map(r=>[r.periodLabel,r.startDate,r.endDate,Math.round(r.metrics.revenue.value*1000),Math.round(r.metrics.operatingProfit.value*1000)]),[['Q1 FY2026','2025-06-28','2025-09-26',978128,94193],['Q1 FY2027','2026-06-27','2026-09-25',1474459,146005]]);
+for(const r of fnRows){const p=contract.financialProvenance.find(p=>p.recordId===r.id);assert.match(p.adoptedColumn,r.periodType==='annual'?/^Years Ended/:/^Three Months Ended/);assert.equal(p.references[0].position.pdfPhysicalPage,r.periodType==='annual'?56:4);assert.equal(p.references[0].position.printedPage,r.periodType==='annual'?54:null);assert.equal(r.accountingBasis,'US GAAP consolidated');}
+assert.equal(coverage.find(r=>r.companyId==='fabrinet').coverageStatus,'partial-quarterly','non-contiguous 2quarters are not complete');
+const formRows=batch.filter(r=>r.companyId==='formfactor');assert.equal(formRows.length,1);assert.equal(formRows[0].startDate,'2026-06-28');assert.equal(formRows[0].endDate,'2026-09-26');assert.equal(formRows[0].metrics.revenue.value,280.547);assert.equal(formRows[0].metrics.operatingProfit.value,81.597);assert.equal(formRows[0].metrics.operatingMargin.value,29.1);assert.equal(coverage.find(r=>r.companyId==='formfactor').coverageStatus,'partial-quarterly');
+assert.equal(173798-26744-1049,146005);assert.equal(413349-87466-1436,324447);assert.equal(153396-71799,81597);
 
 console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 76 registered, 52 with 370 financial records, 24 identity-only; Compare support unchanged.');
 
