@@ -22,14 +22,14 @@ assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
 for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
-assert.equal(companies.length, 158);
-assert.equal(batch.length, 320);
-assert.equal(financialHistory.length, 1117);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 141);
-assert.equal(coverage.length, 158);
+assert.equal(companies.length, 166);
+assert.equal(batch.length, 352);
+assert.equal(financialHistory.length, 1149);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 150);
+assert.equal(coverage.length, 166);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
-assert.equal(contract.identityOnlyCompanyIds.length, 17);
+assert.equal(contract.identityOnlyCompanyIds.length, 16);
 assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply complete Compare Evidence');
 assert.deepEqual(new Set(evidenceCompareSupportedCompanyIds), new Set(Object.keys(contract.baselineCompanySha256)), 'Compare retains its reviewed original 100-company support set');
 for (const file of ['src/pages/compare.astro', 'src/components/FinancialCompareBridge.astro']) {
@@ -303,7 +303,34 @@ assert.equal(jae.find(r=>r.periodLabel==='FY2027 Q2').metrics.operatingProfit.va
 assert.equal(financialSourceById.get('japan-aviation-electronics-expansion-v01-fy2025-annual-ja-v11').publishedAt,'2025-04-23','cover date, not embedded filename');
 assert.equal(financialSourceById.get('japan-aviation-electronics-expansion-v01-fy2026-h1-ja-v11').publishedAt,'2025-10-30','cover date, not embedded filename');
 
-console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 58 registered, 41 with 320 financial records, 17 identity-only; Compare support unchanged.');
+
+const chipbond=batch.filter(r=>r.companyId==='chipbond');assert.equal(chipbond.length,9);
+const cbQ=chipbond.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate));
+assert.deepEqual(cbQ.map(r=>[Math.round(r.metrics.revenue.value*1000),Math.round(r.metrics.operatingProfit.value*1000)]),[[5142537,706404],[5373172,586581],[5543065,595517],[5395330,511720],[5755687,787935],[6632376,1278020],[7580909,1657584]]);
+for(const k of ['revenue','operatingProfit']) assert.equal(cbQ.slice(0,4).reduce((s,r)=>s+Math.round(r.metrics[k].value*1000),0),Math.round(chipbond.find(r=>r.periodLabel==='FY2025').metrics[k].value*1000));
+for(const r of chipbond){
+ assert.equal(r.accountingBasis,'IFRS as endorsed by Taiwan FSC, consolidated');
+ const p=contract.financialProvenance.find(p=>p.recordId===r.id);
+ assert.equal(financialSourceById.get(r.sourceId).publishedAt,null,'board approval does not invent PDF first posting date');
+ assert.equal(p.dateSemantics.publicCurrentResultsAnnouncement,'2026-10-30T13:33:08+08:00');
+ if(p.calculation)for(const k of ['revenue','operatingProfit']) assert.equal(p.calculation[k].minuend-p.calculation[k].subtrahend,p.calculation[k].result);
+ else assert.match(p.adoptedColumn,r.periodType==='annual'?/^Year ended/:/^Three-month/);
+}
+const horiba=batch.filter(r=>r.companyId==='horiba');assert.equal(horiba.length,9);
+const hbQ=horiba.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate));
+assert.deepEqual(hbQ.map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[71877,11755],[77066,10137],[81301,11622],[102835,19524],[84529,12480],[95323,18007],[101806,20185]]);
+for(const k of ['revenue','operatingProfit']) assert.equal(horiba.find(r=>r.periodLabel==='FY2025').metrics[k].value-hbQ.slice(0,4).reduce((s,r)=>s+r.metrics[k].value,0),2,'direct truncated quarter columns kept, not forced to annual');
+assert.ok(horiba.every(r=>contract.financialProvenance.find(p=>p.recordId===r.id).publicSourceLinkPolicy.startsWith('pending')),'local registration does not approve restricted public source links');
+for(const id of ['sanyo-denki','hirose-electric','ferrotec','ushio','adeka','toppan','sumitomo-chemical']){
+ const rs=batch.filter(r=>r.companyId===id);assert.equal(rs.length,2);assert.ok(rs.every(r=>r.periodType==='annual'));
+ assert.equal(coverage.find(r=>r.companyId===id).coverageStatus,'needs-review');
+ for(const r of rs) assert.match(contract.financialProvenance.find(p=>p.recordId===r.id).adoptedColumn,/連結会計年度/);
+}
+const tp=batch.find(r=>r.companyId==='toppan'&&r.periodLabel==='FY2025');assert.equal(tp.metrics.revenue.value,1719512);assert.equal(tp.metrics.operatingProfit.value,85066);
+const tpProof=contract.financialProvenance.find(p=>p.recordId===tp.id);assert.equal(tpProof.restatement.oldReportedRevenue+1551,tp.metrics.revenue.value);assert.equal(tpProof.restatement.oldReportedOperatingProfit+980,tp.metrics.operatingProfit.value);
+assert.equal((await read('src/data/companies/ferrotec.json')).officialName,'株式会社フェローテック','former holding name is not current issuer name');
+
+console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 66 registered, 50 with 352 financial records, 16 identity-only; Compare support unchanged.');
 
 if (process.argv.includes('--dist')) {
   const financialsHtml = await readFile(resolve(root, 'dist/financials/index.html'), 'utf8');

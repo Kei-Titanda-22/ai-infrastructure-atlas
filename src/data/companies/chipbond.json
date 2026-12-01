@@ -12,8 +12,8 @@
     "Test & Back-end"
   ],
   "tags": [],
-  "summary": "取引所の公式発行体データで法人名・証券コード・統一番号を確認。財務JSONも保存していますが、累計・連結区分と単独四半期への対応は確認中のため、財務値はまだ収録していません。",
-  "aiRole": "AIインフラでの役割・製品ごとの根拠は追加調査中です。財務収録とCompareのEvidence対応は別に管理します。",
+  "summary": "FSC採択IFRS・連結の7四半期と直近2年次を公式原表から収録。最新収録は2026年7〜9月。承認・資料発行・公式公告日時とPDF掲載日は区別。",
+  "aiRole": "原表注記はドライバIC・非ドライバICのパッケージングとテスト事業を説明。親会社単体のIndividual資料は使わず、製品別EvidenceとCompare完全対応は別に確認する。",
   "products": [],
   "strengths": [],
   "risks": [],
@@ -75,8 +75,16 @@
     }
   },
   "sourceIds": [
-    "atlas-expansion-v01-tpex-issuer-profiles"
+    "atlas-expansion-v01-tpex-issuer-profiles",
+    "chipbond-expansion-v01-2024-fy-en-v12",
+    "chipbond-expansion-v01-2025-fy-en-v12",
+    "chipbond-expansion-v01-2025-h1-en-v12",
+    "chipbond-expansion-v01-2025-q1-en-v12",
+    "chipbond-expansion-v01-2025-q3-en-v12",
+    "chipbond-expansion-v01-2026-h1-en-v12",
+    "chipbond-expansion-v01-2026-q1-en-v12",
+    "chipbond-expansion-v01-2026-q3-en-v12"
   ],
   "sourceStatus": "partial",
-  "lastReviewed": "2026-12-01"
+  "lastReviewed": "2026-12-02"
 }

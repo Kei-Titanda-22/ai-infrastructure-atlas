@@ -1,8 +1,8 @@
-# 141社財務品質監査
+# 150社財務品質監査
 
 データ基準日: **2026-12-02**
 
-入力SHA-256: `7167e0b5192751de6a7ab9b0582ec8969893e046266d932897dc2cf4f72e0165`
+入力SHA-256: `374014112d28e38327453e167df76d0aa9a89a757d323583c5af53a16a94bd1d`
 
 生成: `python scripts/audit-financial-quality.py --write`
 
@@ -12,19 +12,19 @@
 
 | 項目 | 件数 |
 | --- | ---: |
-| 企業 | 141 |
-| 期間 | 1117 |
-| 指標 | 5585 |
+| 企業 | 150 |
+| 期間 | 1149 |
+| 指標 | 5745 |
 | cash-flow override | 12 |
 
 ## 指標の検証状態
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `verified` | 3708 | 一次資料と値・算式を検証済み |
+| `verified` | 3804 | 一次資料と値・算式を検証済み |
 | `source-linked` | 3 | Sourceに紐付くがverifiedではない値 |
 | `needs-review` | 0 | 値はあるが再確認が必要 |
-| `missing` | 1874 | 欠損理由ステータスを持つ値なし指標 |
+| `missing` | 1938 | 欠損理由ステータスを持つ値なし指標 |
 
 ## FCF / Capex充足
 
@@ -33,7 +33,7 @@
 | `both-present` | 181 | FCF and Capex both have values |
 | `fcf-missing-only` | 0 | FCF is missing while Capex has a value |
 | `capex-missing-only` | 0 | Capex is missing while FCF has a value |
-| `both-missing` | 936 | FCF and Capex are both missing |
+| `both-missing` | 968 | FCF and Capex are both missing |
 
 ## Capex定義
 
@@ -47,14 +47,14 @@
 | `broader-non-current-assets` | 4 | A broader non-current/fixed/long-term asset cash-investment line |
 | `net-capex` | 28 | Capex or PP&E cash spending disclosed on a net basis |
 | `reit-or-real-estate-investment` | 13 | REIT or investment-property/real-estate investment definition |
-| `not-collected` | 925 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
+| `not-collected` | 957 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
 | `unclassified` | 0 | A value exists, but basis text does not safely map to another definition category |
 
 ## Operating Profit定義
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `direct-gaap-ifrs-operating-income` | 997 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
+| `direct-gaap-ifrs-operating-income` | 1029 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
 | `ebit` | 2 | Reported EBIT used as the operating-profit measure |
 | `reconstructed-operating-income` | 26 | Atlas reconstructs operating income from reported operating line items |
 | `source-linked` | 1 | Value is retained as source-linked rather than verified |
@@ -67,7 +67,7 @@
 | `atlas-formula-aligned` | 8 | Adjusted/Non-GAAP label is present, but the disclosed formula is operating cash flow minus the same cash-Capex scope used by Atlas |
 | `atlas-definition-difference` | 0 | Adjusted/Non-GAAP FCF includes a definition difference such as sale proceeds, net Capex, incentives, or an additional scope component |
 | `unresolved` | 0 | Adjusted/Non-GAAP FCF is populated but basis text does not close the formula safely |
-| `not-applicable` | 1109 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
+| `not-applicable` | 1141 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
 
 ## 特殊比較フラグ
 
@@ -121,6 +121,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | companyId | 企業 | 期間 | V | S | R | M | CF両方 | FCF欠 | Capex欠 | 両方欠 | 特殊フラグ |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | abb | ABB（エービービー） | 6 | 22 | 0 | 0 | 8 | 2 | 0 | 0 | 4 | discontinued-operations |
+| adeka | 株式会社ＡＤＥＫＡ | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | advanced-energy | アドバンスト・エナジー | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | discontinued-operations |
 | advantest | アドバンテスト | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | aehr-test | エアー・テスト・システムズ | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
@@ -151,6 +152,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | camtek | カムテック | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | special-operating-profit-definition |
 | canon | キヤノン | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | special-operating-profit-definition |
 | carrier | Carrier（キャリア） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | discontinued-operations |
+| chipbond | 頎邦科技股份有限公司 | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | ciena | Ciena（シエナ） | 6 | 18 | 0 | 0 | 12 | 0 | 0 | 0 | 6 | — |
 | cisco | Cisco（シスコ） | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | special-operating-profit-definition |
 | cognex | コグネックス | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
@@ -170,6 +172,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | equinix | Equinix（エクイニクス） | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | reit |
 | ericsson | エリクソン | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | fanuc | ファナック | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only, special-operating-profit-definition |
+| ferrotec | 株式会社フェローテック | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | flex | フレックス | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | discontinued-operations |
 | fujifilm | 富士フイルムホールディングス | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | fujikura | フジクラ | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | special-operating-profit-definition |
@@ -181,6 +184,8 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | hanmi-semiconductor | HANMI Semiconductor（ハンミ・セミコンダクター） | 8 | 28 | 0 | 0 | 12 | 2 | 0 | 0 | 6 | special-operating-profit-definition |
 | hewlett-packard-enterprise | ヒューレット・パッカード・エンタープライズ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | special-operating-profit-definition |
 | hexagon | Hexagon（ヘキサゴン） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | net-basis-capex |
+| hirose-electric | ヒロセ電機株式会社 | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
+| horiba | 堀場製作所 | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | hoya | HOYA | 4 | 12 | 0 | 0 | 8 | 0 | 0 | 0 | 4 | — |
 | ibiden | イビデン | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | ppe-only |
 | inficon | インフィコン | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
@@ -227,6 +232,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | samsung-electronics | Samsung Electronics（サムスン電子） | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | — |
 | sandisk | Sandisk（サンディスク） | 9 | 35 | 0 | 0 | 10 | 4 | 0 | 0 | 5 | goodwill-impairment, net-basis-capex, company-reported-fcf |
 | sanmina | サンミナ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | derived-single-quarter |
+| sanyo-denki | 山洋電気株式会社 | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | schneider-electric | Schneider Electric（シュナイダーエレクトリック） | 2 | 10 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | net-basis-capex |
 | screen-holdings | SCREENホールディングス | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | seagate | Seagate（シーゲイト） | 10 | 38 | 0 | 0 | 12 | 4 | 0 | 0 | 6 | ppe-only, company-reported-fcf |
@@ -240,6 +246,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | stmicroelectronics | STMicroelectronics（STマイクロエレクトロニクス） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | net-basis-capex |
 | sumco | SUMCO | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | sumitomo-bakelite | 住友ベークライト | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
+| sumitomo-chemical | 住友化学株式会社 | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | sumitomo-electric | 住友電気工業 | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | super-micro-computer | スーパー・マイクロ・コンピューター | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | synopsys | Synopsys（シノプシス） | 8 | 28 | 0 | 0 | 12 | 2 | 0 | 0 | 6 | net-basis-capex |
@@ -249,6 +256,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | texas-instruments | Texas Instruments（テキサス・インスツルメンツ） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | reconstructed-operating-income, ppe-only, government-incentive-excluded-from-fcf |
 | tokyo-electron | 東京エレクトロン | 9 | 41 | 0 | 0 | 4 | 7 | 0 | 0 | 2 | reconstructed-operating-income, ppe-only, derived-single-quarter, special-operating-profit-definition |
 | tokyo-ohka-kogyo | 東京応化工業 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
+| toppan | TOPPANホールディングス株式会社 | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | tower-semiconductor | Tower Semiconductor（タワーセミコンダクター） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | net-basis-capex |
 | toyo-gosei | 東洋合成工業 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | trane-technologies | Trane Technologies（トレイン・テクノロジーズ） | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | — |
@@ -257,6 +265,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | ultra-clean | ウルトラ・クリーン | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | special-operating-profit-definition |
 | umc | UMC（聯華電子） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | ppe-only |
 | unimicron | Unimicron（欣興電子） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
+| ushio | ウシオ電機株式会社 | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | vat-group | VATグループ | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | vertiv | Vertiv（ヴァーティブ） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | — |
 | western-digital | Western Digital（ウエスタンデジタル） | 9 | 37 | 0 | 0 | 8 | 5 | 0 | 0 | 4 | net-basis-capex, special-operating-profit-definition |
