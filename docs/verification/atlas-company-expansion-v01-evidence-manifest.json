@@ -1360,7 +1360,7 @@
       }
     ]
   },
-  "activeResultSection": "sixthRegistrationCohort",
+  "activeResultSection": "seventhRegistrationCohort",
   "secondRegistrationCohort": {
     "recordedAt": "2026-12-01T03:19:39.349406+00:00",
     "supersedesFinalProductResults": true,
@@ -3965,6 +3965,770 @@
         "path": "sources/camtek/2026-q3-results-v10/original.pdf",
         "bytes": 581336,
         "sha256": "87d39aa644f47bc2949d90f9b780f009875cb857363bbe935e2c498c89c3e5d7"
+      }
+    ]
+  },
+  "seventhRegistrationCohort": {
+    "recordedAt": "2026-12-01T18:12:02.025260+00:00",
+    "registration": {
+      "addedCompanies": [
+        "japan-aviation-electronics"
+      ],
+      "addedRecords": 8,
+      "quarterlyAdded": 6,
+      "annualAdded": 2,
+      "previous312Preserved": true,
+      "registered": 58,
+      "financiallyRegistered": 41,
+      "identityOnly": 17,
+      "adoptedFinancialRecords": 320,
+      "quarterly": 241,
+      "annual": 79,
+      "totalCompanies": 158,
+      "totalFinancialRecords": 1117,
+      "coverage": {
+        "complete-six-quarters": 133,
+        "needs-review": 23,
+        "partial-quarterly": 2
+      }
+    },
+    "sourceCorpus": {
+      "companies": 46,
+      "documents": 298,
+      "formats": {
+        "original-pdf": 263,
+        "official-original-html": 35
+      },
+      "uniqueOriginalSha256": 298,
+      "uniqueOriginalBytes": 284001209
+    },
+    "audit": {
+      "jae": "Sevenofficialissuer-linked originals visually checked.6quartersFY2026Q1–FY2027Q2 and2annuals. Sameyear cumulative endpoints atJPYmilliontruncation, FY26sumtieconstructionandcurrentcomparativecorroboration.66Mreportedestimatechange retained. Coverpublication dates differfromfileidentifiers for2documents.",
+      "corporate": "OfficialJapaneselegalname,Englishalternativename,ticker6807 andGLEIFLEI bridged. OutdatedNECparentrelationship accounting2019-2020 notusedascurrentparent; issuer2026reportviewshows2025Kyocera33%alliance. Reportviewonly/local403recorded; notanoriginalsaveclaim.",
+      "taiwan": "All14consolidated/cumulative/TWDthousand columns and2025/26endpoints observed. KYECdiscontinuedresultchangesexplicit, blank/absentrownotzero; furtherpublication/revision/scopeproofpending. NoTaiwanfinancialregistration yet.",
+      "newOriginals": "HORIBA8 andChipbond8originalPDFs saved/formatsvalidated, not adoptedbydownloadalone. ActualSourcePolicyreviews separatepubliclink/standingautomation fromboundedprivatecopies. PTIexplicitcopystoragerestriction held; EDINETsiteautomationrestrictionnotbypassed."
+    },
+    "build": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "lockfileSha256": "68bccf4cd414b45c7f99b582c6eb46457afd002087e70994ca2e085838997f4b",
+      "kind": "Two successful clean pipelines with Pagefind output subdirectories precreated after Astro; not two standard npm run build successes.",
+      "inputCount": 546,
+      "inputDigest": "f6ba365e9b4c8d4fb5c480602366fab36436dbb8f22ea2c867db444b7bf5f65d",
+      "gateInputDigest": "59818e40c94190dbd0e1b2aafbfed6655ac40a042c5dbe7b3b1acfff5780e4c2",
+      "maps": [
+        "continuation-v01/validation-v12/pipeline-1-map.json",
+        "continuation-v01/validation-v12/pipeline-2-map.json"
+      ],
+      "freeze": 101,
+      "companyDetails": 158,
+      "routes": 268,
+      "pagefindUrls": 163,
+      "commonJsCss": 14,
+      "distFiles": 486,
+      "compareBytes": 1324064,
+      "compareSha256": "5bfd9b4fc8223415e718893b790da4f219f90a11266afce0036d85436127d01a",
+      "compareLimit": 1387986
+    },
+    "validation": {
+      "formalValidate": "success: seventh-cohort-final-formal-validate-v12.log",
+      "formalSecretScan": "success through unchanged formal scanner",
+      "generatedHtml": "Allold100 andnew41financialcompanies/320periods checked;17identity-onlyprofiles retainnoinventedfinancialhistory.",
+      "triage": "779humanjudgmentsand87orderedvalidationsampleunchanged;digestonly.",
+      "preview": "486/486HTTP200/rawmatches. JAEbothgraphs6matchingquarterperiods and8historyrows/source links at1024,390,360. Englishindividualsearchnavigationconfirmed;Japaneseexactnameindividualresultnotfoundandrecorded separately. Screenshotsviewednotfiles; externaltargetsopened0."
+    },
+    "differences": {
+      "onDemandCompare": "101/101rawunchangedvs precedingcohort;oldlimitedfreshnessandv17shellgatesretained.",
+      "diagnostic": "1324064B, +27B vs preceding/+534B vs originalbaseline, onlyone exact financial-company-ID registry attribute. Original100EvidencefinancialJSONpayload unchanged. Existingcapacitycaps unchanged.",
+      "prior157Details": "Oneexactregistryattributeonly;limitedwholeHTMLrestoration157/157. Old100wholeHTMLrestoration100/100 withpreviouslydocumenteddeadlinefragmentchanges.",
+      "commonJsCss": "14/14rawidentical inclchartscript.",
+      "pagefind": "163URLsetanddecodedfragmentsmatchbetweenpipelines;one same-nameentryrawdifferenceand3sideonlyeach,notallrawdeterministic."
+    },
+    "limitations": [
+      "200companyexpansionincomplete:42selectedprofilesnotregistered.46issuershavequalifiedsavedoriginals,14sharedexchangefinancialJSONareseparate;donotdoublecountChipbondorclaimall100audited/current.",
+      "JAEexactJapanese-name searchreturnedaggregatefinancialpagesbutnotindividual;cause/searchcoverageunresolved. Noallsearchsupportclaim.",
+      "HORIBA8 andChipbond8originalsneedtable/sourcebasis/adoptioncompletion; remainingorig/policy/routesworkcontinues.",
+      "Standingautomaticacquisition,originalredistribution/commercialSourcePolicyremainpending;privatecopyreviewsarenotlicences.",
+      "FCF/capextextcandidatesnotregisteredforthiscohort.",
+      "Originalold100profiles/797recordshardsandallpriorfreezes/humantriagekept.",
+      "Historicalcachemismatchnotretroactivelyrepaired;oldindex/sidecarskept.",
+      "NoLinuxCI,push,PR,merge,deploy."
+    ],
+    "evidenceFiles": [
+      {
+        "path": "continuation-v01/chipbond-original-collection-v12.log",
+        "bytes": 1656,
+        "sha256": "3990162d533cb0437b5f20cb4458c57ce701fcc985bd8f4afbb561bc9d641f4b"
+      },
+      {
+        "path": "continuation-v01/edinet-annual-primary-route-locators-v11.json",
+        "bytes": 232847,
+        "sha256": "8f64d874bd208c799bd1c86f243189f6636b66398ec46ead2b66546c25b4b997"
+      },
+      {
+        "path": "continuation-v01/final-pipeline-independent-comparison-v12.json",
+        "bytes": 1272,
+        "sha256": "335594bfc2123a0d0a1224021d4bed5d807edeab7049d44f839c0b0fbd1b579e"
+      },
+      {
+        "path": "continuation-v01/horiba-original-collection-v12.log",
+        "bytes": 1696,
+        "sha256": "359eb6df0016bad5bfd3c72d2893dca24905b0bd3c86c6650e37f643f8932ed9"
+      },
+      {
+        "path": "continuation-v01/horiba-specific-financial-copy-review-v12.json",
+        "bytes": 2487,
+        "sha256": "c7f406fc10bca6878aba3e6e769e90892aac27c195bffa2a227470f0098da76c"
+      },
+      {
+        "path": "continuation-v01/jae-eight-period-adoption-v11.json",
+        "bytes": 26841,
+        "sha256": "d69d8422b4574ce4445a5b57f971f4f2024e322d72f29394bfc12006eefa5a6d"
+      },
+      {
+        "path": "continuation-v01/jae-exact-legal-reference-v11.log",
+        "bytes": 2619,
+        "sha256": "fc27b3a004050df8e6a791cf8fdd184b7619660e28ee2484e0253c8cfac56cd7"
+      },
+      {
+        "path": "continuation-v01/jae-five-historical-originals-v11.log",
+        "bytes": 1143,
+        "sha256": "57976b2fdd86931a4611118e0759095c89d2df7cb3e40870f18882296c1cf628"
+      },
+      {
+        "path": "continuation-v01/jae-integrated-report-collection-v11.log",
+        "bytes": 275,
+        "sha256": "5e630e5e9cd4a574fbe04a84a355e8ed9fd62b175ff8a2864e64e5c12f7fd0aa"
+      },
+      {
+        "path": "continuation-v01/jae-official-distribution-collection-v11.log",
+        "bytes": 454,
+        "sha256": "a74ab24af39f04554182aae58c04579633b9f7ba46c28dd5ad1591453f47c56d"
+      },
+      {
+        "path": "continuation-v01/jae-original-income-page-text-v11.log",
+        "bytes": 57897,
+        "sha256": "fbd589f25aef9dd9f730860528273b9f31a8aca9297643b49aefd27c0745d199"
+      },
+      {
+        "path": "continuation-v01/jae-parent-references-v11.log",
+        "bytes": 146,
+        "sha256": "6d2d0ebee63ee25f204623013fd82fcafbec487c431883c6a23cdb83315a96f3"
+      },
+      {
+        "path": "continuation-v01/jae-rendered-page-index-v11.json",
+        "bytes": 3090,
+        "sha256": "820271c8bd3c91779bca0b0440a224f70c0cb8e7bfd15ebc439dca991dfca316"
+      },
+      {
+        "path": "continuation-v01/japanese-official-download-review-v11.json",
+        "bytes": 1757,
+        "sha256": "54af0cf9012ea84ef81c4e62d9526b8a53cb76457697b96a75122c2838306810"
+      },
+      {
+        "path": "continuation-v01/japanese-official-route-support-v11.log",
+        "bytes": 874,
+        "sha256": "a3353cb257e9984c1d358a006c6fff611047177f62a765f79cbb6b17b74ac4ba"
+      },
+      {
+        "path": "continuation-v01/old-100-detail-exact-restoration-v12.json",
+        "bytes": 59320,
+        "sha256": "e43c617d36b8624b7d9fc267b46c9e5df95433a5d57582fbf0f6f271ddf91fc1"
+      },
+      {
+        "path": "continuation-v01/preview-byte-verification-v12.json",
+        "bytes": 258151,
+        "sha256": "cf20de1df86659bd9b28d459af173091a1dee913dedf2a52f57f724bcf3f02a7"
+      },
+      {
+        "path": "continuation-v01/preview-qa-seventh-cohort-v12.json",
+        "bytes": 5964,
+        "sha256": "e0bc4c7369614f2798a90d0900aee1348642a1a5d470979f7a5759eaf5402206"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-cover-fy2025-annual-ja-v11.png",
+        "bytes": 262925,
+        "sha256": "ec60aa3ff099a1a735ecaac59c5c12ec599f3d537edff9dc2e1ced4b9747b86f"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-cover-fy2026-annual-ja-v11.png",
+        "bytes": 263883,
+        "sha256": "d5a9fc5cf9da2e519dc8d5d68256ba69bf819a5aa1d0ff64bb5224cbf2e90ffc"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-cover-fy2026-h1-ja-v11.png",
+        "bytes": 220527,
+        "sha256": "f35eaeb4690e0ddea62ed0b4e2d78217d8d6d4e2f2d49ac8f87ae0e3d1efdd3e"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-cover-fy2026-q1-ja-v11.png",
+        "bytes": 220819,
+        "sha256": "28a4b28a21c2a5a7b4153c426f8c2f5a7438ff92f7277701cfb9ccccb8e5f0bf"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-cover-fy2026-q3-ja-v11.png",
+        "bytes": 215759,
+        "sha256": "f0eb96de18e19cbed8f705b12265055b82bbdf38eca8fbfa53b69d8ab25aa3eb"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-cover-fy2027-q1-ja-v11.png",
+        "bytes": 221624,
+        "sha256": "728ffaa6cc50dd2c05f3571d0f14690eb2545f358b4e537048b68fc0c482ad57"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-fy2025-annual-ja-v11-p8.png",
+        "bytes": 233708,
+        "sha256": "433456c3b433205250810ea50f03fb1ca0b6e925869ea2991ed7ffd374ef499f"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-fy2026-annual-ja-v11-p8.png",
+        "bytes": 169350,
+        "sha256": "d3574a81d7e555819a35833cdd4f3a85dbb096ec0f1de1c2037f1befc4db53cd"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-fy2026-h1-ja-v11-p8.png",
+        "bytes": 151606,
+        "sha256": "1b28d317d5a003739cb7cc954a5c4246e781278b2551ce7c6f7649ee8603a815"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-fy2026-q1-ja-v11-p7.png",
+        "bytes": 155192,
+        "sha256": "6f78deaa39e274794b58946f43615a8b843c089b7a73166c28f063700b9f6e18"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-fy2026-q3-ja-v11-p7.png",
+        "bytes": 161979,
+        "sha256": "408a3839c40a2aa16dd91b98970d79204e039c60050c6c74e28aa5fbc2f7e5e2"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-fy2027-h1-ja-v11-p1.png",
+        "bytes": 298966,
+        "sha256": "210467f7381971e5ad02bf9756a64ec07b62e4c83ef860bab6d58fe964d0cf5e"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-fy2027-h1-ja-v11-p11.png",
+        "bytes": 276044,
+        "sha256": "2dcd7f6f4a612ae9c6b675b4b674c01ab095aea1cda965e475e77049804a96b5"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-fy2027-h1-ja-v11-p8.png",
+        "bytes": 143830,
+        "sha256": "1d1d750a84caa440eb0d33df8c62cd1241d9e8e97e37995bb49215f5463df397"
+      },
+      {
+        "path": "continuation-v01/review-images/jae-fy2027-q1-ja-v11-p7.png",
+        "bytes": 148729,
+        "sha256": "d3249e1bacc9597171cbc2f9c5879046eaeb82d3e41ab5702bdd34626de72af2"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-astro-probe-v12.log",
+        "bytes": 20698,
+        "sha256": "00d68e38120d85f2ce5e5730d8bc2b5a694f43fe7ea8ea6415572bd5fa4c8bb4"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-atlas-v12.log",
+        "bytes": 98,
+        "sha256": "6abf9c1d1054088fd58c446c546617858d49396ae86b3fb26e6612f906bd3ca7"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-chart-label-v12.log",
+        "bytes": 91,
+        "sha256": "d94b9c68d991486d721783961bfce8c765b95858560e7be9c7cd17700d4527a1"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-coverage-v12.log",
+        "bytes": 50,
+        "sha256": "f76f372953458138e1e0c1b9a84c6923e9148071637aa4e6ca7b41bd368258a6"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-evidence-v12.log",
+        "bytes": 405,
+        "sha256": "1be79509d0b1fcdac2419c3997605d8760285690c7438c3e0755f723ed6d16e8"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-exact-registration-diff-v12.json",
+        "bytes": 59420,
+        "sha256": "c0b84861827c5f6a3df807fe6bfb8da19c9313c4632e07ee98045d32122d2ab6"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-expansion-v12.log",
+        "bytes": 341,
+        "sha256": "8a2624d69f9b5c902ae78302632c4c80b5ad42c44d47521e498c61b3ad4c1813"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-final-formal-validate-v12.log",
+        "bytes": 9872,
+        "sha256": "17f661d225608bcee7e7d962b11eb9f127cfda94ab49c8a512fd64905cf6a11a"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-final-gate-results-v12.json",
+        "bytes": 2215,
+        "sha256": "205a9935e8ed56834ae4543de35533dd501627e7385455976a742c0931d3a66e"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-generated-html-v12.log",
+        "bytes": 513,
+        "sha256": "e42e46273e1de0a5a9601fddfb6f16b6149f05d8695e766682b26ef8084a7668"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-generator-gates-v12.json",
+        "bytes": 2670,
+        "sha256": "37b853ce27b2b714e39801aaa23021ff02d4f46d9b38211c0c69280bc1c25361"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-jae-registration-v12.json",
+        "bytes": 73955,
+        "sha256": "58e8adcfb7deac4e803bdd55bdf4eae88114b93dbff5f9ee3be5a06ff01b629e"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-quality-v12.log",
+        "bytes": 622,
+        "sha256": "006ba40a84fb11bb1e463c0c2074e36154f7488d84c03fa6f610e26de451444c"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-search-v12.log",
+        "bytes": 54,
+        "sha256": "1ef596e2f57fd915afa18db9502f11e6b9b7325c8ed9318f0969a156bc5093b8"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-triage-preservation-v12.log",
+        "bytes": 92,
+        "sha256": "815d063f4aa1fce686a6cc6ff45bd45227e87cd8f8eb468ce3ce72d25a677f3f"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-triage-v12.log",
+        "bytes": 73,
+        "sha256": "ee012a0472a007abd82e09b5fbb584278ad647b8e573fbd7eebeb4e3eaccd6f3"
+      },
+      {
+        "path": "continuation-v01/seventh-cohort-validate-v12.log",
+        "bytes": 9873,
+        "sha256": "4dfb431a82232fa9966beff6dee9ac1f0180d1a26717807ea4d2bbb77942b82d"
+      },
+      {
+        "path": "continuation-v01/source-catalogue-v12.json",
+        "bytes": 691073,
+        "sha256": "bf744bbae829b748164f93c9714589bfacf049e2435226e3077c91dee7f4184d"
+      },
+      {
+        "path": "continuation-v01/taiwan-four-2025-q1-visible-endpoint-v11.json",
+        "bytes": 795,
+        "sha256": "f4f327876236eb5449ed0981090c34f51debb1b2b53799c1a8c5050e7c5dddb6"
+      },
+      {
+        "path": "continuation-v01/taiwan-four-issuer-visible-endpoints-v11.json",
+        "bytes": 3734,
+        "sha256": "3221bf38aec04a3f3277af31dd2f93da205ac6257c278257698f7e23d99b3248"
+      },
+      {
+        "path": "continuation-v01/taiwan-fy2025-and-9m-2025-visible-columns-v11.json",
+        "bytes": 2074,
+        "sha256": "0ea66283b34f7bc1f9b7bcb95607a84d8d734e116c52dd8717c0306b4e62aafe"
+      },
+      {
+        "path": "continuation-v01/taiwan-issuer-policy-route-support-v12.log",
+        "bytes": 767,
+        "sha256": "1c944ab974f09b09cce0cf187369e9375b2dd52a3447e0551e9d94a532881367"
+      },
+      {
+        "path": "continuation-v01/taiwan-specific-copy-reviews-v12.json",
+        "bytes": 1974,
+        "sha256": "adaef7112c6f0a96bf50c8beed4f5620cb957499cafa3daf6aad7cdfc2d1cecf"
+      },
+      {
+        "path": "continuation-v01/taiwan-ten-2025-early-endpoints-and-fy2024-v11.json",
+        "bytes": 2358,
+        "sha256": "85bf60d69cdd51a4b80f68a505b07bfa81bd0a5ee9a2a8ad50fa689e3366cd66"
+      },
+      {
+        "path": "continuation-v01/triage-decision-preservation-v12.json",
+        "bytes": 387,
+        "sha256": "95c51f9e9f1c94bfea448da835c165192f34273a9be79d87c1bdc64060ff2a15"
+      },
+      {
+        "path": "continuation-v01/validation-v12/environment-stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/validation-v12/environment.json",
+        "bytes": 1217,
+        "sha256": "e3928fdda7520c12bd35c1e0946a1660e92c0ca50dc70de5a0032b1b99f98d67"
+      },
+      {
+        "path": "continuation-v01/validation-v12/final-gate-input.json",
+        "bytes": 7552,
+        "sha256": "532df9878c60366db877e1426a6896c9d5d0a7f465dce1e025b383859e6ba914"
+      },
+      {
+        "path": "continuation-v01/validation-v12/final-input.json",
+        "bytes": 63754,
+        "sha256": "e7a25ace412db06b9dc3b5c5a546d700184d76f306df68d93461820caf097639"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-1-astro.log",
+        "bytes": 20686,
+        "sha256": "7a89f9f83860955004112dd38ded3b06f2391861ccd7867d506824d0c64543c5"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-1-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "95cf2a442144b12072b208f25daab80b81c88c5b47c28a4a02c9af0681d28ef1"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-1-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-1-map.json",
+        "bytes": 185064,
+        "sha256": "5abc89433cc68b080fc38ebccbb0ce0b8cf01d22825ca88efbfa865bec77d62c"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-1-pagefind-fragments.json",
+        "bytes": 4394816,
+        "sha256": "c52dcf76805b95ef7953464a2b0754d0b6f0c1cadc70b07cde451cf5cc20469e"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-1-pagefind.log",
+        "bytes": 10121,
+        "sha256": "fbae704e179d5782535324cd775e140582a52544db0fca2e1af3d161ef6c8400"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-1-stages.json",
+        "bytes": 612,
+        "sha256": "fc78f3068f4d9d6ef0a52253ffada8fcdd826b95ac303ba43019fcd4ee45f23b"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-2-astro.log",
+        "bytes": 20682,
+        "sha256": "d817f87203d50829fddd03ed8aa9d1b8c79db7951066fb4ff3213f08ea779b9d"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-2-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "8d85c284029c63740e58fa849be6289c7658b46b267e5c985ee66d6e2ee1e7a3"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-2-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-2-map.json",
+        "bytes": 185064,
+        "sha256": "d6ac75490880ad310fc6292602499792ce22659fe011cb330ded40742da7c6d1"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-2-pagefind-fragments.json",
+        "bytes": 4394816,
+        "sha256": "c52dcf76805b95ef7953464a2b0754d0b6f0c1cadc70b07cde451cf5cc20469e"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-2-pagefind.log",
+        "bytes": 10121,
+        "sha256": "3cd4659ed4b0558d0aa3d75f76b11f1c49e829b94bfeb2add037ac5c44761bbd"
+      },
+      {
+        "path": "continuation-v01/validation-v12/pipeline-2-stages.json",
+        "bytes": 612,
+        "sha256": "1a7c49154c9d1e13671dd3cfabf13aaa7e0ce516bae534dac649b5eadfc5c5f4"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/candidate-review.json",
+        "bytes": 20069,
+        "sha256": "da747701dc78775ee40bb052eeb2e90c76b424cfdbba3e1d2a976ff9786c37ee"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/exact-lei-v11/metadata.json",
+        "bytes": 419,
+        "sha256": "0f096f01b7ea21aaae88b3fa7f76148f6ee69e58b3dbfc71f2b82bae2e34caa8"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/exact-lei-v11/original.json",
+        "bytes": 3345,
+        "sha256": "d7f5cb715135b8ea53fa3e7c60930443efb0c0e1f4d67aa8f1b5e25babe34546"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/exact-parent-v11/direct-parent-lei-record-metadata.json",
+        "bytes": 365,
+        "sha256": "1f06d6b88cf0605f8492701fc740c56dd93545482b134455de119f6f9165d009"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/exact-parent-v11/direct-parent-lei-record.json",
+        "bytes": 3600,
+        "sha256": "61830953e61ebec1ddc84320a406a6807f5401bdbac6b8aeb43ce38db99b3c97"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/exact-parent-v11/direct-parent-relationship-record-metadata.json",
+        "bytes": 391,
+        "sha256": "e9c6778cd6f01aaf50c5e94f732f99f88b6bb7e719be57c29c12fd16b2089479"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/exact-parent-v11/direct-parent-relationship-record.json",
+        "bytes": 1226,
+        "sha256": "375bc5568490d8e2ef35c5db7f117d8b514e68eca5fc426baaba10564298780d"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/exact-parent-v11/ultimate-parent-lei-record-metadata.json",
+        "bytes": 369,
+        "sha256": "145aa88cf73370a34651e5f7ea683d4d33c3339d9b67e564b9ae69b3660d8248"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/exact-parent-v11/ultimate-parent-lei-record.json",
+        "bytes": 3600,
+        "sha256": "61830953e61ebec1ddc84320a406a6807f5401bdbac6b8aeb43ce38db99b3c97"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/exact-parent-v11/ultimate-parent-relationship-record-metadata.json",
+        "bytes": 395,
+        "sha256": "0bd9acd07a72147f8d0853ddab6930ccfa752da1530a2e190a176a9b0850632f"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/exact-parent-v11/ultimate-parent-relationship-record.json",
+        "bytes": 1230,
+        "sha256": "7c295d0889c6d18e42562a17bc4a665a8903206b95dd1407091e3d51ff85b652"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/metadata.json",
+        "bytes": 794,
+        "sha256": "d87a26781fdf1434bfe5b480df7995fd7106aacb56761f38bdfa7a7095de361f"
+      },
+      {
+        "path": "identity/gleif-v01/japan-aviation-electronics/original.json",
+        "bytes": 24733,
+        "sha256": "60a527e5664ec7ef0a81477a50ec30e63035682dedf4f82a48640e0b3982308f"
+      },
+      {
+        "path": "sources/chipbond/2024-fy-en-v12/metadata.json",
+        "bytes": 1844,
+        "sha256": "d7e41124aee5bd291db8e605a4db72f70709736a9a852f80a29cfa14b9baf813"
+      },
+      {
+        "path": "sources/chipbond/2024-fy-en-v12/original.pdf",
+        "bytes": 615050,
+        "sha256": "64d111ad5a85c62baa9e9a86466afbd7cf36b1a552fc5a9333c3ba7e4df8af11"
+      },
+      {
+        "path": "sources/chipbond/2025-fy-en-v12/metadata.json",
+        "bytes": 1814,
+        "sha256": "bb585d1a2492d4d6e172a153bdcfae058d78d739e97fa3fe733f4d7d8f30606d"
+      },
+      {
+        "path": "sources/chipbond/2025-fy-en-v12/original.pdf",
+        "bytes": 869774,
+        "sha256": "51b2f3d96096e0f3dfb126cc1ba8a878f95b5930c97450f734511bca10eb6a8f"
+      },
+      {
+        "path": "sources/chipbond/2025-h1-en-v12/metadata.json",
+        "bytes": 1814,
+        "sha256": "12780fd8babbe9eded31d1d71119237ce626afeeaa65058fb33762a12d33511f"
+      },
+      {
+        "path": "sources/chipbond/2025-h1-en-v12/original.pdf",
+        "bytes": 500275,
+        "sha256": "d1907c0f035b0bd0b52789c8b56ec401e1745099b601b3fa85b9007ea2a2e7b0"
+      },
+      {
+        "path": "sources/chipbond/2025-q1-en-v12/metadata.json",
+        "bytes": 1814,
+        "sha256": "a4c0c6c0709d0cbc8ec475795e5eb31f07d13f1642d313a60a8f7a16765085ad"
+      },
+      {
+        "path": "sources/chipbond/2025-q1-en-v12/original.pdf",
+        "bytes": 468773,
+        "sha256": "42505ffb5029be50a7f717f6838a3ba0de85d8f3ab8d433090002bbcf9b2b352"
+      },
+      {
+        "path": "sources/chipbond/2025-q3-en-v12/metadata.json",
+        "bytes": 1814,
+        "sha256": "84fa6e5b8f0647ef9870367bcf9459ec68c12a7d113eb34e7ea05fe187e7691c"
+      },
+      {
+        "path": "sources/chipbond/2025-q3-en-v12/original.pdf",
+        "bytes": 831699,
+        "sha256": "676fb3f29d524e3a2a7bddd4ede7855b5cda5540486148a683f9b2e4c488fa15"
+      },
+      {
+        "path": "sources/chipbond/2026-h1-en-v12/metadata.json",
+        "bytes": 2152,
+        "sha256": "08b613d4d2472fc44c7c581a957dd9c69b1e13e5e9a9855aec0e2adeb700e45d"
+      },
+      {
+        "path": "sources/chipbond/2026-h1-en-v12/original.pdf",
+        "bytes": 825568,
+        "sha256": "8e14af893c45c58245f56dd06c47207d901a18a31f624fe59df3f85546740020"
+      },
+      {
+        "path": "sources/chipbond/2026-q1-en-v12/metadata.json",
+        "bytes": 2212,
+        "sha256": "254f8b3cd2735c1ab922cd268181638610070c843d338c39da0782a200bc5622"
+      },
+      {
+        "path": "sources/chipbond/2026-q1-en-v12/original.pdf",
+        "bytes": 694586,
+        "sha256": "c08b98bfe573d09574a855d76dee39ce2ebda07350001e96673215cb96b87d58"
+      },
+      {
+        "path": "sources/chipbond/2026-q3-en-v12/metadata.json",
+        "bytes": 2152,
+        "sha256": "8d26c048e0d9e738a32d03f42cc7bd8ac3eaea231f282141ea6c7e74240f8d4c"
+      },
+      {
+        "path": "sources/chipbond/2026-q3-en-v12/original.pdf",
+        "bytes": 843987,
+        "sha256": "abe4b6e0f62bf70e8d03156aa59a293bbaa18f49ee5db053bf167b9fefde627c"
+      },
+      {
+        "path": "sources/horiba/2024-fy-en-v12/metadata.json",
+        "bytes": 1730,
+        "sha256": "e85b7be2c5571e246eec0364afee240fac262a8afadbe9c71a35da338f554a97"
+      },
+      {
+        "path": "sources/horiba/2024-fy-en-v12/original.pdf",
+        "bytes": 682775,
+        "sha256": "9f61f8cf7bdcd105ffa6dd8979e701b51d28277841c0cd3e67edb7711bde70e8"
+      },
+      {
+        "path": "sources/horiba/2025-fy-updated-en-v12/metadata.json",
+        "bytes": 1754,
+        "sha256": "37ff3e5971e576126441c428e2462a0ba61c218065eeb1dd24b602eef69e7099"
+      },
+      {
+        "path": "sources/horiba/2025-fy-updated-en-v12/original.pdf",
+        "bytes": 631679,
+        "sha256": "6fc227e56da5f4e23810466f0762d944d5a0f289ba9d002aaf6be897a1ad98b4"
+      },
+      {
+        "path": "sources/horiba/2025-h1-updated-en-v12/metadata.json",
+        "bytes": 1754,
+        "sha256": "5c63dfea3fba6151db236832a1b1eeb7997726904c79e9aeefe5dcc5512f36d1"
+      },
+      {
+        "path": "sources/horiba/2025-h1-updated-en-v12/original.pdf",
+        "bytes": 605256,
+        "sha256": "78b920cc2fb074468ae244cec9f736669763c3dd8af6ad292336becc805eca1b"
+      },
+      {
+        "path": "sources/horiba/2025-q1-updated-en-v12/metadata.json",
+        "bytes": 1754,
+        "sha256": "35e3415d7b348260f4a7dbfc4ab6e13164e121e17e55da4aab58717a95935249"
+      },
+      {
+        "path": "sources/horiba/2025-q1-updated-en-v12/original.pdf",
+        "bytes": 592489,
+        "sha256": "5cf5aba0e82cef9109607501ecb5570f7b4e120eca57408b09333bd0680a97e4"
+      },
+      {
+        "path": "sources/horiba/2025-q3-updated-en-v12/metadata.json",
+        "bytes": 1754,
+        "sha256": "c2d901b1cb6b645c9c7d7415340fd2c60cdc8913de93835fa89ebcda24c331f3"
+      },
+      {
+        "path": "sources/horiba/2025-q3-updated-en-v12/original.pdf",
+        "bytes": 588352,
+        "sha256": "bbfbfcfc1575758e59d58e2fa3e75b3748b09775aef4aa3473ee2e48af40140a"
+      },
+      {
+        "path": "sources/horiba/2026-h1-updated-en-v12/metadata.json",
+        "bytes": 1754,
+        "sha256": "e31cb4b6b163d69517d9fffaffe04b23877267674129f121656ccdd9bbc1dbe9"
+      },
+      {
+        "path": "sources/horiba/2026-h1-updated-en-v12/original.pdf",
+        "bytes": 604949,
+        "sha256": "60ad62fb673380780a30fd175f345f3e9a62f425d731b69710ba5cb7aaa1f293"
+      },
+      {
+        "path": "sources/horiba/2026-q1-updated-en-v12/metadata.json",
+        "bytes": 1754,
+        "sha256": "dc8bbdc08833b09951bdd13790ab8921c53653f018023055c4532b60ccbd8123"
+      },
+      {
+        "path": "sources/horiba/2026-q1-updated-en-v12/original.pdf",
+        "bytes": 587469,
+        "sha256": "c7eeafa39b601624d78bc646b14790e51df4de0363565ffb4eafe06b47099cde"
+      },
+      {
+        "path": "sources/horiba/2026-q3-updated-en-v12/metadata.json",
+        "bytes": 1754,
+        "sha256": "70b075e1f351a249ec9445efbbf9d1a76c4f9175e48593525f665517fee449a4"
+      },
+      {
+        "path": "sources/horiba/2026-q3-updated-en-v12/original.pdf",
+        "bytes": 584961,
+        "sha256": "463ae4006c1ea6d6c47da7bf5b4d31fa919d9988d742db232ded99cf01410cff"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2025-annual-ja-v11/metadata.json",
+        "bytes": 1563,
+        "sha256": "cf01d6e4b7268c1712e38c0ac254ff1b8e0a3900b5aa41d4fedc0f3542798948"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2025-annual-ja-v11/original.pdf",
+        "bytes": 761933,
+        "sha256": "35a45afd1f1c4b8d0ee856e6c2d57f0a1668ea4b059e4477dee0ea1ee9c5e7a6"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2026-annual-ja-v11/metadata.json",
+        "bytes": 1563,
+        "sha256": "24de72a440814cc17386943e73cad8600becd731746f4774788e6e32505f196d"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2026-annual-ja-v11/original.pdf",
+        "bytes": 677757,
+        "sha256": "a74d9c9c3b92404adb7e220c979c62749a291417b2918b8d79312482356b5acb"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2026-h1-ja-v11/metadata.json",
+        "bytes": 1547,
+        "sha256": "34219b3a0629fa82b6f0ff343e3c41f60a47395f44022cee570aecbab78beaeb"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2026-h1-ja-v11/original.pdf",
+        "bytes": 627552,
+        "sha256": "a6df82100dbd705b4707b9dbad572012f5b4a4620de150e7a48b985c745d6a66"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2026-q1-ja-v11/metadata.json",
+        "bytes": 1547,
+        "sha256": "8e96119246908c82a9e2d65e01dc3afba28ab38997822df0831f5b99c2b73981"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2026-q1-ja-v11/original.pdf",
+        "bytes": 688456,
+        "sha256": "d036f5524ecc3424fde09b3cc59f1bef9b48c7536652c26f432834ca585dcb92"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2026-q3-ja-v11/metadata.json",
+        "bytes": 1547,
+        "sha256": "e2b726aa04616525005922a443672dc6b0c5e148a351583aecffb8d8a1691df2"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2026-q3-ja-v11/original.pdf",
+        "bytes": 616052,
+        "sha256": "417bf4a7f1fbfbf509fcbed2678c4c4a1699458f3e86108911f0b91747e21cab"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2027-h1-ja-v11/metadata.json",
+        "bytes": 1707,
+        "sha256": "a24e1107e0032bb983192de520dc16159c503f710452f8b60e3bd824b64fbf71"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2027-h1-ja-v11/original.pdf",
+        "bytes": 632609,
+        "sha256": "7682c3596d0371d48eb046183a3f375ec48cb058d5bffcd51af74bd8f275e97c"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2027-q1-ja-v11/metadata.json",
+        "bytes": 1707,
+        "sha256": "7977f88da8994237cd08a4ff586da51477a96c8ac3030c5593beafb33e5b034a"
+      },
+      {
+        "path": "sources/japan-aviation-electronics/fy2027-q1-ja-v11/original.pdf",
+        "bytes": 702878,
+        "sha256": "4f5a0c0a9636f8968156ab2d43d7ade9b05c856a4737b3763ac9bab4a96a6472"
       }
     ]
   }

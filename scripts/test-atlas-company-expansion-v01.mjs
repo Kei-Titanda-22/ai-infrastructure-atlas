@@ -22,11 +22,11 @@ assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
 for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
-assert.equal(companies.length, 157);
-assert.equal(batch.length, 312);
-assert.equal(financialHistory.length, 1109);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 140);
-assert.equal(coverage.length, 157);
+assert.equal(companies.length, 158);
+assert.equal(batch.length, 320);
+assert.equal(financialHistory.length, 1117);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 141);
+assert.equal(coverage.length, 158);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
 assert.equal(contract.identityOnlyCompanyIds.length, 17);
@@ -284,7 +284,26 @@ assert.equal(camtQ4.calculation.revenue.minuend-camtQ4.calculation.revenue.subtr
 assert.equal(camtQ4.calculation.operatingProfit.minuend-camtQ4.calculation.operatingProfit.subtrahend,31684);
 assert.ok(contract.heldAnnualPeriods.some(r=>r.companyId==='camtek'&&r.periodLabel==='FY2024'));
 
-console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 57 registered, 40 with 312 financial records, 17 identity-only; Compare support unchanged.');
+
+const jae=batch.filter(r=>r.companyId==='japan-aviation-electronics');
+assert.equal(jae.length,8);
+const jaeQ=jae.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate));
+assert.deepEqual(jaeQ.map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[51605,1480],[58836,3280],[56346,1156],[61085,3021],[58250,327],[65314,2952]]);
+assert.deepEqual(jaeQ.map(r=>r.periodLabel),['FY2026 Q1','FY2026 Q2','FY2026 Q3','FY2026 Q4','FY2027 Q1','FY2027 Q2']);
+for(const k of ['revenue','operatingProfit']) assert.equal(jaeQ.slice(0,4).reduce((s,r)=>s+r.metrics[k].value,0),jae.find(r=>r.periodLabel==='FY2026').metrics[k].value);
+for(const r of jaeQ) {
+ const p=contract.financialProvenance.find(p=>p.recordId===r.id);
+ if(p.calculation) {
+  assert.equal(p.references.length,2);
+  for(const k of ['revenue','operatingProfit']) assert.equal(p.calculation[k].minuend-p.calculation[k].subtrahend,r.metrics[k].value);
+  assert.equal(p.references[0].position.exactAdoptedColumn.match(/自 (20[0-9]{2})年/)[1],p.references[1].position.exactAdoptedColumn.match(/自 (20[0-9]{2})年/)[1]);
+ }
+}
+assert.equal(jae.find(r=>r.periodLabel==='FY2027 Q2').metrics.operatingProfit.value,2952,'reported estimate change retained, no adjusted earnings');
+assert.equal(financialSourceById.get('japan-aviation-electronics-expansion-v01-fy2025-annual-ja-v11').publishedAt,'2025-04-23','cover date, not embedded filename');
+assert.equal(financialSourceById.get('japan-aviation-electronics-expansion-v01-fy2026-h1-ja-v11').publishedAt,'2025-10-30','cover date, not embedded filename');
+
+console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 58 registered, 41 with 320 financial records, 17 identity-only; Compare support unchanged.');
 
 if (process.argv.includes('--dist')) {
   const financialsHtml = await readFile(resolve(root, 'dist/financials/index.html'), 'utf8');

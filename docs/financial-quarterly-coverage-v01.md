@@ -1,9 +1,9 @@
 # Financial quarterly coverage v0.1
 
 - Checked at: 2026-12-02
-- Registry companies: 157
+- Registry companies: 158
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
-- Complete six quarters: 132
+- Complete six quarters: 133
 - Partial quarterly (1–5): 2
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
@@ -75,6 +75,7 @@
 - infineon
 - intel
 - ipg-photonics
+- japan-aviation-electronics
 - jcet
 - johnson-controls
 - kanto-denka-kogyo
@@ -227,6 +228,7 @@
 | intel | quarterly | 7 / 6 | Q3 2026 (2026-09-26) | complete-six-quarters | — | [official](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results) |
 | inventec | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
 | ipg-photonics | quarterly | 6 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://investor.ipgphotonics.com/news/news-details/2026/IPG-Photonics-Announces-Third-Quarter-2026-Financial-Results/default.aspx) |
+| japan-aviation-electronics | quarterly | 6 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://contents.xj-storage.jp/xcontents/AS06160/a66e3791/ba33/4b63/b6c4/d230d83654fd/140120261027557028.pdf) |
 | jcet | quarterly | 9 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF) |
 | johnson-controls | quarterly | 7 / 6 | FY2026 Q4 (2026-09-30) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/833444/000083344426000101/q4exh991xq4fy26earningsrel.htm) |
 | kanto-denka-kogyo | quarterly | 6 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://contents.xj-storage.jp/xcontents/AS01440/db06e5f8/021d/400a/9cb8/afad7237e2c7/140120261110570989.pdf) |

@@ -1,8 +1,8 @@
-# 140社財務品質監査
+# 141社財務品質監査
 
 データ基準日: **2026-12-02**
 
-入力SHA-256: `cf5c979a3c42932455f2d2791613fa94943fd90c65875dbc5f9179aeb5f0a1b5`
+入力SHA-256: `7167e0b5192751de6a7ab9b0582ec8969893e046266d932897dc2cf4f72e0165`
 
 生成: `python scripts/audit-financial-quality.py --write`
 
@@ -12,19 +12,19 @@
 
 | 項目 | 件数 |
 | --- | ---: |
-| 企業 | 140 |
-| 期間 | 1109 |
-| 指標 | 5545 |
+| 企業 | 141 |
+| 期間 | 1117 |
+| 指標 | 5585 |
 | cash-flow override | 12 |
 
 ## 指標の検証状態
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `verified` | 3684 | 一次資料と値・算式を検証済み |
+| `verified` | 3708 | 一次資料と値・算式を検証済み |
 | `source-linked` | 3 | Sourceに紐付くがverifiedではない値 |
 | `needs-review` | 0 | 値はあるが再確認が必要 |
-| `missing` | 1858 | 欠損理由ステータスを持つ値なし指標 |
+| `missing` | 1874 | 欠損理由ステータスを持つ値なし指標 |
 
 ## FCF / Capex充足
 
@@ -33,7 +33,7 @@
 | `both-present` | 181 | FCF and Capex both have values |
 | `fcf-missing-only` | 0 | FCF is missing while Capex has a value |
 | `capex-missing-only` | 0 | Capex is missing while FCF has a value |
-| `both-missing` | 928 | FCF and Capex are both missing |
+| `both-missing` | 936 | FCF and Capex are both missing |
 
 ## Capex定義
 
@@ -47,18 +47,18 @@
 | `broader-non-current-assets` | 4 | A broader non-current/fixed/long-term asset cash-investment line |
 | `net-capex` | 28 | Capex or PP&E cash spending disclosed on a net basis |
 | `reit-or-real-estate-investment` | 13 | REIT or investment-property/real-estate investment definition |
-| `not-collected` | 917 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
+| `not-collected` | 925 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
 | `unclassified` | 0 | A value exists, but basis text does not safely map to another definition category |
 
 ## Operating Profit定義
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `direct-gaap-ifrs-operating-income` | 993 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
+| `direct-gaap-ifrs-operating-income` | 997 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
 | `ebit` | 2 | Reported EBIT used as the operating-profit measure |
 | `reconstructed-operating-income` | 26 | Atlas reconstructs operating income from reported operating line items |
 | `source-linked` | 1 | Value is retained as source-linked rather than verified |
-| `special-case` | 87 | Missing, period-derived, or otherwise not safely classified as a direct reported measure |
+| `special-case` | 91 | Missing, period-derived, or otherwise not safely classified as a direct reported measure |
 
 ## Adjusted / Non-GAAP FCF判定
 
@@ -67,7 +67,7 @@
 | `atlas-formula-aligned` | 8 | Adjusted/Non-GAAP label is present, but the disclosed formula is operating cash flow minus the same cash-Capex scope used by Atlas |
 | `atlas-definition-difference` | 0 | Adjusted/Non-GAAP FCF includes a definition difference such as sale proceeds, net Capex, incentives, or an additional scope component |
 | `unresolved` | 0 | Adjusted/Non-GAAP FCF is populated but basis text does not close the formula safely |
-| `not-applicable` | 1101 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
+| `not-applicable` | 1109 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
 
 ## 特殊比較フラグ
 
@@ -97,9 +97,9 @@
 | `adjusted-or-non-gaap-fcf-unresolved` | 0 | Adjusted/Non-GAAP FCF formula cannot be closed from current basis text |
 | `cash-flow-inputs-missing` | 8 | A populated FCF record does not have complete cashFlowInputs |
 | `fcf-capex-scope-mismatch` | 0 | The populated FCF subtracts a cash-investment component outside the stored Capex value's scope |
-| `derived-single-quarter` | 24 | A single-quarter value is derived from cumulative periods |
+| `derived-single-quarter` | 28 | A single-quarter value is derived from cumulative periods |
 | `unclassified-capex-definition` | 0 | A populated Capex value remains definition-unclassified |
-| `special-operating-profit-definition` | 87 | Operating-profit definition is classified as a special case |
+| `special-operating-profit-definition` | 91 | Operating-profit definition is classified as a special case |
 
 ## 要確認キュー
 
@@ -187,6 +187,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | infineon | Infineon（インフィニオン） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | — |
 | intel | Intel（インテル） | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | reconstructed-operating-income |
 | ipg-photonics | IPGフォトニクス | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
+| japan-aviation-electronics | 日本航空電子工業 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | derived-single-quarter, special-operating-profit-definition |
 | jcet | JCET（長電科技） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | broad-capex |
 | johnson-controls | Johnson Controls（ジョンソンコントロールズ） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | discontinued-operations, reconstructed-operating-income, broad-capex, continuing-operations-scope, special-operating-profit-definition |
 | kanto-denka-kogyo | 関東電化工業 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
