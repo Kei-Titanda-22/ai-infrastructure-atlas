@@ -3,13 +3,13 @@
 - Checked at: 2026-12-02
 - Registry companies: 200
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
-- Complete six quarters: 141
+- Complete six quarters: 145
 - Partial quarterly (1–5): 4
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
 - Annual only: 0
 - Private/no quarterly disclosure: 0
-- Needs review: 55
+- Needs review: 51
 
 ## Companies with six or more actual quarterly records
 
@@ -74,6 +74,7 @@
 - hanmi-semiconductor
 - hewlett-packard-enterprise
 - hexagon
+- hirose-electric
 - horiba
 - ibiden
 - ichor
@@ -90,9 +91,11 @@
 - kioxia
 - kla
 - kokusai-electric
+- kyec
 - lam-research
 - lasertec
 - legrand
+- lenovo
 - linde
 - lite-on
 - lumentum
@@ -115,6 +118,7 @@
 - nxp
 - onsemi
 - onto-innovation
+- pegatron
 - qualcomm
 - renesas
 - resonac-holdings
@@ -242,7 +246,7 @@
 | hanmi-semiconductor | quarterly | 6 / 6 | Q2 2026 (2026-06-30) | complete-six-quarters | — | [official](https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003665&dcmNo=11538002&eleId=21&offset=244111&length=37196&dtd=dart4.xsd) |
 | hewlett-packard-enterprise | quarterly | 6 / 6 | FY2026 Q4 (2026-10-31) | complete-six-quarters | — | [official](https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-press-release.pdf) |
 | hexagon | quarterly | 8 / 6 | Q4 2025 (2025-12-31) | complete-six-quarters | — | [official](https://mb.cision.com/Main/387/4300053/3907199.pdf) |
-| hirose-electric | needs-review | 0 / 6 | — (—) | needs-review | 公式の2026年3月期有価証券報告書と前期比較列で連結年次2件を確認。単独四半期の原表・同年度累計差分の両端と改訂系列は未確定。年次を四半期へ配分せず、2026年の最新半期・四半期まで確認済みとは扱わない。 | [official](https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100YJDW) |
+| hirose-electric | quarterly | 6 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://pdf.irpocket.com/C6806/xoA3/f6yw/HxgL/aSXS.pdf) |
 | hitachi | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Q.pdf) |
 | hon-hai | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
 | honeywell | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/ISRPG12PN4EIEOEMW547) |
@@ -269,11 +273,11 @@
 | kioxia | quarterly | 6 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://ssl4.eir-parts.net/doc/285A/tdnet/2902676/00.pdf) |
 | kla | quarterly | 7 / 6 | Q1 FY2027 (2026-09-30) | complete-six-quarters | — | [official](https://ir.kla.com/sec-filings/all-sec-filings/content/0000319201-26-000032/exhibit991earningsrelease0.htm) |
 | kokusai-electric | quarterly | 7 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://ssl4.eir-parts.net/doc/6525/tdnet/2907746/00.pdf) |
-| kyec | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
+| kyec | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.kyec.com.tw/Common/Download?faname=CE9C12F9789DF09DB07AD813BD54756840C70757461C04D4AA66A6DAB85D07F2E0215F5A1240540F0BA9F02A356BEB08A345F388D64FD913C0AFA4CA7C022367C7B713C15DE145B17A60257F9E7DEA3DC66EF82B2BCB469A458496347D305D60) |
 | lam-research | quarterly | 7 / 6 | September 2026 quarter (2026-09-27) | complete-six-quarters | — | [official](https://investor.lamresearch.com/content/dam/investor/image/LRCX_Exhibit_99.1_Q1_2027.pdf) |
 | lasertec | quarterly | 7 / 6 | FY2027 Q1 (2026-09-30) | complete-six-quarters | — | [official](https://ssl4.eir-parts.net/doc/6920/tdnet/2902310/00.pdf) |
 | legrand | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.legrand.com/sites/default/files/Documents_PDF_Legrand/Finance/2026/9m/Legrand_Consolidated_Financial_Statements_Q32026_EN_1793791546.pdf) |
-| lenovo | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/254900VUZRGD5U73RE46) |
+| lenovo | quarterly | 7 / 6 | FY2026/27 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://investor.lenovo.com/en/financial/results/press_2627_q2.pdf) |
 | linde | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://assets.linde.com/-/media/global/corporate/corporate/documents/press-releases/2026/linde-3q26-earnings-release-tables.pdf) |
 | lite-on | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.liteon.com/upload/media/%E8%B2%A1%E5%A0%B1/%E5%85%89%E5%AF%B62026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf) |
 | lumentum | quarterly | 7 / 6 | Q1 FY2027 (2026-09-26) | complete-six-quarters | — | [official](https://www.investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx) |
@@ -304,7 +308,7 @@
 | onsemi | quarterly | 7 / 6 | Q3 2026 (2026-10-02) | complete-six-quarters | — | [official](https://investor.onsemi.com/news-releases/news-release-details/onsemi-reports-third-quarter-2026-results) |
 | onto-innovation | quarterly | 7 / 6 | FY2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://s24.q4cdn.com/480160064/files/doc_news/Onto-Innovation-Reports-2026-Third-Quarter-Results-2026.pdf) |
 | oracle | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Oracle+Corporation&page%5Bsize%5D=10) |
-| pegatron | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
+| pegatron | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.pegatroncorp.com/media/20261114030808587_3Q2026%20Consolicated%20Financial%20Report%20EN.pdf) |
 | powell-industries | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/549300V08RO7MX2UBN26) |
 | powertech-technology | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
 | qualcomm | quarterly | 7 / 6 | Q4 FY2026 (2026-09-27) | complete-six-quarters | — | [official](https://investor.qualcomm.com/files/content_files/FY2026-4th-Quarter-Earnings-Release.pdf) |

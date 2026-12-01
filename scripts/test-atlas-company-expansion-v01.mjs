@@ -23,13 +23,13 @@ for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
 assert.equal(companies.length, 200);
-assert.equal(batch.length, 414);
-assert.equal(financialHistory.length, 1211);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 159);
+assert.equal(batch.length, 447);
+assert.equal(financialHistory.length, 1244);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 162);
 assert.equal(coverage.length, 200);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
-assert.equal(contract.identityOnlyCompanyIds.length, 41);
+assert.equal(contract.identityOnlyCompanyIds.length, 38);
 assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply complete Compare Evidence');
 assert.deepEqual(new Set(evidenceCompareSupportedCompanyIds), new Set(Object.keys(contract.baselineCompanySha256)), 'Compare retains its reviewed original 100-company support set');
 for (const file of ['src/pages/compare.astro', 'src/components/FinancialCompareBridge.astro']) {
@@ -348,8 +348,9 @@ assert.deepEqual(hbQ.map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.v
 for(const k of ['revenue','operatingProfit']) assert.equal(horiba.find(r=>r.periodLabel==='FY2025').metrics[k].value-hbQ.slice(0,4).reduce((s,r)=>s+r.metrics[k].value,0),2,'direct truncated quarter columns kept, not forced to annual');
 assert.ok(horiba.every(r=>contract.financialProvenance.find(p=>p.recordId===r.id).publicSourceLinkPolicy.startsWith('pending')),'local registration does not approve restricted public source links');
 for(const id of ['sanyo-denki','hirose-electric','ferrotec','ushio','adeka','toppan','sumitomo-chemical']){
- const rs=batch.filter(r=>r.companyId===id);assert.equal(rs.length,2);assert.ok(rs.every(r=>r.periodType==='annual'));
- assert.equal(coverage.find(r=>r.companyId===id).coverageStatus,'needs-review');
+ const all=batch.filter(r=>r.companyId===id);const rs=all.filter(r=>r.periodType==='annual');assert.equal(rs.length,2);
+ assert.equal(all.length,id==='hirose-electric'?8:2,'original annuals retained; only independently verified Hirose quarters added');
+ assert.equal(coverage.find(r=>r.companyId===id).coverageStatus,id==='hirose-electric'?'complete-six-quarters':'needs-review');
  for(const r of rs) assert.match(contract.financialProvenance.find(p=>p.recordId===r.id).adoptedColumn,/連結会計年度/);
 }
 const tp=batch.find(r=>r.companyId==='toppan'&&r.periodLabel==='FY2025');assert.equal(tp.metrics.revenue.value,1719512);assert.equal(tp.metrics.operatingProfit.value,85066);
@@ -422,7 +423,29 @@ const hubbellRows=batch.filter(r=>r.companyId==='hubbell');assert.equal(hubbellR
 for(const r of hubbellRows){const p=contract.financialProvenance.find(p=>p.recordId===r.id);assert.equal(p.references[0].position.pdfPhysicalPage,41);assert.equal(p.references[0].position.printedPage,40);assert.match(p.annualReconciliation,/FIFO/);assert.ok(Math.abs(p.restatement.oldReportedOperatingProfit+p.restatement.operatingProfitAdjustment-p.originalOperatingIncome)<1e-9);}
 assert.equal(coverage.find(r=>r.companyId==='hubbell').coverageStatus,'needs-review','two annuals do not imply quarterly completion');
 
-console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 76 registered, 52 with 370 financial records, 24 identity-only; Compare support unchanged.');
+
+// Sixteenth cohort: exact original columns, qualified/scope notes, losses and explicit rounded residuals.
+const sixteenthExpected={
+ kyec:[[7315490,1522695],[8361874,2176162],[9290530,2492089],[9965652,2811564],[10191943,2771958],[11141616,2827802],[12142259,3132686]],
+ pegatron:[[272433483,2482789],[267335783,1471008],[257863123,3217919],[319527992,4436963],[244105400,2829288],[274447863,4197715],[389072846,8036410]],
+ lenovo:[[16984,331],[18830,785],[20452,643],[22204,948],[21588,886],[26943,19],[30238,-117]],
+ 'hirose-electric':[[48972,9833],[53053,10628],[54524,12042],[54715,10492],[62085,13338],[66013,15387]]
+};
+for(const [id,expected] of Object.entries(sixteenthExpected)){
+ const hist=batch.filter(r=>r.companyId===id);const qs=hist.filter(r=>r.periodType==='quarterly');const div=['kyec','pegatron'].includes(id)?1000:1;
+ assert.equal(hist.length,id==='hirose-electric'?8:9);assert.equal(qs.length,expected.length);
+ assert.deepEqual(qs.map(r=>[Math.round(r.metrics.revenue.value*div),Math.round(r.metrics.operatingProfit.value*div)]),expected);
+ for(const r of qs){const p=contract.financialProvenance.find(p=>p.recordId===r.id);assert.ok(p.references[0].position.pdfPhysicalPage>0);assert.ok(p.references[0].position.exactAdoptedColumn);if(p.calculation){const c=p.calculation;assert.equal((c.annualRevenue??c.upperRevenue)-(c.nineMonthRevenue??c.lowerRevenue),p.originalRevenue);assert.equal((c.annualOperatingIncome??c.upperOperatingIncome)-(c.nineMonthOperatingIncome??c.lowerOperatingIncome),p.originalOperatingIncome);assert.equal(p.references.length,2);}}
+ assert.equal(coverage.find(r=>r.companyId===id).coverageStatus,'complete-six-quarters');
+}
+const lenovoHistory=batch.filter(r=>r.companyId==='lenovo');const lenovoLatest=lenovoHistory.find(r=>r.periodLabel==='FY2026/27 Q2');assert.equal(lenovoLatest.metrics.operatingProfit.value,-117);assert.equal(lenovoLatest.metrics.operatingMargin.value,-0.4);assert.equal(lenovoLatest.accountingBasis,'HKFRS');
+const lqs=lenovoHistory.filter(r=>r.periodLabel.startsWith('FY2025/26 Q'));const la=lenovoHistory.find(r=>r.periodLabel==='FY2025/26');assert.equal(lqs.reduce((a,r)=>a+r.metrics.revenue.value,0)-la.metrics.revenue.value,-1);assert.equal(lqs.reduce((a,r)=>a+r.metrics.operatingProfit.value,0),la.metrics.operatingProfit.value);
+assert.match(contract.financialProvenance.find(p=>p.recordId===lenovoLatest.id).businessScope,/before other non-operating/);assert.match(contract.financialProvenance.find(p=>p.recordId===lenovoLatest.id).scopeNotes,/not copied/);
+for(const id of ['kyec','pegatron']){const qs=batch.filter(r=>r.companyId===id&&r.periodType==='quarterly'&&r.startDate.startsWith('2025'));const a=batch.find(r=>r.companyId===id&&r.periodLabel==='FY2025');for(const metric of ['revenue','operatingProfit'])assert.equal(qs.reduce((v,r)=>v+Math.round(r.metrics[metric].value*1000),0),Math.round(a.metrics[metric].value*1000));}
+assert.match(contract.financialProvenance.find(p=>p.recordId.startsWith('kyec-')).businessScope,/Excludes sold/);assert.match(contract.financialProvenance.find(p=>p.recordId.startsWith('pegatron-')).scopeNotes,/Qualified Conclusion/);
+const hq=batch.filter(r=>r.companyId==='hirose-electric'&&r.periodLabel.startsWith('FY2026 Q'));const ha=batch.find(r=>r.companyId==='hirose-electric'&&r.periodLabel==='FY2026');for(const metric of ['revenue','operatingProfit'])assert.equal(hq.reduce((v,r)=>v+r.metrics[metric].value,0),ha.metrics[metric].value);
+
+console.log(`Atlas expansion v01: baseline 100 companies/797 records preserved; ${contract.registeredCompanyIds.length} new profiles, ${contract.financiallyRegisteredCompanyIds.length} with ${batch.length} financial records, ${contract.identityOnlyCompanyIds.length} identity-only; Compare support unchanged.`);
 
 if (process.argv.includes('--dist')) {
   const directoryHtml=await readFile(resolve(root,'dist/companies/index.html'),'utf8');

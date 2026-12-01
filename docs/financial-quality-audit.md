@@ -1,8 +1,8 @@
-# 159社財務品質監査
+# 162社財務品質監査
 
 データ基準日: **2026-12-02**
 
-入力SHA-256: `8bc00b76918699422149409d24d7883578d5e58427ebdc4bab18952dbc142905`
+入力SHA-256: `2fa68e9601a3ad3e2dc1fd6fb2982d738d7ad88c7e88fa61d0ab5e0cbfeac954`
 
 生成: `python scripts/audit-financial-quality.py --write`
 
@@ -12,19 +12,19 @@
 
 | 項目 | 件数 |
 | --- | ---: |
-| 企業 | 159 |
-| 期間 | 1211 |
-| 指標 | 6055 |
+| 企業 | 162 |
+| 期間 | 1244 |
+| 指標 | 6220 |
 | cash-flow override | 12 |
 
 ## 指標の検証状態
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `verified` | 3990 | 一次資料と値・算式を検証済み |
+| `verified` | 4089 | 一次資料と値・算式を検証済み |
 | `source-linked` | 3 | Sourceに紐付くがverifiedではない値 |
 | `needs-review` | 0 | 値はあるが再確認が必要 |
-| `missing` | 2062 | 欠損理由ステータスを持つ値なし指標 |
+| `missing` | 2128 | 欠損理由ステータスを持つ値なし指標 |
 
 ## FCF / Capex充足
 
@@ -33,7 +33,7 @@
 | `both-present` | 181 | FCF and Capex both have values |
 | `fcf-missing-only` | 0 | FCF is missing while Capex has a value |
 | `capex-missing-only` | 0 | Capex is missing while FCF has a value |
-| `both-missing` | 1030 | FCF and Capex are both missing |
+| `both-missing` | 1063 | FCF and Capex are both missing |
 
 ## Capex定義
 
@@ -47,18 +47,18 @@
 | `broader-non-current-assets` | 4 | A broader non-current/fixed/long-term asset cash-investment line |
 | `net-capex` | 28 | Capex or PP&E cash spending disclosed on a net basis |
 | `reit-or-real-estate-investment` | 13 | REIT or investment-property/real-estate investment definition |
-| `not-collected` | 1019 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
+| `not-collected` | 1052 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
 | `unclassified` | 0 | A value exists, but basis text does not safely map to another definition category |
 
 ## Operating Profit定義
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `direct-gaap-ifrs-operating-income` | 1089 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
+| `direct-gaap-ifrs-operating-income` | 1113 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
 | `ebit` | 2 | Reported EBIT used as the operating-profit measure |
 | `reconstructed-operating-income` | 26 | Atlas reconstructs operating income from reported operating line items |
 | `source-linked` | 1 | Value is retained as source-linked rather than verified |
-| `special-case` | 93 | Missing, period-derived, or otherwise not safely classified as a direct reported measure |
+| `special-case` | 102 | Missing, period-derived, or otherwise not safely classified as a direct reported measure |
 
 ## Adjusted / Non-GAAP FCF判定
 
@@ -67,7 +67,7 @@
 | `atlas-formula-aligned` | 8 | Adjusted/Non-GAAP label is present, but the disclosed formula is operating cash flow minus the same cash-Capex scope used by Atlas |
 | `atlas-definition-difference` | 0 | Adjusted/Non-GAAP FCF includes a definition difference such as sale proceeds, net Capex, incentives, or an additional scope component |
 | `unresolved` | 0 | Adjusted/Non-GAAP FCF is populated but basis text does not close the formula safely |
-| `not-applicable` | 1203 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
+| `not-applicable` | 1236 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
 
 ## 特殊比較フラグ
 
@@ -99,7 +99,7 @@
 | `fcf-capex-scope-mismatch` | 0 | The populated FCF subtracts a cash-investment component outside the stored Capex value's scope |
 | `derived-single-quarter` | 28 | A single-quarter value is derived from cumulative periods |
 | `unclassified-capex-definition` | 0 | A populated Capex value remains definition-unclassified |
-| `special-operating-profit-definition` | 93 | Operating-profit definition is classified as a special case |
+| `special-operating-profit-definition` | 102 | Operating-profit definition is classified as a special case |
 
 ## 要確認キュー
 
@@ -189,7 +189,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | hanmi-semiconductor | HANMI Semiconductor（ハンミ・セミコンダクター） | 8 | 28 | 0 | 0 | 12 | 2 | 0 | 0 | 6 | special-operating-profit-definition |
 | hewlett-packard-enterprise | ヒューレット・パッカード・エンタープライズ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | special-operating-profit-definition |
 | hexagon | Hexagon（ヘキサゴン） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | net-basis-capex |
-| hirose-electric | ヒロセ電機株式会社 | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
+| hirose-electric | ヒロセ電機株式会社 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | horiba | 堀場製作所 | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | hoya | HOYA | 4 | 12 | 0 | 0 | 8 | 0 | 0 | 0 | 4 | — |
 | hubbell | ハベル | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
@@ -208,9 +208,11 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | kioxia | キオクシアホールディングス | 8 | 38 | 0 | 0 | 2 | 7 | 0 | 0 | 1 | derived-single-quarter, special-operating-profit-definition |
 | kla | KLA（ケーエルエー） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | reconstructed-operating-income, ppe-only |
 | kokusai-electric | KOKUSAI ELECTRIC（国際電気） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | special-operating-profit-definition |
+| kyec | 京元電子股份有限公司 | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | special-operating-profit-definition |
 | lam-research | Lam Research（ラムリサーチ） | 9 | 37 | 0 | 0 | 8 | 5 | 0 | 0 | 4 | — |
 | lasertec | レーザーテック | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | legrand | Legrand（ルグラン） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
+| lenovo | レノボ | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | special-operating-profit-definition |
 | linde | Linde（リンデ） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only |
 | lite-on | 光寶科技股份有限公司 | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | special-operating-profit-definition |
 | lumentum | Lumentum（ルメンタム） | 9 | 29 | 0 | 0 | 16 | 2 | 0 | 0 | 7 | ppe-only, special-operating-profit-definition |
@@ -234,6 +236,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | omron | オムロン | 4 | 12 | 0 | 0 | 8 | 0 | 0 | 0 | 4 | discontinued-operations |
 | onsemi | onsemi（オンセミ） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only |
 | onto-innovation | オント・イノベーション | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
+| pegatron | 和碩聯合科技股份有限公司 | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | qualcomm | Qualcomm（クアルコム） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | reconstructed-operating-income, broad-capex, continuing-operations-cfo-reconstructed |
 | renesas | ルネサス エレクトロニクス | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | resonac-holdings | レゾナック・ホールディングス | 6 | 18 | 0 | 0 | 12 | 0 | 0 | 0 | 6 | — |

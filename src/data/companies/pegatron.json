@@ -12,7 +12,7 @@
     "Data Center & Facilities"
   ],
   "tags": [],
-  "summary": "取引所の公式発行体データで法人名・証券コード・統一番号を確認。財務JSONも保存していますが、累計・連結区分と単独四半期への対応は確認中のため、財務値はまだ収録していません。",
+  "summary": "台湾FSC採択IFRS・連結の7四半期と2年次を原表から収録。Q4は同年度通期−9か月。四半期の限定付レビューと連結子会社の実質支配を出典根拠に保持。",
   "aiRole": "AIインフラでの役割・製品ごとの根拠は追加調査中です。財務収録とCompareのEvidence対応は別に管理します。",
   "products": [],
   "strengths": [],
@@ -75,8 +75,13 @@
     }
   },
   "sourceIds": [
-    "atlas-expansion-v01-twse-listed-issuer-profiles"
+    "atlas-expansion-v01-twse-listed-issuer-profiles",
+    "pegatron-expansion-v01-2025-annual-official-consolidated-v20",
+    "pegatron-expansion-v01-2025-q3-official-consolidated-v20",
+    "pegatron-expansion-v01-2026-q1-official-consolidated-v20",
+    "pegatron-expansion-v01-2026-q2-official-consolidated-v20",
+    "pegatron-expansion-v01-2026-q3-official-consolidated-v20"
   ],
   "sourceStatus": "partial",
-  "lastReviewed": "2026-12-01"
+  "lastReviewed": "2026-12-02"
 }
