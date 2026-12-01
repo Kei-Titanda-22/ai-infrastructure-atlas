@@ -1,8 +1,8 @@
-# 100社財務品質監査
+# 129社財務品質監査
 
-データ基準日: **2026-11-23**
+データ基準日: **2026-12-01**
 
-入力SHA-256: `6e191eb101d373932d4fb3a9fb1f1fab07a47f22ec09cdb1e03252f3406414d2`
+入力SHA-256: `970fc5750be2001634d5f5e6a619f3b24c46444c74a64d25e98c010fdffcc817`
 
 生成: `python scripts/audit-financial-quality.py --write`
 
@@ -12,19 +12,19 @@
 
 | 項目 | 件数 |
 | --- | ---: |
-| 企業 | 100 |
-| 期間 | 797 |
-| 指標 | 3985 |
+| 企業 | 129 |
+| 期間 | 1028 |
+| 指標 | 5140 |
 | cash-flow override | 12 |
 
 ## 指標の検証状態
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `verified` | 2748 | 一次資料と値・算式を検証済み |
+| `verified` | 3441 | 一次資料と値・算式を検証済み |
 | `source-linked` | 3 | Sourceに紐付くがverifiedではない値 |
 | `needs-review` | 0 | 値はあるが再確認が必要 |
-| `missing` | 1234 | 欠損理由ステータスを持つ値なし指標 |
+| `missing` | 1696 | 欠損理由ステータスを持つ値なし指標 |
 
 ## FCF / Capex充足
 
@@ -33,7 +33,7 @@
 | `both-present` | 181 | FCF and Capex both have values |
 | `fcf-missing-only` | 0 | FCF is missing while Capex has a value |
 | `capex-missing-only` | 0 | Capex is missing while FCF has a value |
-| `both-missing` | 616 | FCF and Capex are both missing |
+| `both-missing` | 847 | FCF and Capex are both missing |
 
 ## Capex定義
 
@@ -47,18 +47,18 @@
 | `broader-non-current-assets` | 4 | A broader non-current/fixed/long-term asset cash-investment line |
 | `net-capex` | 28 | Capex or PP&E cash spending disclosed on a net basis |
 | `reit-or-real-estate-investment` | 13 | REIT or investment-property/real-estate investment definition |
-| `not-collected` | 605 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
+| `not-collected` | 836 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
 | `unclassified` | 0 | A value exists, but basis text does not safely map to another definition category |
 
 ## Operating Profit定義
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `direct-gaap-ifrs-operating-income` | 694 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
+| `direct-gaap-ifrs-operating-income` | 917 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
 | `ebit` | 2 | Reported EBIT used as the operating-profit measure |
 | `reconstructed-operating-income` | 26 | Atlas reconstructs operating income from reported operating line items |
 | `source-linked` | 1 | Value is retained as source-linked rather than verified |
-| `special-case` | 74 | Missing, period-derived, or otherwise not safely classified as a direct reported measure |
+| `special-case` | 82 | Missing, period-derived, or otherwise not safely classified as a direct reported measure |
 
 ## Adjusted / Non-GAAP FCF判定
 
@@ -67,14 +67,14 @@
 | `atlas-formula-aligned` | 8 | Adjusted/Non-GAAP label is present, but the disclosed formula is operating cash flow minus the same cash-Capex scope used by Atlas |
 | `atlas-definition-difference` | 0 | Adjusted/Non-GAAP FCF includes a definition difference such as sale proceeds, net Capex, incentives, or an additional scope component |
 | `unresolved` | 0 | Adjusted/Non-GAAP FCF is populated but basis text does not close the formula safely |
-| `not-applicable` | 789 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
+| `not-applicable` | 1020 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
 
 ## 特殊比較フラグ
 
 | フラグ | 期間数 | 定義 |
 | --- | ---: | --- |
 | `goodwill-impairment` | 10 | Reported result includes or discusses goodwill impairment |
-| `discontinued-operations` | 11 | Continuing/discontinued-operation boundaries affect comparison |
+| `discontinued-operations` | 22 | Continuing/discontinued-operation boundaries affect comparison |
 | `non-consolidated-subsidiary` | 2 | Non-consolidated subsidiary company-only disclosure |
 | `reit` | 9 | REIT financial/capital-investment structure |
 | `reconstructed-operating-income` | 26 | Operating income is reconstructed |
@@ -97,9 +97,9 @@
 | `adjusted-or-non-gaap-fcf-unresolved` | 0 | Adjusted/Non-GAAP FCF formula cannot be closed from current basis text |
 | `cash-flow-inputs-missing` | 8 | A populated FCF record does not have complete cashFlowInputs |
 | `fcf-capex-scope-mismatch` | 0 | The populated FCF subtracts a cash-investment component outside the stored Capex value's scope |
-| `derived-single-quarter` | 9 | A single-quarter value is derived from cumulative periods |
+| `derived-single-quarter` | 20 | A single-quarter value is derived from cumulative periods |
 | `unclassified-capex-definition` | 0 | A populated Capex value remains definition-unclassified |
-| `special-operating-profit-definition` | 74 | Operating-profit definition is classified as a special case |
+| `special-operating-profit-definition` | 82 | Operating-profit definition is classified as a special case |
 
 ## 要確認キュー
 
@@ -121,14 +121,19 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | companyId | 企業 | 期間 | V | S | R | M | CF両方 | FCF欠 | Capex欠 | 両方欠 | 特殊フラグ |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
 | abb | ABB（エービービー） | 6 | 22 | 0 | 0 | 8 | 2 | 0 | 0 | 4 | discontinued-operations |
+| advanced-energy | アドバンスト・エナジー | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | discontinued-operations |
 | advantest | アドバンテスト | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | air-liquide | Air Liquide（エア・リキード） | 2 | 10 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | — |
+| aixtron | アイクストロン | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | ajinomoto-fine-techno | 味の素ファインテクノ | 2 | 3 | 3 | 0 | 4 | 0 | 0 | 0 | 2 | non-consolidated-subsidiary |
+| alphabet | アルファベット | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
+| amazon | アマゾン | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | amd | AMD（アドバンスト・マイクロ・デバイセズ） | 7 | 27 | 0 | 0 | 8 | 3 | 0 | 0 | 4 | reconstructed-operating-income, ppe-only, company-reported-fcf, non-gaap-fcf-atlas-formula-aligned, cash-flow-inputs-missing |
 | amkor | Amkor Technology（アムコー・テクノロジー） | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | special-operating-profit-definition |
 | amphenol | Amphenol（アンフェノール） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | ppe-only, special-operating-profit-definition |
 | analog-devices | Analog Devices（アナログ・デバイセズ） | 6 | 22 | 0 | 0 | 8 | 2 | 0 | 0 | 4 | reconstructed-operating-income, net-basis-capex, ppe-only, government-incentive-netting-unresolved |
 | applied-materials | Applied Materials（アプライド・マテリアルズ） | 8 | 28 | 0 | 0 | 12 | 2 | 0 | 0 | 6 | reconstructed-operating-income, ppe-only |
+| applied-optoelectronics | アプライド・オプトエレクトロニクス | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | aptiv | Aptiv（アプティブ） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | goodwill-impairment, broad-capex, special-operating-profit-definition |
 | arista | Arista Networks（アリスタ・ネットワークス） | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | — |
 | arm | Arm（アーム） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only |
@@ -136,6 +141,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | asm-international | ASM International（ASMインターナショナル） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | asml | ASML（エーエスエムエル） | 7 | 31 | 0 | 0 | 4 | 5 | 0 | 0 | 2 | company-reported-fcf, non-gaap-fcf-atlas-formula-aligned, cash-flow-inputs-missing |
 | asmpt | ASMPT（エーエスエムピーティー） | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | discontinued-operations |
+| at-and-s | AT&S | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | besi | Besi（BEセミコンダクター・インダストリーズ） | 8 | 28 | 0 | 0 | 12 | 2 | 0 | 0 | 6 | — |
 | bosch | Bosch（ボッシュ） | 2 | 10 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | broad-capex |
 | broadcom | Broadcom（ブロードコム） | 6 | 24 | 0 | 0 | 6 | 3 | 0 | 0 | 3 | ppe-only |
@@ -144,26 +150,36 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | carrier | Carrier（キャリア） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | discontinued-operations |
 | ciena | Ciena（シエナ） | 6 | 18 | 0 | 0 | 12 | 0 | 0 | 0 | 6 | — |
 | cisco | Cisco（シスコ） | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | special-operating-profit-definition |
+| cognex | コグネックス | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | coherent | Coherent（コヒレント） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only |
 | corning | Corning（コーニング） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only, adjusted-company-fcf-not-used |
 | credo | Credo（クレド） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only |
+| daikin | ダイキン工業 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
+| dell-technologies | デル・テクノロジーズ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
+| denka | デンカ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | denso | デンソー | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | special-operating-profit-definition |
 | digital-realty | Digital Realty（デジタル・リアルティ） | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | disco | ディスコ | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | eaton | Eaton（イートン） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | reconstructed-operating-income, ppe-only, special-operating-profit-definition |
 | entegris | Entegris（インテグリス） | 7 | 29 | 0 | 0 | 6 | 4 | 0 | 0 | 3 | ppe-only |
 | equinix | Equinix（エクイニクス） | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | reit |
+| ericsson | エリクソン | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | fanuc | ファナック | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only, special-operating-profit-definition |
+| fujifilm | 富士フイルムホールディングス | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | fujikura | フジクラ | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | special-operating-profit-definition |
 | furukawa-electric | 古河電気工業 | 10 | 30 | 0 | 0 | 20 | 0 | 0 | 0 | 10 | reconstructed-operating-income, special-operating-profit-definition |
 | ge-vernova | GE Vernova（GEベルノバ） | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | special-operating-profit-definition |
 | globalfoundries | GlobalFoundries（グローバルファウンドリーズ） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | — |
 | globalwafers | GlobalWafers（グローバルウェーハズ） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | ppe-only |
+| hamamatsu-photonics | 浜松ホトニクス | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | hanmi-semiconductor | HANMI Semiconductor（ハンミ・セミコンダクター） | 8 | 28 | 0 | 0 | 12 | 2 | 0 | 0 | 6 | special-operating-profit-definition |
+| hewlett-packard-enterprise | ヒューレット・パッカード・エンタープライズ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | special-operating-profit-definition |
 | hexagon | Hexagon（ヘキサゴン） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | net-basis-capex |
+| hoya | HOYA | 4 | 12 | 0 | 0 | 8 | 0 | 0 | 0 | 4 | — |
 | ibiden | イビデン | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | ppe-only |
 | infineon | Infineon（インフィニオン） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | — |
 | intel | Intel（インテル） | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | reconstructed-operating-income |
+| ipg-photonics | IPGフォトニクス | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | jcet | JCET（長電科技） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | broad-capex |
 | johnson-controls | Johnson Controls（ジョンソンコントロールズ） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | discontinued-operations, reconstructed-operating-income, broad-capex, continuing-operations-scope, special-operating-profit-definition |
 | keyence | キーエンス | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | special-operating-profit-definition |
@@ -179,22 +195,28 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | marvell | Marvell Technology（マーベル・テクノロジー） | 6 | 18 | 0 | 0 | 12 | 0 | 0 | 0 | 6 | — |
 | mediatek | MediaTek（メディアテック） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | micron | Micron Technology（マイクロン・テクノロジー） | 7 | 23 | 0 | 0 | 12 | 1 | 0 | 0 | 6 | reconstructed-operating-income, ppe-only |
+| microsoft | マイクロソフト | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
+| mitsubishi-chemical-group | 三菱ケミカルグループ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | discontinued-operations, derived-single-quarter |
 | mitsubishi-electric | 三菱電機 | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | special-operating-profit-definition |
+| mitsui-chemicals | 三井化学 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | derived-single-quarter |
 | mobileye | Mobileye（モービルアイ） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | goodwill-impairment, ppe-only |
 | monolithic-power | Monolithic Power Systems（モノリシック・パワー・システムズ） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | nan-ya-pcb | Nan Ya PCB（南亜電路板） | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | nikon | ニコン | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
+| nitto-denko | 日東電工 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | nvent | nVent（エヌベント） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | ppe-only, company-fcf-formula-includes-asset-sale-proceeds |
 | nvidia | NVIDIA（エヌビディア） | 10 | 36 | 0 | 0 | 14 | 3 | 0 | 0 | 7 | reconstructed-operating-income |
 | nxp | NXP Semiconductors（NXPセミコンダクターズ） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | net-basis-capex |
 | omron | オムロン | 4 | 12 | 0 | 0 | 8 | 0 | 0 | 0 | 4 | discontinued-operations |
 | onsemi | onsemi（オンセミ） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only |
+| onto-innovation | オント・イノベーション | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | qualcomm | Qualcomm（クアルコム） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | reconstructed-operating-income, broad-capex, continuing-operations-cfo-reconstructed |
 | renesas | ルネサス エレクトロニクス | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | resonac-holdings | レゾナック・ホールディングス | 6 | 18 | 0 | 0 | 12 | 0 | 0 | 0 | 6 | — |
 | rohm | ローム | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only |
 | samsung-electronics | Samsung Electronics（サムスン電子） | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | — |
 | sandisk | Sandisk（サンディスク） | 9 | 35 | 0 | 0 | 10 | 4 | 0 | 0 | 5 | goodwill-impairment, net-basis-capex, company-reported-fcf |
+| sanmina | サンミナ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | derived-single-quarter |
 | schneider-electric | Schneider Electric（シュナイダーエレクトリック） | 2 | 10 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | net-basis-capex |
 | screen-holdings | SCREENホールディングス | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | seagate | Seagate（シーゲイト） | 10 | 38 | 0 | 0 | 12 | 4 | 0 | 0 | 6 | ppe-only, company-reported-fcf |
@@ -206,15 +228,22 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | smic | SMIC（中芯国際） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | derived-single-quarter |
 | stmicroelectronics | STMicroelectronics（STマイクロエレクトロニクス） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | net-basis-capex |
 | sumco | SUMCO | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
+| sumitomo-bakelite | 住友ベークライト | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | sumitomo-electric | 住友電気工業 | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
+| super-micro-computer | スーパー・マイクロ・コンピューター | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | synopsys | Synopsys（シノプシス） | 8 | 28 | 0 | 0 | 12 | 2 | 0 | 0 | 6 | net-basis-capex |
 | te-connectivity | TE Connectivity（TEコネクティビティ） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | ppe-only, company-net-capex-fcf-not-used |
+| teradyne | テラダイン | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | derived-single-quarter |
 | tesla | Tesla（テスラ） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | net-basis-capex |
 | texas-instruments | Texas Instruments（テキサス・インスツルメンツ） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | reconstructed-operating-income, ppe-only, government-incentive-excluded-from-fcf |
 | tokyo-electron | 東京エレクトロン | 9 | 41 | 0 | 0 | 4 | 7 | 0 | 0 | 2 | reconstructed-operating-income, ppe-only, derived-single-quarter, special-operating-profit-definition |
+| tokyo-ohka-kogyo | 東京応化工業 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | tower-semiconductor | Tower Semiconductor（タワーセミコンダクター） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | net-basis-capex |
+| toyo-gosei | 東洋合成工業 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | trane-technologies | Trane Technologies（トレイン・テクノロジーズ） | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | — |
 | tsmc | TSMC（台湾積体電路製造） | 7 | 27 | 0 | 0 | 8 | 3 | 0 | 0 | 4 | derived-single-quarter |
+| ttm-technologies | TTMテクノロジーズ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
+| ultra-clean | ウルトラ・クリーン | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | — |
 | umc | UMC（聯華電子） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | ppe-only |
 | unimicron | Unimicron（欣興電子） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | vertiv | Vertiv（ヴァーティブ） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | — |

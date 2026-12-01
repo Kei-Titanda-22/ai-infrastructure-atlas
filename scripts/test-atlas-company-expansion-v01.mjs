@@ -1,0 +1,207 @@
+import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
+import { readFile, readdir } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+import { dirname, resolve } from 'node:path';
+import { loadFinancialModule } from './generate-financial-results-refresh-202611-v01.mjs';
+import { evidenceCompareSupportedCompanyIds } from '../src/lib/company-compare-evidence-ui.ts';
+
+const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
+const read = async path => JSON.parse(await readFile(resolve(root, path), 'utf8'));
+const sha = bytes => createHash('sha256').update(bytes).digest('hex');
+const contract = await read('src/data/atlas-expansion-v01.json');
+const batch = await read('src/data/financial-history-v05-batch24.json');
+const coverage = await read('src/data/financial-quarterly-coverage-v01.json');
+const { financialHistory, getFinancialHistory } = await loadFinancialModule();
+const sourceManifest = await read('src/data/source-registry-manifest.json');
+const sources = (await Promise.all(sourceManifest.shards.map(s => read(`src/data/${s}`)))).flat();
+const financialSourceById = new Map(sources.map(s => [s.id, s]));
+const companies = (await readdir(resolve(root, 'src/data/companies'))).filter(p => p.endsWith('.json'));
+assert.equal(Object.keys(contract.baselineCompanySha256).length, 100);
+assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
+for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
+  assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
+}
+assert.equal(companies.length, 143);
+assert.equal(batch.length, 231);
+assert.equal(financialHistory.length, 1028);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 129);
+assert.equal(coverage.length, 143);
+assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
+assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
+assert.equal(contract.identityOnlyCompanyIds.length, 14);
+assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply complete Compare Evidence');
+assert.deepEqual(new Set(evidenceCompareSupportedCompanyIds), new Set(Object.keys(contract.baselineCompanySha256)), 'Compare retains its reviewed original 100-company support set');
+for (const file of ['src/pages/compare.astro', 'src/components/FinancialCompareBridge.astro']) {
+  const source = await readFile(resolve(root, file), 'utf8');
+  assert.match(source, /evidenceCompareSupportedCompanyIds/);
+  assert.match(source, /\.filter\([^\n]+\.has\([^\n]+companyId|\.filter\([^\n]+\.has\(company\.id/);
+}
+for (const [id, expected] of Object.entries(contract.baselineCompanySha256)) {
+  assert.equal(sha(await readFile(resolve(root, `src/data/companies/${id}.json`))), expected, `${id}: original company bytes`);
+}
+for (const id of contract.registeredCompanyIds) {
+  const company = await read(`src/data/companies/${id}.json`);
+  assert.equal(company.id, id);
+  assert.ok(company.officialName && company.ticker && company.exchange && company.sourceIds.length);
+  assert.ok(!('scores' in company), `${id}: no fabricated subjective scores`);
+  const history = getFinancialHistory(id);
+  if (contract.identityOnlyCompanyIds.includes(id)) {
+    assert.equal(history.length, 0, `${id}: identity does not invent financial history`);
+    assert.ok(Object.values(company.metrics).every(metric => metric.value === null));
+    const status = coverage.find(r => r.companyId === id);
+    assert.equal(status.coverageStatus, 'needs-review');
+    assert.equal(status.actualQuarterCount, 0);
+    const proof = contract.identityProvenance.find(p => p.companyId === id);
+    assert.equal(proof.officialLegalName, company.officialName);
+    assert.equal(proof.securityCode, company.ticker);
+    assert.match(proof.originalSha256, /^[a-f0-9]{64}$/);
+    assert.equal(proof.unifiedBusinessNo.length, 8);
+    continue;
+  }
+  assert.ok(history.length >= 2);
+  assert.equal(new Set(history.map(r => `${r.periodType}:${r.endDate}`)).size, history.length);
+  const quarters = history.filter(r => r.periodType === 'quarterly');
+  const status = coverage.find(r => r.companyId === id);
+  assert.equal(status.actualQuarterCount, quarters.length);
+  assert.equal(status.coverageStatus, quarters.length >= 6 ? 'complete-six-quarters' : 'partial-quarterly');
+  const chartQuarters = quarters.slice(-6);
+  for (let i = 1; i < chartQuarters.length; i++) {
+    const gap = Date.parse(chartQuarters[i].startDate) - Date.parse(chartQuarters[i - 1].endDate);
+    assert.ok(gap >= 86400000, `${id}: distinct non-overlapping quarters`);
+    if (chartQuarters.length === 6) assert.equal(gap, 86400000, `${id}: a complete history must have six contiguous reporting periods`);
+  }
+}
+assert.equal(contract.financialProvenance.length, batch.length);
+for (const row of batch) {
+  assert.ok(financialSourceById.get(row.sourceId)?.url.startsWith('https://'), `${row.id}: official source`);
+  const proof = contract.financialProvenance.find(p => p.recordId === row.id);
+  assert.ok(proof?.references.length);
+  assert.ok(proof.scope === 'consolidated' || proof.scope === 'standalone');
+  assert.ok(proof.references.every(r => /^[a-f0-9]{64}$/.test(r.originalSha256)));
+  const divisor = /thousand/.test(proof.originalUnit) ? 1000 : /billion/.test(proof.originalUnit) ? 0.001 : 1;
+  assert.equal(row.metrics.revenue.value, Number(proof.originalRevenue) / divisor);
+  assert.equal(row.metrics.operatingProfit.value, Number(proof.originalOperatingIncome) / divisor);
+  assert.equal(row.metrics.operatingMargin.value, Math.round(row.metrics.operatingProfit.value / row.metrics.revenue.value * 1000) / 10);
+  assert.equal(row.metrics.freeCashFlow.value, null);
+  assert.equal(row.metrics.capex.value, null);
+  assert.ok(row.startDate <= row.endDate && row.endDate < contract.researchCutoffJst.slice(0, 10));
+}
+assert.ok(batch.some(r => r.metrics.operatingProfit.value < 0), 'reported losses remain');
+assert.equal(batch.filter(r => r.companyId === 'hoya').length, 4, 'only restated IFRS 18 quarters, no old pretax substitution');
+const ats = batch.filter(r => r.companyId === 'at-and-s');
+assert.equal(ats.length, 8, 'six contiguous reported quarters and two annual columns');
+const atsYear = ats.filter(r => r.periodType === 'quarterly' && r.periodLabel.startsWith('FY2025/26'));
+assert.ok(Math.abs(atsYear.reduce((sum, r) => sum + r.metrics.revenue.value, 0) - 1790.776) < 1e-9);
+assert.ok(Math.abs(atsYear.reduce((sum, r) => sum + r.metrics.operatingProfit.value, 0) - 65.641) < 1e-9);
+const atsQ4Proof = contract.financialProvenance.find(p => p.recordId === 'at-and-s-quarterly-2026-03-31-expansion-v01');
+assert.equal(atsQ4Proof.calculation.revenue.annual - atsQ4Proof.calculation.revenue.nineMonth, 476739);
+assert.equal(atsQ4Proof.calculation.operatingProfit.annual - atsQ4Proof.calculation.operatingProfit.nineMonth, 31652);
+assert.equal(atsQ4Proof.references.length, 2, 'both cumulative endpoints remain linked');
+const ericsson = batch.filter(r => r.companyId === 'ericsson');
+assert.equal(ericsson.length, 9);
+const ericsson2025 = ericsson.filter(r => r.periodType === 'quarterly' && r.startDate.startsWith('2025'));
+assert.equal(ericsson2025.length, 4);
+assert.equal(ericsson2025.reduce((sum, r) => sum + r.metrics.revenue.value, 0), 236681);
+assert.equal(ericsson2025.reduce((sum, r) => sum + r.metrics.operatingProfit.value, 0), 38634);
+assert.equal(ericsson.find(r => r.periodLabel === '2025 Q3').metrics.operatingProfit.value, 15151, 'reported disposal gain retained, no adjusted EBITA substitution');
+assert.ok(contract.financialProvenance.filter(p => p.recordId.startsWith('ericsson-')).every(p => financialSourceById.has(p.definitionBridgeSourceId)), 'all Ericsson periods retain the separate original accounting-definition bridge');
+const hpe = batch.filter(r => r.companyId === 'hewlett-packard-enterprise');
+assert.equal(hpe.length, 8);
+const hpe2026 = hpe.filter(r => r.periodType === 'quarterly' && r.periodLabel.startsWith('FY2026'));
+assert.equal(hpe2026.reduce((sum, r) => sum + r.metrics.revenue.value, 0), 46739);
+assert.equal(hpe2026.reduce((sum, r) => sum + r.metrics.operatingProfit.value, 0), 4564);
+assert.equal(hpe.find(r => r.periodLabel === 'FY2025 Q4').metrics.operatingProfit.value, -8);
+assert.ok(contract.financialProvenance.filter(p => p.recordId.startsWith('hewlett-packard-enterprise-')).every(p => /Year Ended/.test(p.adoptedColumn) === p.recordId.includes('-annual-')), 'HPE annual and quarterly columns are distinct');
+const cognex = batch.filter(r => r.companyId === 'cognex');
+assert.equal(cognex.length, 9);
+const cognex2025 = cognex.filter(r => r.periodType === 'quarterly' && r.periodLabel.startsWith('2025'));
+assert.ok(Math.abs(cognex2025.reduce((sum, r) => sum + r.metrics.revenue.value, 0) - 994.359) < 1e-9);
+assert.ok(Math.abs(cognex2025.reduce((sum, r) => sum + r.metrics.operatingProfit.value, 0) - 162.566) < 1e-9);
+assert.equal(cognex.find(r => r.periodLabel === '2026 Q3').endDate, '2026-10-04', 'IR calendar label 9/30 is not the actual quarter endpoint');
+const mitsui = batch.filter(r => r.companyId === 'mitsui-chemicals');
+assert.equal(mitsui.length, 8);
+assert.equal(mitsui.find(r => r.periodLabel === 'FY2026 Q2').metrics.operatingProfit.value, 93764 - 48432);
+for (const proof of contract.financialProvenance.filter(p => p.recordId.startsWith('mitsui-chemicals-') && p.calculation)) {
+  assert.equal(proof.calculation.revenue.upper - proof.calculation.revenue.lower, Number(proof.originalRevenue));
+  assert.equal(proof.calculation.operatingProfit.upper - proof.calculation.operatingProfit.lower, Number(proof.originalOperatingIncome));
+  assert.equal(proof.references.length, 2, 'both same-year cumulative original columns');
+}
+const sanmina = batch.filter(r => r.companyId === 'sanmina');
+assert.equal(sanmina.length, 8);
+assert.equal(sanmina.find(r => r.periodLabel === 'FY2026 Q4').endDate, '2026-10-03');
+const onto = batch.filter(r => r.companyId === 'onto-innovation');
+assert.equal(onto.length, 9);
+assert.equal(onto.find(r => r.periodLabel === 'FY2026 Q1').startDate, '2026-01-04', 'prospective calendar transition follows actual FY2025 endpoint');
+const mgc = batch.filter(r => r.companyId === 'mitsubishi-chemical-group');
+assert.equal(mgc.length, 8);
+const mgcYear = mgc.filter(r => r.periodType === 'quarterly' && r.periodLabel.startsWith('FY2025'));
+assert.equal(mgcYear.reduce((sum, r) => sum + r.metrics.revenue.value, 0), 3703988);
+assert.equal(mgcYear.reduce((sum, r) => sum + r.metrics.operatingProfit.value, 0), 30078);
+assert.equal(mgc.find(r => r.periodLabel === 'FY2025 Q4').metrics.operatingProfit.value, -83244);
+for (const proof of contract.financialProvenance.filter(p => p.recordId.startsWith('mitsubishi-chemical-group-'))) {
+  assert.match(proof.businessScope, /excluding Mitsubishi Tanabe Pharma/);
+  if (proof.calculation) {
+    assert.equal(proof.calculation.revenue.upper - proof.calculation.revenue.lower, Number(proof.originalRevenue));
+    assert.equal(proof.calculation.operatingProfit.upper - proof.calculation.operatingProfit.lower, Number(proof.originalOperatingIncome));
+    assert.equal(proof.references.length, 2);
+  }
+}
+const teradyne = batch.filter(r => r.companyId === 'teradyne');
+assert.equal(teradyne.length, 9);
+for (const row of teradyne) {
+  const proof = contract.financialProvenance.find(p => p.recordId === row.id);
+  const isTenQ = row.sourceId.endsWith('2026-q2-form10q-v2');
+  assert.equal(proof.references[0].position.htmlTableIndex, isTenQ ? 7 : 1);
+  assert.equal(proof.references[0].position.exactRows[0], isTenQ ? 'Total revenues' : 'Net revenues');
+  assert.match(row.metrics.revenue.basis, new RegExp(`HTML table index ${isTenQ ? 7 : 1} \\(zero-based\\)`));
+  if (row.periodType === 'annual') assert.match(proof.adoptedColumn, /^Year Ended/);
+  else if (!proof.calculation) assert.match(proof.adoptedColumn, /^(Quarter Ended|Three Months Ended)/);
+}
+const teradyne2025 = teradyne.filter(r => r.periodType === 'quarterly' && r.periodLabel.startsWith('2025'));
+assert.equal(teradyne2025.reduce((sum, r) => sum + Math.round(r.metrics.operatingProfit.value * 1000), 0), 650050);
+assert.equal(teradyne.find(r => r.periodLabel === 'FY2025').metrics.operatingProfit.value, 650.051, 'reported annual and 1-thousand residual are preserved');
+console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 43 registered, 29 with 231 financial records, 14 identity-only; Compare support unchanged.');
+
+if (process.argv.includes('--dist')) {
+  const financialsHtml = await readFile(resolve(root, 'dist/financials/index.html'), 'utf8');
+  const decode = value => value.replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
+  const escape = value => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
+  const sections = financialsHtml.split('<section class="financial-company"').slice(1);
+  let verifiedRows = 0;
+  for (const id of contract.registeredCompanyIds) {
+    const detail = await readFile(resolve(root, `dist/companies/${id}/index.html`), 'utf8');
+    const history = getFinancialHistory(id);
+    const seriesFromHtml = html => [...html.matchAll(/<div\b[^>]*data-financial-trend[^>]*>/g)].map(([tag]) => ({
+      metricId: tag.match(/data-metric-id="([^"]+)"/)?.[1],
+      points: JSON.parse(decode(tag.match(/data-series="([^"]+)"/)?.[1] ?? '[]')),
+    }));
+    if (!history.length) {
+      assert.equal(seriesFromHtml(detail).length, 0, `${id}: identity-only profile has no fabricated graph`);
+      continue;
+    }
+    const section = sections.find(html => html.startsWith(` data-financial-company="${id}"`));
+    assert.ok(section, `${id}: financials section exists`);
+    const table = section.match(/<tbody>([\s\S]*?)<\/tbody>/)?.[1];
+    assert.ok(table, `${id}: complete-history table exists`);
+    assert.equal((table.match(/<tr\b/g) ?? []).length, history.length, `${id}: every quarterly and annual record remains in the table`);
+    for (const row of history) {
+      assert.ok(table.includes(escape(row.periodLabel)), `${row.id}: actual period label remains`);
+      assert.ok(table.includes(escape(financialSourceById.get(row.sourceId).url)), `${row.id}: source URL is retained`);
+      assert.ok(table.includes(escape(row.accountingBasis)), `${row.id}: reported accounting basis remains`);
+    }
+    const quarters = history.filter(row => row.periodType === 'quarterly').slice(-6);
+    for (const [surface, html] of [['financials', section], ['company detail', detail]]) {
+      const series = seriesFromHtml(html);
+      for (const metricId of ['revenue', 'operatingMargin']) {
+        const points = series.find(item => item.metricId === metricId)?.points;
+        assert.ok(points, `${id}/${surface}/${metricId}: quarterly series exists`);
+        assert.deepEqual(points.map(p => [p.period, p.endDate, p.value]), quarters.map(row => [row.periodLabel, row.endDate, row.metrics[metricId].value]), `${id}/${surface}/${metricId}: same latest actual quarters, values and order; no annual mixing`);
+        assert.ok(points.length <= 6);
+      }
+    }
+    verifiedRows += history.length;
+  }
+  assert.equal(verifiedRows, batch.length);
+  console.log(`Expansion generated HTML: ${contract.financiallyRegisteredCompanyIds.length} financial companies / ${verifiedRows} history rows / both latest-quarter series; ${contract.identityOnlyCompanyIds.length} identity-only profiles without fabricated graphs PASS (machine check).`);
+}

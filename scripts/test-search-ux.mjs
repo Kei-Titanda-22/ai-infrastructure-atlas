@@ -12,7 +12,11 @@ const companyDirectorySource = await readFile(new URL('../src/pages/companies/in
 const companyDetailSource = await readFile(new URL('../src/pages/companies/[id].astro', import.meta.url), 'utf8');
 const companyDirectoryStyles = await readFile(new URL('../src/styles/global-visual-v01.css', import.meta.url), 'utf8');
 
-assert.equal(companies.length, 100, 'the Company Search fixture covers all one hundred Companies');
+const expansion = JSON.parse(await readFile(new URL('../src/data/atlas-expansion-v01.json', import.meta.url), 'utf8'));
+const baselineIds = new Set(Object.keys(expansion.baselineCompanySha256));
+const baselineCompanies = companies.filter(company => baselineIds.has(company.id));
+assert.equal(baselineCompanies.length, 100, 'the original one hundred Company Search identities remain covered');
+assert.deepEqual(new Set(companies.map(company => company.id)), new Set([...baselineIds, ...expansion.registeredCompanyIds]), 'the successor search scope includes every registered profile exactly once');
 for (const testCase of fixture.normalization) assert.equal(normalizeSearchText(testCase.input), testCase.expected, `normalizes ${testCase.input}`);
 for (const emptyQuery of fixture.emptyQueries) assert.deepEqual(searchTokens(emptyQuery), [], 'empty input has no candidate tokens');
 assert.deepEqual(searchTokens(fixture.symbolOnlyQuery), [normalizeSearchText(fixture.symbolOnlyQuery)], 'symbols are preserved rather than discarded');
@@ -41,7 +45,8 @@ for (const testCase of fixture.companyQueries) {
 assert.equal(identities.some(company => matchesSearchTokens(company.searchText, fixture.unmatchedQuery)), false, 'unmatched input has no Company result');
 
 const directory = fixture.companyDirectory;
-assert.equal(companies.length, directory.expectedCompanyCount, 'the Company directory still renders all one hundred Companies');
+assert.equal(baselineCompanies.length, directory.expectedCompanyCount, 'the original one hundred Company directory contract is retained');
+assert.equal(companies.length, directory.expectedCompanyCount + expansion.registeredCompanyIds.length, 'the directory successor covers all registered profiles');
 assert.match(companyDirectorySource, new RegExp(`<table class="data-table ${directory.tableClass}" id="${directory.tableId}">`), 'the Company directory has the fixture-defined semantic table');
 const headerMatch = companyDirectorySource.match(/<thead><tr>([\s\S]*?)<\/tr><\/thead>/)?.[1] ?? '';
 assert.deepEqual([...headerMatch.matchAll(/<th[^>]*>([^<]+)<\/th>/g)].map(match => match[1]), directory.headers, 'the Company directory retains the exact five scan-friendly headers');
@@ -100,17 +105,18 @@ for (const testCase of directory.facilitySearchQueries) {
   assert.ok(row && matchesSearchTokens(row.searchText, testCase.query), `${testCase.kind} query ${testCase.query} remains searchable without being card content`);
 }
 for (const filter of directory.filters) {
-  const count = directoryRows.filter(row => (
+  const matchingRows = directoryRows.filter(row => (
     filter.kind === 'country' ? row.country === filter.value
       : filter.kind === 'layer' ? row.layer === filter.value
         : row.tags.includes(filter.value)
-  )).length;
-  assert.equal(count, filter.expectedCount, `${filter.kind} filter keeps its expected Company count`);
+  ));
+  assert.equal(matchingRows.filter(row => baselineIds.has(row.id)).length, filter.expectedCount, `${filter.kind} preserves the original fixture Company count`);
+  assert.ok(matchingRows.every(row => companies.some(company => company.id === row.id)), 'successor filters do not introduce unregistered rows');
 }
 for (const sortKey of directory.sortKeys) {
   const field = `sort${sortKey.charAt(0).toUpperCase()}${sortKey.slice(1)}`;
   const ascending = directoryRows.slice().sort((a, b) => a[field].localeCompare(b[field], 'ja', { numeric: true }));
-  assert.equal(ascending.length, directory.expectedCompanyCount, `${sortKey} still orders every Company table row`);
+  assert.equal(ascending.length, companies.length, `${sortKey} orders every original and successor Company table row`);
   for (let index = 1; index < ascending.length; index++) {
     assert.ok(ascending[index - 1][field].localeCompare(ascending[index][field], 'ja', { numeric: true }) <= 0, `${sortKey} ascending order remains deterministic`);
   }
@@ -237,7 +243,7 @@ if (process.argv.includes('--dist')) {
     .replace(/&(?:nbsp|#160);/gi, ' ')
     .replace(/\s+/g, ' ');
   assert.match(companyDirectoryHtml, new RegExp(`<table class="data-table ${directory.tableClass}" id="${directory.tableId}">`), 'built Company directory contains the semantic table');
-  assert.equal((companyDirectoryHtml.match(/data-company-row/g) ?? []).length, directory.expectedCompanyCount, 'built Company directory contains all one hundred table rows');
+  assert.equal((companyDirectoryHtml.match(/data-company-row/g) ?? []).length, directory.expectedCompanyCount + expansion.registeredCompanyIds.length, 'built Company directory contains the original rows and every successor registration');
   assert.doesNotMatch(companyDirectoryHtml, /company-directory-grid|company-directory-card|company-directory-facts|company-directory-tags/, 'built Company directory contains no card-grid presentation');
   for (const excluded of directory.excludedVisibleLabels) assert.doesNotMatch(visibleText, new RegExp(excluded), `${excluded} is absent from built Company directory visible text`);
   for (const testCase of directory.facilitySearchQueries) assert.doesNotMatch(visibleText, new RegExp(testCase.query), `${testCase.kind} search token is not restored as visible card content`);

@@ -16,6 +16,7 @@ import v02Sources from '../data/sources-v02.json';
 import documentSources from '../data/document-sources.json';
 import DisplayTerminologyHelper from '../components/DisplayTerminologyHelper.astro';
 import { companyDisplayNameParts } from '../lib/japanese-first-presentation.ts';
+import { evidenceCompareSupportedCompanyIds } from '../lib/company-compare-evidence-ui.ts';
 import '../styles/compare-v03.css';
 
 type PurposePreset = { id: string; name: string; perspective: string; companyIds: readonly string[] };
@@ -41,7 +42,9 @@ const validatePurposePresets = (value: unknown): readonly PurposePreset[] => {
   }));
 };
 
-const companies = (await getCollection('companies')).sort((a,b) => (a.data.japaneseName || a.data.name).localeCompare(b.data.japaneseName || b.data.name, 'ja'));
+// Financial-first registration does not imply complete Compare Evidence support.
+const compareCompanyIds = new Set<string>(evidenceCompareSupportedCompanyIds);
+const companies = (await getCollection('companies')).filter(company => compareCompanyIds.has(company.id)).sort((a,b) => (a.data.japaneseName || a.data.name).localeCompare(b.data.japaneseName || b.data.name, 'ja'));
 const companyById = new Map(companies.map(company => [company.id, company]));
 const purposePresets = validatePurposePresets(purposePresetDefinitions);
 const purposePresetViews = purposePresets.map(preset => ({

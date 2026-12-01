@@ -69,7 +69,7 @@ const otherRegisteredSources = companySources.filter(source => !primarySourceIds
 const usedSources = [...claimSources, ...financialSources, ...facilityDisplaySources];
 const sourceNumberById = Object.fromEntries(usedSources.map((source, index) => [source.id, index + 1]));
 const pilotOverviewClaim = pilotClaims.find(claim => claim.category === 'company-overview' && claim.priority === 'P1');
-const pilotFinancialHistory = isEvidencePilot ? getFinancialHistory(company.id) : [];
+const pilotFinancialHistory = getFinancialHistory(company.id);
 const pilotQuarterlyHistory = pilotFinancialHistory.filter(record => record.periodType === 'quarterly');
 const pilotAnnualHistory = pilotFinancialHistory.filter(record => record.periodType === 'annual');
 const pilotChartHistory = pilotQuarterlyHistory.length > 0 ? pilotQuarterlyHistory.slice(-6) : pilotAnnualHistory;
@@ -263,7 +263,7 @@ const toc = (isEvidencePilot ? [
             </p>
           )}
           {!isEvidencePilot && <p class="section-intro">値だけでなく、決算期間・基準日・定義・一次資料・検証状態を一体で表示します。欠損も理由を隠しません。</p>}
-          {isEvidencePilot && pilotChartHistory.length > 0 && <div class="pilot-financial-charts" aria-label={`${pilotChartPeriodType === 'quarterly' ? '四半期' : '通期'}財務推移`}>
+          {pilotChartHistory.length > 0 && <div class="pilot-financial-charts" aria-label={`${pilotChartPeriodType === 'quarterly' ? '四半期' : '通期'}財務推移`}>
             <FinancialChart records={pilotChartHistory} metricId="revenue" title="売上高" periodType={pilotChartPeriodType} />
             <FinancialChart records={pilotChartHistory} metricId="operatingMargin" title="営業利益率" periodType={pilotChartPeriodType} />
           </div>}

@@ -47,7 +47,7 @@ const metricCell = (record: any, metricId: 'revenue' | 'operatingProfit' | 'oper
 
   <div class="shell section">
     <div class="financial-summary" aria-label="決算データ収録状況">
-      <div><span>収録企業</span><strong>{coverage.companies}</strong><small>/ 100社</small></div>
+      <div><span>収録企業</span><strong>{coverage.companies}</strong><small>/ {allCompanies.length}社</small></div>
       <div><span>決算期間</span><strong>{coverage.periods}</strong><small>件</small></div>
       <div><span>四半期</span><strong>{coverage.quarterly}</strong><small>件</small></div>
       <div><span>通期</span><strong>{coverage.annual}</strong><small>件</small></div>

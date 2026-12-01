@@ -65,7 +65,10 @@ for (const record of history) {
   records.push(record);
   byCompany.set(record.companyId, records);
 }
-assert.equal(byCompany.size, 100, 'all 100 registered companies have financial history');
+const expansion = JSON.parse(await readFile(join(dataDirectory, 'atlas-expansion-v01.json'), 'utf8'));
+const baselineIds = Object.keys(expansion.baselineCompanySha256);
+assert.equal(baselineIds.filter(id => byCompany.has(id)).length, 100, 'the original 100 financial histories remain covered');
+assert.deepEqual(new Set(byCompany.keys()), new Set([...baselineIds, ...expansion.financiallyRegisteredCompanyIds]), 'layout checks cover every actually registered financial history, excluding identity-only profiles');
 let quarterlySeries = 0;
 let annualSeries = 0;
 for (const [companyId, records] of byCompany) {

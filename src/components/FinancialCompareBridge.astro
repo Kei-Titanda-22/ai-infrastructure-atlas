@@ -2,10 +2,15 @@
 import { financialHistory } from '../lib/financial-history';
 import { financialSourceById } from '../lib/financial-sources';
 import { withBase } from '../lib/paths';
+import { evidenceCompareSupportedCompanyIds } from '../lib/company-compare-evidence-ui.ts';
+
+// Keep the existing Compare contract separate from financial-first registration.
+// New histories remain available in the company and financial-data pages.
+const supportedCompanyIds = new Set<string>(evidenceCompareSupportedCompanyIds);
 
 const payload = {
   financialsBase: withBase('financials/'),
-  history: financialHistory.map(record => ({
+  history: financialHistory.filter(record => supportedCompanyIds.has(record.companyId)).map(record => ({
     id: record.id,
     companyId: record.companyId,
     periodType: record.periodType,

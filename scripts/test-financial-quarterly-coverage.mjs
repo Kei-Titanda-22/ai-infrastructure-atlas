@@ -8,13 +8,18 @@ import { normalizeCompareFinancialAccountingBasis, resolveCompareFinancialTableP
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const dataDirectory = join(root, 'src', 'data');
 const readJson = async path => JSON.parse(await readFile(path, 'utf8'));
-const companies = await Promise.all((await readdir(join(dataDirectory, 'companies'))).filter(file => file.endsWith('.json')).sort().map(file => readJson(join(dataDirectory, 'companies', file))));
-const coverage = await readJson(join(dataDirectory, 'financial-quarterly-coverage-v01.json'));
+// Retain the dated 100-company regression scope. The successor registration,
+// original bytes, full loader and expanded coverage are independently checked
+// by test-atlas-company-expansion-v01.mjs, imported below.
+const expansion = await readJson(join(dataDirectory, 'atlas-expansion-v01.json'));
+const baselineCompanyIds = new Set(Object.keys(expansion.baselineCompanySha256));
+const companies = (await Promise.all((await readdir(join(dataDirectory, 'companies'))).filter(file => file.endsWith('.json')).sort().map(file => readJson(join(dataDirectory, 'companies', file))))).filter(row => baselineCompanyIds.has(row.id));
+const coverage = (await readJson(join(dataDirectory, 'financial-quarterly-coverage-v01.json'))).filter(row => baselineCompanyIds.has(row.companyId));
 const historyFileNames = (await readdir(dataDirectory))
   .filter(file => file === 'financial-history.json' || /^financial-history-v0[45]-batch\d+\.json$/.test(file))
   .sort();
 const allHistory = (await Promise.all(historyFileNames.map(file => readJson(join(dataDirectory, file)))))
-  .flat();
+  .flat().filter(row => baselineCompanyIds.has(row.companyId));
 // Keep the explicitly dated v01-v19 regression snapshots against their retained
 // records. Current-loader coverage and the maintenance additions are checked below
 // and in test-financial-results-refresh-202611-v01.mjs.
@@ -380,7 +385,7 @@ const overrideById = new Map((await readJson(join(dataDirectory, 'financial-hist
 const loadedHistory = loaderInput.map(record => {
   const override = overrideById.get(record.id);
   return override ? { ...record, ...override, metrics: { ...record.metrics, ...override.metrics } } : record;
-});
+}).filter(record => baselineCompanyIds.has(record.companyId));
 assert.equal(loadedHistory.length, allHistory.length, 'actual loader order and overrides retain all records');
 assert.deepEqual(new Set(loadedHistory.map(record => record.companyId)), new Set(companies.map(company => company.id)), 'actual loader covers all 100 companies');
 const assertUniformFinancialDisplayUnits = records => {
@@ -683,3 +688,6 @@ assert.equal(coverage.find(row=>row.companyId==='nvidia').checkedAt,'2026-11-23'
 assert.equal(history.length,715,'v19 full financial history has 715 records');
 await import('./test-financial-results-refresh-202611-v01.mjs');
 console.log(`Financial quarterly coverage OK: ${coverage.filter(row => row.coverageStatus === 'complete-six-quarters').length} complete companies; historical v01-v19 snapshots and current maintenance loader both checked`);
+
+// Successor coverage is additive; the 100-company assertions above remain intact.
+await import('./test-atlas-company-expansion-v01.mjs');

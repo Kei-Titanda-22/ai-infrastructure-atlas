@@ -10,6 +10,7 @@ export const layerLabels: Record<string, string> = {
 };
 
 export const countryLabels: Record<string, string> = {
+  'Austria': 'オーストリア',
   'United States': '米国',
   'United Kingdom': '英国',
   'Japan': '日本',

@@ -1,8 +1,57 @@
 {
   "schemaVersion": "0.1",
-  "generatedAt": "2026-11-23T00:00:00Z",
-  "dataAsOf": "2026-11-23",
-  "inputDigest": "sha256:0925552a8922d884ae2435c19e844ab784ff280a1ca48f7446996a3c882aabfb",
+  "generatedAt": "2026-12-01T00:00:00Z",
+  "dataAsOf": "2026-12-01",
+  "inputDigest": "sha256:46948a5eaf9c65d10c9c31847e719c7a5434de7c77bc5090dc55152567f8a1e5",
+  "registryScope": {
+    "kind": "retained-100-company-evidence-regression",
+    "excludedFinancialFirstCompanyIds": [
+      "advanced-energy",
+      "aixtron",
+      "alphabet",
+      "amazon",
+      "applied-optoelectronics",
+      "asustek",
+      "at-and-s",
+      "chipbond",
+      "chipmos",
+      "cognex",
+      "compal",
+      "daikin",
+      "dell-technologies",
+      "delta-electronics",
+      "denka",
+      "ericsson",
+      "fujifilm",
+      "gigabyte",
+      "hamamatsu-photonics",
+      "hewlett-packard-enterprise",
+      "hon-hai",
+      "hoya",
+      "inventec",
+      "ipg-photonics",
+      "kyec",
+      "lite-on",
+      "microsoft",
+      "mitsubishi-chemical-group",
+      "mitsui-chemicals",
+      "nitto-denko",
+      "onto-innovation",
+      "pegatron",
+      "powertech-technology",
+      "quanta-computer",
+      "sanmina",
+      "sumitomo-bakelite",
+      "super-micro-computer",
+      "teradyne",
+      "tokyo-ohka-kogyo",
+      "toyo-gosei",
+      "ttm-technologies",
+      "ultra-clean",
+      "wiwynn"
+    ],
+    "successorContract": "src/data/atlas-expansion-v01.json"
+  },
   "companyCount": 100,
   "categoryCount": 11,
   "pairCount": 1100,
@@ -27,7 +76,7 @@
     "priorityRule": "Coverage deficit is primary; existing AI importance signals, broad-source leverage, and migration ease only break ties. Top one-fifth of non-C companies is A; mature Pilot baseline is C; the remainder is B.",
     "priorityIsCompanyEvaluation": false,
     "coverageQualityFloor": false,
-    "inputFileCount": 276
+    "inputFileCount": 279
   },
   "summary": {
     "coverage": {
@@ -93,8 +142,8 @@
       }
     },
     "sourceQuality": {
-      "registryRecordCount": 803,
-      "uniqueSourceCount": 801,
+      "registryRecordCount": 936,
+      "uniqueSourceCount": 934,
       "duplicateSourceIdCount": 2,
       "duplicateSourceIds": [
         "earnings-arista-2026-08-04-q2-2026",
@@ -267,8 +316,8 @@
           ]
         }
       ],
-      "publishedAtNullUniqueSources": 280,
-      "staleIshUniqueSources": 7,
+      "publishedAtNullUniqueSources": 296,
+      "staleIshUniqueSources": 8,
       "staleIshThresholdDays": 730,
       "companySourceIdReferences": 121,
       "companySourceIdResolved": 121,
