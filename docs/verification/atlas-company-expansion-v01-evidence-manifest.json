@@ -1360,7 +1360,7 @@
       }
     ]
   },
-  "activeResultSection": "fourthRegistrationCohort",
+  "activeResultSection": "fifthRegistrationCohort",
   "secondRegistrationCohort": {
     "recordedAt": "2026-12-01T03:19:39.349406+00:00",
     "supersedesFinalProductResults": true,
@@ -2727,6 +2727,556 @@
         "path": "sources/vat-group/2026-q3-trading-update-v6/original.pdf",
         "bytes": 137277,
         "sha256": "cd16f80b27067f4095658d16da2f838f75974f1c99e00287cdf361b5bd7d2b63"
+      }
+    ]
+  },
+  "fifthRegistrationCohort": {
+    "recordedAt": "2026-12-01T16:57:33.830925+00:00",
+    "registration": {
+      "addedCompanies": [
+        "emcor",
+        "stella-chemifa",
+        "aehr-test"
+      ],
+      "addedRecords": 19,
+      "previous285Preserved": true,
+      "registered": 53,
+      "financiallyRegistered": 39,
+      "identityOnly": 14,
+      "adoptedFinancialRecords": 304,
+      "quarterly": 228,
+      "annual": 76,
+      "totalCompanies": 153,
+      "totalFinancialRecords": 1101,
+      "coverage": {
+        "complete-six-quarters": 131,
+        "needs-review": 20,
+        "partial-quarterly": 2
+      }
+    },
+    "profileCorrections": {
+      "companies": [
+        "teradyne",
+        "onto-innovation"
+      ],
+      "field": "country",
+      "before": "Germany",
+      "after": "United States",
+      "financialRecordsUnchanged": true,
+      "otherRegisteredCountryCrosscheck": "53/53 align fixedselection plus documented FlexSingaporeexception; not full100legal/business completion."
+    },
+    "sourceCorpus": {
+      "companies": 42,
+      "documents": 267,
+      "formats": {
+        "original-pdf": 232,
+        "official-original-html": 35
+      },
+      "uniqueOriginalSha256": 267,
+      "uniqueOriginalBytes": 261803206
+    },
+    "build": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "lockfileSha256": "68bccf4cd414b45c7f99b582c6eb46457afd002087e70994ca2e085838997f4b",
+      "kind": "Two successful clean pipelines with Pagefind output subdirectories precreated after Astro; not two standard npm run build successes.",
+      "inputCount": 541,
+      "inputDigest": "17105c87d3b6697c11f952ace3c942175f37763011ed5411da27e5b73377aae7",
+      "gateInputDigest": "ab98afc9530a8f09ed3a88131fb671604c9b1ca006ad96f944a1c4986f8e6302",
+      "maps": [
+        "continuation-v01/validation-v09/pipeline-1-map.json",
+        "continuation-v01/validation-v09/pipeline-2-map.json"
+      ],
+      "freeze": 101,
+      "companyDetails": 153,
+      "routes": 263,
+      "pagefindUrls": 158,
+      "commonJsCss": 14,
+      "distFiles": 474,
+      "compareBytes": 1324030,
+      "compareSha256": "fe73a50a8b8c059eb9d2ff228442db280ff3d6c5364175f7d1f7ef04020c611c",
+      "compareLimit": 1387986
+    },
+    "validation": {
+      "formalValidate": "success after final product/fixture inputs: fifth-cohort-final-formal-validate-v09.log",
+      "formalSecretScan": "unchanged formal scanner succeeded via validate",
+      "generatedHtml": "All39 new financial companies304 histories and original100 mechanically checked;14identity-only have no invented finance.",
+      "triage": "779judgments and87ordered samples retained",
+      "preview": "Three new issuers x3widths, 6matching points for EMCOR/Stella,9/8history rows and source links; Aehrannual2rows withlosses, noquartergraph. Correctedcountry2details andactualcountryfilter/search checked. Fontloadedaxisoverlap0/documentoverflow0/siteconsoleerror0 incheckedrange;source targets0;screenshotviewednotfiles."
+    },
+    "differences": {
+      "compareOnDemand": "101rawidenticaltofourth; oldfreshnesslimitedrestore/v17shell7negativecasesmaintained",
+      "diagnostic": "Only one financialcompanyregistry attribute+31Bvsfourth,+500Bvsbaseline; exactfullrawrestoration. Isolatedfinancialpayloadunchanged.",
+      "old100Details": "Exactlimitedrestoration100/100baselineSHA; unchangedfinancialvalues/oldprofiles.",
+      "correctedTwoNewDetails": "Aside from exactregistryattribute, only one pagefindcountrymetadata value andonecountrylink label/URL each; exactrestore to previous wholeHTMLSHA2/2.",
+      "commonJsCss": "14/14rawidentical, chartunchanged",
+      "pagefind": "158URLset anddecodedfragmentcontentsmatchbetweenpipelines; one same-nameentryJSONrawdifference and3onlyoneachside."
+    },
+    "limitations": [
+      "Expansion remains incomplete:47selected companies unregistered.42issuerswithsavedoriginals and14withsharedexchangefinancialJSON areseparate; business/formername/parentfullauditunfinished.",
+      "AehrlatestquarterunadjustedOPtableunacquired; fiscalyearshift andinterveningtransitionperiodunresolved. Annual2periodadoptiondoesnotmean6quarters/latestcomplete.",
+      "EMCORUKsalegain and2026Q3impairment retained inGAAPOP; annualQ4differenceendpoints preserved.",
+      "StellaoriginalmillionJPYtruncation retained; cumulative differences notuniformhalfyearallocation.",
+      "NoFCF/capexadoptionforthiscohortpendingdefinitionreview.",
+      "NewCompareEvidencecomplete support0; original100contractretained.",
+      "Historicalcachemismatchnotrepaired; oldoriginals/indicesretained.",
+      "NoLinuxCI,push,PR,merge,deploy."
+    ],
+    "evidenceFiles": [
+      {
+        "path": "continuation-v01/country-two-profile-exact-restoration-v09.json",
+        "bytes": 1789,
+        "sha256": "6da447f9e4588e22198a593543a3f9900f3e65fe637a3fde252cf4fab0f604ff"
+      },
+      {
+        "path": "continuation-v01/diagnostic-registration-exact-diff-v09.json",
+        "bytes": 3679,
+        "sha256": "b5f4c9bf18a9c71fb8a26e34361c7a79e29c5b483f2ce6831eb338be73d2783e"
+      },
+      {
+        "path": "continuation-v01/emcor-nine-period-adoption-v08.json",
+        "bytes": 16115,
+        "sha256": "275a134d7ca17eeed724f362433e376a0f50dc83926a4c4b2e50939ab37e75e9"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-astro-probe-v09.log",
+        "bytes": 20095,
+        "sha256": "0d65e154626c2ef3238455c4de9f6e365725a3da6a59d9fa6b3bc13366dc8fcb"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-atlas-v09.log",
+        "bytes": 98,
+        "sha256": "6abf9c1d1054088fd58c446c546617858d49396ae86b3fb26e6612f906bd3ca7"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-chart-label-v09.log",
+        "bytes": 91,
+        "sha256": "64b02677a51b5064b9c6f6404f4cf9a90019c48d89bb6257b731b72a7d8f1d4e"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-coverage-v09.log",
+        "bytes": 50,
+        "sha256": "38e6d9000d37c22c0621143cfd8b346b7ba95f1a3ef719effa86334078a67d16"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-evidence-v09.log",
+        "bytes": 405,
+        "sha256": "1be79509d0b1fcdac2419c3997605d8760285690c7438c3e0755f723ed6d16e8"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-expansion-v09.log",
+        "bytes": 341,
+        "sha256": "88d5cc31352195e28b8048137c7c61d9b7492406c274983e78f310a48c6a73d4"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-final-formal-validate-v09.log",
+        "bytes": 9812,
+        "sha256": "de533b2a30e3ea0271656ed279f93a2b2ecb510726665040bc88f8ea60f14f5e"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-final-gate-results-v09.json",
+        "bytes": 2205,
+        "sha256": "36c4a38570d2fb7e3cca25de0c8ed5f5c32e2452d21886acbe051f3c9b5f37a9"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-generated-html-v09.log",
+        "bytes": 513,
+        "sha256": "155c03cd0f49fdf798f1c5dd214113a199c64652f1d557be340f1a612347a3ec"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-generator-gates-v09.json",
+        "bytes": 2656,
+        "sha256": "b1928c524ad95e49fa87f567d4d697c7f2be32faa0fc697612c2750b08f8f7f8"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-nineteen-period-adoption-v09.json",
+        "bytes": 34226,
+        "sha256": "f134bf3e2f999e08aaf693aa058eef64eeb5f043a93daca8559cf5a221f62f6a"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-quality-v09.log",
+        "bytes": 622,
+        "sha256": "f37097c697d914e385a4c6cfbccf414868ed7369cd8b78ed4c15765aef172885"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-registration-adoption-v09.json",
+        "bytes": 113401,
+        "sha256": "62aef0519ea7115764ddf7d74e2922ddf13b51b9c6d18d360cd9379dba67bd0a"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-search-v09.log",
+        "bytes": 54,
+        "sha256": "1ef596e2f57fd915afa18db9502f11e6b9b7325c8ed9318f0969a156bc5093b8"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-triage-preservation-v09.log",
+        "bytes": 92,
+        "sha256": "815d063f4aa1fce686a6cc6ff45bd45227e87cd8f8eb468ce3ce72d25a677f3f"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-triage-v09.log",
+        "bytes": 73,
+        "sha256": "ee012a0472a007abd82e09b5fbb584278ad647b8e573fbd7eebeb4e3eaccd6f3"
+      },
+      {
+        "path": "continuation-v01/fifth-cohort-validate-v09.log",
+        "bytes": 9812,
+        "sha256": "dbd1210083bf4a0f6bbcbf91b08e278538a3b028d373bda43e50425210e48cce"
+      },
+      {
+        "path": "continuation-v01/final-pipeline-independent-comparison-v09.json",
+        "bytes": 12867,
+        "sha256": "9f8a6214f9674101644ff7531b95855b260c742ea291b0d19a6b139320b3695f"
+      },
+      {
+        "path": "continuation-v01/old-100-detail-exact-restoration-v09.json",
+        "bytes": 59320,
+        "sha256": "8227ce64d9a2c7ada9fd3d2b4a2c7f4176bdb316b944bf5f3f94f60d6fbec6db"
+      },
+      {
+        "path": "continuation-v01/preview-byte-verification-v10.json",
+        "bytes": 198186,
+        "sha256": "ed1c3f1c6372c8afeba80ed360601b035ca82ec7a65afb88c0cfdd8a5a1243b2"
+      },
+      {
+        "path": "continuation-v01/preview-qa-fifth-cohort-v09.json",
+        "bytes": 4896,
+        "sha256": "5a8e5d20cbd2f48fdcf4a904fdcdbf288bd5dc63c3a32f424e75c7ee1d88832a"
+      },
+      {
+        "path": "continuation-v01/registered-53-country-crosscheck-v09.json",
+        "bytes": 7218,
+        "sha256": "3b337319c6730b343d09c2871aeb8256c0035f9598635e4b57e8a0fa1070da64"
+      },
+      {
+        "path": "continuation-v01/source-catalogue-v09.json",
+        "bytes": 626285,
+        "sha256": "4d18c85d0ff39fd67d54638a4a5aebf73719a398de4ebc03c5cab6c04b9aeee5"
+      },
+      {
+        "path": "continuation-v01/triage-decision-preservation-v09.json",
+        "bytes": 387,
+        "sha256": "408cd51a4dc289ed834c831b301027ac67886595013d43800b8c002b2270efff"
+      },
+      {
+        "path": "continuation-v01/validation-v09/environment-stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/validation-v09/environment.json",
+        "bytes": 1217,
+        "sha256": "4afda00e8f67ac54f992adebca50e6d31b4912eba9aa51c60a5a2f5f97614dcd"
+      },
+      {
+        "path": "continuation-v01/validation-v09/final-gate-input.json",
+        "bytes": 7552,
+        "sha256": "1501ec2bfea354e942af0e64a57646f96608b4ce7daa205c2ce8f571ebd2c9a4"
+      },
+      {
+        "path": "continuation-v01/validation-v09/final-input.json",
+        "bytes": 63203,
+        "sha256": "ffbbdccde9e52c4697ba21e828ec1f66658cfcee868ea1297ebb7190b74cd282"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-1-astro.log",
+        "bytes": 20377,
+        "sha256": "0449e1be716cd7d8f68395ecf44cb0600f9f10b033d1551afd5ce76e0bb43e8e"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-1-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "62d497d969d2a7886940dd47a7039305ec188e81d5bf90139954f5d9b7e5f9f3"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-1-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-1-map.json",
+        "bytes": 181803,
+        "sha256": "0970225b5ddf0631d71becb049764906d74792e3251dfa97785160581f06d71d"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-1-pagefind-fragments.json",
+        "bytes": 4356471,
+        "sha256": "06b0dc272bcff2631665d6d3b35c797315d7f0803b510e115c3d78358a84c975"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-1-pagefind.log",
+        "bytes": 10121,
+        "sha256": "e98b75814841e622537154f3480a66f3701cb4bd920f52680a129be2b387bdb6"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-1-stages.json",
+        "bytes": 612,
+        "sha256": "66075e551884528a0fc4eedbf66d2ba7e09a82bcc7e31e3efe97de5bbf53d809"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-2-astro.log",
+        "bytes": 20376,
+        "sha256": "48c8407a61327458e539c66f8a36995bae6f4b6beb7e83221f6830f37929bf1f"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-2-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "f770af0437911d3332d7ea5a2c378c032076883ca215d5564fedbcf9f6926148"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-2-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-2-map.json",
+        "bytes": 181803,
+        "sha256": "96a77c24c8a76cca75948e0163e62360049625a5f6b063ec2e841e568d15e083"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-2-pagefind-fragments.json",
+        "bytes": 4356471,
+        "sha256": "06b0dc272bcff2631665d6d3b35c797315d7f0803b510e115c3d78358a84c975"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-2-pagefind.log",
+        "bytes": 10121,
+        "sha256": "6a1a842d29837802869556d6952011ad9c4753cea8ea11306befd8b71f737942"
+      },
+      {
+        "path": "continuation-v01/validation-v09/pipeline-2-stages.json",
+        "bytes": 612,
+        "sha256": "4a9184477f3d61a7959ec08d27a6ed1d0ab5553904acf0efedce7c13daa23525"
+      },
+      {
+        "path": "review-images/aehr-test-fy2026-annual-report-v9-p42-v9.png",
+        "bytes": 167184,
+        "sha256": "e1f8eb3dba26ddd9422eecd10083c1245bb29f1965439f41224208df3fc6778e"
+      },
+      {
+        "path": "review-images/aehr-test-fy2026-annual-report-v9-p46-v9.png",
+        "bytes": 449774,
+        "sha256": "b37a208b5b9c8dcdb23d21970f73ba40286ef1a7e4fc37c245a6b99b7bf8610b"
+      },
+      {
+        "path": "review-images/aehr-test-fy2026-annual-report-v9-p9-v9.png",
+        "bytes": 558417,
+        "sha256": "9bd7502e6e878fb89a87a62d0add1e0f346e2a8c81e0ab4fd9b1706fc9873fd1"
+      },
+      {
+        "path": "review-images/emcor-2025-annual-report-v8-p50-v8.png",
+        "bytes": 207402,
+        "sha256": "ce5f073230285545356f8b3dfa6814576cfa972020109c5b991dfe7f8e64ceca"
+      },
+      {
+        "path": "review-images/emcor-2025-annual-report-v8-p67-v8.png",
+        "bytes": 357585,
+        "sha256": "f0d9311cd073b2cf57afeb09d27d36356227ecd472482d21c195ec1684b60c12"
+      },
+      {
+        "path": "review-images/emcor-2025-annual-report-v8-p90-v8.png",
+        "bytes": 495394,
+        "sha256": "37e5256551eed124d9b8acca8f51b3de0deb68b924cebea061ac4430d7db50a0"
+      },
+      {
+        "path": "review-images/emcor-2026-q1-release-v8-p4-v8.png",
+        "bytes": 164262,
+        "sha256": "a33262511e9ef94055a1d945de644bbb4eaf7f6c5f93fa3f9537b48d1d6c4d90"
+      },
+      {
+        "path": "review-images/emcor-2026-q2-release-v8-p5-v8.png",
+        "bytes": 173420,
+        "sha256": "bb896dc275602895948f31bdb4571f8ff2020fca8252ae32de2f22f6b33a762a"
+      },
+      {
+        "path": "review-images/emcor-2026-q3-release-v8-p5-v8.png",
+        "bytes": 195632,
+        "sha256": "a3e95859e30053bd655a7593b59ca631de45fa6c21adf01145045a670fafc90c"
+      },
+      {
+        "path": "review-images/stella-chemifa-fy2025-annual-results-v9-p9-v9.png",
+        "bytes": 199548,
+        "sha256": "4f28772a59ed5b3da2951479f2453205674e92476828445aa4dbe0994c6c7aa3"
+      },
+      {
+        "path": "review-images/stella-chemifa-fy2026-annual-results-v9-p9-v9.png",
+        "bytes": 203338,
+        "sha256": "6f8e3550adab10a35e0db0799d8d921cc9e8593d62964b42638bb6c7f50b0aa8"
+      },
+      {
+        "path": "review-images/stella-chemifa-fy2026-h1-results-v9-p7-v9.png",
+        "bytes": 178485,
+        "sha256": "9d2c4899e1ed068b1f67dbf696981db98c3f183ee482465ea1bb986f761c47cc"
+      },
+      {
+        "path": "review-images/stella-chemifa-fy2026-q1-results-v9-p7-v9.png",
+        "bytes": 189487,
+        "sha256": "c0ed9bf22c87e1cb8c4504e91083efcfec323998899b88e45265e7a8e1b28cbf"
+      },
+      {
+        "path": "review-images/stella-chemifa-fy2026-q3-results-v9-p7-v9.png",
+        "bytes": 194776,
+        "sha256": "9ed1bb6522a28b9fc4eec23b15c388641e05df9063eaee527a47fd7382140325"
+      },
+      {
+        "path": "review-images/stella-chemifa-fy2027-h1-results-v9-p7-v9.png",
+        "bytes": 184967,
+        "sha256": "1c9bd3c7a4eb577dcf7f97c59c3ed1d75353e60ecdc823880afc0a7d89e6cbff"
+      },
+      {
+        "path": "review-images/stella-chemifa-fy2027-q1-results-v9-p7-v9.png",
+        "bytes": 188266,
+        "sha256": "b991bd9ee6d1fb48017ad084e6e611115d0a430ee9291944dfdaaa6053477d00"
+      },
+      {
+        "path": "sources/aehr-test/fy2025-annual-report-v9/metadata.json",
+        "bytes": 1492,
+        "sha256": "317754fa8dfec997ed90ad48ec0feba7bae35913b4da5bcbd3e8e78afae154b3"
+      },
+      {
+        "path": "sources/aehr-test/fy2025-annual-report-v9/original.pdf",
+        "bytes": 1344751,
+        "sha256": "0c314fbc801947fd885ef3e070c512ae558f0abaeac8a11f8158104fb0332406"
+      },
+      {
+        "path": "sources/aehr-test/fy2026-annual-report-v9/metadata.json",
+        "bytes": 1492,
+        "sha256": "d8dc45bac8fe0001a5828f12446678121b0352bac3ba02d07561617a6e8c76a0"
+      },
+      {
+        "path": "sources/aehr-test/fy2026-annual-report-v9/original.pdf",
+        "bytes": 1119829,
+        "sha256": "679bebaee6dfee19cf897da26a13447b6526ab46e322b0845422c152a1fefa51"
+      },
+      {
+        "path": "sources/aehr-test/fy2027-q1-results-v9/metadata.json",
+        "bytes": 7492,
+        "sha256": "c1595f749f47ffb51bf3bfcf4a641e9378e9763062fea558d8080ebe4d9d4e7e"
+      },
+      {
+        "path": "sources/aehr-test/fy2027-q1-results-v9/original.html",
+        "bytes": 146820,
+        "sha256": "d15ef7e9a219e811cf3ace8dd1affc0c16b27266d526c92e59d18d97fdf41f9f"
+      },
+      {
+        "path": "sources/emcor/2024-annual-report-v8/metadata.json",
+        "bytes": 1767,
+        "sha256": "b1823f7546c310bf94e29d6c74700cc410a436b5bca272933b9a2781203bf576"
+      },
+      {
+        "path": "sources/emcor/2024-annual-report-v8/original.pdf",
+        "bytes": 5704515,
+        "sha256": "0433befcf12172946010f68e4b1e98aebc2f4cff333cfd708369c1b38bb02232"
+      },
+      {
+        "path": "sources/emcor/2025-annual-report-v8/metadata.json",
+        "bytes": 1791,
+        "sha256": "c1326e7781871b0d2922dda514044e966e89ade0edae8c532557bbb5dc51d097"
+      },
+      {
+        "path": "sources/emcor/2025-annual-report-v8/original.pdf",
+        "bytes": 5239060,
+        "sha256": "b451d0af988700e66568aa67dc043ef0d90500b5d8fc88091684f609d406e530"
+      },
+      {
+        "path": "sources/emcor/2026-q1-release-v8/metadata.json",
+        "bytes": 1770,
+        "sha256": "50bccf76f6bcff68d6311ab8216a9f9e61af594ec4c8fe7e9c9b99f9e125c655"
+      },
+      {
+        "path": "sources/emcor/2026-q1-release-v8/original.pdf",
+        "bytes": 298103,
+        "sha256": "8186b23d19bffcb7c3d4e21bcf6507f4e99aa0bbe3da8376530959b2cc392648"
+      },
+      {
+        "path": "sources/emcor/2026-q2-release-v8/metadata.json",
+        "bytes": 1779,
+        "sha256": "d4ed4a67a16205b4332784314bf1abda2fdc187612fd2a87fc00f8d589b2b10e"
+      },
+      {
+        "path": "sources/emcor/2026-q2-release-v8/original.pdf",
+        "bytes": 331264,
+        "sha256": "73ff2a656345cbc22f0bf6339b00f21fecc0188cd36365aeae1ac41ac5091239"
+      },
+      {
+        "path": "sources/emcor/2026-q3-release-v8/metadata.json",
+        "bytes": 1785,
+        "sha256": "3f2c71fb659a1a5daffe93ec20fca521c064568df0ec70756beaf1590f9834e0"
+      },
+      {
+        "path": "sources/emcor/2026-q3-release-v8/original.pdf",
+        "bytes": 348177,
+        "sha256": "a6d53332f6f6c75ea2a9c0bab9c60e42d5a0899c83360cc70e4a412c68ecd3a9"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2025-annual-results-v9/metadata.json",
+        "bytes": 1563,
+        "sha256": "3779a16d4b0794ecbd0307ce5c3edd2b19f54bc6a0c1264a2d0befca84624caf"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2025-annual-results-v9/original.pdf",
+        "bytes": 308050,
+        "sha256": "bd2ae34300ae830dfb8835bb73db75ec5f7aadfcd522199a6bfcd3a7b7a5439f"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2026-annual-results-v9/metadata.json",
+        "bytes": 1559,
+        "sha256": "407d2ffceffbd4ee323b413be205fd5c6282dad740a92b7b34cf692929dcf1e6"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2026-annual-results-v9/original.pdf",
+        "bytes": 321422,
+        "sha256": "88a6b396ad351f4b16931c597e239db0d5c4f7bc5843bac2e0907941b604a994"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2026-h1-results-v9/metadata.json",
+        "bytes": 1543,
+        "sha256": "4a15d812c9dd3b1f69ee6181e766d9bc7b09e7adce93de0205af4a9c959b8d57"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2026-h1-results-v9/original.pdf",
+        "bytes": 242611,
+        "sha256": "0b06946e89b7ec60acad9fa8aa25f28a061ab6dc7688faa52265f09f3aa235cc"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2026-q1-results-v9/metadata.json",
+        "bytes": 1543,
+        "sha256": "6cd8809848fadcbb8adc8398c2a6942dbc1501def4cf92eba85e51b03eb4c080"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2026-q1-results-v9/original.pdf",
+        "bytes": 232951,
+        "sha256": "a6643b1e5a7b90a05a4f9345ec162dac9751f81de0e9f8cf61e4d2537e709ce9"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2026-q3-results-v9/metadata.json",
+        "bytes": 1543,
+        "sha256": "a290729df691875e0444bd7f47872eb47a49e944180d92bd84516e00b6197f6e"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2026-q3-results-v9/original.pdf",
+        "bytes": 234064,
+        "sha256": "0845d46f434e70ecfcba0e6d28fa7ac3d9b65c2397431098a0d73de042e228b3"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2027-h1-results-v9/metadata.json",
+        "bytes": 1543,
+        "sha256": "a77c8444fbc5eb615e595f55e57b85163cac9379803f33c0b259d5dcf79a99c5"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2027-h1-results-v9/original.pdf",
+        "bytes": 243813,
+        "sha256": "a1101c8a3cdc87b5bbede0e60a5381262cbb20900f918ea4368ca48f768ffa43"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2027-q1-results-v9/metadata.json",
+        "bytes": 1543,
+        "sha256": "8165e9a4e87a237a87d9cc33bd21e6b1d5de35792d384da5ddf61514cb084ad9"
+      },
+      {
+        "path": "sources/stella-chemifa/fy2027-q1-results-v9/original.pdf",
+        "bytes": 234768,
+        "sha256": "cd3f3a92719baf92db8dd154335250c4f7f6711420c6d35a71f3cd60c0792887"
       }
     ]
   }

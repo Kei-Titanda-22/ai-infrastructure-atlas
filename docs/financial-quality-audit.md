@@ -1,8 +1,8 @@
-# 136社財務品質監査
+# 139社財務品質監査
 
 データ基準日: **2026-12-02**
 
-入力SHA-256: `3f53d0f7f5dc9c1acef0d431fe3ce7ec0a155ed3edd2a216fe88f6a89c5da8e4`
+入力SHA-256: `61c0d54a20718548b313b71fbba4d16edd2e818ab0e49ae407d10a83318ad7c0`
 
 生成: `python scripts/audit-financial-quality.py --write`
 
@@ -12,19 +12,19 @@
 
 | 項目 | 件数 |
 | --- | ---: |
-| 企業 | 136 |
-| 期間 | 1082 |
-| 指標 | 5410 |
+| 企業 | 139 |
+| 期間 | 1101 |
+| 指標 | 5505 |
 | cash-flow override | 12 |
 
 ## 指標の検証状態
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `verified` | 3603 | 一次資料と値・算式を検証済み |
+| `verified` | 3660 | 一次資料と値・算式を検証済み |
 | `source-linked` | 3 | Sourceに紐付くがverifiedではない値 |
 | `needs-review` | 0 | 値はあるが再確認が必要 |
-| `missing` | 1804 | 欠損理由ステータスを持つ値なし指標 |
+| `missing` | 1842 | 欠損理由ステータスを持つ値なし指標 |
 
 ## FCF / Capex充足
 
@@ -33,7 +33,7 @@
 | `both-present` | 181 | FCF and Capex both have values |
 | `fcf-missing-only` | 0 | FCF is missing while Capex has a value |
 | `capex-missing-only` | 0 | Capex is missing while FCF has a value |
-| `both-missing` | 901 | FCF and Capex are both missing |
+| `both-missing` | 920 | FCF and Capex are both missing |
 
 ## Capex定義
 
@@ -47,18 +47,18 @@
 | `broader-non-current-assets` | 4 | A broader non-current/fixed/long-term asset cash-investment line |
 | `net-capex` | 28 | Capex or PP&E cash spending disclosed on a net basis |
 | `reit-or-real-estate-investment` | 13 | REIT or investment-property/real-estate investment definition |
-| `not-collected` | 890 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
+| `not-collected` | 909 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
 | `unclassified` | 0 | A value exists, but basis text does not safely map to another definition category |
 
 ## Operating Profit定義
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `direct-gaap-ifrs-operating-income` | 970 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
+| `direct-gaap-ifrs-operating-income` | 986 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
 | `ebit` | 2 | Reported EBIT used as the operating-profit measure |
 | `reconstructed-operating-income` | 26 | Atlas reconstructs operating income from reported operating line items |
 | `source-linked` | 1 | Value is retained as source-linked rather than verified |
-| `special-case` | 83 | Missing, period-derived, or otherwise not safely classified as a direct reported measure |
+| `special-case` | 86 | Missing, period-derived, or otherwise not safely classified as a direct reported measure |
 
 ## Adjusted / Non-GAAP FCF判定
 
@@ -67,14 +67,14 @@
 | `atlas-formula-aligned` | 8 | Adjusted/Non-GAAP label is present, but the disclosed formula is operating cash flow minus the same cash-Capex scope used by Atlas |
 | `atlas-definition-difference` | 0 | Adjusted/Non-GAAP FCF includes a definition difference such as sale proceeds, net Capex, incentives, or an additional scope component |
 | `unresolved` | 0 | Adjusted/Non-GAAP FCF is populated but basis text does not close the formula safely |
-| `not-applicable` | 1074 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
+| `not-applicable` | 1093 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
 
 ## 特殊比較フラグ
 
 | フラグ | 期間数 | 定義 |
 | --- | ---: | --- |
 | `goodwill-impairment` | 10 | Reported result includes or discusses goodwill impairment |
-| `discontinued-operations` | 30 | Continuing/discontinued-operation boundaries affect comparison |
+| `discontinued-operations` | 33 | Continuing/discontinued-operation boundaries affect comparison |
 | `non-consolidated-subsidiary` | 2 | Non-consolidated subsidiary company-only disclosure |
 | `reit` | 9 | REIT financial/capital-investment structure |
 | `reconstructed-operating-income` | 26 | Operating income is reconstructed |
@@ -99,7 +99,7 @@
 | `fcf-capex-scope-mismatch` | 0 | The populated FCF subtracts a cash-investment component outside the stored Capex value's scope |
 | `derived-single-quarter` | 24 | A single-quarter value is derived from cumulative periods |
 | `unclassified-capex-definition` | 0 | A populated Capex value remains definition-unclassified |
-| `special-operating-profit-definition` | 83 | Operating-profit definition is classified as a special case |
+| `special-operating-profit-definition` | 86 | Operating-profit definition is classified as a special case |
 
 ## 要確認キュー
 
@@ -123,6 +123,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | abb | ABB（エービービー） | 6 | 22 | 0 | 0 | 8 | 2 | 0 | 0 | 4 | discontinued-operations |
 | advanced-energy | アドバンスト・エナジー | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | discontinued-operations |
 | advantest | アドバンテスト | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
+| aehr-test | エアー・テスト・システムズ | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | air-liquide | Air Liquide（エア・リキード） | 2 | 10 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | — |
 | aixtron | アイクストロン | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | ajinomoto-fine-techno | 味の素ファインテクノ | 2 | 3 | 3 | 0 | 4 | 0 | 0 | 0 | 2 | non-consolidated-subsidiary |
@@ -163,6 +164,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | digital-realty | Digital Realty（デジタル・リアルティ） | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | disco | ディスコ | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | eaton | Eaton（イートン） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | reconstructed-operating-income, ppe-only, special-operating-profit-definition |
+| emcor | エムコア | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | discontinued-operations, special-operating-profit-definition |
 | entegris | Entegris（インテグリス） | 7 | 29 | 0 | 0 | 6 | 4 | 0 | 0 | 3 | ppe-only |
 | equinix | Equinix（エクイニクス） | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | reit |
 | ericsson | エリクソン | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
@@ -232,6 +234,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | sk-hynix | SK hynix（SKハイニックス） | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | special-operating-profit-definition |
 | smc | SMC | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | smic | SMIC（中芯国際） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | derived-single-quarter |
+| stella-chemifa | ステラケミファ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | stmicroelectronics | STMicroelectronics（STマイクロエレクトロニクス） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | net-basis-capex |
 | sumco | SUMCO | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | sumitomo-bakelite | 住友ベークライト | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |

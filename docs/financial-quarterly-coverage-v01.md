@@ -1,15 +1,15 @@
 # Financial quarterly coverage v0.1
 
-- Checked at: 2026-12-01
-- Registry companies: 150
+- Checked at: 2026-12-02
+- Registry companies: 153
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
-- Complete six quarters: 129
+- Complete six quarters: 131
 - Partial quarterly (1–5): 2
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
 - Annual only: 0
 - Private/no quarterly disclosure: 0
-- Needs review: 19
+- Needs review: 20
 
 ## Companies with six or more actual quarterly records
 
@@ -53,6 +53,7 @@
 - digital-realty
 - disco
 - eaton
+- emcor
 - entegris
 - equinix
 - ericsson
@@ -119,6 +120,7 @@
 - sk-hynix
 - smc
 - smic
+- stella-chemifa
 - stmicroelectronics
 - sumco
 - sumitomo-bakelite
@@ -150,6 +152,7 @@
 | abb | quarterly | 6 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.abb.com/global/en/news/139696/q3-2026-results) |
 | advanced-energy | quarterly | 6 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://ir.advancedenergy.com/media/document/dc4d55ca-c479-4834-a80e-73ab58172447/assets/AEIS_2026_Q3_Earnings_Press_Release.pdf?disposition=inline) |
 | advantest | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.advantest.com/document/ja/investors/ir-library/result/J_FR_FY2026_2Q.pdf) |
+| aehr-test | needs-review | 0 / 6 | — (—) | needs-review | 公式のFY2026年次連結損益原表とFY2025比較列を画像で確認し、営業損失を含む年次2件を収録。FY2027 Q1の公式HTMLは売上高・純利益を記載するが同期間の未調整営業利益原表が未取得。年次注記のFY2027開始日2026年6月27日と旧FY2026末2026年5月29日の間の移行期間、および決算期変更後四半期の接続資料も確認が必要。半期按分・純利益代用はしない。 | [official](https://www.aehr.com/download/34/) |
 | air-liquide | needs-review | 0 / 6 | — (—) | needs-review | 2026-10-29公表のQ3プレスリリース・活動報告は四半期売上高を開示。確認した半期・年次利益資料から同じ単独四半期の未調整営業利益、または同一定義の9か月累計営業利益を構成できていない。半期利益の按分は行わない。 | [official](https://www.airliquide.com/sites/airliquide.com/files/2026-02/air-liquide-pr-fy-2025-with-record-performance-and-confident-in-its-transformation-dynamic-air-liquide-confirms-its-growth-outlook.pdf) |
 | aixtron | quarterly | 6 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf) |
 | ajinomoto-fine-techno | needs-review | 0 / 6 | — (—) | needs-review | 子会社自身の単体四半期売上高・営業利益原表は取得未了。既存の2026年3月期単体年次は保持する。会社自身のニュース・合併基本方針と親会社の決算経路を確認したが、親会社連結値・セグメント値は代用しない。取得失敗や一覧未掲載を非開示とは断定しない。 | [official](https://www.ajinomoto.com/cms_wp_ajnmt_global/wp-content/uploads/pdf/2026_08_06_01E.pdf) |
@@ -195,6 +198,7 @@
 | digital-realty | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-reports-third-quarter-2026-results) |
 | disco | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.disco.co.jp/jp/ir/library/doc/fr/fr20261022.pdf) |
 | eaton | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.eaton.com/content/dam/eaton/company/investor-relations/quarterly-earnings/filings/2026/q3/q3-2026-earnings-complete.pdf) |
+| emcor | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://emcorgroup.com/application/files/4217/9321/1316/Final_Press_Release_-_09.30.26.pdf) |
 | entegris | quarterly | 7 / 6 | Q3 2026 (2026-09-26) | complete-six-quarters | — | [official](https://investor.entegris.com/news/news-details/2026/Entegris-Reports-Results-for-Third-Quarter-of-2026/default.aspx) |
 | equinix | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000178/a991eqix-q326xpr.htm) |
 | ericsson | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.ericsson.com/4a91e2/assets/local/investors/documents/financial-reports-and-filings/interim-reports-archive/2026/9month26-en.pdf) |
@@ -272,6 +276,7 @@
 | sk-hynix | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://news.skhynix.com/en/q3-2026-business-results/) |
 | smc | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://contents.xj-storage.jp/xcontents/AS00674b/1f2aeae3/ba5a/4b9b/8fd2/aa890abf4f51/140120261112575619.pdf) |
 | smic | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www1.hkexnews.hk/listedco/listconews/sehk/2026/1112/2026111200682.pdf) |
+| stella-chemifa | quarterly | 6 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.stella-chemifa.co.jp/ir/earning/files/kt_20261112.pdf) |
 | stmicroelectronics | quarterly | 7 / 6 | Q3 2026 (2026-09-26) | complete-six-quarters | — | [official](https://investors.st.com/static-files/45ff593c-4cd8-4804-8a32-47e7a308fe3b) |
 | sumco | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://ssl4.eir-parts.net/doc/3436/tdnet/2914354/00.pdf) |
 | sumitomo-bakelite | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.sumibe.co.jp/ir/library/result/files/2026/1104_01.pdf) |

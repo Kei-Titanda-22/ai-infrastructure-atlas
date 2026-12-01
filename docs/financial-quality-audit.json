@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "classificationRuleVersion": 8,
   "dataAsOf": "2026-12-02",
-  "inputDigestSha256": "3f53d0f7f5dc9c1acef0d431fe3ce7ec0a155ed3edd2a216fe88f6a89c5da8e4",
+  "inputDigestSha256": "61c0d54a20718548b313b71fbba4d16edd2e818ab0e49ae407d10a83318ad7c0",
   "inputs": {
     "historyFiles": [
       "src/data/financial-history.json",
@@ -67,7 +67,7 @@
       "src/data/financial-history-v05-batch23.json",
       "src/data/financial-history-v05-batch24.json"
     ],
-    "companyFiles": 150,
+    "companyFiles": 153,
     "cashFlowOverrides": 12
   },
   "definitions": {
@@ -133,17 +133,17 @@
     }
   },
   "summary": {
-    "companies": 136,
-    "periods": 1082,
-    "metrics": 5410,
+    "companies": 139,
+    "periods": 1101,
+    "metrics": 5505,
     "metricStatusCounts": {
-      "verified": 3603,
+      "verified": 3660,
       "source-linked": 3,
       "needs-review": 0,
-      "missing": 1804
+      "missing": 1842
     },
     "missingReasonCounts": {
-      "not-collected": 1804,
+      "not-collected": 1842,
       "primary-source-unchecked": 0,
       "not-calculable": 0,
       "not-disclosed": 0,
@@ -153,7 +153,7 @@
       "both-present": 181,
       "fcf-missing-only": 0,
       "capex-missing-only": 0,
-      "both-missing": 901
+      "both-missing": 920
     },
     "capexDefinitions": {
       "gross-productive-assets-cash-purchases": 8,
@@ -164,25 +164,25 @@
       "broader-non-current-assets": 4,
       "net-capex": 28,
       "reit-or-real-estate-investment": 13,
-      "not-collected": 890,
+      "not-collected": 909,
       "unclassified": 0
     },
     "operatingProfitDefinitions": {
-      "direct-gaap-ifrs-operating-income": 970,
+      "direct-gaap-ifrs-operating-income": 986,
       "ebit": 2,
       "reconstructed-operating-income": 26,
       "source-linked": 1,
-      "special-case": 83
+      "special-case": 86
     },
     "adjustedNonGaapFcfAssessments": {
       "atlas-formula-aligned": 8,
       "atlas-definition-difference": 0,
       "unresolved": 0,
-      "not-applicable": 1074
+      "not-applicable": 1093
     },
     "specialFlags": {
       "goodwill-impairment": 10,
-      "discontinued-operations": 30,
+      "discontinued-operations": 33,
       "non-consolidated-subsidiary": 2,
       "reit": 9,
       "reconstructed-operating-income": 26,
@@ -207,7 +207,7 @@
       "fcf-capex-scope-mismatch": 0,
       "derived-single-quarter": 24,
       "unclassified-capex-definition": 0,
-      "special-operating-profit-definition": 83
+      "special-operating-profit-definition": 86
     }
   },
   "actionQueues": {
@@ -503,6 +503,50 @@
         "atlas-definition-difference": 0,
         "unresolved": 0,
         "not-applicable": 9
+      },
+      "specialFlags": []
+    },
+    {
+      "companyId": "aehr-test",
+      "name": "Aehr Test Systems",
+      "japaneseName": "エアー・テスト・システムズ",
+      "periods": 2,
+      "metricStatusCounts": {
+        "verified": 6,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 4
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 2
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 2,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 2,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 2
       },
       "specialFlags": []
     },
@@ -2326,6 +2370,53 @@
       "specialFlags": [
         "reconstructed-operating-income",
         "ppe-only",
+        "special-operating-profit-definition"
+      ]
+    },
+    {
+      "companyId": "emcor",
+      "name": "EMCOR",
+      "japaneseName": "エムコア",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 6,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 3
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
+      },
+      "specialFlags": [
+        "discontinued-operations",
         "special-operating-profit-definition"
       ]
     },
@@ -5468,6 +5559,50 @@
       ]
     },
     {
+      "companyId": "stella-chemifa",
+      "name": "Stella Chemifa",
+      "japaneseName": "ステラケミファ",
+      "periods": 8,
+      "metricStatusCounts": {
+        "verified": 24,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 16
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 8
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 8,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 8,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 8
+      },
+      "specialFlags": []
+    },
+    {
       "companyId": "stmicroelectronics",
       "name": "STMicroelectronics",
       "japaneseName": "STMicroelectronics（STマイクロエレクトロニクス）",
@@ -7134,6 +7269,58 @@
       "periodType": "quarterly",
       "periodLabel": "FY2026 Q2",
       "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aehr-test-annual-2025-05-30-expansion-v01",
+      "companyId": "aehr-test",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-05-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aehr-test-annual-2026-05-29-expansion-v01",
+      "companyId": "aehr-test",
+      "periodType": "annual",
+      "periodLabel": "FY2026",
+      "endDate": "2026-05-29",
       "metricStatuses": {
         "revenue": "verified",
         "operatingProfit": "verified",
@@ -15102,6 +15289,249 @@
       "specialFlags": [
         "special-operating-profit-definition"
       ]
+    },
+    {
+      "id": "emcor-annual-2024-12-31-expansion-v01",
+      "companyId": "emcor",
+      "periodType": "annual",
+      "periodLabel": "2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "discontinued-operations",
+        "special-operating-profit-definition"
+      ]
+    },
+    {
+      "id": "emcor-quarterly-2025-03-31-expansion-v01",
+      "companyId": "emcor",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "emcor-quarterly-2025-06-30-expansion-v01",
+      "companyId": "emcor",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "emcor-quarterly-2025-09-30-expansion-v01",
+      "companyId": "emcor",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "emcor-annual-2025-12-31-expansion-v01",
+      "companyId": "emcor",
+      "periodType": "annual",
+      "periodLabel": "2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "discontinued-operations",
+        "special-operating-profit-definition"
+      ]
+    },
+    {
+      "id": "emcor-quarterly-2025-12-31-expansion-v01",
+      "companyId": "emcor",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "discontinued-operations",
+        "special-operating-profit-definition"
+      ]
+    },
+    {
+      "id": "emcor-quarterly-2026-03-31-expansion-v01",
+      "companyId": "emcor",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "emcor-quarterly-2026-06-30-expansion-v01",
+      "companyId": "emcor",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "emcor-quarterly-2026-09-30-expansion-v01",
+      "companyId": "emcor",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
     },
     {
       "id": "entegris-q1-2025",
@@ -29841,6 +30271,214 @@
       "companyId": "smic",
       "periodType": "quarterly",
       "periodLabel": "Q3 2026",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "stella-chemifa-annual-2025-03-31-expansion-v01",
+      "companyId": "stella-chemifa",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "stella-chemifa-quarterly-2025-06-30-expansion-v01",
+      "companyId": "stella-chemifa",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q1",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "stella-chemifa-quarterly-2025-09-30-expansion-v01",
+      "companyId": "stella-chemifa",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q2",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "stella-chemifa-quarterly-2025-12-31-expansion-v01",
+      "companyId": "stella-chemifa",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q3",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "stella-chemifa-annual-2026-03-31-expansion-v01",
+      "companyId": "stella-chemifa",
+      "periodType": "annual",
+      "periodLabel": "FY2026",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "stella-chemifa-quarterly-2026-03-31-expansion-v01",
+      "companyId": "stella-chemifa",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q4",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "stella-chemifa-quarterly-2026-06-30-expansion-v01",
+      "companyId": "stella-chemifa",
+      "periodType": "quarterly",
+      "periodLabel": "FY2027 Q1",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "stella-chemifa-quarterly-2026-09-30-expansion-v01",
+      "companyId": "stella-chemifa",
+      "periodType": "quarterly",
+      "periodLabel": "FY2027 Q2",
       "endDate": "2026-09-30",
       "metricStatuses": {
         "revenue": "verified",

@@ -22,11 +22,11 @@ assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
 for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
-assert.equal(companies.length, 150);
-assert.equal(batch.length, 285);
-assert.equal(financialHistory.length, 1082);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 136);
-assert.equal(coverage.length, 150);
+assert.equal(companies.length, 153);
+assert.equal(batch.length, 304);
+assert.equal(financialHistory.length, 1101);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 139);
+assert.equal(coverage.length, 153);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
 assert.equal(contract.identityOnlyCompanyIds.length, 14);
@@ -231,7 +231,34 @@ assert.equal(unitLabel(vat[0]),'スイスフラン・百万');
 assert.equal(coverage.find(r=>r.companyId==='vat-group').actualQuarterCount,0);
 assert.equal(coverage.find(r=>r.companyId==='vat-group').coverageStatus,'needs-review');
 assert.match(coverage.find(r=>r.companyId==='vat-group').blockerReason,/6か月|半期/);
-console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 50 registered, 36 with 285 financial records, 14 identity-only; Compare support unchanged.');
+const emcor=batch.filter(r=>r.companyId==='emcor');assert.equal(emcor.length,9);
+const emcorQ=emcor.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate));
+assert.deepEqual(emcorQ.map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[3867.372,318.756],[4304.4,415.212],[4301.529,405.696],[4513.121,573.754],[4628.233,403.845],[5154.892,547.34],[5541.52,545.792]]);
+for(const key of ['revenue','operatingProfit'])assert.equal(emcorQ.slice(0,4).reduce((s,r)=>s+Math.round(r.metrics[key].value*1000),0),Math.round(emcor.find(r=>r.periodType==='annual'&&r.periodLabel==='2025').metrics[key].value*1000));
+for(const p of contract.financialProvenance.filter(p=>p.recordId.startsWith('emcor-')))assert.equal(p.businessScopeBridge.discontinuedOperations,false,'UKsale reported in continuing group, not adjusted out');
+const stella=batch.filter(r=>r.companyId==='stella-chemifa');assert.equal(stella.length,8);
+const stellaQ=stella.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate));
+assert.deepEqual(stellaQ.map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[8795,1222],[9362,1277],[8806,1078],[9836,1067],[9754,1242],[11086,1127]]);
+for(const key of ['revenue','operatingProfit'])assert.equal(stellaQ.slice(0,4).reduce((s,r)=>s+r.metrics[key].value,0),stella.find(r=>r.periodLabel==='FY2026'&&r.periodType==='annual').metrics[key].value);
+for(const p of contract.financialProvenance.filter(p=>/^(emcor|stella-chemifa)-/.test(p.recordId)&&p.calculation)){
+ assert.equal(p.references.length,2,'both exact cumulative endpoints retained');
+ for(const key of ['revenue','operatingProfit'])assert.equal(p.calculation[key].minuend-p.calculation[key].subtrahend,p.calculation[key].result);
+ assert.equal(p.calculation.sameFiscalYearBasisScope,true);
+ assert.notEqual(p.references[0].originalSha256,p.references[1].originalSha256);
+}
+const aehr=batch.filter(r=>r.companyId==='aehr-test');assert.equal(aehr.length,2);
+assert.ok(aehr.every(r=>r.periodType==='annual'&&r.accountingBasis==='US GAAP, consolidated'));
+assert.deepEqual(aehr.sort((a,b)=>a.endDate.localeCompare(b.endDate)).map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[58.968,-5.677],[50.001,-14.149]]);
+assert.equal(coverage.find(r=>r.companyId==='aehr-test').coverageStatus,'needs-review');
+assert.equal(coverage.find(r=>r.companyId==='aehr-test').actualQuarterCount,0);
+for(const r of aehr)assert.equal(contract.financialProvenance.find(p=>p.recordId===r.id).fiscalBoundary.days,364);
+for(const id of ['teradyne','onto-innovation']){
+ assert.equal((await read('src/data/companies/'+id+'.json')).country,'United States','actual issuer jurisdiction/location replaces copied Germany');
+ const p=contract.profileMetadataCorrections.find(p=>p.companyId===id);
+ assert.equal(p.before,'Germany');assert.equal(p.after,'United States');assert.equal(p.legalCountry,'US');
+ assert.match(p.originalSha256,/^[a-f0-9]{64}$/);
+}
+console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 53 registered, 39 with 304 financial records, 14 identity-only; Compare support unchanged.');
 
 if (process.argv.includes('--dist')) {
   const financialsHtml = await readFile(resolve(root, 'dist/financials/index.html'), 'utf8');
