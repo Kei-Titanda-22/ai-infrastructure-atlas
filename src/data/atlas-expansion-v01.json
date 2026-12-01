@@ -933,6 +933,7 @@
     "hoya",
     "inventec",
     "ipg-photonics",
+    "kanto-denka-kogyo",
     "kyec",
     "lite-on",
     "microsoft",
@@ -1097,6 +1098,14 @@
     "ipg-photonics-quarterly-2026-03-31-expansion-v01",
     "ipg-photonics-quarterly-2026-06-30-expansion-v01",
     "ipg-photonics-quarterly-2026-09-30-expansion-v01",
+    "kanto-denka-kogyo-annual-2025-03-31-expansion-v01",
+    "kanto-denka-kogyo-quarterly-2025-06-30-expansion-v01",
+    "kanto-denka-kogyo-quarterly-2025-09-30-expansion-v01",
+    "kanto-denka-kogyo-quarterly-2025-12-31-expansion-v01",
+    "kanto-denka-kogyo-annual-2026-03-31-expansion-v01",
+    "kanto-denka-kogyo-quarterly-2026-03-31-expansion-v01",
+    "kanto-denka-kogyo-quarterly-2026-06-30-expansion-v01",
+    "kanto-denka-kogyo-quarterly-2026-09-30-expansion-v01",
     "microsoft-annual-2025-06-30-expansion-v01",
     "microsoft-quarterly-2025-06-30-expansion-v01",
     "microsoft-quarterly-2025-09-30-expansion-v01",
@@ -1204,6 +1213,7 @@
     "ttm-technologies-quarterly-2026-03-30-expansion-v01",
     "ttm-technologies-quarterly-2026-06-29-expansion-v01",
     "ttm-technologies-quarterly-2026-09-28-expansion-v01",
+    "ultra-clean-annual-2024-12-27-expansion-v01",
     "ultra-clean-quarterly-2025-06-27-expansion-v01",
     "ultra-clean-quarterly-2025-09-26-expansion-v01",
     "ultra-clean-annual-2025-12-26-expansion-v01",
@@ -20040,6 +20050,496 @@
           }
         }
       ]
+    },
+    {
+      "recordId": "kanto-denka-kogyo-quarterly-2025-06-30-expansion-v01",
+      "originalRevenue": "15143",
+      "originalOperatingIncome": "779",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "KantoDenkaandconsolidatedsubsidiaries, as reported. No parent or segment substitution; no discontinued-business mixing identified in adopted statement columns.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "前第1四半期連結累計期間 自2025年4月1日至2025年6月30日",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2027-q1-results-v4",
+          "originalSha256": "fe1be460d065de3a3b666accdb1d0c158f13f54e7c8dbfaa515bf1e95e479fc7",
+          "position": {
+            "pdfPhysicalPage": 8,
+            "printedPage": 6,
+            "tableTitle": "四半期連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "前第1四半期連結累計期間 自2025年4月1日至2025年6月30日"
+          },
+          "originalValues": {
+            "revenue": 15143,
+            "operatingProfit": 779
+          }
+        }
+      ],
+      "annualCorrectionReview": {
+        "sourcePath": "sources/kanto-denka-kogyo/fy2025-annual-correction-v4/original.pdf",
+        "sha256": "74ce710ff63f33b2704d42c053bdaeae8a87ad3814afdb06014dcfe86fbb162a",
+        "physicalPage": 2,
+        "printedPage": null,
+        "effect": "June23,2025 correction changes segment assets; adopted consolidated sales62351 and operatingprofit4272 unchanged before/after and in FY2026 comparative."
+      }
+    },
+    {
+      "recordId": "kanto-denka-kogyo-quarterly-2025-09-30-expansion-v01",
+      "originalRevenue": "15698",
+      "originalOperatingIncome": "36",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "KantoDenkaandconsolidatedsubsidiaries, as reported. No parent or segment substitution; no discontinued-business mixing identified in adopted statement columns.",
+      "method": "same-year-cumulative-difference",
+      "adoptedColumn": "前中間連結会計期間 自2025年4月1日至2025年9月30日",
+      "calculation": {
+        "revenue": {
+          "upper": 30841,
+          "lower": 15143,
+          "expression": "30841-15143=15698"
+        },
+        "operatingProfit": {
+          "upper": 815,
+          "lower": 779,
+          "expression": "815-779=36"
+        },
+        "upperEndpoint": "26h1",
+        "lowerEndpoint": "26q1",
+        "sameYearBasisScopeUnit": true
+      },
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2027-h1-results-v4",
+          "originalSha256": "f0762f015c9b3d0bc89207a3b94840e85cf28b56fcdc27f687b997b2e022c966",
+          "position": {
+            "pdfPhysicalPage": 8,
+            "printedPage": 6,
+            "tableTitle": "中間連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "前中間連結会計期間 自2025年4月1日至2025年9月30日"
+          },
+          "originalValues": {
+            "revenue": 30841,
+            "operatingProfit": 815
+          }
+        },
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2027-q1-results-v4",
+          "originalSha256": "fe1be460d065de3a3b666accdb1d0c158f13f54e7c8dbfaa515bf1e95e479fc7",
+          "position": {
+            "pdfPhysicalPage": 8,
+            "printedPage": 6,
+            "tableTitle": "四半期連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "前第1四半期連結累計期間 自2025年4月1日至2025年6月30日"
+          },
+          "originalValues": {
+            "revenue": 15143,
+            "operatingProfit": 779
+          }
+        }
+      ],
+      "annualCorrectionReview": {
+        "sourcePath": "sources/kanto-denka-kogyo/fy2025-annual-correction-v4/original.pdf",
+        "sha256": "74ce710ff63f33b2704d42c053bdaeae8a87ad3814afdb06014dcfe86fbb162a",
+        "physicalPage": 2,
+        "printedPage": null,
+        "effect": "June23,2025 correction changes segment assets; adopted consolidated sales62351 and operatingprofit4272 unchanged before/after and in FY2026 comparative."
+      }
+    },
+    {
+      "recordId": "kanto-denka-kogyo-quarterly-2025-12-31-expansion-v01",
+      "originalRevenue": "15868",
+      "originalOperatingIncome": "1793",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "KantoDenkaandconsolidatedsubsidiaries, as reported. No parent or segment substitution; no discontinued-business mixing identified in adopted statement columns.",
+      "method": "same-year-cumulative-difference",
+      "adoptedColumn": "当第3四半期連結累計期間 自2025年4月1日至2025年12月31日",
+      "calculation": {
+        "revenue": {
+          "upper": 46709,
+          "lower": 30841,
+          "expression": "46709-30841=15868"
+        },
+        "operatingProfit": {
+          "upper": 2608,
+          "lower": 815,
+          "expression": "2608-815=1793"
+        },
+        "upperEndpoint": "26m9",
+        "lowerEndpoint": "26h1",
+        "sameYearBasisScopeUnit": true
+      },
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2026-q3-results-v4",
+          "originalSha256": "bf01812c61dfd26d897d752d557eaeed80bce7c1e3741e3cbdd8afd00f43e375",
+          "position": {
+            "pdfPhysicalPage": 8,
+            "printedPage": 6,
+            "tableTitle": "四半期連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "当第3四半期連結累計期間 自2025年4月1日至2025年12月31日"
+          },
+          "originalValues": {
+            "revenue": 46709,
+            "operatingProfit": 2608
+          }
+        },
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2027-h1-results-v4",
+          "originalSha256": "f0762f015c9b3d0bc89207a3b94840e85cf28b56fcdc27f687b997b2e022c966",
+          "position": {
+            "pdfPhysicalPage": 8,
+            "printedPage": 6,
+            "tableTitle": "中間連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "前中間連結会計期間 自2025年4月1日至2025年9月30日"
+          },
+          "originalValues": {
+            "revenue": 30841,
+            "operatingProfit": 815
+          }
+        }
+      ],
+      "annualCorrectionReview": {
+        "sourcePath": "sources/kanto-denka-kogyo/fy2025-annual-correction-v4/original.pdf",
+        "sha256": "74ce710ff63f33b2704d42c053bdaeae8a87ad3814afdb06014dcfe86fbb162a",
+        "physicalPage": 2,
+        "printedPage": null,
+        "effect": "June23,2025 correction changes segment assets; adopted consolidated sales62351 and operatingprofit4272 unchanged before/after and in FY2026 comparative."
+      }
+    },
+    {
+      "recordId": "kanto-denka-kogyo-quarterly-2026-03-31-expansion-v01",
+      "originalRevenue": "18691",
+      "originalOperatingIncome": "2870",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "KantoDenkaandconsolidatedsubsidiaries, as reported. No parent or segment substitution; no discontinued-business mixing identified in adopted statement columns.",
+      "method": "same-year-cumulative-difference",
+      "adoptedColumn": "当連結会計年度 自2025年4月1日至2026年3月31日",
+      "calculation": {
+        "revenue": {
+          "upper": 65400,
+          "lower": 46709,
+          "expression": "65400-46709=18691"
+        },
+        "operatingProfit": {
+          "upper": 5478,
+          "lower": 2608,
+          "expression": "5478-2608=2870"
+        },
+        "upperEndpoint": "26fy",
+        "lowerEndpoint": "26m9",
+        "sameYearBasisScopeUnit": true
+      },
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2026-annual-results-v4",
+          "originalSha256": "538c0f529d6d81330c3d57cdf35c3c474b02fd55d18f8076b2fa10be9b2cb0bb",
+          "position": {
+            "pdfPhysicalPage": 10,
+            "printedPage": 8,
+            "tableTitle": "連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "当連結会計年度 自2025年4月1日至2026年3月31日"
+          },
+          "originalValues": {
+            "revenue": 65400,
+            "operatingProfit": 5478
+          }
+        },
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2026-q3-results-v4",
+          "originalSha256": "bf01812c61dfd26d897d752d557eaeed80bce7c1e3741e3cbdd8afd00f43e375",
+          "position": {
+            "pdfPhysicalPage": 8,
+            "printedPage": 6,
+            "tableTitle": "四半期連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "当第3四半期連結累計期間 自2025年4月1日至2025年12月31日"
+          },
+          "originalValues": {
+            "revenue": 46709,
+            "operatingProfit": 2608
+          }
+        }
+      ],
+      "annualCorrectionReview": {
+        "sourcePath": "sources/kanto-denka-kogyo/fy2025-annual-correction-v4/original.pdf",
+        "sha256": "74ce710ff63f33b2704d42c053bdaeae8a87ad3814afdb06014dcfe86fbb162a",
+        "physicalPage": 2,
+        "printedPage": null,
+        "effect": "June23,2025 correction changes segment assets; adopted consolidated sales62351 and operatingprofit4272 unchanged before/after and in FY2026 comparative."
+      }
+    },
+    {
+      "recordId": "kanto-denka-kogyo-quarterly-2026-06-30-expansion-v01",
+      "originalRevenue": "19774",
+      "originalOperatingIncome": "3979",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "KantoDenkaandconsolidatedsubsidiaries, as reported. No parent or segment substitution; no discontinued-business mixing identified in adopted statement columns.",
+      "method": "standalone-three-month-column",
+      "adoptedColumn": "当第1四半期連結累計期間 自2026年4月1日至2026年6月30日",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2027-q1-results-v4",
+          "originalSha256": "fe1be460d065de3a3b666accdb1d0c158f13f54e7c8dbfaa515bf1e95e479fc7",
+          "position": {
+            "pdfPhysicalPage": 8,
+            "printedPage": 6,
+            "tableTitle": "四半期連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "当第1四半期連結累計期間 自2026年4月1日至2026年6月30日"
+          },
+          "originalValues": {
+            "revenue": 19774,
+            "operatingProfit": 3979
+          }
+        }
+      ],
+      "annualCorrectionReview": {
+        "sourcePath": "sources/kanto-denka-kogyo/fy2025-annual-correction-v4/original.pdf",
+        "sha256": "74ce710ff63f33b2704d42c053bdaeae8a87ad3814afdb06014dcfe86fbb162a",
+        "physicalPage": 2,
+        "printedPage": null,
+        "effect": "June23,2025 correction changes segment assets; adopted consolidated sales62351 and operatingprofit4272 unchanged before/after and in FY2026 comparative."
+      }
+    },
+    {
+      "recordId": "kanto-denka-kogyo-quarterly-2026-09-30-expansion-v01",
+      "originalRevenue": "24631",
+      "originalOperatingIncome": "5469",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "KantoDenkaandconsolidatedsubsidiaries, as reported. No parent or segment substitution; no discontinued-business mixing identified in adopted statement columns.",
+      "method": "same-year-cumulative-difference",
+      "adoptedColumn": "当中間連結会計期間 自2026年4月1日至2026年9月30日",
+      "calculation": {
+        "revenue": {
+          "upper": 44405,
+          "lower": 19774,
+          "expression": "44405-19774=24631"
+        },
+        "operatingProfit": {
+          "upper": 9448,
+          "lower": 3979,
+          "expression": "9448-3979=5469"
+        },
+        "upperEndpoint": "27h1",
+        "lowerEndpoint": "27q1",
+        "sameYearBasisScopeUnit": true
+      },
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2027-h1-results-v4",
+          "originalSha256": "f0762f015c9b3d0bc89207a3b94840e85cf28b56fcdc27f687b997b2e022c966",
+          "position": {
+            "pdfPhysicalPage": 8,
+            "printedPage": 6,
+            "tableTitle": "中間連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "当中間連結会計期間 自2026年4月1日至2026年9月30日"
+          },
+          "originalValues": {
+            "revenue": 44405,
+            "operatingProfit": 9448
+          }
+        },
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2027-q1-results-v4",
+          "originalSha256": "fe1be460d065de3a3b666accdb1d0c158f13f54e7c8dbfaa515bf1e95e479fc7",
+          "position": {
+            "pdfPhysicalPage": 8,
+            "printedPage": 6,
+            "tableTitle": "四半期連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "当第1四半期連結累計期間 自2026年4月1日至2026年6月30日"
+          },
+          "originalValues": {
+            "revenue": 19774,
+            "operatingProfit": 3979
+          }
+        }
+      ],
+      "annualCorrectionReview": {
+        "sourcePath": "sources/kanto-denka-kogyo/fy2025-annual-correction-v4/original.pdf",
+        "sha256": "74ce710ff63f33b2704d42c053bdaeae8a87ad3814afdb06014dcfe86fbb162a",
+        "physicalPage": 2,
+        "printedPage": null,
+        "effect": "June23,2025 correction changes segment assets; adopted consolidated sales62351 and operatingprofit4272 unchanged before/after and in FY2026 comparative."
+      }
+    },
+    {
+      "recordId": "kanto-denka-kogyo-annual-2026-03-31-expansion-v01",
+      "originalRevenue": "65400",
+      "originalOperatingIncome": "5478",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "KantoDenkaandconsolidatedsubsidiaries, as reported. No parent or segment substitution; no discontinued-business mixing identified in adopted statement columns.",
+      "method": "standalone-annual-column",
+      "adoptedColumn": "当連結会計年度 自2025年4月1日至2026年3月31日",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2026-annual-results-v4",
+          "originalSha256": "538c0f529d6d81330c3d57cdf35c3c474b02fd55d18f8076b2fa10be9b2cb0bb",
+          "position": {
+            "pdfPhysicalPage": 10,
+            "printedPage": 8,
+            "tableTitle": "連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "当連結会計年度 自2025年4月1日至2026年3月31日"
+          },
+          "originalValues": {
+            "revenue": 65400,
+            "operatingProfit": 5478
+          }
+        }
+      ],
+      "annualCorrectionReview": {
+        "sourcePath": "sources/kanto-denka-kogyo/fy2025-annual-correction-v4/original.pdf",
+        "sha256": "74ce710ff63f33b2704d42c053bdaeae8a87ad3814afdb06014dcfe86fbb162a",
+        "physicalPage": 2,
+        "printedPage": null,
+        "effect": "June23,2025 correction changes segment assets; adopted consolidated sales62351 and operatingprofit4272 unchanged before/after and in FY2026 comparative."
+      }
+    },
+    {
+      "recordId": "kanto-denka-kogyo-annual-2025-03-31-expansion-v01",
+      "originalRevenue": "62351",
+      "originalOperatingIncome": "4272",
+      "originalUnit": "JPY million",
+      "reportedAccountingBasis": "Japanese GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "KantoDenkaandconsolidatedsubsidiaries, as reported. No parent or segment substitution; no discontinued-business mixing identified in adopted statement columns.",
+      "method": "standalone-annual-column",
+      "adoptedColumn": "前連結会計年度 自2024年4月1日至2025年3月31日",
+      "calculation": null,
+      "uncertainties": [],
+      "references": [
+        {
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2026-annual-results-v4",
+          "originalSha256": "538c0f529d6d81330c3d57cdf35c3c474b02fd55d18f8076b2fa10be9b2cb0bb",
+          "position": {
+            "pdfPhysicalPage": 10,
+            "printedPage": 8,
+            "tableTitle": "連結損益計算書",
+            "exactRows": [
+              "売上高",
+              "営業利益"
+            ],
+            "exactAdoptedColumn": "前連結会計年度 自2024年4月1日至2025年3月31日"
+          },
+          "originalValues": {
+            "revenue": 62351,
+            "operatingProfit": 4272
+          }
+        }
+      ],
+      "annualCorrectionReview": {
+        "sourcePath": "sources/kanto-denka-kogyo/fy2025-annual-correction-v4/original.pdf",
+        "sha256": "74ce710ff63f33b2704d42c053bdaeae8a87ad3814afdb06014dcfe86fbb162a",
+        "physicalPage": 2,
+        "printedPage": null,
+        "effect": "June23,2025 correction changes segment assets; adopted consolidated sales62351 and operatingprofit4272 unchanged before/after and in FY2026 comparative."
+      }
+    },
+    {
+      "recordId": "ultra-clean-annual-2024-12-27-expansion-v01",
+      "originalRevenue": "2097.6",
+      "originalOperatingIncome": "91.2",
+      "originalUnit": "USD million",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "UltraCleanHoldingsandconsolidatedsubsidiaries; reported unadjusted operations before interest/other/tax.",
+      "method": "standalone-annual-column",
+      "adoptedColumn": "Year Ended / December 27, 2024",
+      "calculation": null,
+      "uncertainties": [
+        "Form10K first-publication date not independently established; publishedAt null. The existing dated FY2025 earnings release corroborates the FY2024 amounts, while this10K resolves the52-week boundary."
+      ],
+      "references": [
+        {
+          "sourceId": "ultra-clean-expansion-v01-fy2025-form10k-v5",
+          "originalSha256": "e988df8fa60aac2be0b592813e4e897084ee9049d985010092b3485b315c9a15",
+          "position": {
+            "pdfPhysicalPage": 50,
+            "printedPage": 48,
+            "tableTitle": "Consolidated Statements of Operations",
+            "exactRows": [
+              "Total revenues",
+              "Income (loss) from operations"
+            ],
+            "exactAdoptedColumn": "Year Ended / December 27, 2024"
+          },
+          "originalValues": {
+            "revenue": 2097.6,
+            "operatingProfit": 91.2
+          }
+        }
+      ],
+      "fiscalBoundary": {
+        "pdfPhysicalPage": 34,
+        "printedPage": 33,
+        "definition": "Fiscal2025,2024and2023eachcontained52weeks; priorannualendsDecember29,2023andcurrentendsDecember27,2024.",
+        "startDerivation": "2023-12-29+1day=2023-12-30",
+        "days": 364
+      }
     }
   ],
   "baselineFinancialShardSha256": {
@@ -20140,6 +20640,7 @@
     "hewlett-packard-enterprise",
     "hoya",
     "ipg-photonics",
+    "kanto-denka-kogyo",
     "microsoft",
     "mitsubishi-chemical-group",
     "mitsui-chemicals",

@@ -1360,7 +1360,7 @@
       }
     ]
   },
-  "activeResultSection": "secondRegistrationCohort",
+  "activeResultSection": "thirdRegistrationCohort",
   "secondRegistrationCohort": {
     "recordedAt": "2026-12-01T03:19:39.349406+00:00",
     "supersedesFinalProductResults": true,
@@ -1765,6 +1765,340 @@
         "path": "sources/nlight/2026-q3-release-v3/original.pdf",
         "bytes": 361744,
         "sha256": "6799f8da28678a7b3c46e3a3a9ebc3e4543a015e19fcad2272c0ac11da820ff3"
+      }
+    ]
+  },
+  "thirdRegistrationCohort": {
+    "recordedAt": "2026-12-01T10:33:52.837919+00:00",
+    "priorResults": "Top-level first cohort and secondRegistrationCohort retained as historical build snapshots. Final product results for this commit are thirdRegistrationCohort.",
+    "registration": {
+      "addedCompany": "kanto-denka-kogyo",
+      "addedRecords": 9,
+      "addedRecordScope": "Kanto Denka6 standalone quarters and2 annual periods; Ultra CleanFY2024annual1. Previous256 rows unchanged.",
+      "registered": 47,
+      "financiallyRegistered": 33,
+      "identityOnly": 14,
+      "adoptedFinancialRecords": 265,
+      "quarterly": 201,
+      "annual": 64,
+      "totalCompanies": 147,
+      "totalFinancialRecords": 1062,
+      "coverage": {
+        "complete-six-quarters": 127,
+        "needs-review": 18,
+        "partial-quarterly": 2
+      }
+    },
+    "sourceCorpus": {
+      "companies": 36,
+      "documents": 233,
+      "formats": {
+        "original-pdf": 199,
+        "official-original-html": 34
+      },
+      "uniqueOriginalSha256": 233,
+      "uniqueOriginalBytes": 190583849
+    },
+    "build": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "lockfileSha256": "68bccf4cd414b45c7f99b582c6eb46457afd002087e70994ca2e085838997f4b",
+      "kind": "Two successful clean pipelines; Pagefind output subdirectories precreated after Astro. Not two standard npm run build successes.",
+      "inputCount": 535,
+      "inputDigest": "30406e17c9adb496dff03bc44a0ae15a156d30f7296856ae691273c975d10e55",
+      "gateInputDigest": "aabec9aa1ff8d356a34f58c0fad9e8e1d2334bf31b603b8014844df6988225d7",
+      "maps": [
+        "continuation-v01/validation-v05/pipeline-1-map.json",
+        "continuation-v01/validation-v05/pipeline-2-map.json"
+      ],
+      "freeze": 101,
+      "companyDetails": 147,
+      "routes": 257,
+      "pagefindUrls": 152,
+      "commonJsCss": 14,
+      "distFiles": 462,
+      "compareBytes": 1323969,
+      "compareSha256": "5aa869c7ca792a7ff70600032abb5b1f93e185176e31cd01f5a0b96eaa64d06e",
+      "compareLimit": 1387986
+    },
+    "validation": {
+      "formalValidate": "success after final fixture/input/manifest edits; third-cohort-final-formal-validate-v05.log. No standard build success is inferred from validate.",
+      "formalSecretScan": "success via unchanged formal validate scanner",
+      "generatedHtml": "All33 new financially registered companies and265 histories mechanically checked; original100 regression retained;14 identity-only profiles do not invent finance.",
+      "triage": "779 judgments and87 ordered samples unchanged",
+      "preview": "Kanto Denka and Ultra Clean at1024/390/360:6 matching quarter points,8 history rows and8 source links each; observed font-loaded label overlap0, document overflow0, site console errors0. External source targets not opened in Preview. Earlier operation QA inherited only in raw-identical common14 JS/CSS/chart/Compare101 scope."
+    },
+    "differences": {
+      "compareOnDemand": "All101 raw identical to second cohort. Original two freshness transitions and v17 limited shell restoration gates retained.",
+      "diagnostic": "Only financial-company-ID registry attribute grows18B versus second cohort,439B versus original baseline. Exact limited restoration reproduces baseline complete raw SHA; financial payload unchanged.",
+      "oldCompanyDetails": "Only one439B financial registry attribute, plus original unchanged-deadline freshness spans for Fujikura/TSMC. Exact restoration reproduces100/100 baseline raw SHAs.",
+      "commonJsCss": "14/14 raw byte-identical to baseline",
+      "pagefind": "152 URL set and decoded search fragment contents match; one same-name raw entry JSON and three auxiliary files only on each side remain."
+    },
+    "limitations": [
+      "Expansion remains incomplete:53 selected companies unregistered.",
+      "Full100 legal/former-name/parent/business Evidence audit is incomplete; GLEIF names are candidates, not automatic approval.",
+      "New Compare Evidence support remains0; original100 contract retained.",
+      "Ultra CleanFY2024period boundary from52-week10-Kconfirmed; exact first publication date of that10-K not established and remains null.",
+      "Kanto canonical companyId is kanto-denka-kogyo; earlier kanto-denka acquisition folder is an evidence alias only.",
+      "Historical generated Python cache mismatch retained in original-index-preservation-v02; no original PDF/HTML or old index/sidecar rewritten.",
+      "No Linux PR CI, PR creation, push, merge or publication."
+    ],
+    "evidenceFiles": [
+      {
+        "path": "continuation-v01/diagnostic-registration-exact-diff-v05.json",
+        "bytes": 3284,
+        "sha256": "f2f51c6738aeaf705ea6511f7c66182c4ed11b656c5401ba55cef4e942cb4c0c"
+      },
+      {
+        "path": "continuation-v01/final-pipeline-independent-comparison-v05.json",
+        "bytes": 4701,
+        "sha256": "ffe4b37a42abd5a5e9d8a29dc0530287069833ada08d44bfc7e272ee302586fc"
+      },
+      {
+        "path": "continuation-v01/kanto-evidence-namespace-resolution-v05.json",
+        "bytes": 573,
+        "sha256": "c135eefadd8df2acb4d48ba6c400f08fe4d256de4a46fd047306151d3ad3cc24"
+      },
+      {
+        "path": "continuation-v01/old-100-detail-exact-restoration-v04.json",
+        "bytes": 59320,
+        "sha256": "8b246f8c3e8bf89fd8cce87d4b5510b41d4789195333aedebbbcca5c096136ca"
+      },
+      {
+        "path": "continuation-v01/preview-byte-verification-v04.json",
+        "bytes": 193221,
+        "sha256": "8bf97e5dc2490f7a68d9869c7dcad87ca747878c7a06427277d5610694dca9a1"
+      },
+      {
+        "path": "continuation-v01/preview-qa-third-cohort-v05.json",
+        "bytes": 4483,
+        "sha256": "4af67f16af1c4ec4fd2881e14bc4f0b484ae7e44ad2e2600ae1e49c8fd7c2592"
+      },
+      {
+        "path": "continuation-v01/source-catalogue-v07.json",
+        "bytes": 557597,
+        "sha256": "318e2cde6120c300059d99893067ae6ea5b5f02112b3484349596a613a369fbc"
+      },
+      {
+        "path": "continuation-v01/third-cohort-atlas-v05.log",
+        "bytes": 200,
+        "sha256": "1aa742932c9b0f13af85ac217dd59bfb2c0bbecadfb19f2accc843a9e6074e90"
+      },
+      {
+        "path": "continuation-v01/third-cohort-chart-label-v05.log",
+        "bytes": 92,
+        "sha256": "6be62faefb175edb446ad6932c48b633ae49930276717c79d9b39c3cdc5fc641"
+      },
+      {
+        "path": "continuation-v01/third-cohort-data-gate-v05.log",
+        "bytes": 344,
+        "sha256": "69ecbd19a559ca862ad0146f5d87e68dbdf46fbff4024c4040947f02cbd09435"
+      },
+      {
+        "path": "continuation-v01/third-cohort-formal-validate-v05.log",
+        "bytes": 9793,
+        "sha256": "e2538b939db1da2ab4074a6c6c991d47d1c4e705d0712c1627ceaa7647c5a055"
+      },
+      {
+        "path": "continuation-v01/third-cohort-generated-html-v05.log",
+        "bytes": 517,
+        "sha256": "15bed7e4c66d066a0041be10f9f04ba11f307165edf85b00fd9fdc775ecf61a7"
+      },
+      {
+        "path": "continuation-v01/third-cohort-nine-period-adoption-v05.json",
+        "bytes": 71852,
+        "sha256": "115d7fb54a6dc138f12386bbf7d7a30f6f3df3bd34e9b09109f6b803e127eac9"
+      },
+      {
+        "path": "continuation-v01/third-cohort-search-v05.log",
+        "bytes": 382,
+        "sha256": "a92d6d7e8eb4af454a206794118a4c872365c2b82a7ff110aba800770e80aba1"
+      },
+      {
+        "path": "continuation-v01/triage-decision-preservation-v06.json",
+        "bytes": 387,
+        "sha256": "46b76750b48b7723e4ebfec061f9d61c1df57d44493eabbd04bda261bdea3fab"
+      },
+      {
+        "path": "continuation-v01/validation-v05/environment-stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/validation-v05/environment.json",
+        "bytes": 1217,
+        "sha256": "571f5026dbd594cc64b371f65ea1d70950e8a0a8df2957522aae084b2a1c8746"
+      },
+      {
+        "path": "continuation-v01/validation-v05/final-gate-input.json",
+        "bytes": 7552,
+        "sha256": "7c4d702ad7a0a201661b4df99c3e959ee6d1882d994c22e03b1b823af73f0323"
+      },
+      {
+        "path": "continuation-v01/validation-v05/final-input.json",
+        "bytes": 62548,
+        "sha256": "8d60bb4f095e0ec2e72f6f7206816ea0dc10a4e2243edaa39632702040372990"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-1-astro.log",
+        "bytes": 20029,
+        "sha256": "c3731b3debf73b8afea85732dc22d57c5e83d66046086c34451b13840a751c7a"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-1-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "3873077c737950d893b736d6b274c62e05d6b210588ea13a9fcd58c4b9068c72"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-1-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-1-map.json",
+        "bytes": 178191,
+        "sha256": "9744084001eaca54f88c3e711706577ff030899776e77cc12935f110178b548e"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-1-pagefind-fragments.json",
+        "bytes": 4285164,
+        "sha256": "f86530498989bf7f56d6b1dd2de74b4951425fb2e5ca7e6168c37aa97e2dddc4"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-1-pagefind.log",
+        "bytes": 10121,
+        "sha256": "ef653e879cf2b65571f24f9c7f34056ceb159533958e9aa01de1c0c768f41651"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-1-stages.json",
+        "bytes": 612,
+        "sha256": "e017ab5820a5cc76c1ade7b6e014a88d508ceb4282ff9bd1f63703cd9e8c3346"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-2-astro.log",
+        "bytes": 20025,
+        "sha256": "b99afb3f9c9f8973b2792418808df98dd6b5a5d54db3a4125912e400ef56eb71"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-2-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "b6f8f8ca66f323abb7f78a5627f82fa1d86698fad02dfdc529a82ffc4bcf240b"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-2-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-2-map.json",
+        "bytes": 178191,
+        "sha256": "ca67add5680270fb7a1e0d2b1f071ba3c84d1352a927b900721c07c8d831d923"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-2-pagefind-fragments.json",
+        "bytes": 4285164,
+        "sha256": "f86530498989bf7f56d6b1dd2de74b4951425fb2e5ca7e6168c37aa97e2dddc4"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-2-pagefind.log",
+        "bytes": 10121,
+        "sha256": "6606921e8d7ac7b4c2be374be163ad1dcd2fafefabc5db7b40e3223c7155d96d"
+      },
+      {
+        "path": "continuation-v01/validation-v05/pipeline-2-stages.json",
+        "bytes": 612,
+        "sha256": "1b6685cc8029c0bf9457cb1b596b5291c9d412e8016487a54c7a6dc29721ebf0"
+      },
+      {
+        "path": "review-images/kanto-denka-kogyo-fy2025-annual-correction-v4-p2-v5.png",
+        "bytes": 158263,
+        "sha256": "6f6b656d3900af89a0dffdc147c69ad92b75f7f67d5ec448333a1aa7ec640855"
+      },
+      {
+        "path": "review-images/kanto-denka-kogyo-fy2026-annual-results-v4-p10-v5.png",
+        "bytes": 149021,
+        "sha256": "fd560e49bd13a0191d3c005b092e34bb181943d80a676af7e7fd5a138804982b"
+      },
+      {
+        "path": "review-images/kanto-denka-kogyo-fy2026-q3-results-v4-p8-v5.png",
+        "bytes": 147253,
+        "sha256": "391caf797a208d254aa77dbc9c43b868a0aa08a7a9de8e565e06130a78b9d7fb"
+      },
+      {
+        "path": "review-images/kanto-denka-kogyo-fy2027-h1-results-v4-p8-v5.png",
+        "bytes": 136463,
+        "sha256": "01e8b0072cbccae9ebb090bbbcf96bcb09b2b70cb92e8c12e46d01fedcbd30fa"
+      },
+      {
+        "path": "review-images/kanto-denka-kogyo-fy2027-q1-results-v4-p8-v5.png",
+        "bytes": 127488,
+        "sha256": "94cfe0dd8a9da9446b50fb17a1814027f5a1529f9dbeddb885d32bdbd4ea5c61"
+      },
+      {
+        "path": "review-images/ultra-clean-fy2025-form10k-v5-p34-v5.png",
+        "bytes": 293589,
+        "sha256": "e771d08cbb9902550c001df5b3f90f8dbecda312eb325bd17d1e099151f78832"
+      },
+      {
+        "path": "review-images/ultra-clean-fy2025-form10k-v5-p50-v5.png",
+        "bytes": 166882,
+        "sha256": "40b96082f9fcb832f7f958a3ca4346c079d81aa6d2ffdf4b07e729ffc3004ac0"
+      },
+      {
+        "path": "sources/kanto-denka-kogyo/fy2026-annual-results-v4/metadata.json",
+        "bytes": 1877,
+        "sha256": "5c8d0f1ea53321e0da10a75e1b790c8c281f65304200f1ced2750ae588035938"
+      },
+      {
+        "path": "sources/kanto-denka-kogyo/fy2026-annual-results-v4/original.pdf",
+        "bytes": 666714,
+        "sha256": "538c0f529d6d81330c3d57cdf35c3c474b02fd55d18f8076b2fa10be9b2cb0bb"
+      },
+      {
+        "path": "sources/kanto-denka-kogyo/fy2026-q3-results-v4/metadata.json",
+        "bytes": 1878,
+        "sha256": "82226960a7af290fc04ae5875d530115238dd453b20945431b0e7c4ef5cc1763"
+      },
+      {
+        "path": "sources/kanto-denka-kogyo/fy2026-q3-results-v4/original.pdf",
+        "bytes": 468462,
+        "sha256": "bf01812c61dfd26d897d752d557eaeed80bce7c1e3741e3cbdd8afd00f43e375"
+      },
+      {
+        "path": "sources/kanto-denka-kogyo/fy2027-h1-results-v4/metadata.json",
+        "bytes": 1884,
+        "sha256": "1e88c44fa3a7d96ed4ae33f64ba5f76d5c4cd9b6150c4a9ed4650fb7e2e190a1"
+      },
+      {
+        "path": "sources/kanto-denka-kogyo/fy2027-h1-results-v4/original.pdf",
+        "bytes": 462589,
+        "sha256": "f0762f015c9b3d0bc89207a3b94840e85cf28b56fcdc27f687b997b2e022c966"
+      },
+      {
+        "path": "sources/kanto-denka-kogyo/fy2027-q1-results-v4/metadata.json",
+        "bytes": 1878,
+        "sha256": "147ddf1ffcb13a8a1bbb9f5e5421562c43250ba66205586f6bdea160ca83ed82"
+      },
+      {
+        "path": "sources/kanto-denka-kogyo/fy2027-q1-results-v4/original.pdf",
+        "bytes": 611473,
+        "sha256": "fe1be460d065de3a3b666accdb1d0c158f13f54e7c8dbfaa515bf1e95e479fc7"
+      },
+      {
+        "path": "sources/ultra-clean/fy2025-form10k-v5/metadata.json",
+        "bytes": 1496,
+        "sha256": "38bf26d7fee0ff51bfd5e7d4c98039652384080fe67b7d94d2af6407f4d90a5a"
+      },
+      {
+        "path": "sources/ultra-clean/fy2025-form10k-v5/original.pdf",
+        "bytes": 1227294,
+        "sha256": "e988df8fa60aac2be0b592813e4e897084ee9049d985010092b3485b315c9a15"
+      },
+      {
+        "path": "continuation-v01/third-cohort-final-formal-validate-v05.log",
+        "bytes": 9793,
+        "sha256": "eca1d8254e06184e6490968f93035e206bf5cb832be27910c2a6cdf598e3f782"
       }
     ]
   }

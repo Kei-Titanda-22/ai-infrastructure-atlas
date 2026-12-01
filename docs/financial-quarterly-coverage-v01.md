@@ -1,9 +1,9 @@
 # Financial quarterly coverage v0.1
 
 - Checked at: 2026-12-01
-- Registry companies: 146
+- Registry companies: 147
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
-- Complete six quarters: 126
+- Complete six quarters: 127
 - Partial quarterly (1–5): 2
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
@@ -73,6 +73,7 @@
 - ipg-photonics
 - jcet
 - johnson-controls
+- kanto-denka-kogyo
 - keyence
 - kinsus
 - kioxia
@@ -216,6 +217,7 @@
 | ipg-photonics | quarterly | 6 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://investor.ipgphotonics.com/news/news-details/2026/IPG-Photonics-Announces-Third-Quarter-2026-Financial-Results/default.aspx) |
 | jcet | quarterly | 9 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF) |
 | johnson-controls | quarterly | 7 / 6 | FY2026 Q4 (2026-09-30) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/833444/000083344426000101/q4exh991xq4fy26earningsrel.htm) |
+| kanto-denka-kogyo | quarterly | 6 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://contents.xj-storage.jp/xcontents/AS01440/db06e5f8/021d/400a/9cb8/afad7237e2c7/140120261110570989.pdf) |
 | keyence | quarterly | 7 / 6 | FY2026 Q2 (2026-09-20) | complete-six-quarters | — | [official](https://www.keyence.co.jp/investor/financial-info/) |
 | kinsus | quarterly | 6 / 6 | Q2 2026 (2026-06-30) | complete-six-quarters | — | [official](https://www.kinsus.com.tw/upload/media/ir/financial-information/financial-report/115/115Q2(E).pdf) |
 | kioxia | quarterly | 6 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://ssl4.eir-parts.net/doc/285A/tdnet/2902676/00.pdf) |

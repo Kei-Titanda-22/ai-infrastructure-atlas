@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "classificationRuleVersion": 8,
   "dataAsOf": "2026-12-01",
-  "inputDigestSha256": "5f6242bb9185cbe6a4757a766ad2b2f294b863fa92bc546e1484a6a485b3a6ff",
+  "inputDigestSha256": "acfb2489f9c555762c0ac1e9d58bc76277a255be7d6d9538388a943947522d2b",
   "inputs": {
     "historyFiles": [
       "src/data/financial-history.json",
@@ -67,7 +67,7 @@
       "src/data/financial-history-v05-batch23.json",
       "src/data/financial-history-v05-batch24.json"
     ],
-    "companyFiles": 146,
+    "companyFiles": 147,
     "cashFlowOverrides": 12
   },
   "definitions": {
@@ -133,17 +133,17 @@
     }
   },
   "summary": {
-    "companies": 132,
-    "periods": 1053,
-    "metrics": 5265,
+    "companies": 133,
+    "periods": 1062,
+    "metrics": 5310,
     "metricStatusCounts": {
-      "verified": 3516,
+      "verified": 3543,
       "source-linked": 3,
       "needs-review": 0,
-      "missing": 1746
+      "missing": 1764
     },
     "missingReasonCounts": {
-      "not-collected": 1746,
+      "not-collected": 1764,
       "primary-source-unchecked": 0,
       "not-calculable": 0,
       "not-disclosed": 0,
@@ -153,7 +153,7 @@
       "both-present": 181,
       "fcf-missing-only": 0,
       "capex-missing-only": 0,
-      "both-missing": 872
+      "both-missing": 881
     },
     "capexDefinitions": {
       "gross-productive-assets-cash-purchases": 8,
@@ -164,21 +164,21 @@
       "broader-non-current-assets": 4,
       "net-capex": 28,
       "reit-or-real-estate-investment": 13,
-      "not-collected": 861,
+      "not-collected": 870,
       "unclassified": 0
     },
     "operatingProfitDefinitions": {
-      "direct-gaap-ifrs-operating-income": 942,
+      "direct-gaap-ifrs-operating-income": 950,
       "ebit": 2,
       "reconstructed-operating-income": 26,
       "source-linked": 1,
-      "special-case": 82
+      "special-case": 83
     },
     "adjustedNonGaapFcfAssessments": {
       "atlas-formula-aligned": 8,
       "atlas-definition-difference": 0,
       "unresolved": 0,
-      "not-applicable": 1045
+      "not-applicable": 1054
     },
     "specialFlags": {
       "goodwill-impairment": 10,
@@ -207,7 +207,7 @@
       "fcf-capex-scope-mismatch": 0,
       "derived-single-quarter": 24,
       "unclassified-capex-definition": 0,
-      "special-operating-profit-definition": 82
+      "special-operating-profit-definition": 83
     }
   },
   "actionQueues": {
@@ -3290,6 +3290,50 @@
       ]
     },
     {
+      "companyId": "kanto-denka-kogyo",
+      "name": "Kanto Denka Kogyo",
+      "japaneseName": "関東電化工業",
+      "periods": 8,
+      "metricStatusCounts": {
+        "verified": 24,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 16
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 8
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 8,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 8,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 8
+      },
+      "specialFlags": []
+    },
+    {
       "companyId": "keyence",
       "name": "KEYENCE",
       "japaneseName": "キーエンス",
@@ -6111,18 +6155,18 @@
       "companyId": "ultra-clean",
       "name": "Ultra Clean",
       "japaneseName": "ウルトラ・クリーン",
-      "periods": 7,
+      "periods": 8,
       "metricStatusCounts": {
-        "verified": 21,
+        "verified": 24,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 14
+        "missing": 16
       },
       "cashFlowCoverage": {
         "both-present": 0,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 7
+        "both-missing": 8
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -6133,7 +6177,7 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 7,
+        "not-collected": 8,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
@@ -6141,15 +6185,17 @@
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
-        "special-case": 0
+        "special-case": 1
       },
       "adjustedNonGaapFcfAssessments": {
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 7
+        "not-applicable": 8
       },
-      "specialFlags": []
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
     },
     {
       "companyId": "umc",
@@ -19413,6 +19459,214 @@
       "specialFlags": [
         "special-operating-profit-definition"
       ]
+    },
+    {
+      "id": "kanto-denka-kogyo-annual-2025-03-31-expansion-v01",
+      "companyId": "kanto-denka-kogyo",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "kanto-denka-kogyo-quarterly-2025-06-30-expansion-v01",
+      "companyId": "kanto-denka-kogyo",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q1",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "kanto-denka-kogyo-quarterly-2025-09-30-expansion-v01",
+      "companyId": "kanto-denka-kogyo",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q2",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "kanto-denka-kogyo-quarterly-2025-12-31-expansion-v01",
+      "companyId": "kanto-denka-kogyo",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q3",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "kanto-denka-kogyo-annual-2026-03-31-expansion-v01",
+      "companyId": "kanto-denka-kogyo",
+      "periodType": "annual",
+      "periodLabel": "FY2026",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "kanto-denka-kogyo-quarterly-2026-03-31-expansion-v01",
+      "companyId": "kanto-denka-kogyo",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q4",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "kanto-denka-kogyo-quarterly-2026-06-30-expansion-v01",
+      "companyId": "kanto-denka-kogyo",
+      "periodType": "quarterly",
+      "periodLabel": "FY2027 Q1",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "kanto-denka-kogyo-quarterly-2026-09-30-expansion-v01",
+      "companyId": "kanto-denka-kogyo",
+      "periodType": "quarterly",
+      "periodLabel": "FY2027 Q2",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
     },
     {
       "id": "keyence-fy2024",
@@ -32705,6 +32959,34 @@
       "cashFlowInputsStatus": "not-applicable",
       "fcfCapexScopeMismatchReasons": [],
       "specialFlags": []
+    },
+    {
+      "id": "ultra-clean-annual-2024-12-27-expansion-v01",
+      "companyId": "ultra-clean",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-27",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
     },
     {
       "id": "ultra-clean-quarterly-2025-06-27-expansion-v01",

@@ -22,11 +22,11 @@ assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
 for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
-assert.equal(companies.length, 146);
-assert.equal(batch.length, 256);
-assert.equal(financialHistory.length, 1053);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 132);
-assert.equal(coverage.length, 146);
+assert.equal(companies.length, 147);
+assert.equal(batch.length, 265);
+assert.equal(financialHistory.length, 1062);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 133);
+assert.equal(coverage.length, 147);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
 assert.equal(contract.identityOnlyCompanyIds.length, 14);
@@ -191,7 +191,26 @@ for (const [id, prefix, annualLabel] of [['dai-nippon-printing','FY2025','FY2025
 }
 const flexTenQ = sources.find(s => s.id === 'flex-expansion-v01-fy2027-q2-form10q-v3');
 assert.equal(flexTenQ.publishedAt, null, 'signature/report dates are not invented first publication dates');
-console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 46 registered, 32 with 256 financial records, 14 identity-only; Compare support unchanged.');
+const kantoRows = batch.filter(r => r.companyId === 'kanto-denka-kogyo');
+assert.equal(kantoRows.length, 8);
+const kantoQuarters = kantoRows.filter(r => r.periodType === 'quarterly').sort((a,b) => a.endDate.localeCompare(b.endDate));
+assert.deepEqual(kantoQuarters.map(r => [r.metrics.revenue.value,r.metrics.operatingProfit.value]), [[15143,779],[15698,36],[15868,1793],[18691,2870],[19774,3979],[24631,5469]]);
+for (const metric of ['revenue','operatingProfit']) assert.equal(kantoQuarters.slice(0,4).reduce((s,r)=>s+r.metrics[metric].value,0),kantoRows.find(r=>r.periodLabel==='FY2026').metrics[metric].value);
+for (const row of kantoRows) {
+  const p = contract.financialProvenance.find(p => p.recordId === row.id);
+  assert.match(p.adoptedColumn, row.periodType==='annual' ? /連結会計年度/ : /累計期間|中間連結会計期間|連結会計年度/);
+  if (p.calculation) {
+    assert.equal(p.calculation.revenue.upper-p.calculation.revenue.lower,row.metrics.revenue.value);
+    assert.equal(p.calculation.operatingProfit.upper-p.calculation.operatingProfit.lower,row.metrics.operatingProfit.value);
+    assert.equal(p.references.length,2);
+    assert.equal(p.calculation.sameYearBasisScopeUnit,true);
+  }
+}
+const uctAnnual = batch.find(r=>r.companyId==='ultra-clean' && r.periodLabel==='FY2024');
+assert.deepEqual([uctAnnual.startDate,uctAnnual.endDate,uctAnnual.metrics.revenue.value,uctAnnual.metrics.operatingProfit.value],['2023-12-30','2024-12-27',2097.6,91.2]);
+assert.equal((Date.parse(uctAnnual.endDate)-Date.parse(uctAnnual.startDate))/86400000+1,364);
+assert.equal(contract.financialProvenance.find(p=>p.recordId===uctAnnual.id).fiscalBoundary.days,364);
+console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 47 registered, 33 with 265 financial records, 14 identity-only; Compare support unchanged.');
 
 if (process.argv.includes('--dist')) {
   const financialsHtml = await readFile(resolve(root, 'dist/financials/index.html'), 'utf8');
