@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "classificationRuleVersion": 8,
   "dataAsOf": "2026-12-02",
-  "inputDigestSha256": "4ec704de872ee4fcbbfc599d07ce0069db68df2f0ec8cb5d7d7c3d9c535e1a14",
+  "inputDigestSha256": "8bc00b76918699422149409d24d7883578d5e58427ebdc4bab18952dbc142905",
   "inputs": {
     "historyFiles": [
       "src/data/financial-history.json",
@@ -133,17 +133,17 @@
     }
   },
   "summary": {
-    "companies": 155,
-    "periods": 1182,
-    "metrics": 5910,
+    "companies": 159,
+    "periods": 1211,
+    "metrics": 6055,
     "metricStatusCounts": {
-      "verified": 3903,
+      "verified": 3990,
       "source-linked": 3,
       "needs-review": 0,
-      "missing": 2004
+      "missing": 2062
     },
     "missingReasonCounts": {
-      "not-collected": 2004,
+      "not-collected": 2062,
       "primary-source-unchecked": 0,
       "not-calculable": 0,
       "not-disclosed": 0,
@@ -153,7 +153,7 @@
       "both-present": 181,
       "fcf-missing-only": 0,
       "capex-missing-only": 0,
-      "both-missing": 1001
+      "both-missing": 1030
     },
     "capexDefinitions": {
       "gross-productive-assets-cash-purchases": 8,
@@ -164,21 +164,21 @@
       "broader-non-current-assets": 4,
       "net-capex": 28,
       "reit-or-real-estate-investment": 13,
-      "not-collected": 990,
+      "not-collected": 1019,
       "unclassified": 0
     },
     "operatingProfitDefinitions": {
-      "direct-gaap-ifrs-operating-income": 1062,
+      "direct-gaap-ifrs-operating-income": 1089,
       "ebit": 2,
       "reconstructed-operating-income": 26,
       "source-linked": 1,
-      "special-case": 91
+      "special-case": 93
     },
     "adjustedNonGaapFcfAssessments": {
       "atlas-formula-aligned": 8,
       "atlas-definition-difference": 0,
       "unresolved": 0,
-      "not-applicable": 1174
+      "not-applicable": 1203
     },
     "specialFlags": {
       "goodwill-impairment": 10,
@@ -207,7 +207,7 @@
       "fcf-capex-scope-mismatch": 0,
       "derived-single-quarter": 28,
       "unclassified-capex-definition": 0,
-      "special-operating-profit-definition": 91
+      "special-operating-profit-definition": 93
     }
   },
   "actionQueues": {
@@ -370,6 +370,50 @@
     ]
   },
   "companies": [
+    {
+      "companyId": "aaon",
+      "name": "AAON, Inc.",
+      "japaneseName": "エーエーオン",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 9,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
+      },
+      "specialFlags": []
+    },
     {
       "companyId": "abb",
       "name": "ABB",
@@ -2099,6 +2143,50 @@
       "specialFlags": []
     },
     {
+      "companyId": "compal",
+      "name": "Compal Electronics,",
+      "japaneseName": "仁寶電腦工業股份有限公司",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 9,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
+      },
+      "specialFlags": []
+    },
+    {
       "companyId": "corning",
       "name": "Corning",
       "japaneseName": "Corning（コーニング）",
@@ -3547,6 +3635,50 @@
       "specialFlags": []
     },
     {
+      "companyId": "hubbell",
+      "name": "Hubbell Incorporated",
+      "japaneseName": "ハベル",
+      "periods": 2,
+      "metricStatusCounts": {
+        "verified": 6,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 4
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 2
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 2,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 2,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 2
+      },
+      "specialFlags": []
+    },
+    {
       "companyId": "ibiden",
       "name": "IBIDEN",
       "japaneseName": "イビデン",
@@ -4407,6 +4539,52 @@
       },
       "specialFlags": [
         "ppe-only"
+      ]
+    },
+    {
+      "companyId": "lite-on",
+      "name": "LITE-ON Technology",
+      "japaneseName": "光寶科技股份有限公司",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 7,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 2
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
+      },
+      "specialFlags": [
+        "special-operating-profit-definition"
       ]
     },
     {
@@ -7400,6 +7578,240 @@
     }
   ],
   "records": [
+    {
+      "id": "aaon-annual-2024-12-31-expansion-v01",
+      "companyId": "aaon",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aaon-quarterly-2025-03-31-expansion-v01",
+      "companyId": "aaon",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aaon-quarterly-2025-06-30-expansion-v01",
+      "companyId": "aaon",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aaon-quarterly-2025-09-30-expansion-v01",
+      "companyId": "aaon",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aaon-annual-2025-12-31-expansion-v01",
+      "companyId": "aaon",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aaon-quarterly-2025-12-31-expansion-v01",
+      "companyId": "aaon",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aaon-quarterly-2026-03-31-expansion-v01",
+      "companyId": "aaon",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aaon-quarterly-2026-06-30-expansion-v01",
+      "companyId": "aaon",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aaon-quarterly-2026-09-30-expansion-v01",
+      "companyId": "aaon",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
     {
       "id": "abb-q2-2025",
       "companyId": "abb",
@@ -14546,6 +14958,240 @@
       "specialFlags": []
     },
     {
+      "id": "compal-annual-2024-12-31-expansion-v01",
+      "companyId": "compal",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "compal-quarterly-2025-03-31-expansion-v01",
+      "companyId": "compal",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "compal-quarterly-2025-06-30-expansion-v01",
+      "companyId": "compal",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "compal-quarterly-2025-09-30-expansion-v01",
+      "companyId": "compal",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "compal-annual-2025-12-31-expansion-v01",
+      "companyId": "compal",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "compal-quarterly-2025-12-31-expansion-v01",
+      "companyId": "compal",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "compal-quarterly-2026-03-31-expansion-v01",
+      "companyId": "compal",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "compal-quarterly-2026-06-30-expansion-v01",
+      "companyId": "compal",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "compal-quarterly-2026-09-30-expansion-v01",
+      "companyId": "compal",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "corning-fy2024",
       "companyId": "corning",
       "periodType": "annual",
@@ -20857,6 +21503,58 @@
       "specialFlags": []
     },
     {
+      "id": "hubbell-annual-2024-12-31-expansion-v01",
+      "companyId": "hubbell",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "hubbell-annual-2025-12-31-expansion-v01",
+      "companyId": "hubbell",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "ibiden-q4-fy2024",
       "companyId": "ibiden",
       "periodType": "quarterly",
@@ -25079,6 +25777,244 @@
       "cashFlowInputsStatus": "not-applicable",
       "fcfCapexScopeMismatchReasons": [],
       "specialFlags": []
+    },
+    {
+      "id": "lite-on-annual-2024-12-31-expansion-v01",
+      "companyId": "lite-on",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "lite-on-quarterly-2025-03-31-expansion-v01",
+      "companyId": "lite-on",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "lite-on-quarterly-2025-06-30-expansion-v01",
+      "companyId": "lite-on",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "lite-on-quarterly-2025-09-30-expansion-v01",
+      "companyId": "lite-on",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
+    },
+    {
+      "id": "lite-on-annual-2025-12-31-expansion-v01",
+      "companyId": "lite-on",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "lite-on-quarterly-2025-12-31-expansion-v01",
+      "companyId": "lite-on",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "lite-on-quarterly-2026-03-31-expansion-v01",
+      "companyId": "lite-on",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "lite-on-quarterly-2026-06-30-expansion-v01",
+      "companyId": "lite-on",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "lite-on-quarterly-2026-09-30-expansion-v01",
+      "companyId": "lite-on",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
     },
     {
       "id": "lumentum-q3-fy2025",

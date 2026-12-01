@@ -1,8 +1,8 @@
-# 155社財務品質監査
+# 159社財務品質監査
 
 データ基準日: **2026-12-02**
 
-入力SHA-256: `4ec704de872ee4fcbbfc599d07ce0069db68df2f0ec8cb5d7d7c3d9c535e1a14`
+入力SHA-256: `8bc00b76918699422149409d24d7883578d5e58427ebdc4bab18952dbc142905`
 
 生成: `python scripts/audit-financial-quality.py --write`
 
@@ -12,19 +12,19 @@
 
 | 項目 | 件数 |
 | --- | ---: |
-| 企業 | 155 |
-| 期間 | 1182 |
-| 指標 | 5910 |
+| 企業 | 159 |
+| 期間 | 1211 |
+| 指標 | 6055 |
 | cash-flow override | 12 |
 
 ## 指標の検証状態
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `verified` | 3903 | 一次資料と値・算式を検証済み |
+| `verified` | 3990 | 一次資料と値・算式を検証済み |
 | `source-linked` | 3 | Sourceに紐付くがverifiedではない値 |
 | `needs-review` | 0 | 値はあるが再確認が必要 |
-| `missing` | 2004 | 欠損理由ステータスを持つ値なし指標 |
+| `missing` | 2062 | 欠損理由ステータスを持つ値なし指標 |
 
 ## FCF / Capex充足
 
@@ -33,7 +33,7 @@
 | `both-present` | 181 | FCF and Capex both have values |
 | `fcf-missing-only` | 0 | FCF is missing while Capex has a value |
 | `capex-missing-only` | 0 | Capex is missing while FCF has a value |
-| `both-missing` | 1001 | FCF and Capex are both missing |
+| `both-missing` | 1030 | FCF and Capex are both missing |
 
 ## Capex定義
 
@@ -47,18 +47,18 @@
 | `broader-non-current-assets` | 4 | A broader non-current/fixed/long-term asset cash-investment line |
 | `net-capex` | 28 | Capex or PP&E cash spending disclosed on a net basis |
 | `reit-or-real-estate-investment` | 13 | REIT or investment-property/real-estate investment definition |
-| `not-collected` | 990 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
+| `not-collected` | 1019 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
 | `unclassified` | 0 | A value exists, but basis text does not safely map to another definition category |
 
 ## Operating Profit定義
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `direct-gaap-ifrs-operating-income` | 1062 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
+| `direct-gaap-ifrs-operating-income` | 1089 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
 | `ebit` | 2 | Reported EBIT used as the operating-profit measure |
 | `reconstructed-operating-income` | 26 | Atlas reconstructs operating income from reported operating line items |
 | `source-linked` | 1 | Value is retained as source-linked rather than verified |
-| `special-case` | 91 | Missing, period-derived, or otherwise not safely classified as a direct reported measure |
+| `special-case` | 93 | Missing, period-derived, or otherwise not safely classified as a direct reported measure |
 
 ## Adjusted / Non-GAAP FCF判定
 
@@ -67,7 +67,7 @@
 | `atlas-formula-aligned` | 8 | Adjusted/Non-GAAP label is present, but the disclosed formula is operating cash flow minus the same cash-Capex scope used by Atlas |
 | `atlas-definition-difference` | 0 | Adjusted/Non-GAAP FCF includes a definition difference such as sale proceeds, net Capex, incentives, or an additional scope component |
 | `unresolved` | 0 | Adjusted/Non-GAAP FCF is populated but basis text does not close the formula safely |
-| `not-applicable` | 1174 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
+| `not-applicable` | 1203 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
 
 ## 特殊比較フラグ
 
@@ -99,7 +99,7 @@
 | `fcf-capex-scope-mismatch` | 0 | The populated FCF subtracts a cash-investment component outside the stored Capex value's scope |
 | `derived-single-quarter` | 28 | A single-quarter value is derived from cumulative periods |
 | `unclassified-capex-definition` | 0 | A populated Capex value remains definition-unclassified |
-| `special-operating-profit-definition` | 91 | Operating-profit definition is classified as a special case |
+| `special-operating-profit-definition` | 93 | Operating-profit definition is classified as a special case |
 
 ## 要確認キュー
 
@@ -120,6 +120,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 
 | companyId | 企業 | 期間 | V | S | R | M | CF両方 | FCF欠 | Capex欠 | 両方欠 | 特殊フラグ |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | --- |
+| aaon | エーエーオン | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | abb | ABB（エービービー） | 6 | 22 | 0 | 0 | 8 | 2 | 0 | 0 | 4 | discontinued-operations |
 | adeka | 株式会社ＡＤＥＫＡ | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | advanced-energy | アドバンスト・エナジー | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | discontinued-operations |
@@ -158,6 +159,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | cognex | コグネックス | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | coherent | Coherent（コヒレント） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only |
 | comfort-systems-usa | コンフォート・システムズUSA | 10 | 30 | 0 | 0 | 20 | 0 | 0 | 0 | 10 | — |
+| compal | 仁寶電腦工業股份有限公司 | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | corning | Corning（コーニング） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only, adjusted-company-fcf-not-used |
 | credo | Credo（クレド） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only |
 | dai-nippon-printing | 大日本印刷 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | derived-single-quarter |
@@ -190,6 +192,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | hirose-electric | ヒロセ電機株式会社 | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | horiba | 堀場製作所 | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | hoya | HOYA | 4 | 12 | 0 | 0 | 8 | 0 | 0 | 0 | 4 | — |
+| hubbell | ハベル | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | ibiden | イビデン | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | ppe-only |
 | ichor | アイコア・ホールディングス | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | inficon | インフィコン | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
@@ -209,6 +212,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | lasertec | レーザーテック | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | legrand | Legrand（ルグラン） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
 | linde | Linde（リンデ） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | ppe-only |
+| lite-on | 光寶科技股份有限公司 | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | special-operating-profit-definition |
 | lumentum | Lumentum（ルメンタム） | 9 | 29 | 0 | 0 | 16 | 2 | 0 | 0 | 7 | ppe-only, special-operating-profit-definition |
 | marvell | Marvell Technology（マーベル・テクノロジー） | 6 | 18 | 0 | 0 | 12 | 0 | 0 | 0 | 6 | — |
 | mediatek | MediaTek（メディアテック） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
