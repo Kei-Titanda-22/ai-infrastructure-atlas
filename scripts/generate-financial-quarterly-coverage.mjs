@@ -100,7 +100,7 @@ const coverageEntry = company => {
     coverageStatus: 'needs-review',
     blockerReason: expansion.identityOnlyCompanyIds?.includes(company.id)
       ? '公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。'
-      : reviewedBlockers.reasons[company.id] ?? '既存の公式通期資料はあるが、四半期開示頻度、会計基準、通貨、改訂系列の連続性をまだ確定できていない。推定値は収録しない。',
+      : expansion.quarterlyBlockerReasons?.[company.id] ?? reviewedBlockers.reasons[company.id] ?? '既存の公式通期資料はあるが、四半期開示頻度、会計基準、通貨、改訂系列の連続性をまだ確定できていない。推定値は収録しない。',
     officialSourceUrl: source.url,
     checkedAt,
   };

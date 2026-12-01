@@ -12,7 +12,7 @@ const sha = bytes => createHash('sha256').update(bytes).digest('hex');
 const contract = await read('src/data/atlas-expansion-v01.json');
 const batch = await read('src/data/financial-history-v05-batch24.json');
 const coverage = await read('src/data/financial-quarterly-coverage-v01.json');
-const { financialHistory, getFinancialHistory } = await loadFinancialModule();
+const { financialHistory, getFinancialHistory, unitLabel } = await loadFinancialModule();
 const sourceManifest = await read('src/data/source-registry-manifest.json');
 const sources = (await Promise.all(sourceManifest.shards.map(s => read(`src/data/${s}`)))).flat();
 const financialSourceById = new Map(sources.map(s => [s.id, s]));
@@ -22,11 +22,11 @@ assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
 for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
-assert.equal(companies.length, 147);
-assert.equal(batch.length, 265);
-assert.equal(financialHistory.length, 1062);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 133);
-assert.equal(coverage.length, 147);
+assert.equal(companies.length, 150);
+assert.equal(batch.length, 285);
+assert.equal(financialHistory.length, 1082);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 136);
+assert.equal(coverage.length, 150);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
 assert.equal(contract.identityOnlyCompanyIds.length, 14);
@@ -64,7 +64,7 @@ for (const id of contract.registeredCompanyIds) {
   const quarters = history.filter(r => r.periodType === 'quarterly');
   const status = coverage.find(r => r.companyId === id);
   assert.equal(status.actualQuarterCount, quarters.length);
-  assert.equal(status.coverageStatus, quarters.length >= 6 ? 'complete-six-quarters' : 'partial-quarterly');
+  assert.equal(status.coverageStatus, quarters.length >= 6 ? 'complete-six-quarters' : quarters.length ? 'partial-quarterly' : 'needs-review');
   const chartQuarters = quarters.slice(-6);
   for (let i = 1; i < chartQuarters.length; i++) {
     const gap = Date.parse(chartQuarters[i].startDate) - Date.parse(chartQuarters[i - 1].endDate);
@@ -210,7 +210,28 @@ const uctAnnual = batch.find(r=>r.companyId==='ultra-clean' && r.periodLabel==='
 assert.deepEqual([uctAnnual.startDate,uctAnnual.endDate,uctAnnual.metrics.revenue.value,uctAnnual.metrics.operatingProfit.value],['2023-12-30','2024-12-27',2097.6,91.2]);
 assert.equal((Date.parse(uctAnnual.endDate)-Date.parse(uctAnnual.startDate))/86400000+1,364);
 assert.equal(contract.financialProvenance.find(p=>p.recordId===uctAnnual.id).fiscalBoundary.days,364);
-console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 47 registered, 33 with 265 financial records, 14 identity-only; Compare support unchanged.');
+const copco = batch.filter(r=>r.companyId==='atlas-copco');
+assert.equal(copco.length,9);
+const copcoQ = copco.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate));
+assert.deepEqual(copcoQ.map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[42730,8605],[41210,8493],[41621,8546],[42782,8470],[40540,8261],[44974,9249],[47920,9950]]);
+for(const key of ['revenue','operatingProfit'])assert.equal(copcoQ.slice(0,4).reduce((s,r)=>s+r.metrics[key].value,0),copco.find(r=>r.periodLabel==='2025'&&r.periodType==='annual').metrics[key].value);
+const ifcn=batch.filter(r=>r.companyId==='inficon');assert.equal(ifcn.length,9);
+assert.ok(ifcn.every(r=>r.accountingBasis==='Swiss GAAP FER, consolidated'),'USD does not imply USGAAP');
+assert.deepEqual(ifcn.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate)).map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[158.3,31.9],[167.4,25.3],[163.9,22.9],[184.2,32.2],[181,29.4],[198.1,42.3],[233.3,59.5]]);
+for(const [key,annualValue,residual] of [['revenue',673.715,85],['operatingProfit',112.267,33]]){
+ const qs=ifcn.filter(r=>r.periodType==='quarterly'&&r.startDate.startsWith('2025'));
+ const totalThousand=qs.reduce((s,r)=>s+Math.round(r.metrics[key].value*1000),0);
+ assert.equal(totalThousand-Math.round(annualValue*1000),residual,'published precision residual is retained');
+ assert.ok(Math.abs(residual)<=200.5,'four0.1M quarter rounding and one0.001M annual rounding bound');
+}
+const vat=batch.filter(r=>r.companyId==='vat-group');assert.equal(vat.length,2);
+assert.ok(vat.every(r=>r.periodType==='annual'&&r.currency==='CHF'&&r.accountingBasis==='IFRS consolidated'));
+assert.deepEqual(vat.sort((a,b)=>a.endDate.localeCompare(b.endDate)).map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[942.2,250.179],[1073.516,272.81]]);
+assert.equal(unitLabel(vat[0]),'スイスフラン・百万');
+assert.equal(coverage.find(r=>r.companyId==='vat-group').actualQuarterCount,0);
+assert.equal(coverage.find(r=>r.companyId==='vat-group').coverageStatus,'needs-review');
+assert.match(coverage.find(r=>r.companyId==='vat-group').blockerReason,/6か月|半期/);
+console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 50 registered, 36 with 285 financial records, 14 identity-only; Compare support unchanged.');
 
 if (process.argv.includes('--dist')) {
   const financialsHtml = await readFile(resolve(root, 'dist/financials/index.html'), 'utf8');
@@ -242,6 +263,11 @@ if (process.argv.includes('--dist')) {
     const quarters = history.filter(row => row.periodType === 'quarterly').slice(-6);
     for (const [surface, html] of [['financials', section], ['company detail', detail]]) {
       const series = seriesFromHtml(html);
+      if (quarters.length === 0) {
+        assert.equal(series.length, 0, id + '/' + surface + ': annual-only history does not fabricate quarterly plots');
+        assert.ok(history.every(row => row.periodType === 'annual'));
+        continue;
+      }
       for (const metricId of ['revenue', 'operatingMargin']) {
         const points = series.find(item => item.metricId === metricId)?.points;
         assert.ok(points, `${id}/${surface}/${metricId}: quarterly series exists`);

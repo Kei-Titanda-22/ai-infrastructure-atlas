@@ -1360,7 +1360,7 @@
       }
     ]
   },
-  "activeResultSection": "thirdRegistrationCohort",
+  "activeResultSection": "fourthRegistrationCohort",
   "secondRegistrationCohort": {
     "recordedAt": "2026-12-01T03:19:39.349406+00:00",
     "supersedesFinalProductResults": true,
@@ -2099,6 +2099,634 @@
         "path": "continuation-v01/third-cohort-final-formal-validate-v05.log",
         "bytes": 9793,
         "sha256": "eca1d8254e06184e6490968f93035e206bf5cb832be27910c2a6cdf598e3f782"
+      }
+    ]
+  },
+  "fourthRegistrationCohort": {
+    "recordedAt": "2026-12-01T16:32:39.390940+00:00",
+    "registration": {
+      "addedCompanies": [
+        "atlas-copco",
+        "inficon",
+        "vat-group"
+      ],
+      "addedRecords": 20,
+      "previous265Preserved": true,
+      "registered": 50,
+      "financiallyRegistered": 36,
+      "identityOnly": 14,
+      "adoptedFinancialRecords": 285,
+      "quarterly": 215,
+      "annual": 70,
+      "totalCompanies": 150,
+      "totalFinancialRecords": 1082,
+      "coverage": {
+        "complete-six-quarters": 129,
+        "needs-review": 19,
+        "partial-quarterly": 2
+      }
+    },
+    "sourceCorpus": {
+      "companies": 39,
+      "documents": 252,
+      "formats": {
+        "original-pdf": 218,
+        "official-original-html": 34
+      },
+      "uniqueOriginalSha256": 252,
+      "uniqueOriginalBytes": 245453008
+    },
+    "build": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "lockfileSha256": "68bccf4cd414b45c7f99b582c6eb46457afd002087e70994ca2e085838997f4b",
+      "kind": "Two successful clean pipelines with Pagefind output subdirectories precreated after Astro; not two standard npm run build successes.",
+      "inputCount": 538,
+      "inputDigest": "1c6a9cb28d151562ca48792fce7d1a1dfcdb1628aef3ea701347ae50b229834d",
+      "gateInputDigest": "4afb57d810fee9e4e40fc2f5115c84a785a82c7d1e689c18ed73ba41a21b7325",
+      "maps": [
+        "continuation-v01/validation-v06/pipeline-1-map.json",
+        "continuation-v01/validation-v06/pipeline-2-map.json"
+      ],
+      "freeze": 101,
+      "companyDetails": 150,
+      "routes": 260,
+      "pagefindUrls": 155,
+      "commonJsCss": 14,
+      "distFiles": 468,
+      "compareBytes": 1323999,
+      "compareSha256": "e5c7e0742364747203f80db947073fa2b209b03c924025c38f1e1902d7e3c7dd",
+      "compareLimit": 1387986
+    },
+    "validation": {
+      "formalValidate": "success; fourth-cohort-final-formal-validate-v07.log, after final product/fixture edits. Manifest documents successful stored results and is not a product generation input.",
+      "formalSecretScan": "success via unchanged formal validate scanner",
+      "generatedHtml": "Original100 regression and all36 new financially registered companies/285 histories mechanically checked;14 identity-only companies have no invented finance.",
+      "triage": "779 decisions and87 ordered samples preserved",
+      "preview": "Actual nine scenarios across three newly registered companies,1024/390/360; AtlasCopco/INFICON6 points and9 rows, VATannual-only2rows. Font-loaded axis overlap0/documentoverflow0/siteconsoleerror0. External source targets not opened. Screenshots viewed, image files not saved."
+    },
+    "differences": {
+      "compareOnDemand": "101/101 raw identical to third cohort; v17 limited shell restoration and7 negative cases retained.",
+      "diagnostic": "Only one financial-company-ID attribute grows30B versus third cohort and469B versus baseline; exact restoration reproduces complete predecessor SHA. Isolated financial payload995728B unchanged.",
+      "old100Details": "One financial registry attribute plus original Fujikura/TSMC deadline freshness transitions; exact limited restoration reproduces100/100 baseline raw SHAs.",
+      "commonJsCss": "14/14 raw identical to baseline, chart unchanged",
+      "pagefind": "155 URL set and decoded fragment content match between successful pipelines; one same-name entry JSON raw difference and three files unique to each side."
+    },
+    "limitations": [
+      "Expansion remains incomplete:50 selected companies unregistered; only39 have saved issuer financial originals,14 additional Taiwan companies have shared exchange financial JSON separately.",
+      "INFICON Swiss GAAP FER differs from US GAAP despite USD currency. Annual USDthousand precision and quarter0.1M rounding residuals retained, not forced equal.",
+      "VAThas only2annuals; six-month EBIT and quarter sales do not form standalone quarter EBIT. Needs-review retained.",
+      "Current Taiwan2317official cumulative table and13issuer CSV/JSON exact matches verified; historical endpoints and series still not adopted.",
+      "Full100 legal/former-name/parent/business audit incomplete; GLEIF candidate responses and parent references are not automatic identity approval.",
+      "New Compare Evidence complete support0, original100 retained.",
+      "Historical cache mismatch explicitly retained; all source originals and old index/sidecar unchanged.",
+      "No Linux PR CI, push, PR, merge or deployment."
+    ],
+    "evidenceFiles": [
+      {
+        "path": "continuation-v01/diagnostic-registration-exact-diff-v06.json",
+        "bytes": 3661,
+        "sha256": "1bb90f098e0d0a77057cb4b3c0cfb7e1d7013d4f13cfd18dfd8bad43b697361a"
+      },
+      {
+        "path": "continuation-v01/final-pipeline-independent-comparison-v06.json",
+        "bytes": 4701,
+        "sha256": "2a38b657a8fbee3d3ead6bf3d8a8acbe088719533e80866a2b23b65fcb5ecab6"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-astro-probe-v06.log",
+        "bytes": 20200,
+        "sha256": "2e7783a919b4e27c2448b6641d0c49e0fdeffa79d354ee43fb1d6fc65aa27836"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-atlas-v07.log",
+        "bytes": 98,
+        "sha256": "6abf9c1d1054088fd58c446c546617858d49396ae86b3fb26e6612f906bd3ca7"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-chart-label-v07.log",
+        "bytes": 91,
+        "sha256": "05576fff689bebf00f3930c48874b381f5875d9fd6c5c517bf1986415ef15479"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-coverage-v06.log",
+        "bytes": 50,
+        "sha256": "718c2e446bfcb3b32a80a14b2ede721b7fe871164389038ebf0f1d8adf7a0a14"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-evidence-v06.log",
+        "bytes": 405,
+        "sha256": "1be79509d0b1fcdac2419c3997605d8760285690c7438c3e0755f723ed6d16e8"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-expansion-v06.log",
+        "bytes": 341,
+        "sha256": "7815c4d496af8cbae801a659ec37ff0534e6a90629192b24c6dbf6ecb2d96229"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-final-formal-validate-v07.log",
+        "bytes": 9778,
+        "sha256": "1d88196412c4e73553491e4642f585c79235e18c8bb44785af65ea0ba8d7d1df"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-final-gate-results-v07.json",
+        "bytes": 1851,
+        "sha256": "b1ab9581c7db2294614266e75f041ebbc1a0b5ca503da8f7f5cef1a7eedd37c1"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-generated-html-v06.log",
+        "bytes": 513,
+        "sha256": "d96ae51930b519121bf3861e0b436b4cffd7a2a702dfaedce81358795d567d9a"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-generator-gate-results-v06.json",
+        "bytes": 1733,
+        "sha256": "59a4d6e0f4b16f920cf2c4abb3bc549060b5f8ccd4bed92a07a1759c84908302"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-quality-v06.log",
+        "bytes": 622,
+        "sha256": "0ecc3d6316306a030474f8e9407c6246bcd58e98bb58abe22227e1a1aa86444f"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-registration-adoption-v06.json",
+        "bytes": 117591,
+        "sha256": "764ed95338beaec4764f78c8e2b3de671073c9e9b5e55e8bfd85519eec034976"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-search-v06.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-search-v07.log",
+        "bytes": 54,
+        "sha256": "1ef596e2f57fd915afa18db9502f11e6b9b7325c8ed9318f0969a156bc5093b8"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-triage-preservation-v06.log",
+        "bytes": 92,
+        "sha256": "815d063f4aa1fce686a6cc6ff45bd45227e87cd8f8eb468ce3ce72d25a677f3f"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-triage-v06.log",
+        "bytes": 73,
+        "sha256": "ee012a0472a007abd82e09b5fbb584278ad647b8e573fbd7eebeb4e3eaccd6f3"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-twenty-period-adoption-v06.json",
+        "bytes": 33760,
+        "sha256": "ba1d43728b3c21a91372bc1009ab13f71304c632af5df41f1a8de5a41487c468"
+      },
+      {
+        "path": "continuation-v01/fourth-cohort-validate-v06.log",
+        "bytes": 9778,
+        "sha256": "74da9650f8aa356422a0c09de21cae77a6a241056655729b31781e79e3dedbc8"
+      },
+      {
+        "path": "continuation-v01/legal-parent-reference-review-v01.json",
+        "bytes": 177907,
+        "sha256": "f4abba5112c5a0eb4155a279e2b6d1b9e649ac9a51f863d58df4d8578d34c9e3"
+      },
+      {
+        "path": "continuation-v01/old-100-detail-exact-restoration-v05.json",
+        "bytes": 59320,
+        "sha256": "7d8d951eabd3f6cb139831af802574f6aa611155581386f08afcd2777d9066aa"
+      },
+      {
+        "path": "continuation-v01/preview-byte-verification-v06.json",
+        "bytes": 195636,
+        "sha256": "763addc7a1b71727517492f48e64118db6eddad4840cccd752a1ccb5ee97c93b"
+      },
+      {
+        "path": "continuation-v01/preview-qa-fourth-cohort-v06.json",
+        "bytes": 5120,
+        "sha256": "1344a9830f02cef2efb508a92665896833e12f816e97bd594d295d406fc9ddbd"
+      },
+      {
+        "path": "continuation-v01/source-catalogue-v08.json",
+        "bytes": 593977,
+        "sha256": "4031d788c8837e5ca182e35f5e6fc88a1730fd88b9e88e2916d9a2a5d8164aca"
+      },
+      {
+        "path": "continuation-v01/taiwan-official-ui-schema-current-observation-v06.json",
+        "bytes": 2082,
+        "sha256": "299294e3b627cdf5fc5fb3cd17784c00515c9cecf779fd7c1ebe6442d4b39d2c"
+      },
+      {
+        "path": "continuation-v01/taiwan-thirteen-json-csv-exact-crosscheck-v06.json",
+        "bytes": 7197,
+        "sha256": "f5da04a2afc344ba1e1a0ccc09ce245bb550d006df129e5ca890b9c5ac374874"
+      },
+      {
+        "path": "continuation-v01/triage-decision-preservation-v07.json",
+        "bytes": 387,
+        "sha256": "a4296e367360a6b9ad934e6b4511930d4565fc137d6586482e39182eefcef94e"
+      },
+      {
+        "path": "continuation-v01/validation-v06/environment-stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/validation-v06/environment.json",
+        "bytes": 1217,
+        "sha256": "318ba95d4cb4ec9dbb0a170ab9909f89b64ed641304ba1a5484e8c2171b42fe8"
+      },
+      {
+        "path": "continuation-v01/validation-v06/final-gate-input.json",
+        "bytes": 7552,
+        "sha256": "34795439adc9e837e02596defc15c3010962870ab74f5cb444a74dba017788eb"
+      },
+      {
+        "path": "continuation-v01/validation-v06/final-input.json",
+        "bytes": 62875,
+        "sha256": "c1fecd1025e0193e979a6a05cc6c1163d7ca3700c7bae80df4c821b7fdb3542c"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-1-astro.log",
+        "bytes": 20200,
+        "sha256": "4a2cd8ed0d168e1dad53a9e62b0e8d451a1e5d06a26ac642a2544c582a64c9f8"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-1-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "680d7bc187acb0640ca5538de93177821116578929d58d13ef1f9464e86626b7"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-1-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-1-map.json",
+        "bytes": 179994,
+        "sha256": "9c8b49a6543ad64f8354e2efaa4eef386d9d17d595060bcc59230c44c758a414"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-1-pagefind-fragments.json",
+        "bytes": 4321542,
+        "sha256": "e337293dee71643f6653506f02bef95e177b4ac165ff6d289c606f737a295dac"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-1-pagefind.log",
+        "bytes": 10121,
+        "sha256": "92d760f8ccb69e905ec0639c83595c818d5545063df78ccbacbccc16c7e9cc7d"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-1-stages.json",
+        "bytes": 612,
+        "sha256": "4fbf30d04b0f69261ac33a9eb1ab2ae2fa76e9b7e11089b3c054bbdc8e59654d"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-2-astro.log",
+        "bytes": 20200,
+        "sha256": "e3af01d43bab521713689279520a69e04ca86376d891b7b1f7ed4923af4c8350"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-2-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "6910292251c9a77b49921b19d4513218e5fbcddeb96aa399879367a154e8afd9"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-2-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-2-map.json",
+        "bytes": 179994,
+        "sha256": "4ff241cf01252a612f775610678b6d43703d94292e6f19e23228b7f4ace6e54c"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-2-pagefind-fragments.json",
+        "bytes": 4321542,
+        "sha256": "e337293dee71643f6653506f02bef95e177b4ac165ff6d289c606f737a295dac"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-2-pagefind.log",
+        "bytes": 10121,
+        "sha256": "711e0f2fec21ff55e4f468f8c38c6af64c05795c4e2b4f4ac6f57a539309c63a"
+      },
+      {
+        "path": "continuation-v01/validation-v06/pipeline-2-stages.json",
+        "bytes": 612,
+        "sha256": "a91b308614fcb7f526e2d411cd10b9e3d83d8fd69cf86c3b445c9c455e9c332e"
+      },
+      {
+        "path": "review-images/atlas-copco-2024-annual-report-v6-p103-v6.png",
+        "bytes": 195735,
+        "sha256": "aafc9e95ddbfa5dd65129f017a6f4879bb51cf572b1c4b56c0067be2563cd114"
+      },
+      {
+        "path": "review-images/atlas-copco-2025-annual-report-v6-p106-v6.png",
+        "bytes": 170908,
+        "sha256": "8b59df475d049c51b638fc241b0b0ae460a8ea6af30189486b7d9b9692a775ba"
+      },
+      {
+        "path": "review-images/atlas-copco-2025-q4-report-v6-p10-v6.png",
+        "bytes": 148284,
+        "sha256": "7a04a7964b64f00e835039352fbed86b18aa30d7c922860514bd139ec14e8d15"
+      },
+      {
+        "path": "review-images/atlas-copco-2026-q1-report-v6-p8-v6.png",
+        "bytes": 333687,
+        "sha256": "11d9d64483d555f6e82490f9e17d5fd95e2d7ca7e31ae9f134f856492ebdc342"
+      },
+      {
+        "path": "review-images/atlas-copco-2026-q1-report-v6-p9-v6.png",
+        "bytes": 133150,
+        "sha256": "5db7556707a17738a7fd198380f4e26e4c25eaf6c2d8f9aa586dc5b73d40b94b"
+      },
+      {
+        "path": "review-images/atlas-copco-2026-q2-report-v6-p9-v6.png",
+        "bytes": 147223,
+        "sha256": "c111f94392d3acaa0c7c62f0208dcaa79fd4e4a4121e99801de3091ef15f390f"
+      },
+      {
+        "path": "review-images/atlas-copco-2026-q3-report-v6-p9-v6.png",
+        "bytes": 147447,
+        "sha256": "6239827bf59bf90a21bd39d04bd500dfb44d47ab45c5bfd4f3670d7a89d5384e"
+      },
+      {
+        "path": "review-images/inficon-2025-annual-report-v6-p80-v6.png",
+        "bytes": 79316,
+        "sha256": "78d395d3a53ccd52d817f3ffbf87226a53807956e6c1368b481399f04dc757a5"
+      },
+      {
+        "path": "review-images/inficon-2025-q4-presentation-v6-p13-v6.png",
+        "bytes": 486976,
+        "sha256": "9911438536e327be32c94fe380de29502d486e0bf02912335d0436637e282759"
+      },
+      {
+        "path": "review-images/inficon-2025-q4-presentation-v6-p15-v6.png",
+        "bytes": 408735,
+        "sha256": "2010f6f5bf71159cea3c85b546b07dc654017dc2a46aafbebbbc0bc965be5660"
+      },
+      {
+        "path": "review-images/inficon-2025-q4-presentation-v6-p16-v6.png",
+        "bytes": 119617,
+        "sha256": "641f2c6649059722d0357bbaaddf22f6bcc4915f15e114598b4305fe30a5ca21"
+      },
+      {
+        "path": "review-images/inficon-2025-q4-presentation-v6-p20-v6.png",
+        "bytes": 157979,
+        "sha256": "d8fdd6d9358d781b91e633122fbd58ec29c458524ff767da2eaaf3bed300771b"
+      },
+      {
+        "path": "review-images/inficon-2026-h1-report-v6-p6-v6.png",
+        "bytes": 204614,
+        "sha256": "bba7d0955014e03015a26fe352285fd70a3769074143defd9c72148df62d8fcf"
+      },
+      {
+        "path": "review-images/inficon-2026-q1-presentation-v6-p12-v6.png",
+        "bytes": 136626,
+        "sha256": "f417029b0f1dc5d8479776ebb89155de3c488c17f334ef3e42946956e6994db6"
+      },
+      {
+        "path": "review-images/inficon-2026-q1-presentation-v6-p13-v6.png",
+        "bytes": 112104,
+        "sha256": "508f64517e6d6f5c2e85530a5d853542cf08964fcee079bc4fd7f414e85bc9b8"
+      },
+      {
+        "path": "review-images/inficon-2026-q1-presentation-v6-p15-v6.png",
+        "bytes": 170558,
+        "sha256": "6b2a0c4b9cb63697a6647071845f21ce84e1ce8f7faa884b311002e459b29740"
+      },
+      {
+        "path": "review-images/inficon-2026-q2-presentation-v6-p10-v6.png",
+        "bytes": 130298,
+        "sha256": "5a4fe355c8cb9d0010a879a528e848889b87fab3a19f2b9c8a97ee3cc07742b5"
+      },
+      {
+        "path": "review-images/inficon-2026-q2-presentation-v6-p11-v6.png",
+        "bytes": 118971,
+        "sha256": "df1e4427c3f7fa4e5c9f75108afad593289f42563f80c6d4744f89f07b1a0464"
+      },
+      {
+        "path": "review-images/inficon-2026-q2-presentation-v6-p13-v6.png",
+        "bytes": 125168,
+        "sha256": "6db279c85ee8a842fbbc0c65234e1edcbe3e6680840f62abd95ad463d3e10624"
+      },
+      {
+        "path": "review-images/inficon-2026-q2-presentation-v6-p14-v6.png",
+        "bytes": 125157,
+        "sha256": "c04e2ea60915a5fc359533cd74162cebb4af3d7cb1031910bee49665356feb30"
+      },
+      {
+        "path": "review-images/inficon-2026-q3-presentation-v6-p10-v6.png",
+        "bytes": 120598,
+        "sha256": "0ed0a7132e66880daa59f11b76b538bda23669647480820a6df2e09b8179689a"
+      },
+      {
+        "path": "review-images/inficon-2026-q3-presentation-v6-p11-v6.png",
+        "bytes": 112565,
+        "sha256": "c275411acd63b89278c86be3e48885139ec123d0c0aa5e2f69120842b6437358"
+      },
+      {
+        "path": "review-images/inficon-2026-q3-presentation-v6-p12-v6.png",
+        "bytes": 140114,
+        "sha256": "9a5572174c3f0e792c79a49f9f54d491ead5ee0d081d770580d0a6cc5567f43f"
+      },
+      {
+        "path": "review-images/vat-group-2025-annual-report-v6-p112-v6.png",
+        "bytes": 161262,
+        "sha256": "5bd73d34f6953d97e8c1adc896a77c38feadf34d93150fa4f12a831c455ff359"
+      },
+      {
+        "path": "review-images/vat-group-2026-h1-report-v6-p10-v6.png",
+        "bytes": 117556,
+        "sha256": "01b1411f0efe9308b148381ed301aff297d79eb308548f8b26f8c61de9c28f88"
+      },
+      {
+        "path": "sources/atlas-copco/2024-annual-report-v6/metadata.json",
+        "bytes": 2059,
+        "sha256": "808ac4c9c241df4e1c80a1bb9b643c8b6f3c31c40bbdaf081ad5c759eb4fcf43"
+      },
+      {
+        "path": "sources/atlas-copco/2024-annual-report-v6/original.pdf",
+        "bytes": 10604449,
+        "sha256": "4f0aa7b2650357a4e93b4382e9ecef855a92409dfa188495d9c4a0f325fd0fa0"
+      },
+      {
+        "path": "sources/atlas-copco/2025-annual-report-v6/metadata.json",
+        "bytes": 2059,
+        "sha256": "fda7605caae97f57394d9a5130a38d320b5cbb9f7c9783ea9a054827772dddbc"
+      },
+      {
+        "path": "sources/atlas-copco/2025-annual-report-v6/original.pdf",
+        "bytes": 10975499,
+        "sha256": "70d076bd915ecb111549426d3bf2b585626e117e20509f42c84dd001915e4164"
+      },
+      {
+        "path": "sources/atlas-copco/2025-q4-report-v6/metadata.json",
+        "bytes": 1846,
+        "sha256": "66dec01b3780e140863b32ed7653a467c9d6bf52e6f2d5f9fc4a2c8bbe5733da"
+      },
+      {
+        "path": "sources/atlas-copco/2025-q4-report-v6/original.pdf",
+        "bytes": 423113,
+        "sha256": "69197428ce645bb32e673e5c6396c471c45409146bd6c811da74e336c156ecb1"
+      },
+      {
+        "path": "sources/atlas-copco/2026-q1-report-v6/metadata.json",
+        "bytes": 1846,
+        "sha256": "bda89659f7c1186c650d161d929337a2dc23b5a53e915eeac5622dc82671c5b8"
+      },
+      {
+        "path": "sources/atlas-copco/2026-q1-report-v6/original.pdf",
+        "bytes": 496892,
+        "sha256": "23387faf3cd94cb43c4def394190011776e21aa6cc7ec2ba303c9cd779347f7e"
+      },
+      {
+        "path": "sources/atlas-copco/2026-q2-report-v6/metadata.json",
+        "bytes": 1846,
+        "sha256": "4f9eeda809916c83d030faf69ad9e372bc9c42f10026d8bffdcdfc86a4d3c716"
+      },
+      {
+        "path": "sources/atlas-copco/2026-q2-report-v6/original.pdf",
+        "bytes": 507864,
+        "sha256": "3804f76942970d5f34d0ed771a1c4bd1cd4cb3b2fdea2ec4183933c7e8b12cfd"
+      },
+      {
+        "path": "sources/atlas-copco/2026-q3-report-v6/metadata.json",
+        "bytes": 1846,
+        "sha256": "20bb8917269db735095ec8b83e0c6f79e19cda3c4c3b525b51e6b3374d1be2e4"
+      },
+      {
+        "path": "sources/atlas-copco/2026-q3-report-v6/original.pdf",
+        "bytes": 516390,
+        "sha256": "93932f84c8545679f7c67d48a33074d40fe8a40569f1454fcadf6c1c89f2220f"
+      },
+      {
+        "path": "sources/inficon/2025-annual-report-v6/metadata.json",
+        "bytes": 1751,
+        "sha256": "0919fe224e8ef9403e3a0bcf1347d90b2ef3e5618fe47a3eb9a429704dfdfd3a"
+      },
+      {
+        "path": "sources/inficon/2025-annual-report-v6/original.pdf",
+        "bytes": 3147542,
+        "sha256": "f38a921164721114bf68a3587e4e4fe3823af6c046487808a95a5ba001980d77"
+      },
+      {
+        "path": "sources/inficon/2025-q4-presentation-v6/metadata.json",
+        "bytes": 1763,
+        "sha256": "893a249671bbb3ff092642a2204b955740a76eb362c5edd55e33b482abe9897f"
+      },
+      {
+        "path": "sources/inficon/2025-q4-presentation-v6/original.pdf",
+        "bytes": 3545150,
+        "sha256": "840bd85209e11e4882af8bbd13f97339fa9b5243055ddb05e150f7602b732407"
+      },
+      {
+        "path": "sources/inficon/2026-h1-report-v6/metadata.json",
+        "bytes": 1724,
+        "sha256": "147836da3420130e4cf548d5ee63b25079c2d02527c4eb5c415528578f352945"
+      },
+      {
+        "path": "sources/inficon/2026-h1-report-v6/original.pdf",
+        "bytes": 1073364,
+        "sha256": "0fbe5984fe3340996e9d34b5ac743c6d37ae2bfc5b180cbb3f1e86b34196072c"
+      },
+      {
+        "path": "sources/inficon/2026-q1-presentation-v6/metadata.json",
+        "bytes": 1761,
+        "sha256": "f90fcaaa804b9ac92050ed9b0ea721ee9c9e1108ed08d9b5fb555efbedad2e7d"
+      },
+      {
+        "path": "sources/inficon/2026-q1-presentation-v6/original.pdf",
+        "bytes": 1881777,
+        "sha256": "8129b25f6db0347a93a170fc6354ccb11f9fdf8a070a18c0908525be7cac1b04"
+      },
+      {
+        "path": "sources/inficon/2026-q2-presentation-v6/metadata.json",
+        "bytes": 1761,
+        "sha256": "1b23a8d73721367499983cdbe374b5bf18a2029ff668bd124aa4f77a115a99a2"
+      },
+      {
+        "path": "sources/inficon/2026-q2-presentation-v6/original.pdf",
+        "bytes": 1789264,
+        "sha256": "262d68995b3fa067e124353e5179757d8094560142fa0e53fdefca81b45f5590"
+      },
+      {
+        "path": "sources/inficon/2026-q3-presentation-v6/metadata.json",
+        "bytes": 1751,
+        "sha256": "f99533aa4c52cfce5ac21893f1b6bebfe5e3178cacd88a6d7b24183e93ee9790"
+      },
+      {
+        "path": "sources/inficon/2026-q3-presentation-v6/original.pdf",
+        "bytes": 1681256,
+        "sha256": "16116044f2d4a32daa9c4bbbd8dffc548750deae3c1119d3f3c5c7f8ae5c0b57"
+      },
+      {
+        "path": "sources/vat-group/2024-annual-report-v6/metadata.json",
+        "bytes": 1767,
+        "sha256": "6275b8762a06b9f2413d19eed79f12acd7e095f9fffb66e0de58799602e275b8"
+      },
+      {
+        "path": "sources/vat-group/2024-annual-report-v6/original.pdf",
+        "bytes": 5618874,
+        "sha256": "37b2c650189a744c9225c5a0ed6e62865f7a4a9cef500ed8f23be06148cc8175"
+      },
+      {
+        "path": "sources/vat-group/2025-annual-report-v6/metadata.json",
+        "bytes": 1759,
+        "sha256": "5451e1b1c1954b045d6c39e4543ff2ffdd11c24cf8974f5a601b2d1deab4b528"
+      },
+      {
+        "path": "sources/vat-group/2025-annual-report-v6/original.pdf",
+        "bytes": 6460473,
+        "sha256": "51d211497a719d4f120fa44fd4f92779a226c85674bc8f6453b1a70899df1505"
+      },
+      {
+        "path": "sources/vat-group/2025-h1-report-v6/metadata.json",
+        "bytes": 1676,
+        "sha256": "44463d683ead2139813366b1f03609d4e68c243138472678f647abb543f44a2a"
+      },
+      {
+        "path": "sources/vat-group/2025-h1-report-v6/original.pdf",
+        "bytes": 2257744,
+        "sha256": "05ec57af522a84477b4a87cf2b1c66a377b02bef40f3963a3686e71969ab9890"
+      },
+      {
+        "path": "sources/vat-group/2025-q3-update-v6/metadata.json",
+        "bytes": 1696,
+        "sha256": "b0e20cc60a64069913f7208f57c7653cf722c09753b98a38712027fcaea18a96"
+      },
+      {
+        "path": "sources/vat-group/2025-q3-update-v6/original.pdf",
+        "bytes": 141707,
+        "sha256": "056fe3690fef508e5215bddeab459fa0da4384ff1d0ec20925cf42c4a3faef25"
+      },
+      {
+        "path": "sources/vat-group/2026-h1-presentation-v6/metadata.json",
+        "bytes": 1796,
+        "sha256": "182b5e8e864a77f00a58d1e9eaa9cb7920a965ec9569698bdddd0ccb9a759f46"
+      },
+      {
+        "path": "sources/vat-group/2026-h1-presentation-v6/original.pdf",
+        "bytes": 1131402,
+        "sha256": "4af3a3e0eaac10016647a44e2cbccbb5a93a40c6987c1cd3f16b91ff096af122"
+      },
+      {
+        "path": "sources/vat-group/2026-h1-report-v6/metadata.json",
+        "bytes": 1760,
+        "sha256": "f7c58d5224ff2b3d4f235999f0151eb9c93b9a1f3393eca16f4532f87fad2c0e"
+      },
+      {
+        "path": "sources/vat-group/2026-h1-report-v6/original.pdf",
+        "bytes": 2479122,
+        "sha256": "39b28393129607ceafd5282aea128a56c2ec16eb7867652a6d1ba2140fc499f1"
+      },
+      {
+        "path": "sources/vat-group/2026-q3-trading-update-v6/metadata.json",
+        "bytes": 1742,
+        "sha256": "42f6dcdd76c6ef2061ed507799162546283838efc6e8d3201d95bb5c309435ab"
+      },
+      {
+        "path": "sources/vat-group/2026-q3-trading-update-v6/original.pdf",
+        "bytes": 137277,
+        "sha256": "cd16f80b27067f4095658d16da2f838f75974f1c99e00287cdf361b5bd7d2b63"
       }
     ]
   }

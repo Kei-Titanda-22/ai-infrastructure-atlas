@@ -1,8 +1,8 @@
-# 133社財務品質監査
+# 136社財務品質監査
 
-データ基準日: **2026-12-01**
+データ基準日: **2026-12-02**
 
-入力SHA-256: `acfb2489f9c555762c0ac1e9d58bc76277a255be7d6d9538388a943947522d2b`
+入力SHA-256: `3f53d0f7f5dc9c1acef0d431fe3ce7ec0a155ed3edd2a216fe88f6a89c5da8e4`
 
 生成: `python scripts/audit-financial-quality.py --write`
 
@@ -12,19 +12,19 @@
 
 | 項目 | 件数 |
 | --- | ---: |
-| 企業 | 133 |
-| 期間 | 1062 |
-| 指標 | 5310 |
+| 企業 | 136 |
+| 期間 | 1082 |
+| 指標 | 5410 |
 | cash-flow override | 12 |
 
 ## 指標の検証状態
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `verified` | 3543 | 一次資料と値・算式を検証済み |
+| `verified` | 3603 | 一次資料と値・算式を検証済み |
 | `source-linked` | 3 | Sourceに紐付くがverifiedではない値 |
 | `needs-review` | 0 | 値はあるが再確認が必要 |
-| `missing` | 1764 | 欠損理由ステータスを持つ値なし指標 |
+| `missing` | 1804 | 欠損理由ステータスを持つ値なし指標 |
 
 ## FCF / Capex充足
 
@@ -33,7 +33,7 @@
 | `both-present` | 181 | FCF and Capex both have values |
 | `fcf-missing-only` | 0 | FCF is missing while Capex has a value |
 | `capex-missing-only` | 0 | Capex is missing while FCF has a value |
-| `both-missing` | 881 | FCF and Capex are both missing |
+| `both-missing` | 901 | FCF and Capex are both missing |
 
 ## Capex定義
 
@@ -47,14 +47,14 @@
 | `broader-non-current-assets` | 4 | A broader non-current/fixed/long-term asset cash-investment line |
 | `net-capex` | 28 | Capex or PP&E cash spending disclosed on a net basis |
 | `reit-or-real-estate-investment` | 13 | REIT or investment-property/real-estate investment definition |
-| `not-collected` | 870 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
+| `not-collected` | 890 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
 | `unclassified` | 0 | A value exists, but basis text does not safely map to another definition category |
 
 ## Operating Profit定義
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `direct-gaap-ifrs-operating-income` | 950 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
+| `direct-gaap-ifrs-operating-income` | 970 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
 | `ebit` | 2 | Reported EBIT used as the operating-profit measure |
 | `reconstructed-operating-income` | 26 | Atlas reconstructs operating income from reported operating line items |
 | `source-linked` | 1 | Value is retained as source-linked rather than verified |
@@ -67,7 +67,7 @@
 | `atlas-formula-aligned` | 8 | Adjusted/Non-GAAP label is present, but the disclosed formula is operating cash flow minus the same cash-Capex scope used by Atlas |
 | `atlas-definition-difference` | 0 | Adjusted/Non-GAAP FCF includes a definition difference such as sale proceeds, net Capex, incentives, or an additional scope component |
 | `unresolved` | 0 | Adjusted/Non-GAAP FCF is populated but basis text does not close the formula safely |
-| `not-applicable` | 1054 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
+| `not-applicable` | 1074 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
 
 ## 特殊比較フラグ
 
@@ -142,6 +142,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | asml | ASML（エーエスエムエル） | 7 | 31 | 0 | 0 | 4 | 5 | 0 | 0 | 2 | company-reported-fcf, non-gaap-fcf-atlas-formula-aligned, cash-flow-inputs-missing |
 | asmpt | ASMPT（エーエスエムピーティー） | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | discontinued-operations |
 | at-and-s | AT&S | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
+| atlas-copco | アトラスコプコ | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | besi | Besi（BEセミコンダクター・インダストリーズ） | 8 | 28 | 0 | 0 | 12 | 2 | 0 | 0 | 6 | — |
 | bosch | Bosch（ボッシュ） | 2 | 10 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | broad-capex |
 | broadcom | Broadcom（ブロードコム） | 6 | 24 | 0 | 0 | 6 | 3 | 0 | 0 | 3 | ppe-only |
@@ -179,6 +180,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | hexagon | Hexagon（ヘキサゴン） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | net-basis-capex |
 | hoya | HOYA | 4 | 12 | 0 | 0 | 8 | 0 | 0 | 0 | 4 | — |
 | ibiden | イビデン | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | ppe-only |
+| inficon | インフィコン | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | infineon | Infineon（インフィニオン） | 10 | 34 | 0 | 0 | 16 | 2 | 0 | 0 | 8 | — |
 | intel | Intel（インテル） | 7 | 21 | 0 | 0 | 14 | 0 | 0 | 0 | 7 | reconstructed-operating-income |
 | ipg-photonics | IPGフォトニクス | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
@@ -250,6 +252,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | ultra-clean | ウルトラ・クリーン | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | special-operating-profit-definition |
 | umc | UMC（聯華電子） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | ppe-only |
 | unimicron | Unimicron（欣興電子） | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
+| vat-group | VATグループ | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | vertiv | Vertiv（ヴァーティブ） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | — |
 | western-digital | Western Digital（ウエスタンデジタル） | 9 | 37 | 0 | 0 | 8 | 5 | 0 | 0 | 4 | net-basis-capex, special-operating-profit-definition |
 | yaskawa | 安川電機 | 8 | 28 | 0 | 0 | 12 | 2 | 0 | 0 | 6 | — |

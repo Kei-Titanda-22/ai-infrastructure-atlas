@@ -1,15 +1,15 @@
 # Financial quarterly coverage v0.1
 
 - Checked at: 2026-12-01
-- Registry companies: 147
+- Registry companies: 150
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
-- Complete six quarters: 127
+- Complete six quarters: 129
 - Partial quarterly (1–5): 2
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
 - Annual only: 0
 - Private/no quarterly disclosure: 0
-- Needs review: 18
+- Needs review: 19
 
 ## Companies with six or more actual quarterly records
 
@@ -33,6 +33,7 @@
 - asml
 - asmpt
 - at-and-s
+- atlas-copco
 - besi
 - broadcom
 - cadence
@@ -68,6 +69,7 @@
 - hewlett-packard-enterprise
 - hexagon
 - ibiden
+- inficon
 - infineon
 - intel
 - ipg-photonics
@@ -168,6 +170,7 @@
 | asmpt | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.asmpt.com/site/assets/files/85973/q3_2026_en_announcement.pdf) |
 | asustek | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
 | at-and-s | quarterly | 6 / 6 | FY2026/27 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://ats.net/en/download/half-year-financial-report-2026-27/?wpdmdl=67668&refresh=6b0df58e03d001796076942) |
+| atlas-copco | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20261022-en-q3-2026-dd.pdf) |
 | besi | quarterly | 8 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.besi.com/fileadmin/user_upload/PR_Q3-2026.pdf) |
 | bosch | needs-review | 0 / 6 | — (—) | needs-review | Robert Bosch GmbHの確認済み2026年半期開示は6か月値で、EBIT from operationsは既存年次の未調整営業利益と別定義。単独3か月の連結売上高・未調整営業利益、または同一系列の累計両端は原表未確認。インド上場Bosch Limitedは別発行体として除外する。 | [official](https://assets.bosch.com/media/global/bosch_group/our_figures/pdf/bosch-annual-report-2025.pdf) |
 | broadcom | quarterly | 6 / 6 | Q3 FY2026 (2026-08-02) | complete-six-quarters | — | [official](https://investors.broadcom.com/node/64671/pdf) |
@@ -211,6 +214,7 @@
 | hon-hai | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
 | hoya | quarterly | 4 / 6 | FY2026 Q2 (2026-09-30) | partial-quarterly | 一次資料で検証済みの単独四半期は6件未満。未収録期を予想・均等割り・為替換算で補完しない。 | [official](https://ssl4.eir-parts.net/doc/7741/tdnet/2901247/00.pdf) |
 | ibiden | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.ibiden.com/ir/items/tannshinn2026Q2.pdf) |
+| inficon | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://ir.inficon.com/media/document/ca0d67c9-dab4-4eab-8c05-b0e2c3c54305/assets/IFCN_Q3_Presentation.pdf) |
 | infineon | quarterly | 7 / 6 | FY2026 Q4 (2026-09-30) | complete-six-quarters | — | [official](https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202611-025e.pdf) |
 | intel | quarterly | 7 / 6 | Q3 2026 (2026-09-26) | complete-six-quarters | — | [official](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results) |
 | inventec | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
@@ -288,6 +292,7 @@
 | ultra-clean | quarterly | 6 / 6 | 2026 Q3 (2026-09-25) | complete-six-quarters | — | [official](https://www.uct.com/investors/news/news-details/2026/Ultra-Clean-Reports-Third-Quarter-2026-Financial-Results/default.aspx) |
 | umc | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.umc.com/upload/media/08_Investors/Financials/Quarterly_Results/Quarterly_2020-2029_English_pdf/2026/Q3_2026/UMC26Q3_financial_statements-E.pdf) |
 | unimicron | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=3037&filename=202603_3037_AI1.pdf) |
+| vat-group | needs-review | 0 / 6 | — (—) | needs-review | 公式の2026年Q3 trading updateで四半期売上・受注、半期連結損益表で6か月の未調整EBIT、年次2件を確認。単独3か月の未調整営業利益、または同一系列の累計差分を成立させる期首側利益が不足。半期を均等分割せず、年次のみ収録のneeds-reviewを維持する。 | [official](https://www.vatgroup.com/files/live/sites/vat/files/Investor%20relations/annual-report/2025/vat-annual-report-2025.pdf) |
 | vertiv | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx) |
 | western-digital | quarterly | 7 / 6 | Q1 FY2027 (2026-10-02) | complete-six-quarters | — | [official](https://investor.wdc.com/news-releases/news-release-details/wd-reports-fiscal-first-quarter-2027-financial-results) |
 | wiwynn | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |

@@ -104,7 +104,7 @@ export function financialCoverage() {
 }
 
 export function unitLabel(record: FinancialRecord) {
-  const currency: Record<string, string> = { USD: '米ドル', SEK: 'スウェーデンクローナ', JPY: '円', TWD: '台湾ドル', KRW: '韓国ウォン', EUR: 'ユーロ', CNY: '人民元', HKD: '香港ドル' };
+  const currency: Record<string, string> = { USD: '米ドル', SEK: 'スウェーデンクローナ', CHF: 'スイスフラン', JPY: '円', TWD: '台湾ドル', KRW: '韓国ウォン', EUR: 'ユーロ', CNY: '人民元', HKD: '香港ドル' };
   const scale: Record<string, string> = { million: '百万', billion: '十億', trillion: '兆' };
   return `${currency[record.currency] ?? record.currency}・${scale[record.unit] ?? record.unit}`;
 }
