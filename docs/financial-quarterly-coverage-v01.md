@@ -1,9 +1,9 @@
 # Financial quarterly coverage v0.1
 
 - Checked at: 2026-12-02
-- Registry companies: 175
+- Registry companies: 176
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
-- Complete six quarters: 136
+- Complete six quarters: 137
 - Partial quarterly (1–5): 2
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
@@ -73,6 +73,7 @@
 - hexagon
 - horiba
 - ibiden
+- ichor
 - inficon
 - infineon
 - intel
@@ -236,6 +237,7 @@
 | hubbell | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Hubbell+Incorporated&page%5Bsize%5D=10) |
 | ibiden | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.ibiden.com/ir/items/tannshinn2026Q2.pdf) |
 | ibm | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=International+Business+Machines+Corporation&page%5Bsize%5D=10) |
+| ichor | quarterly | 7 / 6 | 2026 Q3 (2026-09-25) | complete-six-quarters | — | [official](https://ir.ichorsystems.com/media/document/bbdc5493-1eca-4767-837e-22536fa77615/assets/a41cb40e-0eca-4dc2-bf44-0518d9ab0538.pdf?disposition=inline) |
 | inficon | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://ir.inficon.com/media/document/ca0d67c9-dab4-4eab-8c05-b0e2c3c54305/assets/IFCN_Q3_Presentation.pdf) |
 | infineon | quarterly | 7 / 6 | FY2026 Q4 (2026-09-30) | complete-six-quarters | — | [official](https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202611-025e.pdf) |
 | intel | quarterly | 7 / 6 | Q3 2026 (2026-09-26) | complete-six-quarters | — | [official](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results) |

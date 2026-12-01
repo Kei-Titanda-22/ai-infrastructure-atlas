@@ -22,11 +22,11 @@ assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
 for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
-assert.equal(companies.length, 175);
-assert.equal(batch.length, 361);
-assert.equal(financialHistory.length, 1158);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 151);
-assert.equal(coverage.length, 175);
+assert.equal(companies.length, 176);
+assert.equal(batch.length, 370);
+assert.equal(financialHistory.length, 1167);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 152);
+assert.equal(coverage.length, 176);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
 assert.equal(contract.identityOnlyCompanyIds.length, 24);
@@ -358,7 +358,17 @@ const countryContract=await read('src/data/company-filter-contract.json');
 assert.deepEqual(countryContract.canonicalCountries,['Austria','Canada','China','France','Germany','Ireland','Israel','Japan','Netherlands','Singapore','South Korea','Sweden','Switzerland','Taiwan','United Kingdom','United States'],'existing15countrycontractpreserved; Canadaonlynewcountry');
 assert.equal((await read('src/data/companies/celestica.json')).country,'Canada','CanadianissuerisnotrelabelledUS');
 
-console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 75 registered, 51 with 361 financial records, 24 identity-only; Compare support unchanged.');
+
+const ichor=batch.filter(r=>r.companyId==='ichor'); assert.equal(ichor.length,9);
+const ichorQ=ichor.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate));
+assert.deepEqual(ichorQ.map(r=>[Math.round(r.metrics.revenue.value*1000),Math.round(r.metrics.operatingProfit.value*1000)]),[[244465,-1172],[240285,-4840],[239296,-19425],[223606,-13835],[256068,2085],[294784,7195],[328699,22810]]);
+assert.deepEqual(ichorQ.slice(-6).map(r=>r.periodLabel),['2025 Q2','2025 Q3','2025 Q4','2026 Q1','2026 Q2','2026 Q3']);
+for(const k of ['revenue','operatingProfit'])assert.equal(ichorQ.slice(0,4).reduce((s,r)=>s+Math.round(r.metrics[k].value*1000),0),Math.round(ichor.find(r=>r.periodLabel==='FY2025').metrics[k].value*1000));
+for(const r of ichor){const p=contract.financialProvenance.find(p=>p.recordId===r.id); assert.equal(r.accountingBasis,'US GAAP consolidated');assert.equal(p.originalUnit,'USD thousand');assert.ok(p.references.every(ref=>ref.position.operatingProfitRow==='Operating loss'||ref.position.operatingProfitRow==='Operating income (loss)'||ref.position.operatingProfitRow==='GAAP operating income (loss)'));assert.ok(!/Non-GAAP/.test(p.adoptedColumn));}
+assert.equal(ichor.find(r=>r.periodLabel==='FY2025').metrics.operatingProfit.value,-39.272);
+assert.equal(financialSourceById.get('ichor-expansion-v01-2026-q3-10q-official-pdf-v16').publishedAt,'2026-11-03');
+
+console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 76 registered, 52 with 370 financial records, 24 identity-only; Compare support unchanged.');
 
 if (process.argv.includes('--dist')) {
   const directoryHtml=await readFile(resolve(root,'dist/companies/index.html'),'utf8');
