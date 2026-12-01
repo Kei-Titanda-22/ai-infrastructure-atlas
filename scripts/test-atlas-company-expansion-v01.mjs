@@ -22,14 +22,14 @@ assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
 for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
-assert.equal(companies.length, 176);
+assert.equal(companies.length, 200);
 assert.equal(batch.length, 370);
 assert.equal(financialHistory.length, 1167);
 assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 152);
-assert.equal(coverage.length, 176);
+assert.equal(coverage.length, 200);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
-assert.equal(contract.identityOnlyCompanyIds.length, 24);
+assert.equal(contract.identityOnlyCompanyIds.length, 48);
 assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply complete Compare Evidence');
 assert.deepEqual(new Set(evidenceCompareSupportedCompanyIds), new Set(Object.keys(contract.baselineCompanySha256)), 'Compare retains its reviewed original 100-company support set');
 for (const file of ['src/pages/compare.astro', 'src/components/FinancialCompareBridge.astro']) {
@@ -55,6 +55,19 @@ for (const id of contract.registeredCompanyIds) {
     const proof = contract.identityProvenance.find(p => p.companyId === id);
     assert.equal(proof.officialLegalName, company.officialName);
     assert.equal(proof.securityCode, company.ticker);
+    if (proof.kind === 'issuer-primary-view-only') {
+      assert.ok(['nova','novanta'].includes(id), 'only two explicitly reviewed issuer-primary-view-only profiles');
+      assert.equal(proof.originalSha256,null, 'no native original SHA invented for a viewed document');
+      assert.equal(proof.originalPath,null);
+      assert.equal(proof.legalReference,null);
+      assert.equal(proof.issuerView.rawOriginalSaved,false);
+      assert.equal(proof.issuerView.identityAndTickerVerified,true);
+      assert.equal(proof.issuerView.businessVerified,true);
+      assert.equal(proof.registrationReference.issuerCik,id==='nova'?'1109345':'1076930');
+      assert.ok(proof.confirmedIdentityEvents.some(e=>/name/.test(e.kind)));
+      assert.ok(company.sourceIds.includes(proof.issuerView.sourceId));
+      continue;
+    }
     assert.match(proof.originalSha256, /^[a-f0-9]{64}$/);
     if (proof.kind === 'issuer-report-and-legal-reference') {
       assert.ok(['hitachi','emerson','nidec'].includes(id));
@@ -64,7 +77,7 @@ for (const id of contract.registeredCompanyIds) {
       assert.equal(proof.exchange,company.exchange);
       assert.ok(contract.quarterlyBlockerReasons[id]);
     } else if(proof.kind === 'legal-reference-with-issuer-view') {
-      assert.ok(['oracle','ibm','hp-inc','jabil','celestica','formfactor','cohu','hubbell'].includes(id));
+      assert.ok(['oracle', 'ibm', 'hp-inc', 'jabil', 'celestica', 'formfactor', 'cohu', 'hubbell', 'alibaba', 'tencent', 'lenovo', 'mks-instruments', 'veeco', 'acm-research', 'comet', 'air-products', 'fabrinet', 'nokia', 'belden', 'bel-fuse', 'wesco', 'comfort-systems-usa', 'powell-industries', 'modine', 'aaon', 'iron-mountain', 'american-tower', 'rockwell-automation', 'honeywell', 'siemens'].includes(id));
       assert.match(proof.legalReference.lei,/^[A-Z0-9]{20}$/);
       assert.equal(proof.legalReference.sourceSha256,proof.originalSha256);
       assert.equal(proof.originalRole,'NativeGLEIFlegalreferencequery, not a financial original.');
@@ -355,7 +368,7 @@ assert.equal(metaQ.at(-1).metrics.operatingProfit.value,12988,'9.89B legalcharge
 
 
 const countryContract=await read('src/data/company-filter-contract.json');
-assert.deepEqual(countryContract.canonicalCountries,['Austria','Canada','China','France','Germany','Ireland','Israel','Japan','Netherlands','Singapore','South Korea','Sweden','Switzerland','Taiwan','United Kingdom','United States'],'existing15countrycontractpreserved; Canadaonlynewcountry');
+assert.deepEqual(countryContract.canonicalCountries,['Austria','Canada','Cayman Islands','China','Finland','France','Germany','Ireland','Israel','Japan','Netherlands','Singapore','South Korea','Sweden','Switzerland','Taiwan','United Kingdom','United States'],'prior16countries preserved; actual Finland/Cayman issuers added');
 assert.equal((await read('src/data/companies/celestica.json')).country,'Canada','CanadianissuerisnotrelabelledUS');
 
 
@@ -375,6 +388,13 @@ if (process.argv.includes('--dist')) {
   assert.match(directoryHtml, /<option value="Canada"[^>]*>カナダ<\/option>/,'newCanadianfilterhasJapaneseLabel');
   const celesticaHtml=await readFile(resolve(root,'dist/companies/celestica/index.html'),'utf8');
   assert.match(celesticaHtml, /country=Canada[^>]*>カナダ<\/a>/,'CanadianissuerdetailusesactualCanadaLabel');
+  for (const [id,country,label] of [['nokia','Finland','フィンランド'],['fabrinet','Cayman Islands','ケイマン諸島']]) {
+    assert.equal((await read('src/data/companies/'+id+'.json')).country,country);
+    assert.ok(directoryHtml.includes('value="'+country+'"'),id+': canonical country filter exists');
+    assert.ok(directoryHtml.includes(label),id+': Japanese country label exists');
+    const companyHtml=await readFile(resolve(root,'dist/companies/'+id+'/index.html'),'utf8');
+    assert.ok(companyHtml.includes(label),id+': actual company country label rendered');
+  }
   const financialsHtml = await readFile(resolve(root, 'dist/financials/index.html'), 'utf8');
   const decode = value => value.replaceAll('&quot;', '"').replaceAll('&#39;', "'").replaceAll('&lt;', '<').replaceAll('&gt;', '>').replaceAll('&amp;', '&');
   const escape = value => value.replaceAll('&', '&amp;').replaceAll('"', '&quot;').replaceAll('<', '&lt;').replaceAll('>', '&gt;');
