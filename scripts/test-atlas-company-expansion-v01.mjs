@@ -22,14 +22,14 @@ assert.equal(Object.keys(contract.baselineRecordCanonicalSha256).length, 797);
 for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha256)) {
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
-assert.equal(companies.length, 153);
-assert.equal(batch.length, 304);
-assert.equal(financialHistory.length, 1101);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 139);
-assert.equal(coverage.length, 153);
+assert.equal(companies.length, 157);
+assert.equal(batch.length, 312);
+assert.equal(financialHistory.length, 1109);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 140);
+assert.equal(coverage.length, 157);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
-assert.equal(contract.identityOnlyCompanyIds.length, 14);
+assert.equal(contract.identityOnlyCompanyIds.length, 17);
 assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply complete Compare Evidence');
 assert.deepEqual(new Set(evidenceCompareSupportedCompanyIds), new Set(Object.keys(contract.baselineCompanySha256)), 'Compare retains its reviewed original 100-company support set');
 for (const file of ['src/pages/compare.astro', 'src/components/FinancialCompareBridge.astro']) {
@@ -56,7 +56,16 @@ for (const id of contract.registeredCompanyIds) {
     assert.equal(proof.officialLegalName, company.officialName);
     assert.equal(proof.securityCode, company.ticker);
     assert.match(proof.originalSha256, /^[a-f0-9]{64}$/);
-    assert.equal(proof.unifiedBusinessNo.length, 8);
+    if (proof.kind === 'issuer-report-and-legal-reference') {
+      assert.ok(['hitachi','emerson','nidec'].includes(id));
+      assert.match(proof.legalReference.lei,/^[A-Z0-9]{20}$/);
+      assert.match(proof.legalReference.sourceSha256,/^[a-f0-9]{64}$/);
+      assert.ok(proof.legalReference.registeredAs && proof.position);
+      assert.equal(proof.exchange,company.exchange);
+      assert.ok(contract.quarterlyBlockerReasons[id]);
+    } else {
+      assert.equal(proof.unifiedBusinessNo.length, 8, 'existing14 Taiwan exchange identity contract retained');
+    }
     continue;
   }
   assert.ok(history.length >= 2);
@@ -258,7 +267,24 @@ for(const id of ['teradyne','onto-innovation']){
  assert.equal(p.before,'Germany');assert.equal(p.after,'United States');assert.equal(p.legalCountry,'US');
  assert.match(p.originalSha256,/^[a-f0-9]{64}$/);
 }
-console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 53 registered, 39 with 304 financial records, 14 identity-only; Compare support unchanged.');
+
+const camt=batch.filter(r=>r.companyId==='camtek');assert.equal(camt.length,8);
+const camtQ=camt.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate));
+assert.deepEqual(camtQ.map(r=>[Math.round(r.metrics.revenue.value*1000),Math.round(r.metrics.operatingProfit.value*1000)]),[[118638,32700],[123317,31974],[125993,31845],[128124,31684],[121659,27266],[133243,27227],[161294,39836]]);
+for(const metric of ['revenue','operatingProfit']){
+ assert.equal(camtQ.slice(0,4).reduce((s,r)=>s+Math.round(r.metrics[metric].value*1000),0),Math.round(camt.find(r=>r.periodType==='annual').metrics[metric].value*1000));
+}
+assert.deepEqual(camtQ.slice(-6).map(r=>r.periodLabel),['2025 Q2','2025 Q3','2025 Q4','2026 Q1','2026 Q2','2026 Q3']);
+assert.equal(camt.filter(r=>r.periodType==='annual').length,1,'FY2024 remains held; no two-annual completeness claim');
+const camtQ4=contract.financialProvenance.find(p=>p.recordId==='camtek-quarterly-2025-12-31-expansion-v01');
+assert.equal(camtQ4.references.length,2);
+assert.equal(camtQ4.references[0].sourceId,camtQ4.references[1].sourceId,'same2026Q3 original holds both2025 endpoints');
+assert.deepEqual(camtQ4.references.map(r=>r.position.exactAdoptedColumn),['Year ended December 31, 2025','Nine months ended September 30, 2025']);
+assert.equal(camtQ4.calculation.revenue.minuend-camtQ4.calculation.revenue.subtrahend,128124);
+assert.equal(camtQ4.calculation.operatingProfit.minuend-camtQ4.calculation.operatingProfit.subtrahend,31684);
+assert.ok(contract.heldAnnualPeriods.some(r=>r.companyId==='camtek'&&r.periodLabel==='FY2024'));
+
+console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 57 registered, 40 with 312 financial records, 17 identity-only; Compare support unchanged.');
 
 if (process.argv.includes('--dist')) {
   const financialsHtml = await readFile(resolve(root, 'dist/financials/index.html'), 'utf8');

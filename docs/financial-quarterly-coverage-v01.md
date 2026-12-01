@@ -1,15 +1,15 @@
 # Financial quarterly coverage v0.1
 
 - Checked at: 2026-12-02
-- Registry companies: 153
+- Registry companies: 157
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
-- Complete six quarters: 131
+- Complete six quarters: 132
 - Partial quarterly (1–5): 2
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
 - Annual only: 0
 - Private/no quarterly disclosure: 0
-- Needs review: 20
+- Needs review: 23
 
 ## Companies with six or more actual quarterly records
 
@@ -37,6 +37,7 @@
 - besi
 - broadcom
 - cadence
+- camtek
 - canon
 - carrier
 - ciena
@@ -178,6 +179,7 @@
 | bosch | needs-review | 0 / 6 | — (—) | needs-review | Robert Bosch GmbHの確認済み2026年半期開示は6か月値で、EBIT from operationsは既存年次の未調整営業利益と別定義。単独3か月の連結売上高・未調整営業利益、または同一系列の累計両端は原表未確認。インド上場Bosch Limitedは別発行体として除外する。 | [official](https://assets.bosch.com/media/global/bosch_group/our_figures/pdf/bosch-annual-report-2025.pdf) |
 | broadcom | quarterly | 6 / 6 | Q3 FY2026 (2026-08-02) | complete-six-quarters | — | [official](https://investors.broadcom.com/node/64671/pdf) |
 | cadence | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://newsroom.cadence.com/press-releases/press-release-details/2026/Cadence-Reports-Third-Quarter-2026-Financial-Results/default.aspx) |
+| camtek | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://cdn.camtek.com/wp-content/uploads/Q32026.pdf) |
 | canon | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://global.canon/en/ir/results/2026/rslt2026q3-s.pdf) |
 | carrier | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://ir.carrier.com/news/news-details/2026/Carrier-Reports-Third-Quarter-2026-Results/default.aspx) |
 | chipbond | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://www.tpex.org.tw/openapi/v1/mopsfin_t187ap03_O) |
@@ -199,6 +201,7 @@
 | disco | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.disco.co.jp/jp/ir/library/doc/fr/fr20261022.pdf) |
 | eaton | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.eaton.com/content/dam/eaton/company/investor-relations/quarterly-earnings/filings/2026/q3/q3-2026-earnings-complete.pdf) |
 | emcor | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://emcorgroup.com/application/files/4217/9321/1316/Final_Press_Release_-_09.30.26.pdf) |
+| emerson | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://ir.emerson.com/sec-filings/all-sec-filings/content/0000032604-26-000054/emr-20260930.htm) |
 | entegris | quarterly | 7 / 6 | Q3 2026 (2026-09-26) | complete-six-quarters | — | [official](https://investor.entegris.com/news/news-details/2026/Entegris-Reports-Results-for-Third-Quarter-of-2026/default.aspx) |
 | equinix | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://investor.equinix.com/sec-filings/all-sec-filings/content/0001101239-26-000178/a991eqix-q326xpr.htm) |
 | ericsson | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.ericsson.com/4a91e2/assets/local/investors/documents/financial-reports-and-filings/interim-reports-archive/2026/9month26-en.pdf) |
@@ -215,6 +218,7 @@
 | hanmi-semiconductor | quarterly | 6 / 6 | Q2 2026 (2026-06-30) | complete-six-quarters | — | [official](https://dart.fss.or.kr/report/viewer.do?rcpNo=20260814003665&dcmNo=11538002&eleId=21&offset=244111&length=37196&dtd=dart4.xsd) |
 | hewlett-packard-enterprise | quarterly | 6 / 6 | FY2026 Q4 (2026-10-31) | complete-six-quarters | — | [official](https://investors.hpe.com/~/media/Files/H/HP-Enterprise-IR/documents/q4-2026/q4-2026-earnings-press-release.pdf) |
 | hexagon | quarterly | 8 / 6 | Q4 2025 (2025-12-31) | complete-six-quarters | — | [official](https://mb.cision.com/Main/387/4300053/3907199.pdf) |
+| hitachi | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Q.pdf) |
 | hon-hai | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
 | hoya | quarterly | 4 / 6 | FY2026 Q2 (2026-09-30) | partial-quarterly | 一次資料で検証済みの単独四半期は6件未満。未収録期を予想・均等割り・為替換算で補完しない。 | [official](https://ssl4.eir-parts.net/doc/7741/tdnet/2901247/00.pdf) |
 | ibiden | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.ibiden.com/ir/items/tannshinn2026Q2.pdf) |
@@ -248,6 +252,7 @@
 | mobileye | quarterly | 7 / 6 | Q3 2026 (2026-09-26) | complete-six-quarters | — | [official](https://ir.mobileye.com/news-releases/news-release-details/mobileye-releases-third-quarter-2026-results-updates-guidance) |
 | monolithic-power | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://media.monolithicpower.com/investor-relations/filings/MPWR_Q3_26_10-Q.pdf) |
 | nan-ya-pcb | quarterly | 8 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.nanyapcb.com.tw/nypcb/images/InvestorRelations/FinancialReport/115Q3.pdf) |
+| nidec | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://www.nidec.com/files/user/www-nidec-com/ir/library/earnings/2026/FY25Q4_3_en.pdf) |
 | nikon | quarterly | 7 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.jp.nikon.com/content/dam/web-assets/nikoncom/company/local/jp/ja/ir/ir_library/result/pdf/2027/27_2qf_c_j.pdf) |
 | nitto-denko | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://pdf.irpocket.com/C6988/xoA3/f6yw/HxgL/axdO.pdf) |
 | nlight | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://s23.q4cdn.com/868502988/files/content_files/Q3-26-Earnings-Release-FINAL.pdf) |

@@ -1360,7 +1360,7 @@
       }
     ]
   },
-  "activeResultSection": "fifthRegistrationCohort",
+  "activeResultSection": "sixthRegistrationCohort",
   "secondRegistrationCohort": {
     "recordedAt": "2026-12-01T03:19:39.349406+00:00",
     "supersedesFinalProductResults": true,
@@ -3277,6 +3277,694 @@
         "path": "sources/stella-chemifa/fy2027-q1-results-v9/original.pdf",
         "bytes": 234768,
         "sha256": "cd3f3a92719baf92db8dd154335250c4f7f6711420c6d35a71f3cd60c0792887"
+      }
+    ]
+  },
+  "sixthRegistrationCohort": {
+    "recordedAt": "2026-12-01T17:32:13.789190+00:00",
+    "registration": {
+      "addedCompanies": [
+        "camtek",
+        "hitachi",
+        "emerson",
+        "nidec"
+      ],
+      "financialCompany": "camtek",
+      "addedRecords": 8,
+      "quarterlyAdded": 7,
+      "annualAdded": 1,
+      "previous304Preserved": true,
+      "registered": 57,
+      "financiallyRegistered": 40,
+      "identityOnly": 17,
+      "adoptedFinancialRecords": 312,
+      "quarterly": 235,
+      "annual": 77,
+      "totalCompanies": 157,
+      "totalFinancialRecords": 1109,
+      "coverage": {
+        "complete-six-quarters": 132,
+        "needs-review": 23,
+        "partial-quarterly": 2
+      }
+    },
+    "sourceCorpus": {
+      "companies": 43,
+      "documents": 275,
+      "formats": {
+        "original-pdf": 240,
+        "official-original-html": 35
+      },
+      "uniqueOriginalSha256": 275,
+      "uniqueOriginalBytes": 268766330
+    },
+    "audit": {
+      "camtek": "Current2026 USGAAP original comparison endpoints verify2025 series.2025Q4=current2025 annual minus9M within same original; exact2025quarter-to-annual and2026quarter-to9M checks. FY2024annual held for correction scope; not2annualcomplete.",
+      "identityOnly": "Issuer cover/ticker and official legal references for Hitachi/Emerson/Nidec; no financial substitution. Former-name/full-business-parent review remains partial. Hitachi/Emersonreported profit-definition andNidec restatement/disclaimer blockers recorded individually.",
+      "taiwan": "10current issuer columns independently showconsolidated/TWDthousand/cumulativeandmatchsavedJSON. Current2026Q1,H1,9M numeric endpoints yielded30candidates, noneadopted pendingasofpublication/basis/revision/scope notes.",
+      "newLegalReferences": "12Japanese official-name LEI andprovided accounting-parent records acquired. EarlierWindowslongpath metadata failure retained; orphanoriginalreused without redownload andtransportheadersnotinvented."
+    },
+    "build": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "lockfileSha256": "68bccf4cd414b45c7f99b582c6eb46457afd002087e70994ca2e085838997f4b",
+      "kind": "Two successful clean pipelines with Pagefind output subdirectories precreated after Astro, not two standard npm run build successes.",
+      "inputCount": 545,
+      "inputDigest": "ff499d5ab8f8c2d8c85f236e6733bd7dcadd7e0fb0cfda548512aab0e3943e76",
+      "gateInputDigest": "4987b5c1f4ba74cb79f59f8717cafe327f5aba7055ea3ecc58e45050ba63cf1b",
+      "maps": [
+        "continuation-v01/validation-v11/pipeline-1-map.json",
+        "continuation-v01/validation-v11/pipeline-2-map.json"
+      ],
+      "freeze": 101,
+      "companyDetails": 157,
+      "routes": 267,
+      "pagefindUrls": 162,
+      "commonJsCss": 14,
+      "distFiles": 483,
+      "compareBytes": 1324037,
+      "compareSha256": "23665e47049b28d3370eeb289600f7e0ff55a292ebf4a805604cc0b0b4e0ddd2",
+      "compareLimit": 1387986
+    },
+    "validation": {
+      "formalValidate": "success: sixth-cohort-final-formal-validate-v11.log",
+      "formalSecretScan": "success through unchanged formal npm validate scanner",
+      "generatedHtml": "Original100 andall40newfinancial issuers312periods mechanically checked; identity17noinventedfinancialhistory.",
+      "triage": "779humanjudgmentsand87ordered samples unchanged; mechanicaldigestonly.",
+      "preview": "483/483HTTP200/rawSHA. Camtekbothgraphs latest6matchingperiods/points at1024,390,360;all8historyrowsandsourcelinks. Newidentity3x3widthsnogapsinvented;novisiblefinancialchart. NewEnglish/Japanese searchandHitachiresultrouting checked; source targets0. Screenshotsviewednotimagefiles. DetailedQAandunverifiedarrow-navigationattemptseparate."
+    },
+    "differences": {
+      "compareOnDemand": "101/101 rawidenticaltofifthcohort; shellunchanged; existinglimitedfreshnessandv17shellnegativecasesretained.",
+      "diagnostic": "Onlyonefinancialcompanyregistryattribute+7Bvsfifth/+507Bvsbaseline; exactwholeHTMLrestoration. Isolated100Evidencefinancialpayload unchanged. Capacitycontractsunchanged.",
+      "prior153Details": "All153wholeHTMLSHA restored by replacing onlythatoneattribute; no otherdetaildifferences.",
+      "baseline100": "ExactlimitedwholeHTMLrestoration100/100 tooriginalbaseline, withseparatelydocumentedNov29freshnesstransition.",
+      "commonJsCss": "14/14rawidentical includinggraphscript.",
+      "pagefind": "162URLsetanddecodedfragmentcontentsmatchbetweenpipelines. One same-nameentryJSONrawdiff and3sideonlyeach; notallrawdeterministic."
+    },
+    "limitations": [
+      "200-companyexpansionincomplete:43selectedprofilesunregistered.43issuerswithsavedoriginals and14withsharedexchangefinancialJSON areseparate; noall100original/table/latest/Comparecompletionclaim.",
+      "Camtek2024annualheld;2025Form20F90pagefinancialannexgap/correctionflagdoesnotundoindependentlycorroborated2025currentcomparisons.",
+      "NoFCF/capexadoptionforthiscohort; definitionalworkcontinues.",
+      "TaiwanDOMobservationsarenotsavedissueroriginalHTML/PDFandareexcludedfrom275originalcorpuscount.",
+      "NewCompareEvidencefullysupportedscope0; old100retained.",
+      "Historicalcachemismatchnotrepaired; originalnotesandoldindicesretained.",
+      "NoLinuxCI,push,PR,merge,deploy."
+    ],
+    "evidenceFiles": [
+      {
+        "path": "continuation-v01/camtek-eight-period-adoption-v10.json",
+        "bytes": 12675,
+        "sha256": "9b69343e6e00390442616c4ead5d96b1992d47b681f87e9c87dac27d27d5198b"
+      },
+      {
+        "path": "continuation-v01/camtek-original-collection-v10.log",
+        "bytes": 1675,
+        "sha256": "a91dcd57ca94316c7123f813cd8c8b2d4c18e3e511fd3cc1139bef60fce83936"
+      },
+      {
+        "path": "continuation-v01/camtek-specific-download-review-v10.json",
+        "bytes": 1119,
+        "sha256": "5785e9689b383072754707c548c0ab9714ebf64cd878e99e58956f46b29502ad"
+      },
+      {
+        "path": "continuation-v01/diagnostic-registration-exact-diff-v11.json",
+        "bytes": 3882,
+        "sha256": "4cb73691c9d713688df6f3d6e255cb37c08dc0f759f267411cca28f9459c97b2"
+      },
+      {
+        "path": "continuation-v01/final-pipeline-independent-comparison-v11.json",
+        "bytes": 56074,
+        "sha256": "e0b427d9f32ed1195717ea69caf7137a5cdf2cd9dbe2631df5b47c8747e18e07"
+      },
+      {
+        "path": "continuation-v01/hp-powell-airproducts-policy-route-review-v10.json",
+        "bytes": 2095,
+        "sha256": "710698dc95cc527c508cfe564fbf8c58c1b2197eaddab035d205dba0394b3f23"
+      },
+      {
+        "path": "continuation-v01/japanese-legal-parent-cross-reference-v11.json",
+        "bytes": 49832,
+        "sha256": "341c14c289c208e94988c06fc47c3a2bef36ed5fe16451c2aea2dd46076d08e9"
+      },
+      {
+        "path": "continuation-v01/japanese-parent-reference-v10.log",
+        "bytes": 2481,
+        "sha256": "2b4025afe97beac7fdd319bc0d124e681d684a0d18e0d66ce51a7fe631a3225c"
+      },
+      {
+        "path": "continuation-v01/japanese-parent-reference-v11.log",
+        "bytes": 1468,
+        "sha256": "d961f580a339fead86e5c4d481bef2d0c04e3ba11cc472018c6a8f6a85569b81"
+      },
+      {
+        "path": "continuation-v01/new-terms-support-v10.log",
+        "bytes": 533,
+        "sha256": "75a55ceb4e0b95e8622c259ad86c56651e5722a418043563bcab6c536489bdd3"
+      },
+      {
+        "path": "continuation-v01/old-100-detail-exact-restoration-v11.json",
+        "bytes": 59320,
+        "sha256": "c6674e36c09c1b7f9f1b6f5498e5d0a09f6bb1c56d2411e6f4c28554d44a42a2"
+      },
+      {
+        "path": "continuation-v01/powell-airproducts-original-collection-v10.log",
+        "bytes": 1733,
+        "sha256": "f74b7046e9081237e5e7b76205c1c28ac04dbd081e30506f556d11e9212ad3cb"
+      },
+      {
+        "path": "continuation-v01/preview-byte-verification-v11.json",
+        "bytes": 160025,
+        "sha256": "3b2ed9ee4c46affbace67329a6846b268b48160400aec98672156dbc8df6fc86"
+      },
+      {
+        "path": "continuation-v01/preview-qa-sixth-cohort-v11.json",
+        "bytes": 5425,
+        "sha256": "95ab508176482f4c43c625b6621d7f4f291a8cf1016755a20e655612fa574ab4"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-astro-probe-v11.log",
+        "bytes": 20608,
+        "sha256": "92002b62a1f0ca07d8caba52051b03deae53850ab7cb51e20925a0138e1ef257"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-atlas-v11.log",
+        "bytes": 98,
+        "sha256": "6abf9c1d1054088fd58c446c546617858d49396ae86b3fb26e6612f906bd3ca7"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-camtek-registration-v10.json",
+        "bytes": 70531,
+        "sha256": "2f6ccdb975a2f87557d08c246db165ff9c86f4353ee1814c71c27fb1697701e8"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-chart-label-v11.log",
+        "bytes": 91,
+        "sha256": "ad80470131a184a7d691cf2ceab23efd62f87dd16bcf672c8a22295d68205420"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-coverage-v10.log",
+        "bytes": 50,
+        "sha256": "8136c62b1a65f7ec2a1aaa76f6a06359270063b7c71f9a4aaebf35e7f367197a"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-coverage-v11.log",
+        "bytes": 50,
+        "sha256": "df6035a1ad558174186440a619291b4b5a4c2a2209ec2fda31bda8fc501613a0"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-evidence-v10.log",
+        "bytes": 405,
+        "sha256": "1be79509d0b1fcdac2419c3997605d8760285690c7438c3e0755f723ed6d16e8"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-evidence-v11.log",
+        "bytes": 405,
+        "sha256": "1be79509d0b1fcdac2419c3997605d8760285690c7438c3e0755f723ed6d16e8"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-expansion-v10.log",
+        "bytes": 341,
+        "sha256": "cdd588a142c1839a46a1cfc3b62671fd614dc23c8848f60969f31965da2178e3"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-expansion-v11.log",
+        "bytes": 341,
+        "sha256": "76925b3f6aebd80e48dcb216352f6c64b99ac8848e0725212659c81056941024"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-final-formal-validate-v11.log",
+        "bytes": 9845,
+        "sha256": "8dc8aff39011e7c0da0efc44a36b0bde40b1d3fd9052247ea9f1e3a0442fe4d7"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-final-gate-results-v11.json",
+        "bytes": 2205,
+        "sha256": "b31bd1ddc21fb9d795c94f7f86d0500d8dee4acc55b6574c0038a5dff2d1f8a8"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-generated-html-v11.log",
+        "bytes": 513,
+        "sha256": "7ce3e209730cd4c3cfd416f9051fc613ecb00138f1d9c837b097114e572aafe0"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-generator-gates-v10.json",
+        "bytes": 2656,
+        "sha256": "52d5b6ff3b4e876344b483c9dba53d2c4fc06b6e656fc18f3afc7df57c513709"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-generator-gates-v11.json",
+        "bytes": 2656,
+        "sha256": "8df8aa8ddae3566a06590cd9606586fbe408eb03c9296e8193f33915dd36e252"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-quality-v10.log",
+        "bytes": 622,
+        "sha256": "5e5815898ca29fc1237e3aec33c342baf53b7cd2f5ab4d6fb9815d1393aca4a1"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-quality-v11.log",
+        "bytes": 622,
+        "sha256": "5e5815898ca29fc1237e3aec33c342baf53b7cd2f5ab4d6fb9815d1393aca4a1"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-search-v11.log",
+        "bytes": 54,
+        "sha256": "1ef596e2f57fd915afa18db9502f11e6b9b7325c8ed9318f0969a156bc5093b8"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-three-identity-registration-v11.json",
+        "bytes": 6275,
+        "sha256": "45b190c5a6390922275107876ff63227b7e5de0ddd5d3516790d16eb9553c817"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-triage-preservation-v10.log",
+        "bytes": 92,
+        "sha256": "815d063f4aa1fce686a6cc6ff45bd45227e87cd8f8eb468ce3ce72d25a677f3f"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-triage-preservation-v11.log",
+        "bytes": 92,
+        "sha256": "815d063f4aa1fce686a6cc6ff45bd45227e87cd8f8eb468ce3ce72d25a677f3f"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-triage-v10.log",
+        "bytes": 73,
+        "sha256": "ee012a0472a007abd82e09b5fbb584278ad647b8e573fbd7eebeb4e3eaccd6f3"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-triage-v11.log",
+        "bytes": 73,
+        "sha256": "ee012a0472a007abd82e09b5fbb584278ad647b8e573fbd7eebeb4e3eaccd6f3"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-validate-v10.log",
+        "bytes": 9820,
+        "sha256": "76bc73473da5e3dde4cf0723e16b8a6dad202158b77f3f75ae7327dbf3c880d7"
+      },
+      {
+        "path": "continuation-v01/sixth-cohort-validate-v11.log",
+        "bytes": 9845,
+        "sha256": "624ffb27ea426baf46604263fc550f2e169351d5c6698044c7f69d29387fa325"
+      },
+      {
+        "path": "continuation-v01/source-catalogue-v10.json",
+        "bytes": 646046,
+        "sha256": "ee14d1e0bdff4a0146cec5b437e0eec5f81d23c96c58a30418c122638e3e9769"
+      },
+      {
+        "path": "continuation-v01/taiwan-ten-current-and-cumulative-endpoints-v11.json",
+        "bytes": 29648,
+        "sha256": "c60d6df42b17681ee7f893d4f1b0ca36b5d23b9b9a147f3b6698e8f2c8591bad"
+      },
+      {
+        "path": "continuation-v01/triage-decision-preservation-v11.json",
+        "bytes": 387,
+        "sha256": "8977b5c92c76255b577172dcf68240cfcd6b6756a84394a7fe61e59e9efbd275"
+      },
+      {
+        "path": "continuation-v01/validation-v11/environment-stderr.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/validation-v11/environment.json",
+        "bytes": 1217,
+        "sha256": "d2b9191b9f566ed6d2d447b431a75915bd3ad2adb64f8625ea84fd9bd2da6bfa"
+      },
+      {
+        "path": "continuation-v01/validation-v11/final-gate-input.json",
+        "bytes": 7552,
+        "sha256": "6ac1c33bfaa70303d387693a4dd9d6cafbbf0a6f3ac2153946ecac8b9498f7b6"
+      },
+      {
+        "path": "continuation-v01/validation-v11/final-input.json",
+        "bytes": 63628,
+        "sha256": "64bb208abc62d408233f4063e2cb9c7bdc388c3a42bcc5c1744a210d7afbbd7d"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-1-astro.log",
+        "bytes": 20631,
+        "sha256": "d40c8f723158ed4fec3ac17c1d923d0e3e5cf437ce3e9b2d5d97a96f0b380982"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-1-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "300f8273ff401038a26fa881392be9e86ad21e09a3c324e08116d3559f3e4773"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-1-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-1-map.json",
+        "bytes": 184251,
+        "sha256": "6b810921942325d2707c9c123a47ffca5360fe04741d9b0ca2dbf0e7cc0bfad5"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-1-pagefind-fragments.json",
+        "bytes": 4381405,
+        "sha256": "d014a7fb8ea789c7177d58bbb806363af6f17ab8b38b42a0688981d6142d99ca"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-1-pagefind.log",
+        "bytes": 10121,
+        "sha256": "882adf2fbb359ae584d2ba7079bcdbdac139cd4ddf40c6d1f3a0d82923d160a4"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-1-stages.json",
+        "bytes": 612,
+        "sha256": "a2f62234f24dca690dbc6d0ce5e1e81bc21e075e8602146baed0a33bb32a8868"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-2-astro.log",
+        "bytes": 20620,
+        "sha256": "9f7b853b26f556f4d2876cc736bd0deef05ae1068d74ae136ad40bf92c3b0299"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-2-compare-dist.log",
+        "bytes": 1340,
+        "sha256": "c8cd9f14110ca995ea062ad16d65e0bf477b4d0230df48529d67d35a5f999fa1"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-2-japanese-dist.log",
+        "bytes": 1328,
+        "sha256": "0c5c651fa5e4c7d651cbfdcbedeb14826b5ce0d6a4268ebacd1df454879546d2"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-2-map.json",
+        "bytes": 184251,
+        "sha256": "a52a2ba91dff1b0dbbf4933c0879ff6ca4156f2f0fffdabc7a9260f3f433f732"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-2-pagefind-fragments.json",
+        "bytes": 4381405,
+        "sha256": "d014a7fb8ea789c7177d58bbb806363af6f17ab8b38b42a0688981d6142d99ca"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-2-pagefind.log",
+        "bytes": 10121,
+        "sha256": "12b7806d557bc80bf300449bebaec82a44ee5731167fd706f84bdac7d70ff97c"
+      },
+      {
+        "path": "continuation-v01/validation-v11/pipeline-2-stages.json",
+        "bytes": 612,
+        "sha256": "e2449eab193f5d697782f2c8b23afce25701735a78c7355821fef03c636a6bba"
+      },
+      {
+        "path": "identity/gleif-v01/dai-nippon-printing/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "3077b1bdcc22ccbf852810dbba4d014947200ed086d3c8111690d437e9d7abd2"
+      },
+      {
+        "path": "identity/gleif-v01/dai-nippon-printing/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "4505b0e80d4159fa1c8791c24ab0814f4a28fe0ee67b9e616841a5def53eb4b7"
+      },
+      {
+        "path": "identity/gleif-v01/dai-nippon-printing/japanese-query-v2/original.json",
+        "bytes": 4680,
+        "sha256": "63ff78a29cf517856921cb10a7ce8ef7f03f578795d4a3abb6517e28747f1ff4"
+      },
+      {
+        "path": "identity/gleif-v01/daikin/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "55d69f6262cfe784661b7cc8c035c1d206d06dfd8a27f96465ebab2300a232aa"
+      },
+      {
+        "path": "identity/gleif-v01/daikin/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "4e7b8612f861d00a5e7598be8d0fd4199afb17391bd36b3cc1f62d67517a941c"
+      },
+      {
+        "path": "identity/gleif-v01/daikin/japanese-query-v2/original.json",
+        "bytes": 4452,
+        "sha256": "7dcb9d5ce1cf5aa0e4138eaa73194f8c19266760f1330e26f91120b30f693057"
+      },
+      {
+        "path": "identity/gleif-v01/denka/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "b2f54311469d66dcdebc84f6ab41b4dd6c18e0c83d7d35933d1269b248c0a20d"
+      },
+      {
+        "path": "identity/gleif-v01/denka/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "a2133ede4f6cccb08b785a436051be491daab93f7053f784ff5327be5d41026d"
+      },
+      {
+        "path": "identity/gleif-v01/denka/japanese-query-v2/original.json",
+        "bytes": 3691,
+        "sha256": "5d28af9f882592d33c2cf5c3ab99be442c80393b818d5f3957fbc4579357ad5a"
+      },
+      {
+        "path": "identity/gleif-v01/fujifilm/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "04e366bde037c7d73cfbdfaefb7d3a201160313793c02f61691f43564daff1b9"
+      },
+      {
+        "path": "identity/gleif-v01/fujifilm/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "d8f1f6366755ed50fc07726a01e32a8737ad2cf2124c95be9d0bec630ac28613"
+      },
+      {
+        "path": "identity/gleif-v01/fujifilm/japanese-query-v2/original.json",
+        "bytes": 4864,
+        "sha256": "90b825304a51828e09cd7eaaf17ad24fd3ba5cb7d620c2bda99636c5b534fd63"
+      },
+      {
+        "path": "identity/gleif-v01/hamamatsu-photonics/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "a77ad394a96a43ba55185ba8064451d06604ead7fa160b3b026ce8afffc7d7b1"
+      },
+      {
+        "path": "identity/gleif-v01/hamamatsu-photonics/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "f4e2f3a4da2ba2ce6f93f690c20612b10e920c301e430ed8bd75071eaa2dd09f"
+      },
+      {
+        "path": "identity/gleif-v01/hamamatsu-photonics/japanese-query-v2/original.json",
+        "bytes": 3250,
+        "sha256": "3acbe7b97fbc1d68364cdea3dba70b45a33fe2fd81db7434db107479c84d2639"
+      },
+      {
+        "path": "identity/gleif-v01/hitachi/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "ef19bc0c4615d27ca2a1a0287cde9b2914c52bbef35d0e48c6af04bb09d08c85"
+      },
+      {
+        "path": "identity/gleif-v01/hitachi/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "43202efaf482fe73329e69ce473df70e2785814d0c7dc68d43049374a78153c6"
+      },
+      {
+        "path": "identity/gleif-v01/hitachi/japanese-query-v2/original.json",
+        "bytes": 4178,
+        "sha256": "236c24c6c59d52cc3d02050e7e2390cd5c5c41611a9d0848a281c88ac45977d1"
+      },
+      {
+        "path": "identity/gleif-v01/hoya/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "402fe67b37526fcf993b1adbbb5bf486591cf035302925bd3efb34c48c3b65f8"
+      },
+      {
+        "path": "identity/gleif-v01/hoya/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "20e2b3d87f3f4090ffca0dbd09bef0b61715e51d4e86b2338ee1aa9006d9d31c"
+      },
+      {
+        "path": "identity/gleif-v01/hoya/japanese-query-v2/original.json",
+        "bytes": 3812,
+        "sha256": "1cc898376e271c7985a748b8dfdc4a7d8439d0b861171fe8afcbdb5eafe55b9e"
+      },
+      {
+        "path": "identity/gleif-v01/mitsubishi-chemical-group/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "8ae22be11d8d64f4b29962b5f0cf71e96e014c5665c081608528bb4f7f88d09a"
+      },
+      {
+        "path": "identity/gleif-v01/mitsubishi-chemical-group/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "c66f411dd65defee40bfc6f76c97150d269ec59ec9435f4f381f932dde727036"
+      },
+      {
+        "path": "identity/gleif-v01/mitsubishi-chemical-group/japanese-query-v2/original.json",
+        "bytes": 4697,
+        "sha256": "74982bb6faddd0d3644267a95631358a29e2ec1286d54a82783dd8e79615264b"
+      },
+      {
+        "path": "identity/gleif-v01/mitsui-chemicals/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "656abba9ec20d7ab5b4bb67646697115cd9a8dc592dfd154b0338b529b472616"
+      },
+      {
+        "path": "identity/gleif-v01/mitsui-chemicals/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "c160493e29d037c89daf1089baa08bf4743759ccace22d5e737eeddfa8e5725a"
+      },
+      {
+        "path": "identity/gleif-v01/mitsui-chemicals/japanese-query-v2/original.json",
+        "bytes": 4584,
+        "sha256": "7bdcb5b86bbf71e97bd0cbeae35a20c3a7f6169fed004cf68b1f1ccad38e1fe6"
+      },
+      {
+        "path": "identity/gleif-v01/nidec/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "72f37e0d40c8d77e61ab798e753943f2f6761b1da0dd3fa3591fe74ca3f74f4e"
+      },
+      {
+        "path": "identity/gleif-v01/nidec/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "848e8243bf41edc8701df7b769d384e562c74e00e2c91f645223903a5351bb50"
+      },
+      {
+        "path": "identity/gleif-v01/nidec/japanese-query-v2/original.json",
+        "bytes": 4482,
+        "sha256": "d53beb5a3427a0503d3052a8174ca252d728eada3ce76ffe355c1154b85a4969"
+      },
+      {
+        "path": "identity/gleif-v01/nitto-denko/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "ef6955cf7407c935ebcaa5974eceabd69674a082eb1d42c132d775d88afe5f20"
+      },
+      {
+        "path": "identity/gleif-v01/nitto-denko/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "58846a2cda6422ced84c05fb5352255ce68576e0acdbe7e894c7440700ba3844"
+      },
+      {
+        "path": "identity/gleif-v01/nitto-denko/japanese-query-v2/original.json",
+        "bytes": 3748,
+        "sha256": "b08a9539073b2b4cbbb6f90d9da945d8006a3d76e8e81bbf538fbdaed9a5e03f"
+      },
+      {
+        "path": "identity/gleif-v01/stella-chemifa/japanese-parent-v2/direct-parent-reporting-exception.json",
+        "bytes": 531,
+        "sha256": "13158c28f7ad16064a5d974b9f9ad1c5fb9bf8e372df1d562c5eb2ec043676d4"
+      },
+      {
+        "path": "identity/gleif-v01/stella-chemifa/japanese-parent-v2/ultimate-parent-reporting-exception.json",
+        "bytes": 535,
+        "sha256": "b76466d308c2cf33d21d9befe23363af1714c6db2b2a0b5bbe037807034a984a"
+      },
+      {
+        "path": "identity/gleif-v01/stella-chemifa/japanese-query-v2/original.json",
+        "bytes": 4623,
+        "sha256": "8b723932ab772da3320d701e3417d076697b114c7e3fd9705d73e4fafd9c5ab6"
+      },
+      {
+        "path": "review-images/camt-2024-form20f-v10-p90.png",
+        "bytes": 75575,
+        "sha256": "a941ec3abd1ab17f22e6a40a8c2d2f15f7ed73fe9486e53a6f7da94291fc9e99"
+      },
+      {
+        "path": "review-images/camt-2025-form20f-v10-p1.png",
+        "bytes": 197993,
+        "sha256": "887a17c9fc63dee53d68c06981dc474c5bba6887b83287afd64c215347c2bb19"
+      },
+      {
+        "path": "review-images/camt-2025-form20f-v10-p2.png",
+        "bytes": 232236,
+        "sha256": "86163a1c9e9934c9d35ed363a527ac21e48397193ab81d7b199146367212884e"
+      },
+      {
+        "path": "review-images/camt-2025-q4-fy-results-v10-p7.png",
+        "bytes": 135767,
+        "sha256": "8e6f04cbfb76877d47ad90d70deb88cb147cc90b51301c179dd4555a912fccd7"
+      },
+      {
+        "path": "review-images/camt-2026-q1-results-v10-p6.png",
+        "bytes": 113506,
+        "sha256": "4673acb443209ff24c1f550cbcc2ae5d4b721d6a943de94e65497a272f556323"
+      },
+      {
+        "path": "review-images/camt-2026-q2-results-v10-p7.png",
+        "bytes": 152894,
+        "sha256": "514da2b8df4df4160fb541e232f1d239834541db8693324c79ec64f0b48754b3"
+      },
+      {
+        "path": "review-images/camt-2026-q3-results-v10-p6.png",
+        "bytes": 160003,
+        "sha256": "89953b4f4a8a5e374d4c5368707fc2d5412429c953d52837871c698c95cb3587"
+      },
+      {
+        "path": "sources/camtek/2024-form20f-v10/metadata.json",
+        "bytes": 1493,
+        "sha256": "f6f5c3fe2d4d3a6ba059fe6cff28cb3bc6844b0478f994206a91603067dbf802"
+      },
+      {
+        "path": "sources/camtek/2024-form20f-v10/original.pdf",
+        "bytes": 2194356,
+        "sha256": "9bbab5295c64bc513c1c211e1b010d5049ddc00f8c8f2b45b441d113b5cc14d1"
+      },
+      {
+        "path": "sources/camtek/2025-form20f-v10/metadata.json",
+        "bytes": 1514,
+        "sha256": "751fc2e6f13712f5ef5751fab7b0913aaf6ea846ddd9e07feda7bb8f0972ffab"
+      },
+      {
+        "path": "sources/camtek/2025-form20f-v10/original.pdf",
+        "bytes": 1229664,
+        "sha256": "51ec687177aea45d781675c969618d426b4a36801b5ee11810f58e830f6eda29"
+      },
+      {
+        "path": "sources/camtek/2025-q2-results-v10/metadata.json",
+        "bytes": 1506,
+        "sha256": "0ee3c0551a952ca97e6a239b96a1e7afd95606687e559b682c25c91a2450eddf"
+      },
+      {
+        "path": "sources/camtek/2025-q2-results-v10/original.pdf",
+        "bytes": 571051,
+        "sha256": "d3b678c4bf715d1d10f17f171a59db469fc66de5ff7eaec1f7a74693a8d32ea2"
+      },
+      {
+        "path": "sources/camtek/2025-q3-results-v10/metadata.json",
+        "bytes": 1506,
+        "sha256": "0846af18accefb75cb2f8b81918862ac1d4a29b201df6994d0243b166179293a"
+      },
+      {
+        "path": "sources/camtek/2025-q3-results-v10/original.pdf",
+        "bytes": 643448,
+        "sha256": "3cd9717f2750f637f958c4813cfd9d4ec6de4fdf9a8e7b5786d7a9ac170c8822"
+      },
+      {
+        "path": "sources/camtek/2025-q4-fy-results-v10/metadata.json",
+        "bytes": 1543,
+        "sha256": "11ea11694ca39a60d5d13778eaef410075a48c9f183f7f40ead2ac3a78301380"
+      },
+      {
+        "path": "sources/camtek/2025-q4-fy-results-v10/original.pdf",
+        "bytes": 605770,
+        "sha256": "a613c9c298ed7f906a4f4944367ad14178eaccc64b9845ecb8d4f91ba205d1ba"
+      },
+      {
+        "path": "sources/camtek/2026-q1-results-v10/metadata.json",
+        "bytes": 1506,
+        "sha256": "222f1cb16c7d4cf355f373a16e2051b0ebe6fd2f225482a54e37b3d0d6bae932"
+      },
+      {
+        "path": "sources/camtek/2026-q1-results-v10/original.pdf",
+        "bytes": 525017,
+        "sha256": "d83e40cf129392aa9f6b9e4d994fe44631f4587f2d27bf6a05e7d33fce2f47cd"
+      },
+      {
+        "path": "sources/camtek/2026-q2-results-v10/metadata.json",
+        "bytes": 1506,
+        "sha256": "2aab8aad3f10961831a91a3166180d02a0699e5b05bed1c27dba1151cda59025"
+      },
+      {
+        "path": "sources/camtek/2026-q2-results-v10/original.pdf",
+        "bytes": 612482,
+        "sha256": "95a7cd1235b39d211a488bdc26081b544cd8a6b8ecbc70e7f510d3839d7e2625"
+      },
+      {
+        "path": "sources/camtek/2026-q3-results-v10/metadata.json",
+        "bytes": 1506,
+        "sha256": "f07f27b2f72c765863c79200ebd4f15c0767bc9562d441bae61575dd15d86c10"
+      },
+      {
+        "path": "sources/camtek/2026-q3-results-v10/original.pdf",
+        "bytes": 581336,
+        "sha256": "87d39aa644f47bc2949d90f9b780f009875cb857363bbe935e2c498c89c3e5d7"
       }
     ]
   }
