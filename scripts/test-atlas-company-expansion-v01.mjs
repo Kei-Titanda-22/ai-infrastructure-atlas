@@ -23,13 +23,13 @@ for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
 assert.equal(companies.length, 200);
-assert.equal(batch.length, 370);
-assert.equal(financialHistory.length, 1167);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 152);
+assert.equal(batch.length, 380);
+assert.equal(financialHistory.length, 1177);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 153);
 assert.equal(coverage.length, 200);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
-assert.equal(contract.identityOnlyCompanyIds.length, 48);
+assert.equal(contract.identityOnlyCompanyIds.length, 47);
 assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply complete Compare Evidence');
 assert.deepEqual(new Set(evidenceCompareSupportedCompanyIds), new Set(Object.keys(contract.baselineCompanySha256)), 'Compare retains its reviewed original 100-company support set');
 for (const file of ['src/pages/compare.astro', 'src/components/FinancialCompareBridge.astro']) {
@@ -380,6 +380,19 @@ for(const k of ['revenue','operatingProfit'])assert.equal(ichorQ.slice(0,4).redu
 for(const r of ichor){const p=contract.financialProvenance.find(p=>p.recordId===r.id); assert.equal(r.accountingBasis,'US GAAP consolidated');assert.equal(p.originalUnit,'USD thousand');assert.ok(p.references.every(ref=>ref.position.operatingProfitRow==='Operating loss'||ref.position.operatingProfitRow==='Operating income (loss)'||ref.position.operatingProfitRow==='GAAP operating income (loss)'));assert.ok(!/Non-GAAP/.test(p.adoptedColumn));}
 assert.equal(ichor.find(r=>r.periodLabel==='FY2025').metrics.operatingProfit.value,-39.272);
 assert.equal(financialSourceById.get('ichor-expansion-v01-2026-q3-10q-official-pdf-v16').publishedAt,'2026-11-03');
+
+
+const comfort=batch.filter(r=>r.companyId==='comfort-systems-usa'); assert.equal(comfort.length,10);
+const comfortQ=comfort.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate));
+assert.deepEqual(comfortQ.map(r=>[Math.round(r.metrics.revenue.value*1000),Math.round(r.metrics.operatingProfit.value*1000)]),[[1867804,226355],[1831286,209098],[2173319,299873],[2450969,378874],[2646067,426744],[2865332,485718],[3265656,557966],[3766302,624570]]);
+assert.deepEqual(comfortQ.slice(-6).map(r=>r.periodLabel),['2025 Q2','2025 Q3','2025 Q4','2026 Q1','2026 Q2','2026 Q3']);
+for(const key of ['revenue','operatingProfit']){
+ const q25=comfortQ.filter(r=>r.startDate.startsWith('2025'));const annual=comfort.find(r=>r.periodLabel==='FY2025');
+ assert.equal(q25.reduce((s,r)=>s+Math.round(r.metrics[key].value*1000),0),Math.round(annual.metrics[key].value*1000));
+}
+for(const r of comfort){const p=contract.financialProvenance.find(p=>p.recordId===r.id);assert.equal(r.accountingBasis,'US GAAP consolidated');assert.equal(p.originalUnit,'USD thousand');assert.equal(p.references[0].position.operatingProfitRow,'Operating income');assert.equal(p.references[0].position.pdfPhysicalPage,2);assert.equal(p.references[0].position.printedPage,null);assert.match(p.adoptedColumn,r.periodType==='annual'?/^Twelve Months Ended/:/^Three Months Ended/);assert.ok(!/Adjusted/.test(p.adoptedColumn));}
+assert.equal(comfort.find(r=>r.periodLabel==='FY2024').metrics.revenue.value,7027.476);
+assert.equal(comfort.find(r=>r.periodLabel==='FY2025').metrics.operatingProfit.value,1314.589);
 
 console.log('Atlas expansion v01: baseline 100 companies/797 records preserved; 76 registered, 52 with 370 financial records, 24 identity-only; Compare support unchanged.');
 
