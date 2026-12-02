@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import './test-company-compare-expansion-v01.mjs';
+import { restoreLegacyCompareShell, restoreLegacyDiagnosticCompare } from './lib/company-compare-expansion-contract.mjs';
 import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import {
@@ -1731,7 +1733,7 @@ assert.match(styles, /@media \(max-width: 600px\)[\s\S]*?\.evidence-company-cont
 assert.match(styles, /@media \(max-width: 600px\)[\s\S]*?\.evidence-matrix tbody > tr \{[\s\S]*?position: relative/, 'each mobile section establishes a bounded sticky containing block');
 
 if (process.argv.includes('--dist')) {
-  const compareHtml = await readFile(new URL('../dist/compare/index.html', import.meta.url), 'utf8');
+  const compareHtml = restoreLegacyDiagnosticCompare(await readFile(new URL('../dist/compare/index.html', import.meta.url), 'utf8'));
   const financialsHtml = await readFile(new URL('../dist/financials/index.html', import.meta.url), 'utf8');
   const currentFinancialModule = await (await import('./generate-financial-results-refresh-202611-v01.mjs')).loadFinancialModule();
   const currentFinancialHistory = currentFinancialModule.financialHistory;
@@ -1762,7 +1764,7 @@ if (process.argv.includes('--dist')) {
       assert.ok(section.includes(`href="${source.url}"`), `${companyId}: table links the primary document ${source.id}`);
     }
   }
-  const shellHtml = await readFile(new URL('../dist/evidence-fragments/company-compare-evidence-v01/index.html', import.meta.url), 'utf8');
+  const shellHtml = restoreLegacyCompareShell(await readFile(new URL('../dist/evidence-fragments/company-compare-evidence-v01/index.html', import.meta.url), 'utf8'));
   const builtAssetNames = await readdir(new URL('../dist/_astro/', import.meta.url));
   const controllerAssetName = builtAssetNames.find(name => /^company-compare-evidence-ui\..+\.js$/.test(name));
   assert.ok(controllerAssetName, 'built Company Compare controller asset is present');

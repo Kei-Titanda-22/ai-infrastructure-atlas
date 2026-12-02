@@ -1,4 +1,30 @@
 import assert from 'node:assert/strict';
+// New registered exact identities can recover a real Pagefind result when kana
+// tokenization finds only unrelated partial matches. The existing default behavior
+// and all legacy fixtures remain unchanged.
+const expansionCalls=[];
+const expansionAdapter=createPagefindSearchAdapter({
+  aliases:{'ふぁぶりねっと':'/atlas/companies/fabrinet/'},
+  exactAliasQueries:{'/atlas/companies/fabrinet/':'Fabrinet'},
+  search:async query=>{
+    expansionCalls.push(query);
+    return {results:(query==='fabrinet'
+      ? [{url:'/atlas/companies/fabrinet/',meta:{title:'Fabrinet'}},{url:'/atlas/financials/'}]
+      : [{url:'/atlas/companies/other/'}]).map(item=>({data:async()=>item}))};
+  },
+});
+const exactExpansion=await expansionAdapter.run('ファブリネット');
+assert.deepEqual(expansionCalls,['ファブリネット','ふぁぶりねっと','fabrinet']);
+assert.deepEqual(exactExpansion.results.map(r=>r.url),['/atlas/companies/fabrinet/','/atlas/companies/other/'],'only actual exact issuer is added, not unrelated English results');
+const absentAdapter=createPagefindSearchAdapter({aliases:{'ふぁぶりねっと':'/companies/fabrinet/'},exactAliasQueries:{'/companies/fabrinet/':'Fabrinet'},search:async()=>({results:[{data:async()=>({url:'/companies/other/'})}]})});
+assert.deepEqual((await absentAdapter.run('ファブリネット')).results.map(r=>r.url),['/companies/other/'],'missing indexed Company is never invented');
+const optionalFailure=createPagefindSearchAdapter({aliases:{'ふぁぶりねっと':'/companies/fabrinet/'},exactAliasQueries:{'/companies/fabrinet/':'Fabrinet'},search:async q=>{if(q==='fabrinet')throw Error('unavailable');return {results:[{data:async()=>({url:'/companies/other/'})}]};}});
+assert.equal((await optionalFailure.run('ファブリネット')).error,false,'optional canonical query failure retains original results');
+const partialCalls=[];
+const partialExpansion=createPagefindSearchAdapter({aliases:{'ふぁぶりねっと':'/companies/fabrinet/'},exactAliasQueries:{'/companies/fabrinet/':'Fabrinet'},search:async q=>{partialCalls.push(q);return{results:[]};}});
+await partialExpansion.run('ファブ');
+assert.deepEqual(partialCalls,['ファブ','ふぁぶ'],'partial aliases do not trigger a company fallback');
+console.log('Expansion exact-name fallback: real indexed URL only / no fabricated result / optional failure / partial query boundaries PASS');
 import { readdir, readFile } from 'node:fs/promises';
 import { buildSearchText, matchesSearchTokens, normalizeSearchText, searchTokens } from '../src/lib/search-normalization.ts';
 import { createSearchComboboxController } from '../src/scripts/search-combobox-controller.ts';
@@ -250,3 +276,17 @@ if (process.argv.includes('--dist')) {
 }
 
 console.log('PASS: search normalization and IME combobox contracts');
+
+if (process.argv.includes('--dist')) {
+  const html=await readFile(new URL('../dist/search/index.html',import.meta.url),'utf8');
+  const encoded=html.match(/data-company-alias-queries="([^"]*)"/)?.[1];
+  assert.ok(encoded,'built search has bounded canonical queries');
+  const decode=s=>s.replaceAll('&quot;','"').replaceAll('&#39;',"'").replaceAll('&#x27;',"'").replaceAll('&amp;','&').replaceAll('&lt;','<').replaceAll('&gt;','>');
+  const queries=JSON.parse(decode(encoded));
+  assert.deepEqual(new Set(Object.keys(queries)),new Set(expansion.registeredCompanyIds.map(id=>'/ai-infrastructure-atlas/companies/'+id+'/')));
+  for(const id of expansion.registeredCompanyIds){
+    const company=companies.find(c=>c.id===id);
+    assert.equal(queries['/ai-infrastructure-atlas/companies/'+id+'/'],company.name,id+': query is canonical identity, not a guessed keyword');
+  }
+  console.log('Generated search: exact canonical fallback queries cover all additional 100 identities; original identity/collision/IME tests retained.');
+}

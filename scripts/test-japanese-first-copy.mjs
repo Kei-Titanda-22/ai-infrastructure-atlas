@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { restoreLegacyCompareShell } from './lib/company-compare-expansion-contract.mjs';
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
 import {
@@ -1392,7 +1393,7 @@ let shellLimitedDiffEvidence = null;
 if (process.argv.includes('--dist')) {
   const artifactRoot = new URL('../dist/evidence-fragments/company-compare-evidence-v01/', import.meta.url);
   const financialTemplateRe = /<template\b[^>]*data-company-slot="(?:expanded-)?financial"[\s\S]*?<\/template>/g;
-  const shellHtml = readFileSync(new URL('index.html', artifactRoot), 'utf8');
+  const shellHtml = restoreLegacyCompareShell(readFileSync(new URL('index.html', artifactRoot), 'utf8'));
   assert.equal(sha256Text(shellHtml), financialHistoryFreezeV17.sha256ByPath['index.html'], 'v17 shell still matches the active exact SHA freeze');
   const restoredShell = restoreV17ShellToV16(shellHtml);
   const firstFreshness = expansionFreshness.fragments[0];
@@ -1422,7 +1423,8 @@ if (process.argv.includes('--dist')) {
   assert.ok(shellHtml.includes('data-detail="summary"'), 'the reviewed shell has an attribute to protect');
   assert.throws(() => restoreV17ShellToV16(shellHtml.replace('data-detail="summary"', 'data-detail="expanded"')), /reproduces the v16 shell SHA/, 'an unrelated attribute change fails');
   const nonFinancialShaByPath = Object.fromEntries(expectedArtifactPaths.map(path => {
-    const rawHtml = readFileSync(new URL(path, artifactRoot), 'utf8');
+    const fileHtml = readFileSync(new URL(path, artifactRoot), 'utf8');
+    const rawHtml = path === 'index.html' ? restoreLegacyCompareShell(fileHtml) : fileHtml;
     assert.equal(sha256Text(rawHtml), activeFreeze.sha256ByPath[path], `${path}: active raw SHA is checked before the independent historical restoration`);
     const html = restoreExpansionFreshnessToRefresh(path, rawHtml);
     const financialTemplates = [...html.matchAll(financialTemplateRe)];

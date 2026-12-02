@@ -10,10 +10,11 @@ import '../styles/company-compare-evidence-v01.css';
 
 interface Props {
   identities: CompareEvidenceIdentity[];
+  includeExpansion?: boolean;
 }
 
-const { identities } = Astro.props;
-const model = buildCompanyCompareEvidenceReadModel(identities);
+const { identities, includeExpansion = false } = Astro.props;
+const model = buildCompanyCompareEvidenceReadModel(identities, includeExpansion);
 const presentationDimensionIds = ['ai-role', 'key-products', 'technology-moat', 'capacity-roadmap', 'key-risks'];
 const metricLabel: Record<string, string> = {
   operatingMargin: '営業利益率',
@@ -32,7 +33,9 @@ const clientPayload = {
     schemaVersion: companyCompareAssetSchemaVersion,
     companies: model.companies.map(company => ({
       companyId: company.identity.id,
-      assetPath: withBase(`evidence-fragments/company-compare-evidence-v01/${company.identity.id}/`),
+      assetPath: company.expansionRegistration
+        ? `../evidence-fragments/company-compare-evidence-v01/${company.identity.id}/`
+        : withBase(`evidence-fragments/company-compare-evidence-v01/${company.identity.id}/`),
       schemaVersion: companyCompareAssetSchemaVersion,
     })),
   },

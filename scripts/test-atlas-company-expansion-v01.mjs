@@ -4,7 +4,7 @@ import { readFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, resolve } from 'node:path';
 import { loadFinancialModule } from './generate-financial-results-refresh-202611-v01.mjs';
-import { evidenceCompareSupportedCompanyIds } from '../src/lib/company-compare-evidence-ui.ts';
+import { evidenceCompareSupportedCompanyIds, evidenceCompareSelectableCompanyIds } from '../src/lib/company-compare-evidence-ui.ts';
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = async path => JSON.parse(await readFile(resolve(root, path), 'utf8'));
@@ -23,14 +23,15 @@ for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
 assert.equal(companies.length, 200);
-assert.equal(batch.length, 536);
-assert.equal(financialHistory.length, 1333);
+assert.equal(batch.length, 537);
+assert.equal(financialHistory.length, 1334);
 assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 171);
 assert.equal(coverage.length, 200);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
 assert.equal(contract.identityOnlyCompanyIds.length, 29);
-assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply complete Compare Evidence');
+assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply reviewed qualitative Compare Evidence');
+assert.deepEqual(new Set(evidenceCompareSelectableCompanyIds), new Set([...evidenceCompareSupportedCompanyIds, ...contract.registeredCompanyIds]));
 assert.deepEqual(new Set(evidenceCompareSupportedCompanyIds), new Set(Object.keys(contract.baselineCompanySha256)), 'Compare retains its reviewed original 100-company support set');
 for (const file of ['src/pages/compare.astro', 'src/components/FinancialCompareBridge.astro']) {
   const source = await readFile(resolve(root, file), 'utf8');
@@ -396,9 +397,9 @@ assert.equal(comfort.find(r=>r.periodLabel==='FY2024').metrics.revenue.value,702
 assert.equal(comfort.find(r=>r.periodLabel==='FY2025').metrics.operatingProfit.value,1314.589);
 
 
-const fnRows=batch.filter(r=>r.companyId==='fabrinet');assert.equal(fnRows.length,4);
+const fnRows=batch.filter(r=>r.companyId==='fabrinet');assert.equal(fnRows.length,5);
 assert.deepEqual(fnRows.filter(r=>r.periodType==='quarterly').map(r=>[r.periodLabel,r.startDate,r.endDate,Math.round(r.metrics.revenue.value*1000),Math.round(r.metrics.operatingProfit.value*1000)]),[['Q1 FY2026','2025-06-28','2025-09-26',978128,94193],['Q1 FY2027','2026-06-27','2026-09-25',1474459,146005]]);
-for(const r of fnRows){const p=contract.financialProvenance.find(p=>p.recordId===r.id);assert.match(p.adoptedColumn,r.periodType==='annual'?/^Years Ended/:/^Three Months Ended/);assert.equal(p.references[0].position.pdfPhysicalPage,r.periodType==='annual'?56:4);assert.equal(p.references[0].position.printedPage,r.periodType==='annual'?54:null);assert.equal(r.accountingBasis,'US GAAP consolidated');}
+for(const r of fnRows){const p=contract.financialProvenance.find(p=>p.recordId===r.id);assert.match(p.adoptedColumn,r.periodType==='annual'?/^Years Ended/:/^Three Months Ended/);assert.equal(p.references[0].position.pdfPhysicalPage,r.periodLabel==='FY2026'?57:r.periodType==='annual'?56:4);assert.equal(p.references[0].position.printedPage,r.periodLabel==='FY2026'?55:r.periodType==='annual'?54:null);assert.equal(r.accountingBasis,'US GAAP consolidated');}
 assert.equal(coverage.find(r=>r.companyId==='fabrinet').coverageStatus,'partial-quarterly','non-contiguous 2quarters are not complete');
 const formRows=batch.filter(r=>r.companyId==='formfactor');assert.equal(formRows.length,1);assert.equal(formRows[0].startDate,'2026-06-28');assert.equal(formRows[0].endDate,'2026-09-26');assert.equal(formRows[0].metrics.revenue.value,280.547);assert.equal(formRows[0].metrics.operatingProfit.value,81.597);assert.equal(formRows[0].metrics.operatingMargin.value,29.1);assert.equal(coverage.find(r=>r.companyId==='formfactor').coverageStatus,'partial-quarterly');
 assert.equal(173798-26744-1049,146005);assert.equal(413349-87466-1436,324447);assert.equal(153396-71799,81597);
@@ -445,7 +446,7 @@ for(const id of ['kyec','pegatron']){const qs=batch.filter(r=>r.companyId===id&&
 assert.match(contract.financialProvenance.find(p=>p.recordId.startsWith('kyec-')).businessScope,/Excludes sold/);assert.match(contract.financialProvenance.find(p=>p.recordId.startsWith('pegatron-')).scopeNotes,/Qualified Conclusion/);
 const hq=batch.filter(r=>r.companyId==='hirose-electric'&&r.periodLabel.startsWith('FY2026 Q'));const ha=batch.find(r=>r.companyId==='hirose-electric'&&r.periodLabel==='FY2026');for(const metric of ['revenue','operatingProfit'])assert.equal(hq.reduce((v,r)=>v+r.metrics[metric].value,0),ha.metrics[metric].value);
 
-console.log(`Atlas expansion v01: baseline 100 companies/797 records preserved; ${contract.registeredCompanyIds.length} new profiles, ${contract.financiallyRegisteredCompanyIds.length} with ${batch.length} financial records, ${contract.identityOnlyCompanyIds.length} identity-only; Compare support unchanged.`);
+console.log(`Atlas expansion v01: baseline 100 companies/797 records preserved; ${contract.registeredCompanyIds.length} new profiles, ${contract.financiallyRegisteredCompanyIds.length} with ${batch.length} financial records, ${contract.identityOnlyCompanyIds.length} identity-only; Compare selectable 200; new qualitative Evidence remains unreviewed.`);
 
 if (process.argv.includes('--dist')) {
   const directoryHtml=await readFile(resolve(root,'dist/companies/index.html'),'utf8');
@@ -505,3 +506,13 @@ if (process.argv.includes('--dist')) {
   assert.equal(verifiedRows, batch.length);
   console.log(`Expansion generated HTML: ${contract.financiallyRegisteredCompanyIds.length} financial companies / ${verifiedRows} history rows / both latest-quarter series; ${contract.identityOnlyCompanyIds.length} identity-only profiles without fabricated graphs PASS (machine check).`);
 }
+
+// The new issuer-supplied annual source confirms FY2026 and connects to unchanged FY2025/FY2024.
+const fn2026 = batch.find(r=>r.id==='fabrinet-annual-2026-06-26-expansion-v01');
+assert.deepEqual([fn2026.startDate,fn2026.endDate,fn2026.periodType,fn2026.metrics.revenue.value,fn2026.metrics.operatingProfit.value,fn2026.metrics.operatingMargin.value],['2025-06-28','2026-06-26','annual',4641.097,462.887,10]);
+assert.equal(fn2026.sourceId,'fabrinet-expansion-v01-fy2026-official-sec-filing-original-v23');
+assert.equal(fn2026.metrics.freeCashFlow.value,null);assert.equal(fn2026.metrics.capex.value,null);
+assert.equal(556511-93507-117,462887);assert.equal(4641097-4084586,556511);
+assert.equal(batch.filter(r=>r.companyId==='fabrinet'&&r.periodType==='quarterly').length,2);
+
+const fnProof=contract.financialProvenance.find(p=>p.recordId===fn2026.id);assert.equal(fnProof.scopeReference.pdfPhysicalPage,61);assert.equal(fnProof.scopeReference.printedPage,59);assert.match(fnProof.calendarEvidence,/physical61\/printed59/);assert.ok(!fnProof.calendarEvidence.includes('FY2027'));assert.equal((Date.parse(fn2026.endDate)-Date.parse(fn2026.startDate))/86400000+1,364);

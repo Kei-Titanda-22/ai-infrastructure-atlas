@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "classificationRuleVersion": 8,
   "dataAsOf": "2026-12-02",
-  "inputDigestSha256": "4e7573d9a7efbb7fece94ef8268809f0b62279659e920a51d06bc4a256e7061a",
+  "inputDigestSha256": "5c863c682e7866435cd714f9c7fbae45b31d8bc528c5f264f729ec3c68655626",
   "inputs": {
     "historyFiles": [
       "src/data/financial-history.json",
@@ -134,16 +134,16 @@
   },
   "summary": {
     "companies": 171,
-    "periods": 1333,
-    "metrics": 6665,
+    "periods": 1334,
+    "metrics": 6670,
     "metricStatusCounts": {
-      "verified": 4356,
+      "verified": 4359,
       "source-linked": 3,
       "needs-review": 0,
-      "missing": 2306
+      "missing": 2308
     },
     "missingReasonCounts": {
-      "not-collected": 2306,
+      "not-collected": 2308,
       "primary-source-unchecked": 0,
       "not-calculable": 0,
       "not-disclosed": 0,
@@ -153,7 +153,7 @@
       "both-present": 181,
       "fcf-missing-only": 0,
       "capex-missing-only": 0,
-      "both-missing": 1152
+      "both-missing": 1153
     },
     "capexDefinitions": {
       "gross-productive-assets-cash-purchases": 8,
@@ -164,11 +164,11 @@
       "broader-non-current-assets": 4,
       "net-capex": 28,
       "reit-or-real-estate-investment": 13,
-      "not-collected": 1141,
+      "not-collected": 1142,
       "unclassified": 0
     },
     "operatingProfitDefinitions": {
-      "direct-gaap-ifrs-operating-income": 1196,
+      "direct-gaap-ifrs-operating-income": 1197,
       "ebit": 2,
       "reconstructed-operating-income": 26,
       "source-linked": 1,
@@ -178,7 +178,7 @@
       "atlas-formula-aligned": 8,
       "atlas-definition-difference": 0,
       "unresolved": 0,
-      "not-applicable": 1325
+      "not-applicable": 1326
     },
     "specialFlags": {
       "goodwill-impairment": 10,
@@ -2960,18 +2960,18 @@
       "companyId": "fabrinet",
       "name": "Fabrinet",
       "japaneseName": "ファブリネット",
-      "periods": 4,
+      "periods": 5,
       "metricStatusCounts": {
-        "verified": 12,
+        "verified": 15,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 8
+        "missing": 10
       },
       "cashFlowCoverage": {
         "both-present": 0,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 4
+        "both-missing": 5
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -2982,11 +2982,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 4,
+        "not-collected": 5,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 4,
+        "direct-gaap-ifrs-operating-income": 5,
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
@@ -2996,7 +2996,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 4
+        "not-applicable": 5
       },
       "specialFlags": []
     },
@@ -19662,6 +19662,32 @@
       "periodType": "quarterly",
       "periodLabel": "Q1 FY2026",
       "endDate": "2025-09-26",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "fabrinet-annual-2026-06-26-expansion-v01",
+      "companyId": "fabrinet",
+      "periodType": "annual",
+      "periodLabel": "FY2026",
+      "endDate": "2026-06-26",
       "metricStatuses": {
         "revenue": "verified",
         "operatingProfit": "verified",

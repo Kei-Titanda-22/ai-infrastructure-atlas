@@ -16,7 +16,7 @@ import v02Sources from '../data/sources-v02.json';
 import documentSources from '../data/document-sources.json';
 import DisplayTerminologyHelper from '../components/DisplayTerminologyHelper.astro';
 import { companyDisplayNameParts } from '../lib/japanese-first-presentation.ts';
-import { evidenceCompareSupportedCompanyIds } from '../lib/company-compare-evidence-ui.ts';
+import { evidenceCompareSupportedCompanyIds, evidenceCompareSelectableCompanyIds } from '../lib/company-compare-evidence-ui.ts';
 import '../styles/compare-v03.css';
 
 type PurposePreset = { id: string; name: string; perspective: string; companyIds: readonly string[] };
@@ -43,7 +43,7 @@ const validatePurposePresets = (value: unknown): readonly PurposePreset[] => {
 };
 
 // Financial-first registration does not imply complete Compare Evidence support.
-const compareCompanyIds = new Set<string>(evidenceCompareSupportedCompanyIds);
+const compareCompanyIds = new Set<string>(evidenceCompareSelectableCompanyIds);
 const companies = (await getCollection('companies')).filter(company => compareCompanyIds.has(company.id)).sort((a,b) => (a.data.japaneseName || a.data.name).localeCompare(b.data.japaneseName || b.data.name, 'ja'));
 const companyById = new Map(companies.map(company => [company.id, company]));
 const purposePresets = validatePurposePresets(purposePresetDefinitions);
@@ -74,9 +74,9 @@ const compact = companies.map(c => ({
   products:c.data.products.map(product => productInfo(product).label),
   technologies:c.data.tags.map(tagLabel),
   facilities:(facilitiesByCompany.get(c.id) ?? []).map(site => `${site.city}（${site.region}）`),
-  metrics:Object.fromEntries(Object.entries(c.data.metrics).map(([key, metric]) => [key, { ...metric, display:formatMetricValue(metric), state:getMetricState(c.id,key,metric,key === 'roic' && verifiedRoic.has(c.id)) }])),
-  scores:c.data.scores ?? null,
-  kpis:kpisByCompany.get(c.id) ?? [],
+  metrics:evidenceCompareSupportedCompanyIds.includes(c.id) ? Object.fromEntries(Object.entries(c.data.metrics).map(([key, metric]) => [key, { ...metric, display:formatMetricValue(metric), state:getMetricState(c.id,key,metric,key === 'roic' && verifiedRoic.has(c.id)) }])) : undefined,
+  scores:evidenceCompareSupportedCompanyIds.includes(c.id) ? c.data.scores ?? null : undefined,
+  kpis:evidenceCompareSupportedCompanyIds.includes(c.id) ? kpisByCompany.get(c.id) ?? [] : undefined,
   searchText:buildSearchText([c.id,c.data.name,c.data.japaneseName,c.data.reading,c.data.ticker,c.data.country,layerLabel(c.data.primaryLayer),...c.data.products.map(product => productInfo(product).label),...c.data.tags.map(tagLabel)])
 }));
 const definitions = Object.fromEntries(sectorKpiDefinitions.map(d => [d.id, d]));
@@ -118,7 +118,7 @@ const evidenceFragmentUrl = withBase('evidence-fragments/company-compare-evidenc
     <div class="shell">
       <span class="eyebrow">企業横断比較</span>
       <h1>企業比較</h1>
-      <p class="lead" id="compare-page-lead">100社から最大5社を選び、事業・技術・拠点・財務・業種固有KPIを横並びで確認します。財務指標は比較条件を自動判定し、期間や定義が揃わない場合は理由を表示します。</p>
+      <p class="lead" id="compare-page-lead">200社から2～4社を選び、確認済みの企業情報・財務と根拠を横並びで確認します。未収録の評価や資料は欠損として表示し、期間や定義が揃わない場合は理由を表示します。</p>
     </div>
   </header>
 

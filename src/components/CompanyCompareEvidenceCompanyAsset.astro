@@ -118,6 +118,7 @@ const companyContext = {
   </template>
 
   <template data-company-slot="company-identity" data-company-label={companyContext.name} data-has-content="true">
+    {company.expansionRegistration && <p class="evidence-missing">企業情報・確認済み財務に対応。事業評価の根拠は未収録です。</p>}
     <div class="evidence-company-context"><span data-company-order-label>--</span><strong aria-label={companyContext.accessibleName}>{companyContext.primaryName}{companyContext.secondaryName && <small>{companyContext.secondaryName}</small>}</strong><span class="evidence-company-context-meta">{company.identity.ticker || '非上場'} · {companyContext.country}</span></div>
     <div class="evidence-identity">
       <span>{company.identity.ticker || '非上場'} · {companyContext.country}</span>
@@ -332,12 +333,13 @@ const companyContext = {
       <strong>{operatingMarginReference.displayValue}</strong>
       <small>{operatingMarginReference.periodLabel} · {operatingMarginReference.accountingBasis}</small>
       {operatingMarginReference.source && <a class="evidence-source-link" href={operatingMarginReference.source.url} target="_blank" rel="noreferrer">一次資料を開く ↗</a>}
-    </div> : <p class="evidence-missing">{operatingMarginReference?.availability ?? '未収録'}</p>}
+    </div> : <p class="evidence-missing">{company.expansionRegistration ? company.financialMissingReason : (operatingMarginReference?.availability ?? '未収録')}</p>}
   </template>
 
   <template data-company-slot="expanded-financial">
     <section data-company-id={company.identity.id} class="evidence-financial-company">
       <h4>{companyContext.name}</h4>
+      {!company.expandedFinancial.length && <p class="evidence-missing">{company.financialMissingReason}</p>}
       <p class="financial-basis">会計基準：{company.expandedFinancialPresentation.accountingBasisLabel}</p>
       <div class="evidence-financial-scroll" tabindex="0" aria-label={`${companyContext.accessibleName}の財務履歴`}>
         <table>

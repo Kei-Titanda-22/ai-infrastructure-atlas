@@ -2,12 +2,12 @@
 import { getCollection } from 'astro:content';
 import CompanyCompareEvidenceCompanyAsset from '../../../components/CompanyCompareEvidenceCompanyAsset.astro';
 import { countryLabel, layerLabel } from '../../../lib/display-v02';
-import { evidenceCompareSupportedCompanyIds } from '../../../lib/company-compare-evidence-ui';
+import { evidenceCompareSupportedCompanyIds, evidenceCompareSelectableCompanyIds } from '../../../lib/company-compare-evidence-ui';
 import { buildCompanyCompareEvidenceReadModel } from '../../../lib/company-compare-evidence-read-model';
 import { withBase } from '../../../lib/paths';
 
 export function getStaticPaths() {
-  return evidenceCompareSupportedCompanyIds.map(companyId => ({ params: { companyId } }));
+  return evidenceCompareSelectableCompanyIds.map(companyId => ({ params: { companyId } }));
 }
 
 const companies = (await getCollection('companies'))
@@ -24,7 +24,7 @@ const identities = companies.map(company => ({
   primaryLayer: layerLabel(company.data.primaryLayer),
   lastReviewed: company.data.lastReviewed,
 }));
-const model = buildCompanyCompareEvidenceReadModel(identities);
+const model = buildCompanyCompareEvidenceReadModel(identities, true);
 const companyId = Astro.params.companyId || '';
 const company = model.companies.find(record => record.identity.id === companyId);
 if (!company) throw new Error(`Unknown Company Compare asset route: ${companyId}`);

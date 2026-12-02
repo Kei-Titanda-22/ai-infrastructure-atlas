@@ -1544,7 +1544,8 @@
     "wiwynn-quarterly-2025-12-31-expansion-v01",
     "wiwynn-quarterly-2026-03-31-expansion-v01",
     "wiwynn-quarterly-2026-06-30-expansion-v01",
-    "wiwynn-quarterly-2026-09-30-expansion-v01"
+    "wiwynn-quarterly-2026-09-30-expansion-v01",
+    "fabrinet-annual-2026-06-26-expansion-v01"
   ],
   "sourceShards": [
     "document-sources-v05-batch24.json",
@@ -35646,6 +35647,54 @@
       "scopeNotes": "Powertech Technology Inc. and controlled subsidiaries, consolidated FSCIFRS/IAS34, unadjusted operating income before nonoperatinginterest/FX/finance/equity/tax. Q3physical14/printed13 currentIAS34 and consolidation, physical12/printed11 noearlyIFRS18. H1Chinesephysical14 states noearlyIFRS18. Qualifiedinterimreview retained; annualaudit is not treated as interimfullaudit. No parent/segment/nonGAAPsubstitution.",
       "calendarEvidence": "Official issuer calendar-year listing and originalperiodheadings. Current/prior directthree-monthcolumns.",
       "sourceDateCaveat": "Official MOPS filing upload, board authorization, first results publication and retrieval are distinct. Current uploaddates are before fixedcutoff. No current date applied to uninvestigated issuers. Publicpolicy pending/manualreferenceonly; private originalcopy is not generalautomationpermission."
+    },
+    {
+      "recordId": "fabrinet-annual-2026-06-26-expansion-v01",
+      "originalRevenue": 4641097,
+      "originalOperatingIncome": 462887,
+      "originalUnit": "USD thousand",
+      "reportedAccountingBasis": "US GAAP consolidated",
+      "scope": "consolidated",
+      "businessScope": "Issuer consolidated group, reported unadjusted Operating income before financing/otherincome/tax; no adjusted or segment substitution.",
+      "method": "direct-original-column",
+      "adoptedColumn": "Years Ended June 26, 2026",
+      "calculation": null,
+      "references": [
+        {
+          "sourceId": "fabrinet-expansion-v01-fy2026-official-sec-filing-original-v23",
+          "originalSha256": "c1e69acdae15d190e74266d2287325ac8921dc8c72b3d9533868833b7e85fce7",
+          "position": {
+            "pdfPhysicalPage": 57,
+            "printedPage": 55,
+            "printedPageMeaning": "Printed55",
+            "tableTitle": "Consolidated Statements of Operations and Comprehensive Income",
+            "revenueRow": "Revenues",
+            "operatingProfitRow": "Operating income",
+            "exactAdoptedColumn": "Years Ended June 26, 2026",
+            "unitHeader": "in thousands of U.S. dollars, except per share data",
+            "tableHeaderPhysicalPage": 57,
+            "revenuePhysicalPage": 57,
+            "operatingIncomePhysicalPage": 57
+          },
+          "originalValues": {
+            "revenue": 4641097,
+            "operatingIncome": 462887
+          },
+          "publishedAt": "2026-08-18",
+          "tableImagePath": "continuation-v01/cohort-18-compare/fabrinet-2026-p57.png",
+          "tableImageSha256": "13f9cec9ce3c78abf0e72a34368a22252fef909000d4d9e028090149f78ea20f"
+        }
+      ],
+      "precision": "PublishedintegerUSDthousand /1000exactto3decimalmillion; marginrecomputedone decimalpercent.",
+      "annualReconciliation": "FY2025/FY2024 comparative annual revenue and unadjusted operating income agree exactly with existing records. FY2026 gross profit556511−SG&A93507−restructuring117=operatingincome462887 (USDthousand). Full quarter sum is not claimed: FY2026Q2–Q4 originals remain missing.",
+      "scopeNotes": "Reported unadjusted Operating income includes restructuring117USDthousand and precedes financing/otherincome/tax. No Non-GAAP adjustment, segment substitution or quarter allocation.",
+      "calendarEvidence": "Saved FY2026 official10-K physical61/printed59, note2: fiscal years2026/2025 end June26,2026 / June27,2025, each52weeks, lastFridayJune. FY2026 start2025-06-28 is the day after the preceding reported year-end; 364days inclusive. This annual record does not infer missing quarters.",
+      "scopeReference": {
+        "sourceId": "fabrinet-expansion-v01-fy2026-official-sec-filing-original-v23",
+        "pdfPhysicalPage": 61,
+        "printedPage": 59,
+        "note": "Note2, Principles of consolidation and Foreign currency transactions; U.S. GAAP, Fabrinet and subsidiaries, each fiscal year52weeks; USD"
+      }
     }
   ],
   "baselineFinancialShardSha256": {
@@ -38407,7 +38456,7 @@
     "acm-research": "現行ir.acmr.comと会社Termsを確認。Termsはrobot/spider/process/deviceを禁止。旧ホスト取得失敗とは別に記録し、公式の許可された原本保存経路が不足。",
     "comet": "Download provision conflicts with storage in a retrieval system; research archive permission unresolved. 原形式の保存・同一系列の原表監査は未完了。非開示とは断定しない。",
     "air-products": "現行LegalNoticeの個人・非商用単一コピー条件を確認。指定された最新PDFの通常取得は403。原本未保存であり非開示ではない。",
-    "fabrinet": "FY2026 Q2～Q4とFY2025 Q2～Q4の原本・対象列が未収録。FY2026年次の公式PDFは閲覧できたが保存未了。保存済みFY2024/FY2025年次とQ1 FY2026/Q1 FY2027の部分収録を、最新6連続期・最新2通期の完備とは扱わない。",
+    "fabrinet": "FY2026年次の公式10-K原本を保存し、FY2024～FY2026の3年次とQ1 FY2026/Q1 FY2027の2四半期を収録。FY2026 Q2～Q4とFY2025 Q2～Q4の原本・対象列は未収録。最新2年次は接続確認できたが、連続6四半期の完備とは扱わない。",
     "novanta": "Personal-copy provision and storage restriction conflict; archive permission unresolved. 原形式の保存・同一系列の原表監査は未完了。非開示とは断定しない。",
     "nokia": "現行公式ライブラリ・規約・比較系列再表示経路を確認。指定Q3PDF通常取得403。原本未保存であり非開示ではない。",
     "belden": "Electronic copies restricted to promoting Belden products; print-copy exception is distinct from electronic financial corpus. 原形式の保存・同一系列の原表監査は未完了。非開示とは断定しない。",

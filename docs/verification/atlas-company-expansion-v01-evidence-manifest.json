@@ -1360,7 +1360,7 @@
       }
     ]
   },
-  "activeResultSection": "seventeenthRegistrationCohort",
+  "activeResultSection": "eighteenthCompareAndAnnualCohort",
   "secondRegistrationCohort": {
     "recordedAt": "2026-12-01T03:19:39.349406+00:00",
     "supersedesFinalProductResults": true,
@@ -27125,5 +27125,1003 @@
       "sixteenthReportedHistorical": "25Q8A retained as historical reporting error; actual27Q6A",
       "numericRecordsUnchanged": true
     }
+  },
+  "eighteenthCompareAndAnnualCohort": {
+    "recordedAt": "2026-12-02T20:15:31.107099+09:00",
+    "researchCutoffJst": "2026-12-01T07:01:09+09:00",
+    "preservedStartingHead": "e3dea679dd4e4fe039251a2d943f5b80a8c39719",
+    "registration": {
+      "totalProfiles": 200,
+      "newProfiles": 100,
+      "totalFinancialRecords": 1334,
+      "financialIssuers": 171,
+      "newFinancialIssuers": 71,
+      "newFinancialRecords": 537,
+      "newQuarterly": 399,
+      "newAnnual": 138,
+      "addedThisCohort": {
+        "fabrinet": {
+          "annual": 1,
+          "quarterly": 0
+        }
+      },
+      "baseline797AndEarlier536Unchanged": true,
+      "identityOnly": 29,
+      "coverage": {
+        "complete-six-quarters": 155,
+        "partial-quarterly": 5,
+        "awaiting-next-release": 0,
+        "needs-review": 40
+      }
+    },
+    "originalCorpus": {
+      "companies": 74,
+      "documents": 414,
+      "uniqueOriginalSha256": 414,
+      "uniqueOriginalBytes": 419487982,
+      "formats": {
+        "original-pdf": 375,
+        "publisher-generated-native-pdf": 1,
+        "official-original-html": 38
+      },
+      "addedNativeOriginals": 1,
+      "addedOriginalCompanies": 0
+    },
+    "compareCapabilities": {
+      "selectableAdditionalCompanies": 100,
+      "selectableTotal": 200,
+      "orderedUrlRestoration": true,
+      "onDemandCompanyAssets": 200,
+      "additionalFinancialAndSourcesCompanies": 71,
+      "additionalFinancialRows": 537,
+      "additionalFinancialGaps": 29,
+      "reviewedQualitativeEvidenceCompleteAdditional": 0,
+      "noInventedScoresClaimsOrMissingFinancialValues": true,
+      "arbitraryExpandedSelectionWarning": "Period/basis/business-scope comparison conditions unverified; individual confirmed values only"
+    },
+    "adoption": {
+      "issuer": "Fabrinet",
+      "period": "FY2026",
+      "revenue": 4641.097,
+      "operatingProfit": 462.887,
+      "operatingMargin": 10.0,
+      "unit": "USD million",
+      "scope": "US GAAP consolidated",
+      "incomePhysicalPrinted": [
+        57,
+        55
+      ],
+      "scopePhysicalPrinted": [
+        61,
+        59
+      ],
+      "existingFY2025FY2024ColumnsMatch": true,
+      "currentAudit": "continuation-v01/cohort-18-compare/fabrinet-adopted-annual-v02.json",
+      "historicalProvenanceCorrection": "continuation-v01/cohort-18-compare/annual-provenance-final-review-correction.json",
+      "cashFlow": "Private candidates only; no product FCF/capex mutation."
+    },
+    "build": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "lockfileSha256": "68bccf4cd414b45c7f99b582c6eb46457afd002087e70994ca2e085838997f4b",
+      "kind": "Two successful clean pipelines with Pagefind output subdirectories precreated after Astro. Not two successful standard npm run build calls.",
+      "standardNpmBuildSuccessThisCohort": null,
+      "inputCount": 589,
+      "inputDigest": "ec709ddc77b1f031644c2b196f0174b8b55953e08a7443f9a104d754cdabfeb9",
+      "maps": [
+        "continuation-v01/cohort-18-compare/validation-search-final/pipeline-1-map.json",
+        "continuation-v01/cohort-18-compare/validation-search-final/pipeline-2-map.json"
+      ],
+      "stages": [
+        {
+          "runId": "pipeline-1",
+          "startedAt": "2026-12-02T20:05:50.850683+09:00",
+          "finishedAt": "2026-12-02T20:06:41.272125+09:00",
+          "kind": "clean pipeline with Pagefind output directories precreated after Astro",
+          "standardNpmRunBuild": false,
+          "node": "22.23.4",
+          "npm": "10.9.9",
+          "astroExit": 0,
+          "pagefindExit": 0,
+          "compareDistExit": 0,
+          "japaneseDistExit": 0,
+          "searchDistExit": 0,
+          "captureExit": 0
+        },
+        {
+          "runId": "pipeline-2",
+          "startedAt": "2026-12-02T20:06:41.273130+09:00",
+          "finishedAt": "2026-12-02T20:07:30.259504+09:00",
+          "kind": "clean pipeline with Pagefind output directories precreated after Astro",
+          "standardNpmRunBuild": false,
+          "node": "22.23.4",
+          "npm": "10.9.9",
+          "astroExit": 0,
+          "pagefindExit": 0,
+          "compareDistExit": 0,
+          "japaneseDistExit": 0,
+          "searchDistExit": 0,
+          "captureExit": 0
+        }
+      ],
+      "activeCompareFreeze": "company-compare-expansion-v01",
+      "artifactCount": 201,
+      "details": 200,
+      "routes": 410,
+      "pagefindUrls": 205,
+      "commonJsCss": 14,
+      "distFiles": 671,
+      "compareBytes": 1384272,
+      "compareSha256": "e74d76ded6d584b777e086c224e68ecf4c1c73af321920f979c0aaa958d2b149",
+      "diagnosticLimit": 1387986,
+      "shellBytes": 38499,
+      "shellLimit": 40000,
+      "worstFourColdRawBytes": 308153,
+      "worstFourColdLimit": 330509,
+      "individualRawLimit": 100000,
+      "individualGzipLimit": 15000
+    },
+    "validation": {
+      "formalValidate": "Success exit0, including formal secret scan. final-checks-exit-codes-v01.json records separate commands and closed logs.",
+      "focused": "Legacy 100-company 4,087,975 subsets; all200 selector/asset/missing/source checks, all71 new issuer histories537rows and graph series, Japanese--dist with v17 restoration/negative7, search exact identity/IME/collision, Atlas, chart.",
+      "triage": "779 human judgments and87 sample identities/order/content preserved; only current required digest regenerated.",
+      "browser": "Actual representative1024/390/360 QA, Compare mixed/free/4 limit/order/URL/summary/detail,44px Evidence/Escape/focus, directory, Atlas, Kioxia resize and final English/Japanese search. Not all200 browser QA.",
+      "previewBytes": "671/671HTTP200 raw SHA match final map.",
+      "qaRecord": "continuation-v01/cohort-18-compare/preview-qa-final-v01.json",
+      "reuseProof": "continuation-v01/cohort-18-compare/qa-reuse-final-search-delta.json",
+      "independentPreservation": "Prior checkpoint012 index17154 references, prior active871 evidence references, current157 evidence references, final589 inputs/671dist/201artifacts/200details verified independently before this evidence-only append."
+    },
+    "differences": {
+      "old100CompanyAssetsRawUnchanged": true,
+      "shell": "Changed only two exact registry-array insertions. Whole previous shell restored and invalid body/URL/attribute/missing/duplicate cases rejected.",
+      "diagnostic": "New registry/selector entries, exact lead and recorded compare script reference; strict whole previous SHA restoration. No broad removal of prose/attributes. Current raw SHA separately fixed.",
+      "companyDetails": "Only Fabrinet differs from preceding checkpoint; all199 non-target details raw identical.",
+      "companyDirectory": "Only exact Fabrinet data-search summary attribute changes; whole previous directory SHA restored.",
+      "financialPages": "New Fabrinet annual history/source plus totals.",
+      "commonAssets": "Compare controller/entry and search entry filenames/content legitimately change. Common chart script raw identical. Other common assets retained.",
+      "finalSearchDelta": "Against approved-final, all201 Compare artifacts/all200 details/Compare HTML/chart raw identical. Search HTML+entry change; Pagefind metadata raw variance separate.",
+      "pipelinePair": "205 URLs and decoded search-fragment content exact. Raw same-name pagefind-entry.json differs;3 files only each side. Not whole-dist byte equality.",
+      "priorPagefind": "Baseline changes also include actual updated Fabrinet/directory/financial search content; not all changes are labelled nondeterminism."
+    },
+    "limitations": [
+      "26newissuers still lack qualified saved originals; acquisition failure, policy restriction/unconfirmed and viewing-only are distinct.",
+      "29newissuers financial-unregistered, includingEmerson/Hitachi/Nidec saved definition/material-restatement holds.",
+      "Registered11issuer quarter/annual gaps, exhaustive former-name/parent/product review and latest-disclosure confirmation remain.",
+      "New qualitative reviewed Evidence complete0; Compare technical/financial access is not full qualitative review or unconditional comparability.",
+      "Initial localized-country exception, Japanese lookup failure, stale assertions/generator output and pre-correction successful pipelines remain historical; only final corrected input/maps used.",
+      "Cohu/FormFactor offered browser download attempts did not yield validated saved paths; no repeated uncertain download/Downloads scan.",
+      "Screenshots viewed in tool output; image files of Preview screenshots not saved. External primary link targets opened from Preview0.",
+      "No standard build2/Linux CI/publication claim. No push/PR/merge/deploy.",
+      "Technical source/financial Compare access does not complete missing qualitative Evidence or all remaining source collection. Expansion remains in progress."
+    ],
+    "evidenceBaseDirectory": "C:\\Users\\mkato\\Documents\\Codex\\2026-08-31\\github-plugin-github-openai-curated-remote\\work\\ai-infrastructure-atlas-200-company-expansion-v01-evidence",
+    "evidenceFiles": [
+      {
+        "path": "continuation-v01/cohort-18-compare/acquire-fabrinet-sec-annual.py",
+        "bytes": 2298,
+        "sha256": "bbfd94262c4c51cb43e6edf5755c7f9039457d1e04c895bf0ad4bd4c7125f94e"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/acquire-network-granted.py",
+        "bytes": 2304,
+        "sha256": "cddc1a04bcb2af8de7589dfa943774616059e0481dd5435de46d4cb7123e947f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/acquire.py",
+        "bytes": 2288,
+        "sha256": "5833ef3ea6a169000bf2fbba3e35f5057ddb19563e6bd277a2bb36ce12269af1"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/additional-source-and-policy-audit.json",
+        "bytes": 3303,
+        "sha256": "119806eea2a5ba147259fb954a4e5bd47b1686f3d580d306422d401867cdaceb"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/annual-focused-corrected-v02.log",
+        "bytes": 389,
+        "sha256": "1cf77b23a8d4ed831e54b970ec18deb849620896768e8990dca3445028d4a935"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/annual-focused-corrected.log",
+        "bytes": 711,
+        "sha256": "da57fe1044216c105630f052da1dbf0c02a8d5ee9a9cd62398c1aed26aeef2e3"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/annual-generator-coverage.log",
+        "bytes": 50,
+        "sha256": "97e0c4ab6d3c07dac035f42993ddfe4b3adfcf956b21db39157d4653dfdd1d47"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/annual-generator-evidence.log",
+        "bytes": 405,
+        "sha256": "1be79509d0b1fcdac2419c3997605d8760285690c7438c3e0755f723ed6d16e8"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/annual-generator-expansion.log",
+        "bytes": 705,
+        "sha256": "470ad581d3031ee36e67b2f09ddb5a1a5d642262298ed1d3978becced4b08efe"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/annual-generator-quality.log",
+        "bytes": 624,
+        "sha256": "947cc5342dca20805d61207f99ac5bc2db7fecc5362d0747426e922f7d84d013"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/annual-generator-results.json",
+        "bytes": 2171,
+        "sha256": "358c682e93347b9f4c48a4e65115569818fe18082c87fcbb545b88be7cb8b4fb"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/annual-generator-triage-preservation.log",
+        "bytes": 92,
+        "sha256": "815d063f4aa1fce686a6cc6ff45bd45227e87cd8f8eb468ce3ce72d25a677f3f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/annual-generator-triage.log",
+        "bytes": 73,
+        "sha256": "ee012a0472a007abd82e09b5fbb584278ad647b8e573fbd7eebeb4e3eaccd6f3"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/annual-provenance-final-review-correction.json",
+        "bytes": 6361,
+        "sha256": "17e50118602215aa239bf2bc3100af969e9785d0018fe2f95ce3307eff987ba8"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/approved-final-pipeline-pair-and-differences.json",
+        "bytes": 12135,
+        "sha256": "bfcaf6bb83e1e1c63964cb165e12f0186f51b684cf51cfc6b0c044d401bc3e14"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/approved-final-pipelines.log",
+        "bytes": 358,
+        "sha256": "a745ac906ee4a42b428ee9ddcfca3aaed63885de82bbe0818c2deaf33994af3f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/atlas-focused-final.log",
+        "bytes": 99,
+        "sha256": "e2f7ea00a3b203478b823d8b5c920f74d1010aed53d823b70bfcdf40df38adb0"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/capture-map.py",
+        "bytes": 4371,
+        "sha256": "f3f925036288d6b08c0b7702fa69fba6fe8487228f8849101a98e165ded310c8"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/chart-focused-final.log",
+        "bytes": 93,
+        "sha256": "36e9df57a91fa7c9a7d9295ae9b176fcf86b933287cc8bf1125ab2963e720c1f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/company-list-fabrinet-exact-summary-restoration.json",
+        "bytes": 1952,
+        "sha256": "1242f0e2e40c11819653503e9bf7f1d183d8a2dfedd039c178bea102920789db"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/country-correction-probe-dist.log",
+        "bytes": 1872,
+        "sha256": "fc7f284eb7dbde818d5e4af842328ef3884e7c8d5d942c7d7425fb2a362b5ca8"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/country-regression-unit.log",
+        "bytes": 366,
+        "sha256": "2c971d222a2337ce220987f80ac2dacc6218eca1725c97ce2e7b053e00c22460"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/diagnostic-transition.py",
+        "bytes": 1534,
+        "sha256": "1c4129a2021e24adb0b580518ccbf757ba50b92240570ed1e2050b77b74c0603"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/fabrinet-2026-p57.png",
+        "bytes": 182319,
+        "sha256": "13f9cec9ce3c78abf0e72a34368a22252fef909000d4d9e028090149f78ea20f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/fabrinet-2026-p59-cashflow.png",
+        "bytes": 345764,
+        "sha256": "1c11f365a39577575080f4ebccb29a5a3095e3720e853c1b5c7e6ea435255184"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/fabrinet-2026-p61.png",
+        "bytes": 297305,
+        "sha256": "b6f251b7f1bd7df0887b3447810b96632708d63950fd240738239f90dbc788c1"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/fabrinet-adopted-annual-v01.json",
+        "bytes": 5908,
+        "sha256": "b0b1a1df3ba79b920a18018a5a7c812259b4376ffaef22e1f6722594b982f3f4"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/fabrinet-adopted-annual-v02.json",
+        "bytes": 5848,
+        "sha256": "ae877ede5ed6adee4ac4a461109a816a388e535adfb994790bfbdf101ea39bc0"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/fabrinet-annual-browser-acquisition.json",
+        "bytes": 1564,
+        "sha256": "8f6ffc802dfdc9a4a96950dab884170b4dac946944380217770412dd9dda45a3"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/fabrinet-cashflow-candidates-v01.json",
+        "bytes": 1528,
+        "sha256": "c517989186d7e7762e6828ab247d5264040cb839b1eadbfbaa628bfa7e4e22ad"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-generator-coverage.log",
+        "bytes": 50,
+        "sha256": "97e0c4ab6d3c07dac035f42993ddfe4b3adfcf956b21db39157d4653dfdd1d47"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-generator-evidence.log",
+        "bytes": 405,
+        "sha256": "1be79509d0b1fcdac2419c3997605d8760285690c7438c3e0755f723ed6d16e8"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-generator-expansion.log",
+        "bytes": 386,
+        "sha256": "cb9c791999046cae845117619a69276387e97b466e3788a5cf773b97be2f1e5d"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-generator-quality.log",
+        "bytes": 624,
+        "sha256": "947cc5342dca20805d61207f99ac5bc2db7fecc5362d0747426e922f7d84d013"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-generator-results.json",
+        "bytes": 2171,
+        "sha256": "6ee36c6b472bd0beb8abb9f92bf443fe936ec2c7dceab51148ca8bb5782b819b"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-generator-triage-preservation.log",
+        "bytes": 92,
+        "sha256": "815d063f4aa1fce686a6cc6ff45bd45227e87cd8f8eb468ce3ce72d25a677f3f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-generator-triage.log",
+        "bytes": 73,
+        "sha256": "ee012a0472a007abd82e09b5fbb584278ad647b8e573fbd7eebeb4e3eaccd6f3"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-pipeline-pair-and-differences.json",
+        "bytes": 9288,
+        "sha256": "5800362fed4dbff3be0118d8053133481b698ea8f65260f66a60770a9890c102"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-pipelines-annual.log",
+        "bytes": 358,
+        "sha256": "a745ac906ee4a42b428ee9ddcfca3aaed63885de82bbe0818c2deaf33994af3f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-pipelines-country-correction.log",
+        "bytes": 358,
+        "sha256": "a745ac906ee4a42b428ee9ddcfca3aaed63885de82bbe0818c2deaf33994af3f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-pipelines-orchestrator-v02.log",
+        "bytes": 358,
+        "sha256": "a745ac906ee4a42b428ee9ddcfca3aaed63885de82bbe0818c2deaf33994af3f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-pipelines-orchestrator.log",
+        "bytes": 1967,
+        "sha256": "28a51c44c0a77afd358c069cc733bc2b95af1cdfc86d7202bd57ee502156da17"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/finalize-records.py",
+        "bytes": 12282,
+        "sha256": "bc35c8e85da16ffed14d6fc5d6b58c87061d1036e68e696f59fc6fcb4d7e2ad1"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/financial-record-preservation-final.json",
+        "bytes": 446,
+        "sha256": "caafe8c26af5d6e880fa59b7af3177ecadc5f8b47e36bca50d4431824ac81576"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/formal-validate-approved-final.log",
+        "bytes": 10612,
+        "sha256": "017ac20dc624a73e846630307c3450c6db55a9ca7e6185e0a239e25df194723e"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/formal-validate-country-correction.log",
+        "bytes": 10612,
+        "sha256": "95d4a353509149ee6b5930ccc5d1b8cf0b5b4a706f6cc7faf512633da0f61cbc"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/formal-validate-final-input.log",
+        "bytes": 9484,
+        "sha256": "d7ed447aa84f030a1545f53ebe4c7f2061f8b696f7fe6d104983f69b955e8055"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/formal-validate-initial.log",
+        "bytes": 10612,
+        "sha256": "5831435b34d32a6c731e21d51f6738f7efe3a86f1e99ce056af069245bd46708"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/formal-validate-search-final.log",
+        "bytes": 10612,
+        "sha256": "36257bb75412f4d479fce65c4ea926bae7b65a22e53d319399fb0f29140c7a1c"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/formal-validate-with-annual.log",
+        "bytes": 10612,
+        "sha256": "39269207852ee32de6f520b495612b1916f1f8516069b76433115ebbe66f4e3d"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/github-readonly-approved-final.json",
+        "bytes": 562,
+        "sha256": "8c22b75e512c3d2754a6f65258248dde0f0fe4219c448eef05f23b9cb9ee3573"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/github-readonly-before-commit.json",
+        "bytes": 562,
+        "sha256": "8c22b75e512c3d2754a6f65258248dde0f0fe4219c448eef05f23b9cb9ee3573"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/github-readonly-search-final.json",
+        "bytes": 562,
+        "sha256": "8c22b75e512c3d2754a6f65258248dde0f0fe4219c448eef05f23b9cb9ee3573"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/implement.py",
+        "bytes": 8565,
+        "sha256": "bd9cd00c63f0cb065d210f511e21b149864bef92ce7d408fdcd7c09b525d8fb6"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/japanese-dist-initial.log",
+        "bytes": 1541,
+        "sha256": "668959891c5ef5cf925d819914f91d86440ba2fd60ecb5002dcac3a751549cce"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/legacy-dist-initial.log",
+        "bytes": 1872,
+        "sha256": "8b667e0978498ea5b26d2b29efab13144e283649b73dcaea7735a42b9dadbbeb"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/legacy-unit-after-controller.log",
+        "bytes": 366,
+        "sha256": "2c971d222a2337ce220987f80ac2dacc6218eca1725c97ce2e7b053e00c22460"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/legacy-unit.log",
+        "bytes": 366,
+        "sha256": "2c971d222a2337ce220987f80ac2dacc6218eca1725c97ce2e7b053e00c22460"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/preflight-prior-preservation.json",
+        "bytes": 811,
+        "sha256": "2745aa2daee25e67226b8cd9185d5575e17eb5ca9b41696b789fbc802cfc6b8f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/preflight.py",
+        "bytes": 2149,
+        "sha256": "15f90bf104cfe66434eae60b75152bb36bc9fcf031386670a558ebd1889027e9"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/prepare-search-final.py",
+        "bytes": 3415,
+        "sha256": "eab6d3da1cedf7b6aaa2bf94d4c899bd24d39f164e61df72072047b4d1340222"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/preserve-fabrinet.py",
+        "bytes": 3197,
+        "sha256": "263634f2dfc097763032870c500917f51a21e374b8c479c2cebcd558b5aa7a6f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/preview-approved-final-raw-http-verification.json",
+        "bytes": 203873,
+        "sha256": "929ed4ca68882e5d1643bd08ab67825b82cfbf66b58e2b5b553a0a42e074ecba"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/preview-approved-final-server.log",
+        "bytes": 268,
+        "sha256": "25e4e6a9046e164b75fb78efe82a0a17fcd0da0edb0baf5d85149fe5e90adf9e"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/preview-initial-failure.json",
+        "bytes": 783,
+        "sha256": "d00d00974f48c95b032cdd1436eeae9a1e0fe858512a36381fc9a9e5e293b1e3"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/preview-qa-final-v01.json",
+        "bytes": 7632,
+        "sha256": "b80c8413a43aca16ae717ffbb9dd66abb597ae988edaa43cf5cde0d9a65b5aae"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/preview-qa-final-v01.md",
+        "bytes": 1515,
+        "sha256": "e88c44021901f91bebbd7ecfe4390a20c1ed1006d48931cebf324491b1177031"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/preview-raw-http-verification.json",
+        "bytes": 203873,
+        "sha256": "6b3ae12b62d5261969475271a2981ddc596dc1f411948cf15f228289e51033aa"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/preview-search-final-raw-http-verification.json",
+        "bytes": 273433,
+        "sha256": "072464b9fc1a679329775b9a1bcc2726e801f53ab999a5341d55dd9baaf3a307"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/preview-server.log",
+        "bytes": 273946,
+        "sha256": "4481c6d9434dd6be9b24700b6c4b39a754d7ccfadee8317eafeaa664521a76bf"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/prior-dist-sha256.json",
+        "bytes": 65658,
+        "sha256": "70dfef1b8856424a32e91c230bca84e2595964d7d72d07120032c2143bbe8129"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/probe-astro-country-correction.log",
+        "bytes": 33222,
+        "sha256": "588cb7d7daf659dc20d87c4a1296b6f74b2f22137e67af872ba67a0f8862bfee"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/probe-astro-second.log",
+        "bytes": 33224,
+        "sha256": "f2a060b0981078cb76b4628be418cfd8eabb6af3f260216c490a9c4c36f524d3"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/probe-astro-with-annual.log",
+        "bytes": 33224,
+        "sha256": "f164589519c935646ddf8d9eb70dfab63078292dda3d92c145396f0ef69e9586"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/probe-astro.log",
+        "bytes": 33221,
+        "sha256": "17a9551551689beac08a36620bd98898aeba96df5bab96c69068c6a4dd7c2b14"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/probe-expansion-dist-second.log",
+        "bytes": 488,
+        "sha256": "7299db1259c53ecb27fe228170af47429e5e8c65cdc02229035e60f14e00f1a4"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/probe-expansion-dist.log",
+        "bytes": 6735,
+        "sha256": "d029aa9264b1e75b1d6d661a83ee8d6b9f4826c623cb5ef3d43998f39ac533cc"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/qa-reuse-final-search-delta.json",
+        "bytes": 804,
+        "sha256": "7f30097a2c5ff3bd91062ebc8a4b9d76a66037a0c0e7c6f1235541d8024513fc"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/register-fabrinet.py",
+        "bytes": 8773,
+        "sha256": "de3d02193c3419300fe46d51987102862db9bab31ff3e3cf4925c35bf43e1ef2"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/run-approved-final-pipelines.py",
+        "bytes": 3608,
+        "sha256": "8f3b5323520b4f052caf81da669094e048d40a001fa453f9c069c915c503d344"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/run-final-pipelines-annual.py",
+        "bytes": 3605,
+        "sha256": "e9b8a010cfafaff71c89b1cd27dc5400c6faba4abfbcd98b531cd0ee32bfcf94"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/run-final-pipelines-country-correction.py",
+        "bytes": 3605,
+        "sha256": "f61a8078c55476157377750f0a4d679abe1eec51b5eea07c059b0ccc01c16f8e"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/run-final-pipelines-v02.py",
+        "bytes": 3590,
+        "sha256": "8544170b31caf4d772662ca3eea18cc6e693b7b9f08485abfac8343494aa0a92"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/run-final-pipelines.py",
+        "bytes": 3513,
+        "sha256": "9685c92af4b4304d17d6ec6c68a9841ba7db7cdcec272e956c20f6c33f0d00fb"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/run-generators-final.py",
+        "bytes": 1796,
+        "sha256": "24a364772c0afb5bb5d2d7f6186d046d5223438736dae71870d10c08632ded61"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/run-generators.py",
+        "bytes": 1792,
+        "sha256": "b32fbf1577901c8d0b2608bb04a76c96b62be3bb650ca0ea8703f58e69d538f5"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/run-search-final-pipelines.py",
+        "bytes": 3775,
+        "sha256": "9a5c758acf66b619d1311b92aa2cc816d4490681d6a98bd3d77fe5740b644349"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/search-fallback-focused-final.log",
+        "bytes": 183,
+        "sha256": "63f716af21250c00b18e7d8c4536be99f52f524b5275059fb363dc4989f6140a"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/search-fallback-focused.log",
+        "bytes": 183,
+        "sha256": "63f716af21250c00b18e7d8c4536be99f52f524b5275059fb363dc4989f6140a"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/search-final-pipeline-pair-and-differences.json",
+        "bytes": 12300,
+        "sha256": "0041c181d29fc94fa7dfaeb70197354aba1a9b04f85655c7ac77293f1136e150"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/search-final-pipelines.log",
+        "bytes": 410,
+        "sha256": "db45439e1c7d0221d28f0e815dc9117520f9da44632c163c1b8e8a518d9d1503"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/search-focused-final.log",
+        "bytes": 55,
+        "sha256": "c5f05b47fcbd7bda1187c265b4b9b35f0e04ec5980c5e2a55f57d45cdc12546b"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/serve.py",
+        "bytes": 942,
+        "sha256": "2349457de8d741b95c360f46cd23f5dc2b8b0e8f9e958e8ba214a18a4c5ba401"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/setup-validation.py",
+        "bytes": 1322,
+        "sha256": "1650f1a065edebd7c9588606e60e2364afe70a6355431b04bb3e49b87ec23455"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/source-corpus-preservation.json",
+        "bytes": 124877,
+        "sha256": "82d5d2a3acda5f5427d7c2f64c7cb0dfe27ee64049f9b2b69337522f931ede5f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/sync-triage-final.py",
+        "bytes": 1869,
+        "sha256": "f1b2237795d9d764a84f41cfac08652d656558f1595e3000e07904baa950e895"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/sync-triage.py",
+        "bytes": 1863,
+        "sha256": "382d5d42e2543517333ee28c10bbf53f43349fc24ccc571d882853eb8030eb96"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/tests.py",
+        "bytes": 5457,
+        "sha256": "80c70c7f403be5d2599e635eceabdec72a1e13bd1281fa99aa6f4a50733a692e"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/triage-decision-preservation-final.json",
+        "bytes": 387,
+        "sha256": "ac99d7ec276c8085ac81e63a6ccfcc2153b1fe956eea2e54c61387f8367845cd"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/triage-decision-preservation.json",
+        "bytes": 387,
+        "sha256": "5038fbfb5284e681af7f0dc6c9f7f59f7ea86666f9670a126bda035469592cc0"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/unit-initial.log",
+        "bytes": 1305,
+        "sha256": "06a8b7d5a40ac4b88592bd178fa3e16bb6b2cb90790f88de8a437e98a94e318c"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/unit-second.log",
+        "bytes": 195,
+        "sha256": "fb81e53732092187c102ab09f4cb9c8c4378d187821621b6732b7e6ee782c2b3"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/update-ledgers.py",
+        "bytes": 9494,
+        "sha256": "893bbc40a9802a36ffe51de68d15baa5e8a3faf23db208d24fef4fe5939792f1"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/capture-input.log",
+        "bytes": 163,
+        "sha256": "f60b2157cd62182375f7a053733959b47f43cb1b32b86760e65be15b0982b21b"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/environment.json",
+        "bytes": 1216,
+        "sha256": "9c9ea13f7368addaf68a50a93b4853df038e06b329fa113d26792a09987f6978"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/final-gate-input.json",
+        "bytes": 7927,
+        "sha256": "74c2a7fff2db6105df03df36518050a74abf85c8395c2980a68e90253d5cacaa"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/final-input.json",
+        "bytes": 68428,
+        "sha256": "5af44b3edc34d68640fbd10f1888c544baeca9fda4b1917055ebbc2a53b8ff8c"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-1-astro.log",
+        "bytes": 32791,
+        "sha256": "5312887c9c4dd04cba5dfca710b06863f502e9a24a9c696db9e5c1ae294998a0"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-1-capture.log",
+        "bytes": 412,
+        "sha256": "b4594480c2ba4bf1b10378e4003e12e6655e0217801158bafb91a081076c3fee"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-1-compare-dist.log",
+        "bytes": 1862,
+        "sha256": "9f836d37f50ce5b61c0d250cf6797db67a123db2aa1ea2db75807853c4863902"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-1-japanese-dist.log",
+        "bytes": 1154,
+        "sha256": "8f414d2d802f3ca48476055e160feede0af7bd5a2c5493836ac8868ac8178a61"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-1-map.json",
+        "bytes": 242340,
+        "sha256": "5aa5a19886200c8600a987ccd3037610804b72dbeaf7e263850226aa372f7a17"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-1-pagefind-fragments.json",
+        "bytes": 4850613,
+        "sha256": "5b18e49a645c97a92325c1035f827210211dece4c654bd042ae7f92dd78db6b8"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-1-pagefind.log",
+        "bytes": 18890,
+        "sha256": "73dd9e2c7fd98818d55980b63574d583f4c643544b492bd966f35192272b1699"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-1-stages.json",
+        "bytes": 395,
+        "sha256": "0a1d537df941315757a6bf11f9c2dc41058d1731768876b71bfe569f5a11b34c"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-2-astro.log",
+        "bytes": 32790,
+        "sha256": "34c8a8b3b5c650f09cc2c8498f46258b6310232304edf953f58e0f733ab17de9"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-2-capture.log",
+        "bytes": 412,
+        "sha256": "6909e6bc0f0a05b60a3cdd431e3aa0c36e0d7beef9629776f3c61b647f3895fd"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-2-compare-dist.log",
+        "bytes": 1861,
+        "sha256": "d6f2b204644a5786dbf1adc841e4a73933cc1354546f4a86a4096f5ce75cfed4"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-2-japanese-dist.log",
+        "bytes": 1154,
+        "sha256": "8f414d2d802f3ca48476055e160feede0af7bd5a2c5493836ac8868ac8178a61"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-2-map.json",
+        "bytes": 242340,
+        "sha256": "305d1b233e3b584cf5e3304c9eaaabcabecdd39b316e35a7401a8b428e54f29a"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-2-pagefind-fragments.json",
+        "bytes": 4850613,
+        "sha256": "5b18e49a645c97a92325c1035f827210211dece4c654bd042ae7f92dd78db6b8"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-2-pagefind.log",
+        "bytes": 18890,
+        "sha256": "29d29e559e101fee91d1279164930ad26c642170b472ae1fae78f49bb7e7ff82"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-approved-final/pipeline-2-stages.json",
+        "bytes": 395,
+        "sha256": "c19f1a8891d40e73b8537cb1a64da00cd82f7686358ee4404d8b6b36bde9c816"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/capture-input.log",
+        "bytes": 163,
+        "sha256": "43b189df3ff0177eeebb3361ebdef10d7b39758510cce0ca4a1c834ae521e949"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/environment.json",
+        "bytes": 1216,
+        "sha256": "c05dac3acfde5042f8583ba88f761d62e0b24c17bd04baf189baf8d66f7717bd"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/final-gate-input.json",
+        "bytes": 7927,
+        "sha256": "821baf1b3a515d72a84431c896e8a58ea31037a10e2b7282449cf28cf04528cd"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/final-input.json",
+        "bytes": 68428,
+        "sha256": "1b1e3c2a3c87ae496c3275e049d2c615a7a2d07bf71f96ead67ab4f7afb5dac8"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-1-astro.log",
+        "bytes": 32790,
+        "sha256": "f3ec83d422ac7db75fff02687915324b7302aa75065b7b8c7c67bc5359a46291"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-1-capture.log",
+        "bytes": 412,
+        "sha256": "94c7a77b4433d07069df5c9064f0cda64c63ebdff6cfaa94b5306af9c38a016f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-1-compare-dist.log",
+        "bytes": 1861,
+        "sha256": "a0e1690f275109d44d1af896e065b2855f6acf9a4e1799ac72882501cab40c39"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-1-japanese-dist.log",
+        "bytes": 1154,
+        "sha256": "8f414d2d802f3ca48476055e160feede0af7bd5a2c5493836ac8868ac8178a61"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-1-map.json",
+        "bytes": 242340,
+        "sha256": "9be1d44715096f586f183bd79a7b54aba4848988813dc4aeec4d60ce03cf429d"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-1-pagefind-fragments.json",
+        "bytes": 4850613,
+        "sha256": "5b18e49a645c97a92325c1035f827210211dece4c654bd042ae7f92dd78db6b8"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-1-pagefind.log",
+        "bytes": 18890,
+        "sha256": "6c90191c9b7ca9af930bcd70cac0ab1e45b45fb973b7d923e8ba1739d12bfef2"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-1-search-dist.log",
+        "bytes": 317,
+        "sha256": "04ed08e4a5965e523ca68ddb4f2ed45f884dc264415c44dcfb74e9084506d3c2"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-1-stages.json",
+        "bytes": 418,
+        "sha256": "ab7a43b498f5ad67f40ee3bd0407e1703490d2e1b651293d6139a18411d7125c"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-2-astro.log",
+        "bytes": 32791,
+        "sha256": "86c4d1e2151374b5e2de48047c360665abd8ac2233b33cf34f0cff375ec2877c"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-2-capture.log",
+        "bytes": 412,
+        "sha256": "734c07582228eaf311fa27648fc95f07351317147fbd2a71d9a02188961f6229"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-2-compare-dist.log",
+        "bytes": 1862,
+        "sha256": "a7917be949e46b51f9805daad26311453256b40ac33858b7b38c46161d88738a"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-2-japanese-dist.log",
+        "bytes": 1154,
+        "sha256": "8f414d2d802f3ca48476055e160feede0af7bd5a2c5493836ac8868ac8178a61"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-2-map.json",
+        "bytes": 242340,
+        "sha256": "9d9d562521274d2c4171d304f33aa694fbf0c92c91e1ea281e3f15550ba7c833"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-2-pagefind-fragments.json",
+        "bytes": 4850613,
+        "sha256": "5b18e49a645c97a92325c1035f827210211dece4c654bd042ae7f92dd78db6b8"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-2-pagefind.log",
+        "bytes": 18890,
+        "sha256": "eead314b8fc6faf0bb3b1fcb1312ad28cd7d8e324e132a8f5725abb7cbecdc58"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-2-search-dist.log",
+        "bytes": 317,
+        "sha256": "04ed08e4a5965e523ca68ddb4f2ed45f884dc264415c44dcfb74e9084506d3c2"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/validation-search-final/pipeline-2-stages.json",
+        "bytes": 418,
+        "sha256": "c2c96b63340d8b78805a390eb274f8008eed4d52c87624c9df8edac3f9731661"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/verify-approved-final.py",
+        "bytes": 3540,
+        "sha256": "39de262f64e22e316fdece951f9d7a4c7c816a45412a0322df8a6b855e3b47eb"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/verify-approved-preview.py",
+        "bytes": 942,
+        "sha256": "313c2713dc320eca448b4f3db5b4fe3cf1e115289d948aeb2d7225f14890111d"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/verify-pair-annual.py",
+        "bytes": 3521,
+        "sha256": "f4102ae446c7cf463ac295ff6358d7a03ddd7f9eaaa92c2b5921cc626da460b9"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/verify-pair.py",
+        "bytes": 3400,
+        "sha256": "835180d3150bee17f4daeac3af1116113c0bbdde946ae237e42d5a1ea169145e"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/verify-preview.py",
+        "bytes": 918,
+        "sha256": "e98d7aae6c1a6d86ffc88f33bd634ad4974c19818fdfb8c176d9419490c23f9f"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/verify-search-final.py",
+        "bytes": 3534,
+        "sha256": "bb60196ba2efbad66bd9aadc3158d1af78bf7658ac763556cdd2bf87f2d7b255"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/write-final-manifest.py",
+        "bytes": 10111,
+        "sha256": "db9ed7378408379bf39668df06b254108925c0dccc3f30a46e022f26d193a590"
+      },
+      {
+        "path": "continuation-v01/company-acquisition-and-registration-ledger-v15.json",
+        "bytes": 360013,
+        "sha256": "4abd526b70ca39fad5dd60a4827c1e1f38ec2a5baaf2e9485a8f81bee364e261"
+      },
+      {
+        "path": "continuation-v01/source-catalogue-v23.json",
+        "bytes": 925901,
+        "sha256": "5d630d254e9ea56f4cccb9e87aa0d3d7fd8b1b89d186f3a3ab463dfcbf7c8c2b"
+      },
+      {
+        "path": "sources/fabrinet/fy2026-official-sec-filing-original-v23/metadata.json",
+        "bytes": 1564,
+        "sha256": "8f6ffc802dfdc9a4a96950dab884170b4dac946944380217770412dd9dda45a3"
+      },
+      {
+        "path": "sources/fabrinet/fy2026-official-sec-filing-original-v23/original.pdf",
+        "bytes": 1257379,
+        "sha256": "c1e69acdae15d190e74266d2287325ac8921dc8c72b3d9533868833b7e85fce7"
+      },
+      {
+        "path": "sources/fabrinet/fy2026-official-sec-filing-original-v23/text.txt",
+        "bytes": 388610,
+        "sha256": "0961ae0af0f9e1a5012068eaea6bbfe8af6752f3a61637ec5900a17be7fcad35"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/final-checks-exit-codes-v01.json",
+        "bytes": 1606,
+        "sha256": "f7917df3f51eac05b492598b004bee56863a8d78a85bcd3d7767693b9d2bd4a6"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/formal-validate-final-receipt.log",
+        "bytes": 10563,
+        "sha256": "8512ecf23336c2adaad339b1ad32d62b242ef24e5bc92d9b5e8ea9b752471b16"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/expanded-unit-final.log",
+        "bytes": 486,
+        "sha256": "3373e2d4f4ef8562aa43a29484d90dcd1384cddb3bfb5ca28a237ed8c4a37b11"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/diff-check-final.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/independent-preservation-final-v01.json",
+        "bytes": 601,
+        "sha256": "accdd3567259a82c663dcebbb3add3834e9022a3978fd4f015cf7ef1f4ece712"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/github-readonly-precommit-final-v01.json",
+        "bytes": 579520,
+        "sha256": "6256b1d9cadb87073adea2cb635f1a480eb106e607b21a0b60727ef0a53ab703"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/exact-final-change-allowlist-v01.json",
+        "bytes": 1825,
+        "sha256": "b43cb293e7d4a9658988a9b7027800118bf613b119ecdf4530202e5dc99b9e97"
+      },
+      {
+        "path": "continuation-v01/cohort-18-compare/prepare-commit-final.py",
+        "bytes": 5080,
+        "sha256": "7dc4f2be5d6a8a5989d0f8b89e9e8db2adfdf7fb95c8077fbf47bedd288fa725"
+      }
+    ],
+    "privateCheckpointIndex": "continuation-v01/evidence-index-checkpoint013-raw-v01.json"
   }
 }

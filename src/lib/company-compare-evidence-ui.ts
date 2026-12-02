@@ -1,3 +1,4 @@
+import { expansionCompareCompanyIds } from './company-compare-expansion.ts';
 import { pilotCompareEvidenceProjection } from './company-compare-evidence-pilot.ts';
 import {
   evidenceCompareFirstBatchCompanyIds,
@@ -96,6 +97,9 @@ export const evidenceCompareSupportedCompanyIds = Object.freeze([
   ...evidenceCompareRemainingBatch3CompanyIds,
   ...evidenceCompareRemainingBatch4CompanyIds,
 ]);
+
+// The original registry remains the reviewed 100-company regression boundary.
+export const evidenceCompareSelectableCompanyIds = Object.freeze([...evidenceCompareSupportedCompanyIds, ...expansionCompareCompanyIds]);
 
 export function parseEvidenceCompareSearch(
   search: string,
