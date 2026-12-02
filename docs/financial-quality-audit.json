@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "classificationRuleVersion": 8,
   "dataAsOf": "2026-12-02",
-  "inputDigestSha256": "2fa68e9601a3ad3e2dc1fd6fb2982d738d7ad88c7e88fa61d0ab5e0cbfeac954",
+  "inputDigestSha256": "4e7573d9a7efbb7fece94ef8268809f0b62279659e920a51d06bc4a256e7061a",
   "inputs": {
     "historyFiles": [
       "src/data/financial-history.json",
@@ -133,17 +133,17 @@
     }
   },
   "summary": {
-    "companies": 162,
-    "periods": 1244,
-    "metrics": 6220,
+    "companies": 171,
+    "periods": 1333,
+    "metrics": 6665,
     "metricStatusCounts": {
-      "verified": 4089,
+      "verified": 4356,
       "source-linked": 3,
       "needs-review": 0,
-      "missing": 2128
+      "missing": 2306
     },
     "missingReasonCounts": {
-      "not-collected": 2128,
+      "not-collected": 2306,
       "primary-source-unchecked": 0,
       "not-calculable": 0,
       "not-disclosed": 0,
@@ -153,7 +153,7 @@
       "both-present": 181,
       "fcf-missing-only": 0,
       "capex-missing-only": 0,
-      "both-missing": 1063
+      "both-missing": 1152
     },
     "capexDefinitions": {
       "gross-productive-assets-cash-purchases": 8,
@@ -164,21 +164,21 @@
       "broader-non-current-assets": 4,
       "net-capex": 28,
       "reit-or-real-estate-investment": 13,
-      "not-collected": 1052,
+      "not-collected": 1141,
       "unclassified": 0
     },
     "operatingProfitDefinitions": {
-      "direct-gaap-ifrs-operating-income": 1113,
+      "direct-gaap-ifrs-operating-income": 1196,
       "ebit": 2,
       "reconstructed-operating-income": 26,
       "source-linked": 1,
-      "special-case": 102
+      "special-case": 108
     },
     "adjustedNonGaapFcfAssessments": {
       "atlas-formula-aligned": 8,
       "atlas-definition-difference": 0,
       "unresolved": 0,
-      "not-applicable": 1236
+      "not-applicable": 1325
     },
     "specialFlags": {
       "goodwill-impairment": 10,
@@ -207,7 +207,7 @@
       "fcf-capex-scope-mismatch": 0,
       "derived-single-quarter": 28,
       "unclassified-capex-definition": 0,
-      "special-operating-profit-definition": 102
+      "special-operating-profit-definition": 108
     }
   },
   "actionQueues": {
@@ -598,18 +598,18 @@
       "companyId": "aehr-test",
       "name": "Aehr Test Systems",
       "japaneseName": "エアー・テスト・システムズ",
-      "periods": 2,
+      "periods": 4,
       "metricStatusCounts": {
-        "verified": 6,
+        "verified": 12,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 4
+        "missing": 8
       },
       "cashFlowCoverage": {
         "both-present": 0,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 2
+        "both-missing": 4
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -620,7 +620,7 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 2,
+        "not-collected": 4,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
@@ -628,15 +628,17 @@
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
-        "special-case": 0
+        "special-case": 2
       },
       "adjustedNonGaapFcfAssessments": {
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 2
+        "not-applicable": 4
       },
-      "specialFlags": []
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
     },
     {
       "companyId": "air-liquide",
@@ -1467,6 +1469,50 @@
       ]
     },
     {
+      "companyId": "asustek",
+      "name": "ASUSTeK Computer",
+      "japaneseName": "華碩電腦股份有限公司",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 9,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
+      },
+      "specialFlags": []
+    },
+    {
       "companyId": "at-and-s",
       "name": "AT&S",
       "japaneseName": "AT&S",
@@ -1878,6 +1924,50 @@
       "companyId": "chipbond",
       "name": "Chipbond Technology",
       "japaneseName": "頎邦科技股份有限公司",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 9,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
+      },
+      "specialFlags": []
+    },
+    {
+      "companyId": "chipmos",
+      "name": "ChipMOS TECHNOLOGIES INC.",
+      "japaneseName": "南茂科技股份有限公司",
       "periods": 9,
       "metricStatusCounts": {
         "verified": 27,
@@ -2410,6 +2500,50 @@
         "atlas-definition-difference": 0,
         "unresolved": 0,
         "not-applicable": 8
+      },
+      "specialFlags": []
+    },
+    {
+      "companyId": "delta-electronics",
+      "name": "Delta Electronics,",
+      "japaneseName": "台達電子工業股份有限公司",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 9,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
       },
       "specialFlags": []
     },
@@ -3231,6 +3365,50 @@
       ]
     },
     {
+      "companyId": "gigabyte",
+      "name": "GIGA-BYTE Technology Co., Ltd.",
+      "japaneseName": "技嘉科技股份有限公司",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 9,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
+      },
+      "specialFlags": []
+    },
+    {
       "companyId": "globalfoundries",
       "name": "GlobalFoundries",
       "japaneseName": "GlobalFoundries（グローバルファウンドリーズ）",
@@ -3543,6 +3721,50 @@
         "atlas-definition-difference": 0,
         "unresolved": 0,
         "not-applicable": 8
+      },
+      "specialFlags": []
+    },
+    {
+      "companyId": "hon-hai",
+      "name": "Hon Hai Precision Industry Co., Ltd.",
+      "japaneseName": "鴻海精密工業股份有限公司",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 9,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
       },
       "specialFlags": []
     },
@@ -3901,6 +4123,50 @@
       "specialFlags": [
         "reconstructed-operating-income"
       ]
+    },
+    {
+      "companyId": "inventec",
+      "name": "Inventec",
+      "japaneseName": "英業達股份有限公司",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 9,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
+      },
+      "specialFlags": []
     },
     {
       "companyId": "ipg-photonics",
@@ -5675,6 +5941,52 @@
       "specialFlags": []
     },
     {
+      "companyId": "powertech-technology",
+      "name": "Powertech Technology",
+      "japaneseName": "力成科技股份有限公司",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 7,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 2
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
+      },
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
+    },
+    {
       "companyId": "qualcomm",
       "name": "Qualcomm",
       "japaneseName": "Qualcomm（クアルコム）",
@@ -5721,6 +6033,50 @@
         "broad-capex",
         "continuing-operations-cfo-reconstructed"
       ]
+    },
+    {
+      "companyId": "quanta-computer",
+      "name": "Quanta Computer",
+      "japaneseName": "廣達電腦股份有限公司",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 9,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 0
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
+      },
+      "specialFlags": []
     },
     {
       "companyId": "renesas",
@@ -7493,18 +7849,18 @@
       "companyId": "ushio",
       "name": "USHIO INC.",
       "japaneseName": "ウシオ電機株式会社",
-      "periods": 2,
+      "periods": 8,
       "metricStatusCounts": {
-        "verified": 6,
+        "verified": 24,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 4
+        "missing": 16
       },
       "cashFlowCoverage": {
         "both-present": 0,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 2
+        "both-missing": 8
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -7515,11 +7871,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 2,
+        "not-collected": 8,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 2,
+        "direct-gaap-ifrs-operating-income": 8,
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
@@ -7529,7 +7885,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 2
+        "not-applicable": 8
       },
       "specialFlags": []
     },
@@ -7665,6 +8021,52 @@
       },
       "specialFlags": [
         "net-basis-capex",
+        "special-operating-profit-definition"
+      ]
+    },
+    {
+      "companyId": "wiwynn",
+      "name": "Wiwynn",
+      "japaneseName": "緯穎科技服務股份有限公司",
+      "periods": 9,
+      "metricStatusCounts": {
+        "verified": 27,
+        "source-linked": 0,
+        "needs-review": 0,
+        "missing": 18
+      },
+      "cashFlowCoverage": {
+        "both-present": 0,
+        "fcf-missing-only": 0,
+        "capex-missing-only": 0,
+        "both-missing": 9
+      },
+      "capexDefinitions": {
+        "gross-productive-assets-cash-purchases": 0,
+        "gross-ppe-cash-purchases": 0,
+        "gross-ppe": 0,
+        "ppe-plus-intangible": 0,
+        "company-reported-cash-capex": 0,
+        "broader-non-current-assets": 0,
+        "net-capex": 0,
+        "reit-or-real-estate-investment": 0,
+        "not-collected": 9,
+        "unclassified": 0
+      },
+      "operatingProfitDefinitions": {
+        "direct-gaap-ifrs-operating-income": 7,
+        "ebit": 0,
+        "reconstructed-operating-income": 0,
+        "source-linked": 0,
+        "special-case": 2
+      },
+      "adjustedNonGaapFcfAssessments": {
+        "atlas-formula-aligned": 0,
+        "atlas-definition-difference": 0,
+        "unresolved": 0,
+        "not-applicable": 9
+      },
+      "specialFlags": [
         "special-operating-profit-definition"
       ]
     },
@@ -8625,6 +9027,34 @@
       "specialFlags": []
     },
     {
+      "id": "aehr-test-quarterly-2025-08-29-expansion-v01",
+      "companyId": "aehr-test",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q1",
+      "endDate": "2025-08-29",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
+    },
+    {
       "id": "aehr-test-annual-2026-05-29-expansion-v01",
       "companyId": "aehr-test",
       "periodType": "annual",
@@ -8649,6 +9079,34 @@
       "cashFlowInputsStatus": "not-applicable",
       "fcfCapexScopeMismatchReasons": [],
       "specialFlags": []
+    },
+    {
+      "id": "aehr-test-quarterly-2026-09-25-expansion-v01",
+      "companyId": "aehr-test",
+      "periodType": "quarterly",
+      "periodLabel": "FY2027 Q1",
+      "endDate": "2026-09-25",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
     },
     {
       "id": "air-liquide-fy2024",
@@ -12021,6 +12479,240 @@
       "specialFlags": []
     },
     {
+      "id": "asustek-annual-2024-12-31-expansion-v01",
+      "companyId": "asustek",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "asustek-quarterly-2025-03-31-expansion-v01",
+      "companyId": "asustek",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "asustek-quarterly-2025-06-30-expansion-v01",
+      "companyId": "asustek",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "asustek-quarterly-2025-09-30-expansion-v01",
+      "companyId": "asustek",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "asustek-annual-2025-12-31-expansion-v01",
+      "companyId": "asustek",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "asustek-quarterly-2025-12-31-expansion-v01",
+      "companyId": "asustek",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "asustek-quarterly-2026-03-31-expansion-v01",
+      "companyId": "asustek",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "asustek-quarterly-2026-06-30-expansion-v01",
+      "companyId": "asustek",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "asustek-quarterly-2026-09-30-expansion-v01",
+      "companyId": "asustek",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "at-and-s-annual-2025-03-31-expansion-v01",
       "companyId": "at-and-s",
       "periodType": "annual",
@@ -13946,6 +14638,240 @@
     {
       "id": "chipbond-quarterly-2026-09-30-expansion-v01",
       "companyId": "chipbond",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "chipmos-annual-2024-12-31-expansion-v01",
+      "companyId": "chipmos",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "chipmos-quarterly-2025-03-31-expansion-v01",
+      "companyId": "chipmos",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "chipmos-quarterly-2025-06-30-expansion-v01",
+      "companyId": "chipmos",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "chipmos-quarterly-2025-09-30-expansion-v01",
+      "companyId": "chipmos",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "chipmos-annual-2025-12-31-expansion-v01",
+      "companyId": "chipmos",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "chipmos-quarterly-2025-12-31-expansion-v01",
+      "companyId": "chipmos",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "chipmos-quarterly-2026-03-31-expansion-v01",
+      "companyId": "chipmos",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "chipmos-quarterly-2026-06-30-expansion-v01",
+      "companyId": "chipmos",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "chipmos-quarterly-2026-09-30-expansion-v01",
+      "companyId": "chipmos",
       "periodType": "quarterly",
       "periodLabel": "2026 Q3",
       "endDate": "2026-09-30",
@@ -16411,6 +17337,240 @@
       "periodType": "quarterly",
       "periodLabel": "FY2027 Q3",
       "endDate": "2026-10-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "delta-electronics-annual-2024-12-31-expansion-v01",
+      "companyId": "delta-electronics",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "delta-electronics-quarterly-2025-03-31-expansion-v01",
+      "companyId": "delta-electronics",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "delta-electronics-quarterly-2025-06-30-expansion-v01",
+      "companyId": "delta-electronics",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "delta-electronics-quarterly-2025-09-30-expansion-v01",
+      "companyId": "delta-electronics",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "delta-electronics-annual-2025-12-31-expansion-v01",
+      "companyId": "delta-electronics",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "delta-electronics-quarterly-2025-12-31-expansion-v01",
+      "companyId": "delta-electronics",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "delta-electronics-quarterly-2026-03-31-expansion-v01",
+      "companyId": "delta-electronics",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "delta-electronics-quarterly-2026-06-30-expansion-v01",
+      "companyId": "delta-electronics",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "delta-electronics-quarterly-2026-09-30-expansion-v01",
+      "companyId": "delta-electronics",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
       "metricStatuses": {
         "revenue": "verified",
         "operatingProfit": "verified",
@@ -19997,6 +21157,240 @@
       "specialFlags": []
     },
     {
+      "id": "gigabyte-annual-2024-12-31-expansion-v01",
+      "companyId": "gigabyte",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "gigabyte-quarterly-2025-03-31-expansion-v01",
+      "companyId": "gigabyte",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "gigabyte-quarterly-2025-06-30-expansion-v01",
+      "companyId": "gigabyte",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "gigabyte-quarterly-2025-09-30-expansion-v01",
+      "companyId": "gigabyte",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "gigabyte-annual-2025-12-31-expansion-v01",
+      "companyId": "gigabyte",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "gigabyte-quarterly-2025-12-31-expansion-v01",
+      "companyId": "gigabyte",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "gigabyte-quarterly-2026-03-31-expansion-v01",
+      "companyId": "gigabyte",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "gigabyte-quarterly-2026-06-30-expansion-v01",
+      "companyId": "gigabyte",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "gigabyte-quarterly-2026-09-30-expansion-v01",
+      "companyId": "gigabyte",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "globalfoundries-q1-2025",
       "companyId": "globalfoundries",
       "periodType": "quarterly",
@@ -21435,6 +22829,240 @@
       "companyId": "hirose-electric",
       "periodType": "quarterly",
       "periodLabel": "FY2027 Q2",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "hon-hai-annual-2024-12-31-expansion-v01",
+      "companyId": "hon-hai",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "hon-hai-quarterly-2025-03-31-expansion-v01",
+      "companyId": "hon-hai",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "hon-hai-quarterly-2025-06-30-expansion-v01",
+      "companyId": "hon-hai",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "hon-hai-quarterly-2025-09-30-expansion-v01",
+      "companyId": "hon-hai",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "hon-hai-annual-2025-12-31-expansion-v01",
+      "companyId": "hon-hai",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "hon-hai-quarterly-2025-12-31-expansion-v01",
+      "companyId": "hon-hai",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "hon-hai-quarterly-2026-03-31-expansion-v01",
+      "companyId": "hon-hai",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "hon-hai-quarterly-2026-06-30-expansion-v01",
+      "companyId": "hon-hai",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "hon-hai-quarterly-2026-09-30-expansion-v01",
+      "companyId": "hon-hai",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
       "endDate": "2026-09-30",
       "metricStatuses": {
         "revenue": "verified",
@@ -22912,6 +24540,240 @@
       "periodType": "quarterly",
       "periodLabel": "Q3 2026",
       "endDate": "2026-09-26",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "inventec-annual-2024-12-31-expansion-v01",
+      "companyId": "inventec",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "inventec-quarterly-2025-03-31-expansion-v01",
+      "companyId": "inventec",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "inventec-quarterly-2025-06-30-expansion-v01",
+      "companyId": "inventec",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "inventec-quarterly-2025-09-30-expansion-v01",
+      "companyId": "inventec",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "inventec-annual-2025-12-31-expansion-v01",
+      "companyId": "inventec",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "inventec-quarterly-2025-12-31-expansion-v01",
+      "companyId": "inventec",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "inventec-quarterly-2026-03-31-expansion-v01",
+      "companyId": "inventec",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "inventec-quarterly-2026-06-30-expansion-v01",
+      "companyId": "inventec",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "inventec-quarterly-2026-09-30-expansion-v01",
+      "companyId": "inventec",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
       "metricStatuses": {
         "revenue": "verified",
         "operatingProfit": "verified",
@@ -31506,6 +33368,244 @@
       "specialFlags": []
     },
     {
+      "id": "powertech-technology-annual-2024-12-31-expansion-v01",
+      "companyId": "powertech-technology",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "powertech-technology-quarterly-2025-03-31-expansion-v01",
+      "companyId": "powertech-technology",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "powertech-technology-quarterly-2025-06-30-expansion-v01",
+      "companyId": "powertech-technology",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
+    },
+    {
+      "id": "powertech-technology-quarterly-2025-09-30-expansion-v01",
+      "companyId": "powertech-technology",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "powertech-technology-annual-2025-12-31-expansion-v01",
+      "companyId": "powertech-technology",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "powertech-technology-quarterly-2025-12-31-expansion-v01",
+      "companyId": "powertech-technology",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "powertech-technology-quarterly-2026-03-31-expansion-v01",
+      "companyId": "powertech-technology",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "powertech-technology-quarterly-2026-06-30-expansion-v01",
+      "companyId": "powertech-technology",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
+    },
+    {
+      "id": "powertech-technology-quarterly-2026-09-30-expansion-v01",
+      "companyId": "powertech-technology",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "qualcomm-fy2024",
       "companyId": "qualcomm",
       "periodType": "annual",
@@ -31747,6 +33847,240 @@
       "periodType": "quarterly",
       "periodLabel": "Q4 FY2026",
       "endDate": "2026-09-27",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "quanta-computer-annual-2024-12-31-expansion-v01",
+      "companyId": "quanta-computer",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "quanta-computer-quarterly-2025-03-31-expansion-v01",
+      "companyId": "quanta-computer",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "quanta-computer-quarterly-2025-06-30-expansion-v01",
+      "companyId": "quanta-computer",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "quanta-computer-quarterly-2025-09-30-expansion-v01",
+      "companyId": "quanta-computer",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "quanta-computer-annual-2025-12-31-expansion-v01",
+      "companyId": "quanta-computer",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "quanta-computer-quarterly-2025-12-31-expansion-v01",
+      "companyId": "quanta-computer",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "quanta-computer-quarterly-2026-03-31-expansion-v01",
+      "companyId": "quanta-computer",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "quanta-computer-quarterly-2026-06-30-expansion-v01",
+      "companyId": "quanta-computer",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "quanta-computer-quarterly-2026-09-30-expansion-v01",
+      "companyId": "quanta-computer",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
       "metricStatuses": {
         "revenue": "verified",
         "operatingProfit": "verified",
@@ -39570,11 +41904,167 @@
       "specialFlags": []
     },
     {
+      "id": "ushio-quarterly-2025-06-30-expansion-v01",
+      "companyId": "ushio",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q1",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "ushio-quarterly-2025-09-30-expansion-v01",
+      "companyId": "ushio",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q2",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "ushio-quarterly-2025-12-31-expansion-v01",
+      "companyId": "ushio",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q3",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "ushio-annual-2026-03-31-expansion-v01",
       "companyId": "ushio",
       "periodType": "annual",
       "periodLabel": "FY2026",
       "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "ushio-quarterly-2026-03-31-expansion-v01",
+      "companyId": "ushio",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q4",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "ushio-quarterly-2026-06-30-expansion-v01",
+      "companyId": "ushio",
+      "periodType": "quarterly",
+      "periodLabel": "FY2027 Q1",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "ushio-quarterly-2026-09-30-expansion-v01",
+      "companyId": "ushio",
+      "periodType": "quarterly",
+      "periodLabel": "FY2027 Q2",
+      "endDate": "2026-09-30",
       "metricStatuses": {
         "revenue": "verified",
         "operatingProfit": "verified",
@@ -40053,6 +42543,244 @@
       "cashFlowInputsStatus": "not-applicable",
       "fcfCapexScopeMismatchReasons": [],
       "specialFlags": []
+    },
+    {
+      "id": "wiwynn-annual-2024-12-31-expansion-v01",
+      "companyId": "wiwynn",
+      "periodType": "annual",
+      "periodLabel": "FY2024",
+      "endDate": "2024-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "wiwynn-quarterly-2025-03-31-expansion-v01",
+      "companyId": "wiwynn",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "wiwynn-quarterly-2025-06-30-expansion-v01",
+      "companyId": "wiwynn",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "wiwynn-quarterly-2025-09-30-expansion-v01",
+      "companyId": "wiwynn",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
+    },
+    {
+      "id": "wiwynn-annual-2025-12-31-expansion-v01",
+      "companyId": "wiwynn",
+      "periodType": "annual",
+      "periodLabel": "FY2025",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "wiwynn-quarterly-2025-12-31-expansion-v01",
+      "companyId": "wiwynn",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "wiwynn-quarterly-2026-03-31-expansion-v01",
+      "companyId": "wiwynn",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "wiwynn-quarterly-2026-06-30-expansion-v01",
+      "companyId": "wiwynn",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "wiwynn-quarterly-2026-09-30-expansion-v01",
+      "companyId": "wiwynn",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
     },
     {
       "id": "yaskawa-fy2024",

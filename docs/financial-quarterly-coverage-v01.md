@@ -3,13 +3,13 @@
 - Checked at: 2026-12-02
 - Registry companies: 200
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
-- Complete six quarters: 145
-- Partial quarterly (1–5): 4
+- Complete six quarters: 155
+- Partial quarterly (1–5): 5
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
 - Annual only: 0
 - Private/no quarterly disclosure: 0
-- Needs review: 51
+- Needs review: 40
 
 ## Companies with six or more actual quarterly records
 
@@ -33,6 +33,7 @@
 - asm-international
 - asml
 - asmpt
+- asustek
 - at-and-s
 - atlas-copco
 - besi
@@ -42,6 +43,7 @@
 - canon
 - carrier
 - chipbond
+- chipmos
 - ciena
 - cisco
 - cognex
@@ -53,6 +55,7 @@
 - dai-nippon-printing
 - daikin
 - dell-technologies
+- delta-electronics
 - denka
 - denso
 - digital-realty
@@ -68,6 +71,7 @@
 - fujikura
 - furukawa-electric
 - ge-vernova
+- gigabyte
 - globalfoundries
 - globalwafers
 - hamamatsu-photonics
@@ -75,12 +79,14 @@
 - hewlett-packard-enterprise
 - hexagon
 - hirose-electric
+- hon-hai
 - horiba
 - ibiden
 - ichor
 - inficon
 - infineon
 - intel
+- inventec
 - ipg-photonics
 - japan-aviation-electronics
 - jcet
@@ -119,7 +125,9 @@
 - onsemi
 - onto-innovation
 - pegatron
+- powertech-technology
 - qualcomm
+- quanta-computer
 - renesas
 - resonac-holdings
 - rohm
@@ -155,8 +163,10 @@
 - ultra-clean
 - umc
 - unimicron
+- ushio
 - vertiv
 - western-digital
+- wiwynn
 - yaskawa
 
 ## Per-company coverage
@@ -169,7 +179,7 @@
 | adeka | needs-review | 0 / 6 | — (—) | needs-review | 公式の2026年3月期有価証券報告書と前期比較列で連結年次2件を確認。単独四半期の原表・同年度累計差分の両端と改訂系列は未確定。年次を四半期へ配分せず、2026年の最新半期・四半期まで確認済みとは扱わない。 | [official](https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100YBCU) |
 | advanced-energy | quarterly | 6 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://ir.advancedenergy.com/media/document/dc4d55ca-c479-4834-a80e-73ab58172447/assets/AEIS_2026_Q3_Earnings_Press_Release.pdf?disposition=inline) |
 | advantest | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.advantest.com/document/ja/investors/ir-library/result/J_FR_FY2026_2Q.pdf) |
-| aehr-test | needs-review | 0 / 6 | — (—) | needs-review | 公式のFY2026年次連結損益原表とFY2025比較列を画像で確認し、営業損失を含む年次2件を収録。FY2027 Q1の公式HTMLは売上高・純利益を記載するが同期間の未調整営業利益原表が未取得。年次注記のFY2027開始日2026年6月27日と旧FY2026末2026年5月29日の間の移行期間、および決算期変更後四半期の接続資料も確認が必要。半期按分・純利益代用はしない。 | [official](https://www.aehr.com/download/34/) |
+| aehr-test | quarterly | 2 / 6 | FY2027 Q1 (2026-09-25) | partial-quarterly | 一次資料で検証済みの単独四半期は6件未満。未収録期を予想・均等割り・為替換算で補完しない。 | [official](https://www.aehr.com/2026/11/aehr-test-systems-reports-record-first-quarter-fiscal-2027-revenue-of-33-0-million-raises-full-year-revenue-outlook-to-150-million-triple-fiscal-2026-revenue/) |
 | air-liquide | needs-review | 0 / 6 | — (—) | needs-review | 2026-10-29公表のQ3プレスリリース・活動報告は四半期売上高を開示。確認した半期・年次利益資料から同じ単独四半期の未調整営業利益、または同一定義の9か月累計営業利益を構成できていない。半期利益の按分は行わない。 | [official](https://www.airliquide.com/sites/airliquide.com/files/2026-02/air-liquide-pr-fy-2025-with-record-performance-and-confident-in-its-transformation-dynamic-air-liquide-confirms-its-growth-outlook.pdf) |
 | air-products | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/7QEON6Y1RL5XR3R1W237) |
 | aixtron | quarterly | 6 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf) |
@@ -191,7 +201,7 @@
 | asm-international | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.asm.com/media/bebbzlnv/20261027-asm-reports-third-quarter-2026-results.pdf) |
 | asml | quarterly | 7 / 6 | Q3 2026 (2026-09-27) | complete-six-quarters | — | [official](https://www.investor.asml.com/static-files/d310262b-d037-485d-83b5-92c93cc462f0) |
 | asmpt | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.asmpt.com/site/assets/files/85973/q3_2026_en_announcement.pdf) |
-| asustek | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
+| asustek | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2357&year=115) |
 | at-and-s | quarterly | 6 / 6 | FY2026/27 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://ats.net/en/download/half-year-financial-report-2026-27/?wpdmdl=67668&refresh=6b0df58e03d001796076942) |
 | atlas-copco | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.atlascopcogroup.com/content/dam/atlas-copco/group/documents/investors/financial-publications/english/20261022-en-q3-2026-dd.pdf) |
 | bel-fuse | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/2549009L4XYDBRRY6X39) |
@@ -205,7 +215,7 @@
 | carrier | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://ir.carrier.com/news/news-details/2026/Carrier-Reports-Third-Quarter-2026-Results/default.aspx) |
 | celestica | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Celestica+Inc.&page%5Bsize%5D=10) |
 | chipbond | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.chipbond.com.tw/upload/media/investor/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/115%E5%B9%B4%E8%B2%A1%E5%A0%B1/115%E5%B9%B4%E8%B2%A1%E5%A0%B1_EN/%E9%A0%8E%E9%82%A6%E7%A7%91%E6%8A%80%E5%90%88%E4%BD%B5%E8%8B%B1%E6%96%87.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.FS.AllReport(%E5%90%AB%E9%99%84%E8%A8%BB%E9%99%84%E8%A1%A8).ENG.IFRS.pdf) |
-| chipmos | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
+| chipmos | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=8150&year=115) |
 | ciena | quarterly | 6 / 6 | Q3 FY2026 (2026-08-01) | complete-six-quarters | — | [official](https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Third-Quarter-2026-Financial-Results/default.aspx) |
 | cisco | quarterly | 7 / 6 | Q1 FY2027 (2026-10-24) | complete-six-quarters | — | [official](https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx) |
 | cognex | quarterly | 7 / 6 | 2026 Q3 (2026-10-04) | complete-six-quarters | — | [official](https://s2.q4cdn.com/773500753/files/doc_earnings/2026/q3/earnings-result/cognex-press-release-q3-26.pdf) |
@@ -219,7 +229,7 @@
 | dai-nippon-printing | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.global.dnp/content/dam/dnp-global/pdf/en/ir/library/result/dnp_e_26Q2fin.pdf) |
 | daikin | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.daikin.com/-/media/Project/Daikin/daikin_com/investor/data/kessan/2027/2Q_brief_report_en_full-pdf.pdf?rev=-1&hash=0C29537BF242CF57CB182372CCFF4436) |
 | dell-technologies | quarterly | 6 / 6 | FY2027 Q3 (2026-10-30) | complete-six-quarters | — | [official](https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results) |
-| delta-electronics | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
+| delta-electronics | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2308&year=115) |
 | denka | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.denka.co.jp/eng/pdf/ir/library/20261109_denka_ir_fs_en.pdf) |
 | denso | quarterly | 7 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.denso.com/global/en/newsroom/news/2026/20261029-g01/) |
 | digital-realty | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://investor.digitalrealty.com/news-releases/news-release-details/digital-realty-reports-third-quarter-2026-results) |
@@ -239,7 +249,7 @@
 | fujikura | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://ssl4.eir-parts.net/doc/5803/tdnet/2909047/00.pdf) |
 | furukawa-electric | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.furukawaelectric.com/ir/library/finalreport/pdf/2027/20261109.pdf) |
 | ge-vernova | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/1996810/000199681026000163/gev-20260930.htm) |
-| gigabyte | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
+| gigabyte | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2376&year=115) |
 | globalfoundries | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://gf.gcs-web.com/news-releases/news-release-details/globalfoundries-reports-third-quarter-2026-financial-results) |
 | globalwafers | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.sas-globalwafers.com/wp-content/uploads/2026/11/GWC_company-profile_20261103-CH.pdf) |
 | hamamatsu-photonics | quarterly | 6 / 6 | FY2026 Q4 (2026-09-30) | complete-six-quarters | — | [official](https://www.hamamatsu.com/content/dam/hamamatsu-photonics/sites/documents/01_HQ/ir/financial-information/quarterly-financial-reports/h_ir_fr2026-year.pdf) |
@@ -248,7 +258,7 @@
 | hexagon | quarterly | 8 / 6 | Q4 2025 (2025-12-31) | complete-six-quarters | — | [official](https://mb.cision.com/Main/387/4300053/3907199.pdf) |
 | hirose-electric | quarterly | 6 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://pdf.irpocket.com/C6806/xoA3/f6yw/HxgL/aSXS.pdf) |
 | hitachi | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://www.hitachi.com/content/dam/hitachi/global/en/press/files/2026/10/261028/2026_2Q.pdf) |
-| hon-hai | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
+| hon-hai | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2317&year=115) |
 | honeywell | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/ISRPG12PN4EIEOEMW547) |
 | horiba | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://static.horiba.com/fileadmin/Horiba/Company/Investor_Relations/IR_Library/Financial_Statements/2022-/20261113_FS_en_02_7Vl.pdf) |
 | hoya | quarterly | 4 / 6 | FY2026 Q2 (2026-09-30) | partial-quarterly | 一次資料で検証済みの単独四半期は6件未満。未収録期を予想・均等割り・為替換算で補完しない。 | [official](https://ssl4.eir-parts.net/doc/7741/tdnet/2901247/00.pdf) |
@@ -260,7 +270,7 @@
 | inficon | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://ir.inficon.com/media/document/ca0d67c9-dab4-4eab-8c05-b0e2c3c54305/assets/IFCN_Q3_Presentation.pdf) |
 | infineon | quarterly | 7 / 6 | FY2026 Q4 (2026-09-30) | complete-six-quarters | — | [official](https://www.infineon.com/assets/row/public/documents/corporate/press/2026/infpr202611-025e.pdf) |
 | intel | quarterly | 7 / 6 | Q3 2026 (2026-09-26) | complete-six-quarters | — | [official](https://www.intc.com/news-events/press-releases/detail/1786/intel-reports-third-quarter-2026-financial-results) |
-| inventec | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
+| inventec | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2356&year=115) |
 | ipg-photonics | quarterly | 6 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://investor.ipgphotonics.com/news/news-details/2026/IPG-Photonics-Announces-Third-Quarter-2026-Financial-Results/default.aspx) |
 | iron-mountain | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/SQL3F6CKNNBM3SQGHX24) |
 | jabil | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Jabil+Inc.&page%5Bsize%5D=10) |
@@ -310,9 +320,9 @@
 | oracle | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=Oracle+Corporation&page%5Bsize%5D=10) |
 | pegatron | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.pegatroncorp.com/media/20261114030808587_3Q2026%20Consolicated%20Financial%20Report%20EN.pdf) |
 | powell-industries | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/549300V08RO7MX2UBN26) |
-| powertech-technology | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
+| powertech-technology | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=6239&year=115) |
 | qualcomm | quarterly | 7 / 6 | Q4 FY2026 (2026-09-27) | complete-six-quarters | — | [official](https://investor.qualcomm.com/files/content_files/FY2026-4th-Quarter-Earnings-Release.pdf) |
-| quanta-computer | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
+| quanta-computer | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2382&year=115) |
 | renesas | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.renesas.com/en/about/newsroom/renesas-reports-financial-results-third-quarter-ended-september-30-2026) |
 | resonac-holdings | quarterly | 6 / 6 | Q2 2026 (2026-06-30) | complete-six-quarters | — | [official](https://www2.jpx.co.jp/disc/40040/140120260806511574.pdf) |
 | rockwell-automation | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/VH3R4HHBHH12O0EXZJ88) |
@@ -355,11 +365,11 @@
 | ultra-clean | quarterly | 6 / 6 | 2026 Q3 (2026-09-25) | complete-six-quarters | — | [official](https://www.uct.com/investors/news/news-details/2026/Ultra-Clean-Reports-Third-Quarter-2026-Financial-Results/default.aspx) |
 | umc | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.umc.com/upload/media/08_Investors/Financials/Quarterly_Results/Quarterly_2020-2029_English_pdf/2026/Q3_2026/UMC26Q3_financial_statements-E.pdf) |
 | unimicron | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=9&kind=A&co_id=3037&filename=202603_3037_AI1.pdf) |
-| ushio | needs-review | 0 / 6 | — (—) | needs-review | 公式の2026年3月期有価証券報告書と前期比較列で連結年次2件を確認。単独四半期の原表・同年度累計差分の両端と改訂系列は未確定。年次を四半期へ配分せず、2026年の最新半期・四半期まで確認済みとは扱わない。 | [official](https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100YKRT) |
+| ushio | quarterly | 6 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.ushio.co.jp/documents/ir/library/brief_note/2026/brief_note_pdf_64_02.pdf) |
 | vat-group | needs-review | 0 / 6 | — (—) | needs-review | 公式の2026年Q3 trading updateで四半期売上・受注、半期連結損益表で6か月の未調整EBIT、年次2件を確認。単独3か月の未調整営業利益、または同一系列の累計差分を成立させる期首側利益が不足。半期を均等分割せず、年次のみ収録のneeds-reviewを維持する。 | [official](https://www.vatgroup.com/files/live/sites/vat/files/Investor%20relations/annual-report/2025/vat-annual-report-2025.pdf) |
 | veeco | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/5493004201F72ADDZW04) |
 | vertiv | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://investors.vertiv.com/news/news-details/2026/Vertiv-Reports-Strong-Third-Quarter-2026-with-Net-Sales-Growth-of-61-Organic-Orders-Growth-over-100-and-Diluted-EPS-Growth-of-91-Adjusted-Diluted-EPS-Growth-of-78-Raises-Full-Year-2026-Guidance-Across-All-Key-Metrics/default.aspx) |
 | wesco | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/529900TXOGREY3WNJ434) |
 | western-digital | quarterly | 7 / 6 | Q1 FY2027 (2026-10-02) | complete-six-quarters | — | [official](https://investor.wdc.com/news-releases/news-release-details/wd-reports-fiscal-first-quarter-2027-financial-results) |
-| wiwynn | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://openapi.twse.com.tw/v1/opendata/t187ap03_L) |
+| wiwynn | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=6669&year=115) |
 | yaskawa | quarterly | 6 / 6 | FY2027 Q2 (2026-08-31) | complete-six-quarters | — | [official](https://www.fse.or.jp/files/lis_tkj/26100965061.pdf) |

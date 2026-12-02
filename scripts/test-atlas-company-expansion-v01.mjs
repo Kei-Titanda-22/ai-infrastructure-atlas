@@ -23,13 +23,13 @@ for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
 assert.equal(companies.length, 200);
-assert.equal(batch.length, 447);
-assert.equal(financialHistory.length, 1244);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 162);
+assert.equal(batch.length, 536);
+assert.equal(financialHistory.length, 1333);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 171);
 assert.equal(coverage.length, 200);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
-assert.equal(contract.identityOnlyCompanyIds.length, 38);
+assert.equal(contract.identityOnlyCompanyIds.length, 29);
 assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply complete Compare Evidence');
 assert.deepEqual(new Set(evidenceCompareSupportedCompanyIds), new Set(Object.keys(contract.baselineCompanySha256)), 'Compare retains its reviewed original 100-company support set');
 for (const file of ['src/pages/compare.astro', 'src/components/FinancialCompareBridge.astro']) {
@@ -281,11 +281,11 @@ for(const p of contract.financialProvenance.filter(p=>/^(emcor|stella-chemifa)-/
  assert.equal(p.calculation.sameFiscalYearBasisScope,true);
  assert.notEqual(p.references[0].originalSha256,p.references[1].originalSha256);
 }
-const aehr=batch.filter(r=>r.companyId==='aehr-test');assert.equal(aehr.length,2);
+const aehrAll=batch.filter(r=>r.companyId==='aehr-test');assert.equal(aehrAll.length,4);const aehr=aehrAll.filter(r=>r.periodType==='annual');assert.equal(aehr.length,2);
 assert.ok(aehr.every(r=>r.periodType==='annual'&&r.accountingBasis==='US GAAP, consolidated'));
 assert.deepEqual(aehr.sort((a,b)=>a.endDate.localeCompare(b.endDate)).map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[58.968,-5.677],[50.001,-14.149]]);
-assert.equal(coverage.find(r=>r.companyId==='aehr-test').coverageStatus,'needs-review');
-assert.equal(coverage.find(r=>r.companyId==='aehr-test').actualQuarterCount,0);
+assert.equal(coverage.find(r=>r.companyId==='aehr-test').coverageStatus,'partial-quarterly');
+assert.equal(coverage.find(r=>r.companyId==='aehr-test').actualQuarterCount,2);
 for(const r of aehr)assert.equal(contract.financialProvenance.find(p=>p.recordId===r.id).fiscalBoundary.days,364);
 for(const id of ['teradyne','onto-innovation']){
  assert.equal((await read('src/data/companies/'+id+'.json')).country,'United States','actual issuer jurisdiction/location replaces copied Germany');
@@ -349,8 +349,8 @@ for(const k of ['revenue','operatingProfit']) assert.equal(horiba.find(r=>r.peri
 assert.ok(horiba.every(r=>contract.financialProvenance.find(p=>p.recordId===r.id).publicSourceLinkPolicy.startsWith('pending')),'local registration does not approve restricted public source links');
 for(const id of ['sanyo-denki','hirose-electric','ferrotec','ushio','adeka','toppan','sumitomo-chemical']){
  const all=batch.filter(r=>r.companyId===id);const rs=all.filter(r=>r.periodType==='annual');assert.equal(rs.length,2);
- assert.equal(all.length,id==='hirose-electric'?8:2,'original annuals retained; only independently verified Hirose quarters added');
- assert.equal(coverage.find(r=>r.companyId===id).coverageStatus,id==='hirose-electric'?'complete-six-quarters':'needs-review');
+ assert.equal(all.length,['hirose-electric','ushio'].includes(id)?8:2,'original annuals retained; independently verified Hirose and Ushio quarters added');
+ assert.equal(coverage.find(r=>r.companyId===id).coverageStatus,['hirose-electric','ushio'].includes(id)?'complete-six-quarters':'needs-review');
  for(const r of rs) assert.match(contract.financialProvenance.find(p=>p.recordId===r.id).adoptedColumn,/連結会計年度/);
 }
 const tp=batch.find(r=>r.companyId==='toppan'&&r.periodLabel==='FY2025');assert.equal(tp.metrics.revenue.value,1719512);assert.equal(tp.metrics.operatingProfit.value,85066);
