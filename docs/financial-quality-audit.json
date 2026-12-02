@@ -2,7 +2,7 @@
   "schemaVersion": 2,
   "classificationRuleVersion": 8,
   "dataAsOf": "2026-12-03",
-  "inputDigestSha256": "788cf33efe729158fa23ac657055f98dd62625b0977e4b010a9fb18a684ca3b2",
+  "inputDigestSha256": "2b32c3c2ccf30fcc6466a57a1000e50f4c27965badda2e955e87a5baae3f5849",
   "inputs": {
     "historyFiles": [
       "src/data/financial-history.json",
@@ -134,16 +134,16 @@
   },
   "summary": {
     "companies": 191,
-    "periods": 1496,
-    "metrics": 7480,
+    "periods": 1510,
+    "metrics": 7550,
     "metricStatusCounts": {
-      "verified": 4845,
+      "verified": 4887,
       "source-linked": 3,
       "needs-review": 0,
-      "missing": 2632
+      "missing": 2660
     },
     "missingReasonCounts": {
-      "not-collected": 2632,
+      "not-collected": 2660,
       "primary-source-unchecked": 0,
       "not-calculable": 0,
       "not-disclosed": 0,
@@ -153,7 +153,7 @@
       "both-present": 181,
       "fcf-missing-only": 0,
       "capex-missing-only": 0,
-      "both-missing": 1315
+      "both-missing": 1329
     },
     "capexDefinitions": {
       "gross-productive-assets-cash-purchases": 8,
@@ -164,11 +164,11 @@
       "broader-non-current-assets": 4,
       "net-capex": 28,
       "reit-or-real-estate-investment": 13,
-      "not-collected": 1304,
+      "not-collected": 1318,
       "unclassified": 0
     },
     "operatingProfitDefinitions": {
-      "direct-gaap-ifrs-operating-income": 1197,
+      "direct-gaap-ifrs-operating-income": 1211,
       "ebit": 2,
       "reconstructed-operating-income": 26,
       "source-linked": 1,
@@ -178,7 +178,7 @@
       "atlas-formula-aligned": 8,
       "atlas-definition-difference": 0,
       "unresolved": 0,
-      "not-applicable": 1488
+      "not-applicable": 1502
     },
     "specialFlags": {
       "goodwill-impairment": 10,
@@ -644,18 +644,18 @@
       "companyId": "aehr-test",
       "name": "Aehr Test Systems",
       "japaneseName": "エアー・テスト・システムズ",
-      "periods": 4,
+      "periods": 11,
       "metricStatusCounts": {
-        "verified": 12,
+        "verified": 33,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 8
+        "missing": 22
       },
       "cashFlowCoverage": {
         "both-present": 0,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 4
+        "both-missing": 11
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -666,11 +666,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 4,
+        "not-collected": 11,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 2,
+        "direct-gaap-ifrs-operating-income": 9,
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
@@ -680,7 +680,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 4
+        "not-applicable": 11
       },
       "specialFlags": [
         "special-operating-profit-definition"
@@ -6275,18 +6275,18 @@
       "companyId": "nova",
       "name": "Nova Ltd.",
       "japaneseName": "ノヴァ",
-      "periods": 2,
+      "periods": 9,
       "metricStatusCounts": {
-        "verified": 6,
+        "verified": 27,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 4
+        "missing": 18
       },
       "cashFlowCoverage": {
         "both-present": 0,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 2
+        "both-missing": 9
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -6297,11 +6297,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 2,
+        "not-collected": 9,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 0,
+        "direct-gaap-ifrs-operating-income": 7,
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
@@ -6311,7 +6311,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 2
+        "not-applicable": 9
       },
       "specialFlags": [
         "special-operating-profit-definition"
@@ -10151,10 +10151,114 @@
       "specialFlags": []
     },
     {
+      "id": "aehr-test-quarterly-2024-08-30-expansion-v01",
+      "companyId": "aehr-test",
+      "periodType": "quarterly",
+      "periodLabel": "FY2025 Q1",
+      "endDate": "2024-08-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aehr-test-quarterly-2024-11-29-expansion-v01",
+      "companyId": "aehr-test",
+      "periodType": "quarterly",
+      "periodLabel": "FY2025 Q2",
+      "endDate": "2024-11-29",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aehr-test-quarterly-2025-02-28-expansion-v01",
+      "companyId": "aehr-test",
+      "periodType": "quarterly",
+      "periodLabel": "FY2025 Q3",
+      "endDate": "2025-02-28",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "aehr-test-annual-2025-05-30-expansion-v01",
       "companyId": "aehr-test",
       "periodType": "annual",
       "periodLabel": "FY2025",
+      "endDate": "2025-05-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aehr-test-quarterly-2025-05-30-expansion-v01",
+      "companyId": "aehr-test",
+      "periodType": "quarterly",
+      "periodLabel": "FY2025 Q4",
       "endDate": "2025-05-30",
       "metricStatuses": {
         "revenue": "verified",
@@ -10205,10 +10309,88 @@
       ]
     },
     {
+      "id": "aehr-test-quarterly-2025-11-28-expansion-v01",
+      "companyId": "aehr-test",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q2",
+      "endDate": "2025-11-28",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aehr-test-quarterly-2026-02-27-expansion-v01",
+      "companyId": "aehr-test",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q3",
+      "endDate": "2026-02-27",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "aehr-test-annual-2026-05-29-expansion-v01",
       "companyId": "aehr-test",
       "periodType": "annual",
       "periodLabel": "FY2026",
+      "endDate": "2026-05-29",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "aehr-test-quarterly-2026-05-29-expansion-v01",
+      "companyId": "aehr-test",
+      "periodType": "quarterly",
+      "periodLabel": "FY2026 Q4",
       "endDate": "2026-05-29",
       "metricStatuses": {
         "revenue": "verified",
@@ -36249,6 +36431,84 @@
       ]
     },
     {
+      "id": "nova-quarterly-2025-03-31-expansion-v01",
+      "companyId": "nova",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q1",
+      "endDate": "2025-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "nova-quarterly-2025-06-30-expansion-v01",
+      "companyId": "nova",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q2",
+      "endDate": "2025-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "nova-quarterly-2025-09-30-expansion-v01",
+      "companyId": "nova",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q3",
+      "endDate": "2025-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "nova-annual-2025-12-31-expansion-v01",
       "companyId": "nova",
       "periodType": "annual",
@@ -36275,6 +36535,110 @@
       "specialFlags": [
         "special-operating-profit-definition"
       ]
+    },
+    {
+      "id": "nova-quarterly-2025-12-31-expansion-v01",
+      "companyId": "nova",
+      "periodType": "quarterly",
+      "periodLabel": "2025 Q4",
+      "endDate": "2025-12-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "nova-quarterly-2026-03-31-expansion-v01",
+      "companyId": "nova",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q1",
+      "endDate": "2026-03-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "nova-quarterly-2026-06-30-expansion-v01",
+      "companyId": "nova",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q2",
+      "endDate": "2026-06-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "nova-quarterly-2026-09-30-expansion-v01",
+      "companyId": "nova",
+      "periodType": "quarterly",
+      "periodLabel": "2026 Q3",
+      "endDate": "2026-09-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
     },
     {
       "id": "novanta-annual-2024-12-31-expansion-v01",

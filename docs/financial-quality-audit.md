@@ -2,7 +2,7 @@
 
 データ基準日: **2026-12-03**
 
-入力SHA-256: `788cf33efe729158fa23ac657055f98dd62625b0977e4b010a9fb18a684ca3b2`
+入力SHA-256: `2b32c3c2ccf30fcc6466a57a1000e50f4c27965badda2e955e87a5baae3f5849`
 
 生成: `python scripts/audit-financial-quality.py --write`
 
@@ -13,18 +13,18 @@
 | 項目 | 件数 |
 | --- | ---: |
 | 企業 | 191 |
-| 期間 | 1496 |
-| 指標 | 7480 |
+| 期間 | 1510 |
+| 指標 | 7550 |
 | cash-flow override | 12 |
 
 ## 指標の検証状態
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `verified` | 4845 | 一次資料と値・算式を検証済み |
+| `verified` | 4887 | 一次資料と値・算式を検証済み |
 | `source-linked` | 3 | Sourceに紐付くがverifiedではない値 |
 | `needs-review` | 0 | 値はあるが再確認が必要 |
-| `missing` | 2632 | 欠損理由ステータスを持つ値なし指標 |
+| `missing` | 2660 | 欠損理由ステータスを持つ値なし指標 |
 
 ## FCF / Capex充足
 
@@ -33,7 +33,7 @@
 | `both-present` | 181 | FCF and Capex both have values |
 | `fcf-missing-only` | 0 | FCF is missing while Capex has a value |
 | `capex-missing-only` | 0 | Capex is missing while FCF has a value |
-| `both-missing` | 1315 | FCF and Capex are both missing |
+| `both-missing` | 1329 | FCF and Capex are both missing |
 
 ## Capex定義
 
@@ -47,14 +47,14 @@
 | `broader-non-current-assets` | 4 | A broader non-current/fixed/long-term asset cash-investment line |
 | `net-capex` | 28 | Capex or PP&E cash spending disclosed on a net basis |
 | `reit-or-real-estate-investment` | 13 | REIT or investment-property/real-estate investment definition |
-| `not-collected` | 1304 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
+| `not-collected` | 1318 | No Capex value is collected and no REIT/real-estate definition supersedes the missing classification |
 | `unclassified` | 0 | A value exists, but basis text does not safely map to another definition category |
 
 ## Operating Profit定義
 
 | 分類 | 件数 | 定義 |
 | --- | ---: | --- |
-| `direct-gaap-ifrs-operating-income` | 1197 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
+| `direct-gaap-ifrs-operating-income` | 1211 | Direct reported GAAP/IFRS operating income/profit/loss/earnings |
 | `ebit` | 2 | Reported EBIT used as the operating-profit measure |
 | `reconstructed-operating-income` | 26 | Atlas reconstructs operating income from reported operating line items |
 | `source-linked` | 1 | Value is retained as source-linked rather than verified |
@@ -67,7 +67,7 @@
 | `atlas-formula-aligned` | 8 | Adjusted/Non-GAAP label is present, but the disclosed formula is operating cash flow minus the same cash-Capex scope used by Atlas |
 | `atlas-definition-difference` | 0 | Adjusted/Non-GAAP FCF includes a definition difference such as sale proceeds, net Capex, incentives, or an additional scope component |
 | `unresolved` | 0 | Adjusted/Non-GAAP FCF is populated but basis text does not close the formula safely |
-| `not-applicable` | 1488 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
+| `not-applicable` | 1502 | The record is not a populated company-reported adjusted/Non-GAAP FCF |
 
 ## 特殊比較フラグ
 
@@ -126,7 +126,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | adeka | 株式会社ＡＤＥＫＡ | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | — |
 | advanced-energy | アドバンスト・エナジー | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | discontinued-operations |
 | advantest | アドバンテスト | 9 | 31 | 0 | 0 | 14 | 2 | 0 | 0 | 7 | — |
-| aehr-test | エアー・テスト・システムズ | 4 | 12 | 0 | 0 | 8 | 0 | 0 | 0 | 4 | special-operating-profit-definition |
+| aehr-test | エアー・テスト・システムズ | 11 | 33 | 0 | 0 | 22 | 0 | 0 | 0 | 11 | special-operating-profit-definition |
 | air-liquide | Air Liquide（エア・リキード） | 2 | 10 | 0 | 0 | 0 | 2 | 0 | 0 | 0 | — |
 | air-products | エア・プロダクツ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | special-operating-profit-definition |
 | aixtron | アイクストロン | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
@@ -250,7 +250,7 @@ V/S/R/M = verified / source-linked / needs-review / missing。CF列は FCF+Capex
 | nitto-denko | 日東電工 | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | — |
 | nlight | エヌライト | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | — |
 | nokia | ノキア | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | special-operating-profit-definition |
-| nova | ノヴァ | 2 | 6 | 0 | 0 | 4 | 0 | 0 | 0 | 2 | special-operating-profit-definition |
+| nova | ノヴァ | 9 | 27 | 0 | 0 | 18 | 0 | 0 | 0 | 9 | special-operating-profit-definition |
 | novanta | ノヴァンタ | 8 | 24 | 0 | 0 | 16 | 0 | 0 | 0 | 8 | special-operating-profit-definition |
 | nvent | nVent（エヌベント） | 7 | 25 | 0 | 0 | 10 | 2 | 0 | 0 | 5 | ppe-only, company-fcf-formula-includes-asset-sale-proceeds |
 | nvidia | NVIDIA（エヌビディア） | 10 | 36 | 0 | 0 | 14 | 3 | 0 | 0 | 7 | reconstructed-operating-income |

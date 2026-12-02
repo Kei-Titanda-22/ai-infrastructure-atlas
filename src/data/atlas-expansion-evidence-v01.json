@@ -1,7 +1,7 @@
 {
   "schemaVersion": "atlas-expansion-evidence-v01",
   "researchCutoffJst": "2026-12-01T07:01:09+09:00",
-  "preparedAt": "2026-12-02T22:29:28.574011+09:00",
+  "preparedAt": "2026-12-03",
   "scope": "Prepared source-linked facts and separately authored Atlas analysis. Not the frozen human-reviewed legacy Evidence registry; no score or relationship edge inferred.",
   "companies": [
     {
@@ -3701,6 +3701,106 @@
           "claimType": "atlas-analysis",
           "title": "計算・データ処理の機器",
           "statement": "計算・データ処理の機器を支える企業として整理する。定款的な業務一覧だけでAI専用機器の数量や顧客契約を確定しない。"
+        }
+      ]
+    },
+    {
+      "companyId": "nova",
+      "registeredLegalName": "Nova Ltd.",
+      "ticker": "NVMI",
+      "exchange": "NASDAQ",
+      "identityReview": "Registered legal identity retained; original business section read; parent/former-name review not exhaustive",
+      "parentRelationshipStatus": "not-exhaustively-reviewed; no ownership edge invented",
+      "primaryFactReview": "AI read of saved original source section",
+      "humanReviewStatus": "not-reviewed",
+      "claims": [
+        {
+          "sourceId": "nova-expansion-v01-2026-q3-release-v30",
+          "locator": {
+            "page": "PDF physical3 / no printed page; About Nova paragraph",
+            "heading": "About Nova",
+            "quotedLabel": "About Nova"
+          },
+          "originalPath": "continuation-v01/cohort-22-remaining-finance/native-originals/nova/2026-q3-release-v30/original.pdf",
+          "originalSha256": "22289d9569c35192084baae528fffe4ef0031ca1fa528e57327ee794ee3436ba",
+          "asOf": "2026-09-30",
+          "checkedAt": "2026-12-03",
+          "verificationStatus": "source-linked",
+          "humanReviewStatus": "not-reviewed",
+          "id": "expansion-evidence-v01-nova-products",
+          "dimensionId": "key-products",
+          "claimType": "fact",
+          "title": "半導体工程の形状・材料計測",
+          "statement": "公式決算資料は、半導体製造に用いる材料・光学・化学計測ソリューションを事業として説明している。"
+        },
+        {
+          "sourceId": "nova-expansion-v01-2026-q3-release-v30",
+          "locator": {
+            "page": "PDF physical3 / no printed page; About Nova paragraph",
+            "heading": "About Nova",
+            "quotedLabel": "About Nova"
+          },
+          "originalPath": "continuation-v01/cohort-22-remaining-finance/native-originals/nova/2026-q3-release-v30/original.pdf",
+          "originalSha256": "22289d9569c35192084baae528fffe4ef0031ca1fa528e57327ee794ee3436ba",
+          "asOf": "2026-09-30",
+          "checkedAt": "2026-12-03",
+          "verificationStatus": "source-linked",
+          "humanReviewStatus": "not-reviewed",
+          "id": "expansion-evidence-v01-nova-role",
+          "dimensionId": "ai-role",
+          "claimType": "atlas-analysis",
+          "title": "半導体製造の工程計測",
+          "statement": "製造工程の計測・プロセス制御を支える装置としてAtlasの製造装置工程に整理する。AI向け収益比率や個別顧客の関係はこの根拠だけでは確定しない。"
+        }
+      ]
+    },
+    {
+      "companyId": "siemens",
+      "registeredLegalName": "Siemens Aktiengesellschaft",
+      "ticker": "SIE",
+      "exchange": "XETRA",
+      "identityReview": "Registered legal identity retained; original business section read; parent/former-name review not exhaustive",
+      "parentRelationshipStatus": "not-exhaustively-reviewed; no ownership edge invented",
+      "primaryFactReview": "AI read of saved original source section",
+      "humanReviewStatus": "not-reviewed",
+      "claims": [
+        {
+          "sourceId": "siemens-expansion-v01-fy2025-bundestag-native-v30",
+          "locator": {
+            "page": "PDF physical5 / management report printed3",
+            "heading": "Geschäftsmodell des Siemens-Konzerns",
+            "quotedLabel": "Geschäftsmodell des Siemens-Konzerns"
+          },
+          "originalPath": "continuation-v01/cohort-22-remaining-finance/siemens-fy25-original.pdf",
+          "originalSha256": "560907dc6a71f9e1de800038b6f0bfe95d5e2ad2cb5be3993c00ccb138fe9a83",
+          "asOf": "2025-09-30",
+          "checkedAt": "2026-12-03",
+          "verificationStatus": "source-linked",
+          "humanReviewStatus": "not-reviewed",
+          "id": "expansion-evidence-v01-siemens-products",
+          "dimensionId": "key-products",
+          "claimType": "fact",
+          "title": "産業自動化・インフラ設備",
+          "statement": "年次報告の事業説明は、製造・プロセス産業の自動化とデジタル化、スマートビルや分散型エネルギーシステムを扱うと説明している。"
+        },
+        {
+          "sourceId": "siemens-expansion-v01-fy2025-bundestag-native-v30",
+          "locator": {
+            "page": "PDF physical5 / management report printed3",
+            "heading": "Geschäftsmodell des Siemens-Konzerns",
+            "quotedLabel": "Geschäftsmodell des Siemens-Konzerns"
+          },
+          "originalPath": "continuation-v01/cohort-22-remaining-finance/siemens-fy25-original.pdf",
+          "originalSha256": "560907dc6a71f9e1de800038b6f0bfe95d5e2ad2cb5be3993c00ccb138fe9a83",
+          "asOf": "2025-09-30",
+          "checkedAt": "2026-12-03",
+          "verificationStatus": "source-linked",
+          "humanReviewStatus": "not-reviewed",
+          "id": "expansion-evidence-v01-siemens-role",
+          "dimensionId": "ai-role",
+          "claimType": "atlas-analysis",
+          "title": "産業制御・電力インフラ",
+          "statement": "産業の制御とインフラ設備を支える企業としてAtlasの産業制御・電力関連工程に整理する。AI専用売上や個別データセンターへの供給はこの根拠だけでは確定しない。"
         }
       ]
     }

@@ -1,3 +1,4 @@
+import './test-atlas-expansion-financial-closure-v01.mjs';
 import './test-atlas-expansion-sec-xbrl-v01.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
@@ -24,8 +25,8 @@ for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
 assert.equal(companies.length, 200);
-assert.equal(batch.length, 699);
-assert.equal(financialHistory.length, 1496);
+assert.equal(batch.length, 713);
+assert.equal(financialHistory.length, 1510);
 assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 191);
 assert.equal(coverage.length, 200);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
@@ -284,12 +285,12 @@ for(const p of contract.financialProvenance.filter(p=>/^(emcor|stella-chemifa)-/
  assert.equal(p.calculation.sameFiscalYearBasisScope,true);
  assert.notEqual(p.references[0].originalSha256,p.references[1].originalSha256);
 }
-const aehrAll=batch.filter(r=>r.companyId==='aehr-test');assert.equal(aehrAll.length,4);const aehr=aehrAll.filter(r=>r.periodType==='annual');assert.equal(aehr.length,2);
+const aehrAll=batch.filter(r=>r.companyId==='aehr-test');assert.equal(aehrAll.length,11);const aehr=aehrAll.filter(r=>r.periodType==='annual');assert.equal(aehr.length,2);
 assert.ok(aehr.every(r=>r.periodType==='annual'&&r.accountingBasis==='US GAAP, consolidated'));
 assert.deepEqual(aehr.sort((a,b)=>a.endDate.localeCompare(b.endDate)).map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[58.968,-5.677],[50.001,-14.149]]);
 assert.equal(coverage.find(r=>r.companyId==='aehr-test').coverageStatus,'partial-quarterly');
-assert.equal(coverage.find(r=>r.companyId==='aehr-test').actualQuarterCount,2);
-// New Aehr candidates remain private: calendar-derived and XBRL explicit starts conflict. Existing two quarters are retained.
+assert.equal(coverage.find(r=>r.companyId==='aehr-test').actualQuarterCount,9);
+// Later comparative contexts explicitly reconcile the old start-date hold; the28-day transition remains outside quarterly coverage.
 for(const r of aehr)assert.equal(contract.financialProvenance.find(p=>p.recordId===r.id).fiscalBoundary.days,364);
 for(const id of ['teradyne','onto-innovation']){
  assert.equal((await read('src/data/companies/'+id+'.json')).country,'United States','actual issuer jurisdiction/location replaces copied Germany');

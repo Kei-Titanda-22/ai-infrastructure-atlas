@@ -11,7 +11,8 @@ const read = async path => JSON.parse(await readFile(new URL('../'+path, import.
 const registry = await read('src/data/atlas-expansion-v01.json');
 const previousFixture = await read('scripts/fixtures/company-compare-expansion-v01.json');
 const previousEvidenceFixture = await read('scripts/fixtures/company-compare-expansion-evidence-v01.json');
-const fixture = await read('scripts/fixtures/company-compare-expansion-financial-gaps-v01.json');
+const priorFinancialFixture = await read('scripts/fixtures/company-compare-expansion-financial-gaps-v01.json');
+const fixture = await read('scripts/fixtures/company-compare-expansion-financial-closure-v01.json');
 const preparations = await read('src/data/atlas-expansion-evidence-v01.json');
 const preparedById = new Map(preparations.companies.map(c => [c.companyId,c]));
 assert.deepEqual(fixture.allowedChangedCompanyIds,[...new Set([...preparations.companies.map(c=>c.companyId),...fixture.financialGapSupplement.changedCompanyIds,...fixture.financialGapSupplement.holdReasonChangedCompanyIds])].sort(),'successor combines preserved preparation, numeric adoption and explicit hold-reason sets');
@@ -71,7 +72,7 @@ for (const id of registry.registeredCompanyIds) {
   const over = parseEvidenceCompareSearch('?view=evidence&ids='+[...new Set([id,...ids])].slice(0,5).join(','),ids,ids);
   assert.equal(over.selectedIds.length,4); assert.ok(over.issues.some(issue=>issue.code==='limit'));
 }
-assert.equal(financialCompanies,91); assert.equal(periods,699);
+assert.equal(financialCompanies,91); assert.equal(periods,713);
 if (process.argv.includes('--dist')) {
   const root = new URL('../dist/evidence-fragments/company-compare-evidence-v01/',import.meta.url);
   const html = await readFile(new URL('index.html',root),'utf8');
@@ -97,12 +98,14 @@ if (process.argv.includes('--dist')) {
   const paths=['index.html',...ids.map(id=>id+'/index.html')].sort();
   assert.deepEqual(Object.keys(fixture.sha256ByPath),paths,'successor freezes all 201 paths');
   assert.deepEqual((await readdir(root,{withFileTypes:true})).filter(e=>e.isDirectory()).map(e=>e.name).sort(),[...ids].sort());
+  const changedFromPriorFinancial=[];
   const rawSizes=[];
   const changedComparedWithPrevious=[];
   const changedComparedWithPreviousEvidence=[];
   for (const path of paths) {
     const bytes=await readFile(new URL(path,root));
     assert.equal(rawSha(bytes),fixture.sha256ByPath[path],path+': full raw SHA');
+    if(rawSha(bytes)!==priorFinancialFixture.sha256ByPath[path])changedFromPriorFinancial.push(path);
     if(rawSha(bytes)!==previousFixture.sha256ByPath[path])changedComparedWithPrevious.push(path);
     if(rawSha(bytes)!==previousEvidenceFixture.sha256ByPath[path])changedComparedWithPreviousEvidence.push(path);
     if(path==='index.html')continue;
@@ -124,6 +127,19 @@ if (process.argv.includes('--dist')) {
   }
   assert.deepEqual(changedComparedWithPrevious.sort(), fixture.allowedChangedCompanyIds.map(id=>id+'/index.html').sort(), 'only prepared or financial-adoption assets change; shell and all other assets exact');
   assert.deepEqual(changedComparedWithPreviousEvidence.sort(),fixture.financialGapSupplement.exactChangedComparedWithEvidence.map(id=>id+'/index.html').sort(),'successor changes exactly adopted issuers, four content/locator corrections and the verified segment-profit hold reason');
+  assert.deepEqual(changedFromPriorFinancial.sort(),[...fixture.financialClosure.changedContentCompanyIds,...fixture.financialClosure.citationRenumberings.map(r=>r.companyId)].map(id=>id+'/index.html').sort(),'content changes and explicitly bounded citation labels only');
+  for(const transition of fixture.financialClosure.citationRenumberings){
+    const bytes=await readFile(new URL(transition.companyId+'/index.html',root),'utf8');
+    const restore=value=>{
+      for(const f of transition.fragments){assert.equal(value.split(f.after).length-1,f.count);value=value.split(f.after).join(f.before);}
+      assert.equal(rawSha(value),priorFinancialFixture.sha256ByPath[transition.companyId+'/index.html']);return value;
+    };
+    assert.equal(rawSha(bytes),transition.currentRawSha256);
+    restore(bytes);
+    for(const invalid of [bytes.replace(transition.fragments[0].after,''),bytes+transition.fragments[0].after,bytes+' ',bytes.replace('href="https://','href="https://changed.invalid/')]){
+      assert.notEqual(invalid,bytes);assert.throws(()=>restore(invalid),'unrelated URL/body or missing/duplicated citation label must fail');
+    }
+  }
   const oldReasons={
     'rockwell-automation':'Download scope is for purchasers; copying generally requires written permission. 原形式の保存・同一系列の原表監査は未完了。非開示とは断定しない。',
     honeywell:'Robot/automatic-means restriction. 原形式の保存・同一系列の原表監査は未完了。非開示とは断定しない。',
@@ -150,4 +166,4 @@ if (process.argv.includes('--dist')) {
   for(const company of data.companies) assert.doesNotThrow(()=>compareSelectionCountryLabel(company),company.id+': every selector country renders');
   console.log(JSON.stringify({compareSelectable:200,financialCompanies,periods,qualitativeEvidenceCompleteNew:0,assets:201,shellBytes:Buffer.byteLength(html),worstFour:worst,worstFourIds:rawSizes.slice(0,4).map(r=>r.path),diagnosticBytes:compare.length}));
 }
-console.log(`Compare expansion: 200 selectable; 91 new financial-source projections / 699 periods; 9 explicit financial gaps; ${preparations.companies.length} source-linked qualitative preparations, human-reviewed0; old registry and four-company boundary preserved.`);
+console.log(`Compare expansion: 200 selectable; 91 new financial-source projections / 713 periods; 9 explicit financial gaps; ${preparations.companies.length} source-linked qualitative preparations, human-reviewed0; old registry and four-company boundary preserved.`);

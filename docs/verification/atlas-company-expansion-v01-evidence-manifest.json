@@ -30324,5 +30324,1082 @@
       "reason": "Previous company rows are current but inherited top-level aggregate fields were stale. Successor aggregates699periods/91financialissuers/97original-coveredissuers directly from those rows and source-catalogue-v28. No product input or artifact change.",
       "previousLedgerRawSha256": "66c1f980118b1d86371d2504282de84d5f12b5e96e33e8942fee13e7763bd3c8"
     }
+  },
+  "twentySecondFinancialCalendarClosureCohort": {
+    "recordedAtJst": "2026-12-03T06:44:58.788678+09:00",
+    "previousHead": "f9e8451e326aa7822b7088da3ee2a5fd5e2fbb8a",
+    "priorCommitsPreserved": 23,
+    "baseMain": "37208c197d0a44069118776d68ac6c79df6ca31c",
+    "researchCutoffJst": "2026-12-01T07:01:09+09:00",
+    "sourceCatalogue": "continuation-v01/source-catalogue-v29.json",
+    "companyLedger": "continuation-v01/company-acquisition-and-registration-ledger-v23.json",
+    "exactAllowlist": [
+      "docs/atlas-company-expansion-v01.md",
+      "docs/atlas-expansion-evidence-v01.md",
+      "docs/company-compare-expansion-v01.md",
+      "docs/company-evidence-coverage-audit-v01.json",
+      "docs/company-evidence-coverage-audit-v01.md",
+      "docs/company-evidence-gap-triage-v02.json",
+      "docs/company-evidence-triage-validation-v02.json",
+      "docs/financial-quality-audit.json",
+      "docs/financial-quality-audit.md",
+      "docs/financial-quarterly-coverage-v01.md",
+      "docs/verification/atlas-company-expansion-v01-evidence-manifest.json",
+      "scripts/fixtures/company-compare-expansion-financial-closure-v01.json",
+      "scripts/test-atlas-company-expansion-v01.mjs",
+      "scripts/test-atlas-expansion-evidence-v01.mjs",
+      "scripts/test-atlas-expansion-financial-closure-v01.mjs",
+      "scripts/test-company-compare-expansion-v01.mjs",
+      "src/data/atlas-expansion-evidence-v01.json",
+      "src/data/atlas-expansion-v01.json",
+      "src/data/companies/aehr-test.json",
+      "src/data/companies/nova.json",
+      "src/data/companies/siemens.json",
+      "src/data/document-source-policies-v05-batch24.json",
+      "src/data/document-sources-v05-batch24.json",
+      "src/data/financial-history-v05-batch24.json",
+      "src/data/financial-quarterly-coverage-v01.json"
+    ],
+    "summary": {
+      "selected": 100,
+      "registered": 100,
+      "financialIssuers": 91,
+      "expansionFinancialPeriods": 713,
+      "totalFinancialPeriods": 1510,
+      "quarters": 532,
+      "annuals": 181,
+      "latestSixContinuous": 81,
+      "twoAnnuals": 90,
+      "latestSixAndTwoAnnual": 81,
+      "anyHistoricalSixAndTwoAnnual": 82,
+      "officialOriginalCompanies": 98,
+      "preparedCompanies": 76,
+      "preparedClaims": 152,
+      "humanReviewed": 0,
+      "fullyReviewedCompare": 0,
+      "globalCoverage": {
+        "complete-six-quarters": 176,
+        "needs-review": 21,
+        "partial-quarterly": 3
+      }
+    },
+    "newOriginals": {
+      "companiesNewlyCovered": 1,
+      "nativePdfHtmlNewlyCovered": 2,
+      "documents": 5,
+      "bytes": 7204767,
+      "uniqueSha256": 5
+    },
+    "adoption": {
+      "companies": 2,
+      "quarterly": 14,
+      "annual": 0,
+      "newFinancialIssuers": 0,
+      "nova": 7,
+      "aehr": 7,
+      "negativeValuesRetained": true,
+      "old699ExpansionAnd797BaselineUnchanged": true,
+      "notAdopted": "Aehr28daytransition; Siemens parentHGB/segmentprofit; nine finance-held issuers"
+    },
+    "qualitative": {
+      "preparedCompanies": 76,
+      "claims": 152,
+      "addedFacts": 2,
+      "addedAtlasAnalyses": 2,
+      "humanReviewed": 0,
+      "fullyReviewedCompare": 0,
+      "prior148ContentReviewHistoryRetained": true
+    },
+    "build": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "lockfileSha256": "68bccf4cd414b45c7f99b582c6eb46457afd002087e70994ca2e085838997f4b",
+      "inputCount": 591,
+      "inputDigest": "73f6e52fb6ad39fc530ab8577e70a0c08da353b830331a36b437d598e42f8404",
+      "finalInput": "continuation-v01/cohort-22-remaining-finance/validation-v02/final-input.json",
+      "gateInputDigest": "0255470704827d79b8e24644ac1a023bceac5ccb61c3ce52c8d81c35af049601",
+      "standardBuild": "At preceding pre-locator-correction input2fb4896... one real npm run build failedPagefind PermissionDenied101 afterAstro. Preserved; not counted as success. Currentcorrected input standardbuild not blindly retried. Linuxstandard stillunconfirmed.",
+      "successfulKind": "Two separate final clean pipelines with Pagefind output directories precreated after Astro; NOT standard npm run build twice success.",
+      "maps": [
+        "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-map.json",
+        "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-map.json"
+      ],
+      "linuxStandardValidation": "not run; required before publication"
+    },
+    "results": {
+      "formalValidate": "exit0 including formal secret scan; no alternative substitution",
+      "focused": "source/both final--dist Japaneseincluding v17shell7negative/nonfinancialdigest, expansion financial713rows/91issuers, 200selection/URL/4limit/assets/capacity, chart/search/Atlas pass",
+      "freezeCount": 201,
+      "activeFreeze": "atlas-company-expansion-financial-closure-v01",
+      "detailCount": 200,
+      "routes": 410,
+      "pagefindUrlAndFragmentCount": 205,
+      "fullDistFiles": 672,
+      "compareBytes": 1384458,
+      "compareSha256": "b8ed41c4bb82d0b5ecba08d6774f0f801cb683cab24506c480332c368a364ef0",
+      "diagnosticCap": 1387986,
+      "diagnosticIncrement": 0,
+      "shellBytes": 38499,
+      "worstFourFragmentBytes": 308153,
+      "newOnlyWorstFourFragmentBytes": 126237,
+      "common14RawBytes": 194815,
+      "coldBudgetDefinition": "On-demand shell+companyfragments excludes navigationdiagnostic and commonJS/CSS; actualHTTPbodies separatelyenumerated",
+      "compareContentChanges": [
+        "aehr-test",
+        "nova",
+        "siemens"
+      ],
+      "compareCitationOnlyChanges": 19,
+      "compareRawUnchanged": 179,
+      "detailRawChanged": 3,
+      "detailRawUnchanged": 197,
+      "common14AndChartRawUnchanged": true,
+      "triage779And87ContentsOrderUnchanged": true,
+      "pagefindRaw": "Betweenfinalpipelines entryJSON differs;3side-only each.205URLs/decodedcontents match; not fullbyteequivalence or Linuxproof."
+    },
+    "preview": {
+      "baseUrl": "http://127.0.0.1:4399/ai-infrastructure-atlas/",
+      "http200RawMatch": 672,
+      "scopedActualBrowserQa": "Nova/Aehr3widths, Siemensdetail3widths, mixed4Compare3widths, Kioxiafont/widthroundtrip, VATannualonly, directory/filter/sort, Atlas, English/Japanese/no-result/clear/navigation, Evidence44/Escape/focus",
+      "observedDocumentOverflow": 0,
+      "observedPeriodLabelOverlap": 0,
+      "siteConsoleErrors": 0,
+      "externalPrimaryLinkTargetsOpened": 0,
+      "screenshots": "viewed outputs only; not image files",
+      "inheritedQaScope": "v14 saved QA only where corresponding source/asset/scripts match;197detail pages, unchangedcommon14/chart,179Compareassets exact. Citation-only19 assets have separatelyverified six-label exact restoration; interactionstructure/scripts unchanged.",
+      "actualBrowserNetworkWireTransfer": "not measured; read-onlyscope performance unavailable. ExplicitHTTPbody sizes recorded separately.",
+      "finalRawHttpEvidence": "continuation-v01/cohort-22-remaining-finance/preview-672-raw-sha-matches-v02.json",
+      "finalSearchQa": "continuation-v01/cohort-22-remaining-finance/preview-locator-corrected-search-qa-v02.json",
+      "fullQaInputCorrespondence": "Afterlocatorcorrection all410HTML,14commonJS/CSS,201Compare and200details rawexact;205decodedsearchcontents exact. Full3widthQA reused only within this correspondence; actualfinalEnglish/Japanese searches rerun."
+    },
+    "remaining": {
+      "nativeOriginalMissing": [
+        "tencent",
+        "comet"
+      ],
+      "financialUnregistered": [
+        "ibm",
+        "tencent",
+        "comet",
+        "nidec",
+        "rockwell-automation",
+        "emerson",
+        "honeywell",
+        "hitachi",
+        "siemens"
+      ],
+      "latestSixAndTwoAnnualMissing": [
+        "alibaba",
+        "aehr-test",
+        "ferrotec",
+        "vat-group",
+        "hoya",
+        "toppan",
+        "sumitomo-chemical",
+        "adeka",
+        "nokia",
+        "sanyo-denki"
+      ],
+      "qualitativePreparationMissing": 24,
+      "humanReviewComplete": 0,
+      "fullParentFormerNameReview": "not exhaustive",
+      "allLatestPublicDisclosures": "not claimed"
+    },
+    "failuresAndCorrections": [
+      "Initial coveragegenerator missing required--write flag; next properlygeneratedfocusedgate passed.",
+      "Candidate discovered19derivedcitation-onlyasset changes; exactfragment/count/rawrestorationgate added, no broadnormalization.",
+      "StandardPagefind PermissionDenied failure separate from2precreatedpipelines.",
+      "Auto-detachedPreview exited; initialHTTPconnectionrefused; sameofficialforegroundPreview restored672matches.",
+      "WindowsCIMpidinspectiondenied; servingprocesstrackedbyownedexecsession, not detachedpid.",
+      "Browserperformanceunavailable/staleprehydrationrole/after-navigationheadingtimeout documented; siteconsoleerror0."
+    ],
+    "evidenceFiles": [
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/20-company-current-decision-table-v01.json",
+        "bytes": 15057,
+        "sha256": "601a82ac29b85db476fb3dc239358870888231326e71b80de2c7aab04dba75af"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/adopted-14-quarter-records-v01.json",
+        "bytes": 86875,
+        "sha256": "48c7d9011cfae5410c50a55b46602e2022b10651e82972efcb45d669ecb5771a"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/adopted-14-quarter-records-v02.json",
+        "bytes": 88651,
+        "sha256": "cf3b69e7bf732cffc6bb487519d4e862e5d3c617deae9e050dba6a3f69da5e17"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/all-100-company-adoption-gap-reopen-table-v01.md",
+        "bytes": 43944,
+        "sha256": "40cc39b277122ef31ac1836aed9a9433eee079f6c9dacaf365118adf5cc551eb"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/all-200-capacity-and-http-body-retrieval-v01.json",
+        "bytes": 54761,
+        "sha256": "5707db4e188de58419d758c02a40fe7282dfc5108259114abac4f1a022d64d7b"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/build-100-company-decision-ledger.py",
+        "bytes": 17751,
+        "sha256": "2ff5093335fb67f411a1b66a9e0fcaae3effbcff27c3e994be2194764ec8339c"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/candidate-astro-build.log",
+        "bytes": 32791,
+        "sha256": "40cabcf5242b0054639142f51b64fffde6151e6e5b541668d2889fa6ba57a9f1"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/capture-citation-transition.py",
+        "bytes": 4306,
+        "sha256": "9b2f7a89cb719ff339ea831696c915c3352bf4a98eaf998fa62aa90230c0d86e"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/capture-map-financial-closure.py",
+        "bytes": 4389,
+        "sha256": "e9847cc832ee82f7e5f2ce7ac041887dc2d4f59641b32efd9754ba902d8b49cd"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/citation-renumbering-only-transitions-v01.json",
+        "bytes": 13078,
+        "sha256": "fc157bb81ffc6a137f3e2aef80b7e09b8eb8a523e887f287a147cba03a2e73df"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/collect-first-native-releases-v30.py",
+        "bytes": 3271,
+        "sha256": "ae55e884ce7f6d45770f0aa9949a265fcd12d7b98974223e56fc216e241c8083"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/correct-nova-table-locator-v02.py",
+        "bytes": 3657,
+        "sha256": "bbf76cbf51bcb481be009eed919bf0cbff657e03bec89bb9b59a34e11fc6ede1"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/draft-pr-review-candidate-v15.md",
+        "bytes": 2790,
+        "sha256": "77e9248ffc9eb4b7c248904a9677b7949d786d411fb92ea97b641db06e007c31"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/exact-allowlist-v01.json",
+        "bytes": 1385,
+        "sha256": "9c19339512dddc5a15d667cbfb1e086789128933a68c7b95cc3d262402bccb8f"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/exact-final-changed-paths-v01.json",
+        "bytes": 1298,
+        "sha256": "0644eba34d7a0901cfde70f9809af3935ec9a86770a02982eba97bac098bcd01"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/final-input-pair-and-limited-differences-v01.json",
+        "bytes": 18905,
+        "sha256": "dfd87f311fb8ea5359ef2b43d7910cc5328208ab934a2920ba38008e2db332b0"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/final-input-pair-and-limited-differences-v02.json",
+        "bytes": 19523,
+        "sha256": "5faeba5ea2494a855c1072137d04bc3f694f78189bfb65ea3ca7c0e762dc0032"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/finalize-locator-corrected-evidence-v02.py",
+        "bytes": 6987,
+        "sha256": "66f656b25d7d840c2365eac48ce8ed5a03a5f43753862d99c89ca4a9c52eb620"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/github-precommit-read-0.json",
+        "bytes": 1516,
+        "sha256": "5f645f3ef6a2db32a42787689a843ce1f988a260807d8242eb2e01e02f43ff88"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/github-precommit-read-1.json",
+        "bytes": 756,
+        "sha256": "eda4fcf289dc2f1e306e5dce1c9b2b1b4abc894b96301c445a4a9b6d51468080"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/github-start-read-0.json",
+        "bytes": 1434,
+        "sha256": "94c0179597c5d4478320290c9c27d67bfe979acfc77dc931c5977437b1028334"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/github-start-read-1.json",
+        "bytes": 674,
+        "sha256": "e73a9e741e1d343488601aca9eb842ab914b317a84d8951da11aea48aa8fab55"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/implement-financial-closure.py",
+        "bytes": 20168,
+        "sha256": "ee96b75fb1a46469e37fce685cc8c5dde540b2495eb64d91560ee1d225791d25"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/independent-final-verification-result-v01.json",
+        "bytes": 566,
+        "sha256": "d2eb611e29b9d8a613f4458adb193feb9490aa441bd4b84118040c04d5befbf4"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/independent-final-verification-v01.py",
+        "bytes": 4113,
+        "sha256": "d4fae10bfb9ffa7af4ed9b7016df7d326bbed5647c1335e967953b405829071d"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/native-acquisition-v30.json",
+        "bytes": 3120,
+        "sha256": "baeb28e183a57accca82dbf4af0381924fe3515a6e524b75cff9ed5670073ff4"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/native-originals/nova/2025-fy-release-v30/original.pdf",
+        "bytes": 664717,
+        "sha256": "f182e7d5a999aa36a34c1a811dd74f51df6a74cc99cd3b4676dc682992284ac0"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/native-originals/nova/2025-fy-release-v30/text.txt",
+        "bytes": 22580,
+        "sha256": "6ba201088dacbec07d2d400d77ecfbe0c867a04746b3489602c1676ec0ecfbfd"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/native-originals/nova/2026-q1-release-v30/original.pdf",
+        "bytes": 324334,
+        "sha256": "352655243b540c5fd331b8ce840adb12567842561f43cdfcd75d3ae039e08649"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/native-originals/nova/2026-q1-release-v30/text.txt",
+        "bytes": 18044,
+        "sha256": "4b9c3656a9b45351f2f56600b80e65bcd14800fc96586265fa6535cf7d33080c"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/native-originals/nova/2026-q2-release-v30/original.html",
+        "bytes": 423186,
+        "sha256": "c7c846117622084c9b9d93146c894762dc9c9a604fdf7544b463ac4b31890b66"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/native-originals/nova/2026-q2-release-v30/text.txt",
+        "bytes": 78599,
+        "sha256": "2d7a6c065929c04c6e68e204f8e5553d01b25f656e0aa5406fa55f5ef5a834e8"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/native-originals/nova/2026-q3-release-v30/original.pdf",
+        "bytes": 522742,
+        "sha256": "22289d9569c35192084baae528fffe4ef0031ca1fa528e57327ee794ee3436ba"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/native-originals/nova/2026-q3-release-v30/text.txt",
+        "bytes": 19024,
+        "sha256": "65640675558c667386ce0525367b108916a6ef5d4359341fb68808dbca87933a"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/new-originals-and-financial-proposal-v01.json",
+        "bytes": 8964,
+        "sha256": "1ba3cf741fd00cc80f4334a1d98c76832fdafa6adac8f5c36b48a6feb03c7f0c"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/nova-2025-fy-release-v30-income-physical6.png",
+        "bytes": 168188,
+        "sha256": "a9ab696e7f203163dd16890dd160d49eed9f7b6965247a60e6a8f17d12fb8e83"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/nova-2026-q1-release-v30-income-physical6.png",
+        "bytes": 135056,
+        "sha256": "2b2f22c635ada8f6803726dc034b432d336d6a6c8b3ea0736c33d55e53ca29ac"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/nova-2026-q3-release-v30-income-physical6.png",
+        "bytes": 154383,
+        "sha256": "d429a91446556e53115c04d4ac5e5de61f12e4b3d1748d027f2d5b4ec78a2db8"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/nova-q1-native-acquisition-v30.json",
+        "bytes": 858,
+        "sha256": "d6d406d9c57eeb9a03f3f81e6a0f5bac85dc514f7ae9b4c285c65ec5062e7200"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/owned-preview-stop-v01.json",
+        "bytes": 439,
+        "sha256": "2cd2ec93011a65ccd893c5aea38a05f23123bbc6909f8d0ec3a4204f6694816a"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/prepare-final-input.py",
+        "bytes": 2599,
+        "sha256": "37d095ba8206c325bcd38483fd2cb64e5f54d63f255d9f827a87a769f8dc0627"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/preview-672-raw-sha-matches-v01.json",
+        "bytes": 305669,
+        "sha256": "e37d78242fa9c8e61d99ab27d67eaad36c62b755883034527f9dc4c2c03acc14"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/preview-672-raw-sha-matches-v02.json",
+        "bytes": 305461,
+        "sha256": "090ffc526863e03dc6e3da43f4710e7ecd3ee5d1f6d1564aed27ecf755eeb068"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/preview-final-browser-qa-v01.json",
+        "bytes": 8502,
+        "sha256": "1dde296cebf668708df3478a0ef6201d2850b5cc708a6e4c6111f85e4c768150"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/preview-final-server.log",
+        "bytes": 92,
+        "sha256": "b171c01b46732971482bd3791d40374db7f2d3640e84b925a827d1112b93c59f"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/preview-locator-corrected-search-qa-v02.json",
+        "bytes": 1080,
+        "sha256": "19f9328af3aedc3714f90b5365b01186338e30b0dce3715a38e9777a21557b55"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/preview-locator-corrected-server.log",
+        "bytes": 92,
+        "sha256": "7a0c5b18774e4ac21fe3901ad9c31a24d1e808fe4cb532c993ff5581639ff331"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/preview-startup-failure-and-recovery-v01.json",
+        "bytes": 495,
+        "sha256": "c5ffb557fb9cd39559e68794ba976807477dd274acfae42fe40aa5ddffd93709"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/prior-699-record-canonical-sha256.json",
+        "bytes": 82933,
+        "sha256": "2f0cfc508f0de6ab62a4b0dc66a53ea7cc6a6627a8fac86beb53e4d5b4f45b23"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/progress-delta-from-v14-v01.json",
+        "bytes": 1003,
+        "sha256": "ff3004df298012f16525d42d7fab5cd6aaa8f3e8adf0b658487852c709c0b487"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/regenerate-and-gate.py",
+        "bytes": 2687,
+        "sha256": "a02531001b04f0458fc87b83e313363657674db068723eb1cf35f59bb58ba142"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/run-final-closure-pipelines-v02.py",
+        "bytes": 4082,
+        "sha256": "68133453fd13c3f6628423be2e2c812332de1d27b4c18ba8495946a490fe55dd"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/run-final-closure-pipelines.py",
+        "bytes": 4051,
+        "sha256": "0e43255d144fc08574e8ab235c9d0291c96ac7d196e6aba23c6af0aef2db9a58"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/save-qa-and-capacity.py",
+        "bytes": 8860,
+        "sha256": "66362352e8529f4b030b8e0e475c84b163c195bbca7ea091118285c4eb0b499a"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/saved-statements-gap-keyword-pages-v01.json",
+        "bytes": 696277,
+        "sha256": "cf55ad7dde43f136fffd7ddb9979474d2669dcb7cf2334075032915eebe47130"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/sec-archive-acquisition-probe-v01.json",
+        "bytes": 336,
+        "sha256": "4fb74d3949aff691444538b7f10a997be91610a22fefd10b56096a79eef6a2c6"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/siemens-annual-statement-and-business-pages-v02.json",
+        "bytes": 85826,
+        "sha256": "e6a6e3726ac62806c68fed73d03683f4781862d4da26d3a4d1b6503ac9951c0f"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/siemens-fy25-original.pdf",
+        "bytes": 5269788,
+        "sha256": "560907dc6a71f9e1de800038b6f0bfe95d5e2ad2cb5be3993c00ccb138fe9a83"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/siemens-government-register-native-acquisition-v01.json",
+        "bytes": 1057,
+        "sha256": "5dcc9447f8cb71f790e783813728f64d7db2b808dca686313ad6b968d5f8f918"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/siemens-physical120.png",
+        "bytes": 88535,
+        "sha256": "9a8537adca3faf09b357bd7258c3e99a9e2b570b008a870fa7ef9e3f56fd8a47"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/siemens-physical4.png",
+        "bytes": 164036,
+        "sha256": "4d6de46885084c30462ef6fb5c45d95b0ecc1f69c0cf21891d54303183946130"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/siemens-physical48.png",
+        "bytes": 215032,
+        "sha256": "8bb0177faab725c3a0e7cf38ef0edcea306398bba3f2de31b76e14587b5362c2"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/siemens-physical5.png",
+        "bytes": 128935,
+        "sha256": "3c5c3e7adb44c307875790778e70221913d0bc829c857542349a8f70b0f55f32"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/siemens-system-tls-acquisition-v02.json",
+        "bytes": 286,
+        "sha256": "a720df3f13616d3b3e281164ee7c57254b70eb18e13fed936175921aec260097"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/source-file-sha256-v30.json",
+        "bytes": 123258,
+        "sha256": "4545222ae4f8c55e79cfe577b12edaa0fdf8e5669cce92e821581a4f80c115c4"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/standard-build-once.py",
+        "bytes": 1912,
+        "sha256": "07e9b61da7a9a68114ec7e6b8d059700cb1f769ed63816adfd687279ed4d65ef"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/start-state-verified-v01.json",
+        "bytes": 611,
+        "sha256": "e9608abcad2efdd0a25261fa2969bb53b804975bdaf9f979057a94344088f18d"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/starting-financial-gaps-v01.json",
+        "bytes": 95969,
+        "sha256": "3c71e09bfb46d6e8d42ddf283c8707ac4f110b84e0f8ea1002316f4bd773219a"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/update-closure-tests.py",
+        "bytes": 5194,
+        "sha256": "91832d613797c9e6c8ee61cfddf4465f4ef50ee3b7c8625ac9ab36e05557a9c9"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/v15edinetCompanies.json",
+        "bytes": 1791,
+        "sha256": "aebfc169ef3100928c88bd124aa61e647695f9c16b9dad0fe42c4707b8197321"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/v15proofFinal.json",
+        "bytes": 27648,
+        "sha256": "44484a24533f47d6ed2e2a24620e5f294b6295f008368b4640bbe7104ee7f7ac"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/v15web10.json",
+        "bytes": 11596,
+        "sha256": "ab1352410e5e332c5db3fe343eda9fb268edbbc946f0286189808846a756d416"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/v15web11.json",
+        "bytes": 2460,
+        "sha256": "5b00ac4932198536cfa5fa74c6587edc401a0be2dd61a354752c8889e583ffe1"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/v15web5.json",
+        "bytes": 29451,
+        "sha256": "18ff8f343bd5303184dfb45d860ec7e9a6b64a33f873af980b15b5ad81b19288"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/v15web6.json",
+        "bytes": 29801,
+        "sha256": "82c71ee9b118d2191478a0bca1b7d05dcbc1da3679915a929b027241d25e5b45"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/v15web7.json",
+        "bytes": 31487,
+        "sha256": "8a8903557858988c99dec1824c1bbf0947456436ba7d68a0bf02da6a61e3e098"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/v15web8.json",
+        "bytes": 24242,
+        "sha256": "8670084c7bcd144eb7bbb8e9e4eb8672daf168a8b7f50fc5d78b3ccca971e52e"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/v15web9.json",
+        "bytes": 30441,
+        "sha256": "c01015731b70ac0768d637c7276aa07af4deb2cd2853cd2d6fa068f4c0081554"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/atlas-final.log",
+        "bytes": 98,
+        "sha256": "6abf9c1d1054088fd58c446c546617858d49396ae86b3fb26e6612f906bd3ca7"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/capture-final-input.log",
+        "bytes": 163,
+        "sha256": "d0af2474b815c435ea81609fdfe9f5ac59288a7ab1d6d4ffd5d0fce9c320f1f5"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/chart-final.log",
+        "bytes": 92,
+        "sha256": "5747a88496818564b92bd74eed80437d9d3d1b3d902c68356bccb168df194f65"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/compare-final.log",
+        "bytes": 355,
+        "sha256": "4c3d5fbb22d7f8735d4a8239422ddc3076959949902d9b40f67dfa07aebaee06"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/compare-source.log",
+        "bytes": 355,
+        "sha256": "4c3d5fbb22d7f8735d4a8239422ddc3076959949902d9b40f67dfa07aebaee06"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/coverage-final.log",
+        "bytes": 50,
+        "sha256": "97e0c4ab6d3c07dac035f42993ddfe4b3adfcf956b21db39157d4653dfdd1d47"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/coverage-generate.log",
+        "bytes": 50,
+        "sha256": "97e0c4ab6d3c07dac035f42993ddfe4b3adfcf956b21db39157d4653dfdd1d47"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/diff-check-before-final-build.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/environment.json",
+        "bytes": 1216,
+        "sha256": "00f9023650f8a5b9ca9c0fd5e6c312a6f34006f0b25e9b108a9408a0bd153af4"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/evidence-coverage-final.log",
+        "bytes": 405,
+        "sha256": "1be79509d0b1fcdac2419c3997605d8760285690c7438c3e0755f723ed6d16e8"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/evidence-coverage-generate.log",
+        "bytes": 405,
+        "sha256": "1be79509d0b1fcdac2419c3997605d8760285690c7438c3e0755f723ed6d16e8"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/final-gate-input.json",
+        "bytes": 8722,
+        "sha256": "1e1a80e7443fd065746993ced13aed9df13752a3ad75551de48e81c2f4120653"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/final-input.json",
+        "bytes": 68667,
+        "sha256": "d2ac4bf770f628b38ee000a09f48eeec35e8be7d208f22a82d1368cd345fea0d"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/financial-final.log",
+        "bytes": 759,
+        "sha256": "223b4ed41dcc49ef7376a5e3abf6ae948ceaa565d2f7026df195861669933a39"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/financial-quality-final.log",
+        "bytes": 624,
+        "sha256": "cf75003f4e850fbad126a009b40df4d03cd134413bf15757ea7428da37426f9d"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/financial-quality-generate.log",
+        "bytes": 624,
+        "sha256": "cf75003f4e850fbad126a009b40df4d03cd134413bf15757ea7428da37426f9d"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/financial-source.log",
+        "bytes": 759,
+        "sha256": "09382c97abd5ad22d56c92a381b13828e6dfdd8ae1c408bbf3dc5bb83657d53d"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/fixture-final-capture.log",
+        "bytes": 28,
+        "sha256": "8e1e98f42c7b9931f989a9a5a8d2708a813e2af65bb82dfc8a0e1b3663d260df"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/formal-validate-final.log",
+        "bytes": 11095,
+        "sha256": "0f5aba572324cc6e690ac7a9f7641dfae95b38e7defd72e70537fc1810d96bfe"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/formal-validate-review-final.log",
+        "bytes": 11149,
+        "sha256": "b1d062778f286afd7d6345299a9d68c6d716ba0c4edc478caf924b5462de83de"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/formal-validate.log",
+        "bytes": 11097,
+        "sha256": "f9de5233ceebdb69851b6341cdfb20fd3bfbe9495c39c23ae42bea2abd23f354"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-astro.log",
+        "bytes": 32716,
+        "sha256": "c18b6d459484af55a73ac8d17dfacc8ecc9340e9c4144c9a29fe7f0fdf987b55"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-capture.log",
+        "bytes": 412,
+        "sha256": "a7992e0d5f905301ebd5ee73d620eb32ce5e10858546e27880760ac79c44f804"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-compare-dist.log",
+        "bytes": 2394,
+        "sha256": "bccbf56e57b48dce028aba3f741116d9e8192af7e336f4fdd647f799e21d7c92"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-expansion-compare-dist.log",
+        "bytes": 647,
+        "sha256": "dd016dfe9b03f3e013b1f109d45912329eb160c57396e00fef2e0b10cda1bf7f"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-financial-dist.log",
+        "bytes": 930,
+        "sha256": "270280c244cd7935885c9fe0b3ab728d8fd311d6e9252f4500b431a1f01304ff"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-japanese-dist.log",
+        "bytes": 1154,
+        "sha256": "8f414d2d802f3ca48476055e160feede0af7bd5a2c5493836ac8868ac8178a61"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-map.json",
+        "bytes": 242705,
+        "sha256": "a1424c7c72fcd9bc7d7f7b5ebd9727dae984e7cf4bcee5d6dfa5c2ef83d92381"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-pagefind-fragments.json",
+        "bytes": 5071630,
+        "sha256": "5eebd226dcb72a5b9c8f74139951a7fdbe8d6c6e727fbf1bb210a8c96f68f9f7"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-pagefind.log",
+        "bytes": 18890,
+        "sha256": "d15b0dca90848f9b63ddeef069f4205263ad2e5f57cdcdba22807f7a3217b24b"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-search-dist.log",
+        "bytes": 317,
+        "sha256": "04ed08e4a5965e523ca68ddb4f2ed45f884dc264415c44dcfb74e9084506d3c2"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-stages.json",
+        "bytes": 478,
+        "sha256": "3e2ff9164a6685b3034439d662a5fa1121148b0f14c2ed5ac8ce78ea078ad34a"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-astro.log",
+        "bytes": 32791,
+        "sha256": "063eb51f73d8265a08212442894ab85289ef3b7b0457b4723c52d6cbe92bff3c"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-capture.log",
+        "bytes": 412,
+        "sha256": "d9fc6cbec96c297d0dd8df521ec3ccb1388936c5008d507256dd4622ac5cd602"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-compare-dist.log",
+        "bytes": 2394,
+        "sha256": "2da29c4a230438a2ae683c86d963a095beebc58a5d33f75c7c52a859a1125183"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-expansion-compare-dist.log",
+        "bytes": 647,
+        "sha256": "dd016dfe9b03f3e013b1f109d45912329eb160c57396e00fef2e0b10cda1bf7f"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-financial-dist.log",
+        "bytes": 930,
+        "sha256": "3b1e8ccde26945d49b116c563bf7503c02d362a75a694c014ad87b5beaba8a45"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-japanese-dist.log",
+        "bytes": 1154,
+        "sha256": "8f414d2d802f3ca48476055e160feede0af7bd5a2c5493836ac8868ac8178a61"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-map.json",
+        "bytes": 242705,
+        "sha256": "a354524cafbd7cd6f917ed2832a9df72fadaee9b3c300167514f399bddf98359"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-pagefind-fragments.json",
+        "bytes": 5071630,
+        "sha256": "5eebd226dcb72a5b9c8f74139951a7fdbe8d6c6e727fbf1bb210a8c96f68f9f7"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-pagefind.log",
+        "bytes": 18890,
+        "sha256": "05a55e359fd5761a13605501bf1d4523ae984cab8ad0a29e44db0905b015a216"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-search-dist.log",
+        "bytes": 317,
+        "sha256": "04ed08e4a5965e523ca68ddb4f2ed45f884dc264415c44dcfb74e9084506d3c2"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-stages.json",
+        "bytes": 478,
+        "sha256": "773e476bec58ff6d3e531a46aaef123071a782da1545b71778d20c492e53d720"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/search-final.log",
+        "bytes": 181,
+        "sha256": "70d7acc29647f38d36969a993d767bba3535a1ae981bc43ebed9d74c5d59316e"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/standard-build-attempt-1-status.json",
+        "bytes": 360,
+        "sha256": "93dac359973111aab4e3d68d26778cff5c07dcd4707dc3be4adbd44224fe1cd2"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/standard-build-attempt-1.log",
+        "bytes": 52339,
+        "sha256": "b6d3787f2a8d1403fee7aa6e61aa0c820de300f2c04b5ab94aa518f6560c2218"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/triage-final.log",
+        "bytes": 73,
+        "sha256": "ee012a0472a007abd82e09b5fbb584278ad647b8e573fbd7eebeb4e3eaccd6f3"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v01/triage-refresh.log",
+        "bytes": 73,
+        "sha256": "ee012a0472a007abd82e09b5fbb584278ad647b8e573fbd7eebeb4e3eaccd6f3"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/capture-final-input.log",
+        "bytes": 163,
+        "sha256": "33792bbe36ed9e87677bcae0d8271a832f196eaad8e4a2127d8c30bd6ae1d9bc"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/coverage-generate.log",
+        "bytes": 50,
+        "sha256": "97e0c4ab6d3c07dac035f42993ddfe4b3adfcf956b21db39157d4653dfdd1d47"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/diff-check-before-final-build.log",
+        "bytes": 0,
+        "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/environment.json",
+        "bytes": 1216,
+        "sha256": "d385b7116ead0fd70206f4703980c9db1b3bd7517bbb939d73b2bc0341ddaf1e"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/evidence-generate.log",
+        "bytes": 405,
+        "sha256": "1be79509d0b1fcdac2419c3997605d8760285690c7438c3e0755f723ed6d16e8"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/final-gate-input.json",
+        "bytes": 8722,
+        "sha256": "1c34e1e5d6952f9f92397d023e9aef556940151d717588d44c33f8da31c4dfe5"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/final-input.json",
+        "bytes": 68667,
+        "sha256": "d394f5676e445c287a545bd0f400b02fe2e41c320a49cb4d38604d202abf53c7"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/financial-focused.log",
+        "bytes": 759,
+        "sha256": "15fb6c13847bcb7356ad142c225a9590d4d1a376c1f4ddd50ea5c2a778d3ced7"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/formal-validate.log",
+        "bytes": 11097,
+        "sha256": "2b863731564448bc9c8cf2a1cd81ab5bee7387df76da3bf147c5c352ec29eded"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-astro.log",
+        "bytes": 32788,
+        "sha256": "c57878988eda2c57cf648f192ffdcb7d16f84f9d771276da059674eb877517b1"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-capture.log",
+        "bytes": 412,
+        "sha256": "f16559a0629502bb36002148b4315e73941e6dcb0e720839282dd115e34f9e18"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-compare-dist.log",
+        "bytes": 2395,
+        "sha256": "fb7b407d296aa3fe747d595c365c12ba708bd3837e8caf625911755e474e962a"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-expansion-compare-dist.log",
+        "bytes": 647,
+        "sha256": "dd016dfe9b03f3e013b1f109d45912329eb160c57396e00fef2e0b10cda1bf7f"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-financial-dist.log",
+        "bytes": 930,
+        "sha256": "e59a25551f5e0f7cdcb345bbc8c47e7a06865d23fd8d3dada114c7001ac703e7"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-japanese-dist.log",
+        "bytes": 1154,
+        "sha256": "8f414d2d802f3ca48476055e160feede0af7bd5a2c5493836ac8868ac8178a61"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-map.json",
+        "bytes": 242705,
+        "sha256": "38bcf76e081f3306608f8ce52499fdc200cfcad4d21cec25b85111f8b4fe6e69"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-pagefind-fragments.json",
+        "bytes": 5071630,
+        "sha256": "5eebd226dcb72a5b9c8f74139951a7fdbe8d6c6e727fbf1bb210a8c96f68f9f7"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-pagefind.log",
+        "bytes": 18890,
+        "sha256": "05a55e359fd5761a13605501bf1d4523ae984cab8ad0a29e44db0905b015a216"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-search-dist.log",
+        "bytes": 317,
+        "sha256": "04ed08e4a5965e523ca68ddb4f2ed45f884dc264415c44dcfb74e9084506d3c2"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-1-stages.json",
+        "bytes": 478,
+        "sha256": "e8e20be9a3a10a734bfc375bd8cf1f73c4c8b15e1b97e997046da9489eb03e12"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-astro.log",
+        "bytes": 32791,
+        "sha256": "bc00f0d25f4b9912d429a99c2689933f02b1c052a999554f10465ac06681e4d6"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-capture.log",
+        "bytes": 412,
+        "sha256": "814d9c6c43626b58c8f966829d3ad67d61fd1d32d3d5a5535ca5420edba0c6b1"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-compare-dist.log",
+        "bytes": 2395,
+        "sha256": "959422adafa048c148635f0b8ce5db40ec9d1539c2d1c742139f261f4db41e9c"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-expansion-compare-dist.log",
+        "bytes": 647,
+        "sha256": "dd016dfe9b03f3e013b1f109d45912329eb160c57396e00fef2e0b10cda1bf7f"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-financial-dist.log",
+        "bytes": 930,
+        "sha256": "19e65a1a7d76b89f1c5b4b81f456513ebb6e5c4f3d6981c052eca471a3642a7e"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-japanese-dist.log",
+        "bytes": 1154,
+        "sha256": "8f414d2d802f3ca48476055e160feede0af7bd5a2c5493836ac8868ac8178a61"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-map.json",
+        "bytes": 242705,
+        "sha256": "79bd9aa73dd24558367a07c9834bf1202d2547cdf9ea30be808d2a730d0226c4"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-pagefind-fragments.json",
+        "bytes": 5071630,
+        "sha256": "5eebd226dcb72a5b9c8f74139951a7fdbe8d6c6e727fbf1bb210a8c96f68f9f7"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-pagefind.log",
+        "bytes": 18890,
+        "sha256": "d2a40fdbe6206885eaf7188e0f66aae2c9ebe8eb1a9a65b299cf2e0539ecfc2d"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-search-dist.log",
+        "bytes": 317,
+        "sha256": "04ed08e4a5965e523ca68ddb4f2ed45f884dc264415c44dcfb74e9084506d3c2"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/pipeline-2-stages.json",
+        "bytes": 478,
+        "sha256": "13e70cc41535f865b715426b20716080387d7f217057b47ee574b186c049a65d"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/quality-generate.log",
+        "bytes": 624,
+        "sha256": "cf75003f4e850fbad126a009b40df4d03cd134413bf15757ea7428da37426f9d"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/validation-v02/triage-generate.log",
+        "bytes": 73,
+        "sha256": "ee012a0472a007abd82e09b5fbb584278ad647b8e573fbd7eebeb4e3eaccd6f3"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/verify-final-pair-and-limited-differences-v02.py",
+        "bytes": 7937,
+        "sha256": "00fa687ec27c224739338304f7400637a71acc7852f9b1c56249255ca82862a2"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/verify-final-pair-and-limited-differences.py",
+        "bytes": 7098,
+        "sha256": "9cccf05f0b2d614e1fb5891e3323f29e0ba75a6228015b2fe27350804308c3b9"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/verify-preview-raw-v02.py",
+        "bytes": 1559,
+        "sha256": "b99213c2acd7cb80a0d1745ce46592434b19bf0cd03b7f03be4e1cdac60eb2a3"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/verify-preview-raw.py",
+        "bytes": 1546,
+        "sha256": "179a338f56477558ab1f42bc21930ca4f2443a2c81b406b5c60ccb20877bea41"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/web-initial-research-1.json",
+        "bytes": 29972,
+        "sha256": "e56de9360604da154526712b20cdeebfae0c817f1b8793bea13e19cca2713ff7"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/web-initial-research-2.json",
+        "bytes": 31677,
+        "sha256": "b19a3a53ecc682211ac664aaae66c739eb7d7b7e3bb8c968ee7e29e0260600df"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/web-initial-research-3.json",
+        "bytes": 29410,
+        "sha256": "d2703f555090b9668f2525b3802f5087cf63c811c84a47500ee619a280d3fd54"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/web-initial-research-4.json",
+        "bytes": 28337,
+        "sha256": "97e9e8c88ab50417b451be32a49c9aedaeb522dc6a304a9ccc34cbd46395abdb"
+      },
+      {
+        "path": "continuation-v01/cohort-22-remaining-finance/write-final-review-and-manifest.py",
+        "bytes": 19236,
+        "sha256": "8f8c47c962ab98af4ef94bf220c46b43fc92fae30c29b5143e6e1adfd8af49f1"
+      },
+      {
+        "path": "continuation-v01/company-acquisition-and-registration-ledger-v23.json",
+        "bytes": 648246,
+        "sha256": "4b44333b54b715fed2bb6d310bee4465d554546378d3f513345d80530d5e6ac7"
+      },
+      {
+        "path": "continuation-v01/source-catalogue-v29.json",
+        "bytes": 1083623,
+        "sha256": "33a40de2c4314f78724c4a9b5e131953ea97e18ee2339a6a7cdaf7dd1ff235ca"
+      }
+    ],
+    "privateCheckpointIndex": "continuation-v01/evidence-index-checkpoint016-raw-v01.json",
+    "previousBuildBeforeSourceLocatorCorrection": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "lockfileSha256": "68bccf4cd414b45c7f99b582c6eb46457afd002087e70994ca2e085838997f4b",
+      "inputCount": 591,
+      "inputDigest": "2fb4896dcab5ea58442734382083842ed3e3871642a4e360ec306ee70f178052",
+      "finalInput": "continuation-v01/cohort-22-remaining-finance/validation-v01/final-input.json",
+      "gateInputDigest": "e41ff3e28040cb677d65f0acbf24e101559f39e11c96bed474618d23d08ce89b",
+      "standardBuild": "One real npm run build attempt, Astro success thenPagefind output mod.rs422 PermissionDenied exit101; not passed and no blind standard rerun.",
+      "successfulKind": "Two separate final clean pipelines with Pagefind output directories precreated after Astro; NOT standard npm run build twice success.",
+      "maps": [
+        "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-1-map.json",
+        "continuation-v01/cohort-22-remaining-finance/validation-v01/pipeline-2-map.json"
+      ],
+      "linuxStandardValidation": "not run; required before publication"
+    },
+    "sourceLocatorCorrection": {
+      "recordedAtJst": "2026-12-03T06:54:53.051235+09:00",
+      "authoritativeAdoptionEvidence": "continuation-v01/cohort-22-remaining-finance/adopted-14-quarter-records-v02.json",
+      "oldAdoptionEvidenceRetained": "continuation-v01/cohort-22-remaining-finance/adopted-14-quarter-records-v01.json",
+      "before": "Consolidated Statements of Income",
+      "after": "CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS",
+      "recordCount": 7,
+      "onlyChangedProductInput": "src/data/atlas-expansion-v01.json",
+      "moneyDatesAndSourcesUnchanged": true,
+      "finalInputDigest": "73f6e52fb6ad39fc530ab8577e70a0c08da353b830331a36b437d598e42f8404",
+      "correctedCleanPipelines": 2,
+      "kind": "Pagefind output directories precreated; NOT standardbuild success",
+      "all410Html14Common201Compare200DetailsRawUnchangedVsBeforeCorrection": true,
+      "all205UrlsAndDecodedContentsUnchanged": true,
+      "newFinalHttpRawMatches": 672,
+      "actualFinalEnglishJapaneseSearch": "preview-locator-corrected-search-qa-v02.json",
+      "fullScopedQaInheritedOnlyOnExactHtmlJsCss": "preview-final-browser-qa-v01.json",
+      "previousPairWasNotRewritten": true
+    }
   }
 }

@@ -74,14 +74,14 @@
   {
     "companyId": "aehr-test",
     "disclosureCadence": "quarterly",
-    "actualQuarterCount": 2,
+    "actualQuarterCount": 9,
     "targetQuarterCount": 6,
     "latestPeriodLabel": "FY2027 Q1",
     "latestEndDate": "2026-09-25",
     "coverageStatus": "partial-quarterly",
-    "blockerReason": "FY2026 Q1とFY2027 Q1の実在2四半期を収録。決算期変更の移行1か月を除外し、間の四半期開始日・比較範囲の接続資料が不足するため連続6期は未完備。Q4列の終了日だけで開始日を推測しない。",
+    "blockerReason": "9四半期・年次2件を収録。FY2025 Q1～FY2026 Q4には連続8期があるが、最新6四半期の間に2026年5月30日～6月26日の28日間の移行期がある。後続比較列で両指標の開始日を確認し旧保留を解消。移行期を四半期へ偽装せず、現行の最新6期連続判定はpartialを維持。",
     "officialSourceUrl": "https://www.aehr.com/2026/11/aehr-test-systems-reports-record-first-quarter-fiscal-2027-revenue-of-33-0-million-raises-full-year-revenue-outlook-to-150-million-triple-fiscal-2026-revenue/",
-    "checkedAt": "2026-12-02"
+    "checkedAt": "2026-12-03"
   },
   {
     "companyId": "air-liquide",
@@ -1633,15 +1633,15 @@
   },
   {
     "companyId": "nova",
-    "disclosureCadence": "needs-review",
-    "actualQuarterCount": 0,
+    "disclosureCadence": "quarterly",
+    "actualQuarterCount": 7,
     "targetQuarterCount": 6,
-    "latestPeriodLabel": null,
-    "latestEndDate": null,
-    "coverageStatus": "needs-review",
-    "blockerReason": "公式SEC XBRLで年次値を確認。単独四半期の同期間・同範囲の標準タグが揃わず、未タグ付けの決算資料と残る四半期原表の接続は別途確認が必要。非開示とは断定しない。",
-    "officialSourceUrl": "https://data.sec.gov/api/xbrl/companyfacts/CIK0001109345.json",
-    "checkedAt": "2026-12-02"
+    "latestPeriodLabel": "2026 Q3",
+    "latestEndDate": "2026-09-30",
+    "coverageStatus": "complete-six-quarters",
+    "blockerReason": null,
+    "officialSourceUrl": "https://www.novami.com/wp-content/uploads/2026/11/nova-q3-2026-financial-results-20261105.pdf",
+    "checkedAt": "2026-12-03"
   },
   {
     "companyId": "novanta",

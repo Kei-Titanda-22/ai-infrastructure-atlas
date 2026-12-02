@@ -27,7 +27,12 @@ for(const company of data.companies){
     assert.ok(source.url.startsWith('https://'));
     assert.ok(claim.locator.page && claim.locator.heading && claim.locator.quotedLabel);
     assert.match(claim.originalSha256,/^[a-f0-9]{64}$/);
-    assert.ok(claim.originalPath.startsWith('sources/'));
+    const newNativePaths = new Set([
+      'continuation-v01/cohort-22-remaining-finance/native-originals/nova/2026-q3-release-v30/original.pdf',
+      'continuation-v01/cohort-22-remaining-finance/siemens-fy25-original.pdf',
+    ]);
+    assert.ok(claim.originalPath.startsWith('sources/') || newNativePaths.has(claim.originalPath));
+    assert.ok(!claim.originalPath.split('/').some(part=>part==='..') && !claim.originalPath.startsWith('/'), 'private references stay within the evidence root');
     assert.ok(claim.asOf<=data.researchCutoffJst.slice(0,10));
     assert.ok(claim.checkedAt>=source.retrievedAt.slice(0,10));
     assert.ok(!/人間レビュー済|human-reviewed|調査完了/.test(claim.statement));

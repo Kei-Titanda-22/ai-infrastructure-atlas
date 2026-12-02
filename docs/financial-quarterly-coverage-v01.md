@@ -1,15 +1,15 @@
 # Financial quarterly coverage v0.1
 
-- Checked at: 2026-12-02
+- Checked at: 2026-12-03
 - Registry companies: 200
 - Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
-- Complete six quarters: 175
+- Complete six quarters: 176
 - Partial quarterly (fewer than six, or gaps in latest six): 3
 - Awaiting next reported quarter: 0
 - Semiannual only: 0
 - Annual only: 0
 - Private/no quarterly disclosure: 0
-- Needs review: 22
+- Needs review: 21
 
 ## Companies covered by the original six-record contract or the contiguous expansion successor
 
@@ -134,6 +134,7 @@
 - nikon
 - nitto-denko
 - nlight
+- nova
 - novanta
 - nvent
 - nvidia
@@ -199,7 +200,7 @@
 | adeka | needs-review | 0 / 6 | — (—) | needs-review | 公式の2026年3月期有価証券報告書と前期比較列で連結年次2件を確認。単独四半期の原表・同年度累計差分の両端と改訂系列は未確定。年次を四半期へ配分せず、2026年の最新半期・四半期まで確認済みとは扱わない。 | [official](https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100YBCU) |
 | advanced-energy | quarterly | 6 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://ir.advancedenergy.com/media/document/dc4d55ca-c479-4834-a80e-73ab58172447/assets/AEIS_2026_Q3_Earnings_Press_Release.pdf?disposition=inline) |
 | advantest | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.advantest.com/document/ja/investors/ir-library/result/J_FR_FY2026_2Q.pdf) |
-| aehr-test | quarterly | 2 / 6 | FY2027 Q1 (2026-09-25) | partial-quarterly | FY2026 Q1とFY2027 Q1の実在2四半期を収録。決算期変更の移行1か月を除外し、間の四半期開始日・比較範囲の接続資料が不足するため連続6期は未完備。Q4列の終了日だけで開始日を推測しない。 | [official](https://www.aehr.com/2026/11/aehr-test-systems-reports-record-first-quarter-fiscal-2027-revenue-of-33-0-million-raises-full-year-revenue-outlook-to-150-million-triple-fiscal-2026-revenue/) |
+| aehr-test | quarterly | 9 / 6 | FY2027 Q1 (2026-09-25) | partial-quarterly | 9四半期・年次2件を収録。FY2025 Q1～FY2026 Q4には連続8期があるが、最新6四半期の間に2026年5月30日～6月26日の28日間の移行期がある。後続比較列で両指標の開始日を確認し旧保留を解消。移行期を四半期へ偽装せず、現行の最新6期連続判定はpartialを維持。 | [official](https://www.aehr.com/2026/11/aehr-test-systems-reports-record-first-quarter-fiscal-2027-revenue-of-33-0-million-raises-full-year-revenue-outlook-to-150-million-triple-fiscal-2026-revenue/) |
 | air-liquide | needs-review | 0 / 6 | — (—) | needs-review | 2026-10-29公表のQ3プレスリリース・活動報告は四半期売上高を開示。確認した半期・年次利益資料から同じ単独四半期の未調整営業利益、または同一定義の9か月累計営業利益を構成できていない。半期利益の按分は行わない。 | [official](https://www.airliquide.com/sites/airliquide.com/files/2026-02/air-liquide-pr-fy-2025-with-record-performance-and-confident-in-its-transformation-dynamic-air-liquide-confirms-its-growth-outlook.pdf) |
 | air-products | quarterly | 6 / 6 | Q end 2026-09-30 (2026-09-30) | complete-six-quarters | — | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0000002969.json) |
 | aixtron | quarterly | 6 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.aixtron.com/investoren/publikationen/2026/englisch/Quarterly%20Group%20Statement%20Q3-2026.pdf) |
@@ -329,7 +330,7 @@
 | nitto-denko | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://pdf.irpocket.com/C6988/xoA3/f6yw/HxgL/axdO.pdf) |
 | nlight | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://s23.q4cdn.com/868502988/files/content_files/Q3-26-Earnings-Release-FINAL.pdf) |
 | nokia | needs-review | 0 / 6 | — (—) | needs-review | 公式SEC XBRLで年次値を確認。単独四半期の同期間・同範囲の標準タグが揃わず、未タグ付けの決算資料と残る四半期原表の接続は別途確認が必要。非開示とは断定しない。 | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0000924613.json) |
-| nova | needs-review | 0 / 6 | — (—) | needs-review | 公式SEC XBRLで年次値を確認。単独四半期の同期間・同範囲の標準タグが揃わず、未タグ付けの決算資料と残る四半期原表の接続は別途確認が必要。非開示とは断定しない。 | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0001109345.json) |
+| nova | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.novami.com/wp-content/uploads/2026/11/nova-q3-2026-financial-results-20261105.pdf) |
 | novanta | quarterly | 6 / 6 | Q end 2026-10-02 (2026-10-02) | complete-six-quarters | — | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0001076930.json) |
 | nvent | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/1720635/000162828026068391/q32026nvtpressrelease.htm) |
 | nvidia | quarterly | 7 / 6 | Q3 FY2027 (2026-10-25) | complete-six-quarters | — | [official](https://investor.nvidia.com/news/press-release-details/2026/NVIDIA-Announces-Financial-Results-for-Third-Quarter-Fiscal-2027/default.aspx) |
