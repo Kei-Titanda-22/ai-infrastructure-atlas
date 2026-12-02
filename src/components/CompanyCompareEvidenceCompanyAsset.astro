@@ -118,7 +118,7 @@ const companyContext = {
   </template>
 
   <template data-company-slot="company-identity" data-company-label={companyContext.name} data-has-content="true">
-    {company.expansionRegistration && <p class="evidence-missing">企業情報・確認済み財務に対応。事業評価の根拠は未収録です。</p>}
+    {company.expansionRegistration && <p class="evidence-missing">{company.expansionEvidencePrepared ? '一次資料の事実とAtlasのAI整理を準備済み。人間レビューは未実施です。' : '企業情報・確認済み財務に対応。事業評価の根拠は未収録です。'}</p>}
     <div class="evidence-company-context"><span data-company-order-label>--</span><strong aria-label={companyContext.accessibleName}>{companyContext.primaryName}{companyContext.secondaryName && <small>{companyContext.secondaryName}</small>}</strong><span class="evidence-company-context-meta">{company.identity.ticker || '非上場'} · {companyContext.country}</span></div>
     <div class="evidence-identity">
       <span>{company.identity.ticker || '非上場'} · {companyContext.country}</span>
@@ -176,7 +176,7 @@ const companyContext = {
               markerLabel: markerSourceNumbers.join(', '),
             };
           });
-          const productPortfolioSummary = dimensionId === 'key-products'
+          const productPortfolioSummary = dimensionId === 'key-products' && !company.expansionRegistration
             ? resolveCompanyCompareProductPortfolioSummary(
                 company.identity.id,
                 new Set(section.claims.map(entry => entry.claim.id)),
@@ -223,7 +223,8 @@ const companyContext = {
                   sources={entry.sources}
                   sourceNumberById={sourceNumberById}
                   compact
-                  suppressTypeLabel
+                  suppressTypeLabel={!company.expansionRegistration}
+                  verificationPresentation={company.expansionRegistration ? { short: 'AI確認・未レビュー', full: '一次資料をAIが確認・人間レビュー未実施' } : undefined}
                   displayTitle={usesClaimBackedPositionProjection
                     ? '半導体製造'
                     : isProductPortfolioSummary
@@ -241,6 +242,7 @@ const companyContext = {
                     { label: '主張区分', value: entry.claim.claimType },
                     { label: '最終検証', value: entry.claim.lastVerified ?? '未記録' },
                     { label: '対象範囲', value: '企業全体' },
+                    ...(company.expansionRegistration ? [{ label: '事実確認', value: 'AIによる原文確認' }, { label: '人間レビュー', value: '未実施' }] : []),
                   ]}
                 />
                 {usesClaimBackedPositionProjection && <dl class="evidence-relation-meta" data-expanded-only>

@@ -1,3 +1,4 @@
+import './test-atlas-expansion-evidence-v01.mjs';
 import { compareSelectionCountryLabel } from '../src/lib/company-compare-expansion.ts';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
@@ -8,7 +9,11 @@ import { validateCompanyCompareAssetManifest, resolveCompanyCompareAssetUrl } fr
 import { rawSha, restoreLegacyCompareShell } from './lib/company-compare-expansion-contract.mjs';
 const read = async path => JSON.parse(await readFile(new URL('../'+path, import.meta.url), 'utf8'));
 const registry = await read('src/data/atlas-expansion-v01.json');
-const fixture = await read('scripts/fixtures/company-compare-expansion-v01.json');
+const previousFixture = await read('scripts/fixtures/company-compare-expansion-v01.json');
+const fixture = await read('scripts/fixtures/company-compare-expansion-evidence-v01.json');
+const preparations = await read('src/data/atlas-expansion-evidence-v01.json');
+const preparedById = new Map(preparations.companies.map(c => [c.companyId,c]));
+assert.deepEqual(fixture.allowedChangedCompanyIds, preparations.companies.map(c => c.companyId), 'successor allowlist is the inspected preparation set');
 const size = await read('scripts/fixtures/company-compare-on-demand-size-v01.json');
 assert.deepEqual(fixture.legacyCompanyIds, evidenceCompareSupportedCompanyIds);
 assert.deepEqual(fixture.additionalCompanyIds, registry.registeredCompanyIds);
@@ -32,15 +37,24 @@ try {
   model = module.buildCompanyCompareEvidenceReadModel(identities, true);
   assert.equal(legacy.companies.length, 100);
   assert.equal(model.companies.length, 200);
-  assert.deepEqual(model.sourceNumberById, legacy.sourceNumberById, 'legacy numbered Claim sources unchanged');
+  for (const [id,number] of Object.entries(legacy.sourceNumberById)) assert.equal(model.sourceNumberById[id],number,'legacy numbered Claim sources unchanged');
   assert.deepEqual(model.companies.slice(0,100), legacy.companies, 'old 100 projections unchanged');
 } finally { await server.close(); }
 let periods = 0, financialCompanies = 0;
 for (const id of registry.registeredCompanyIds) {
   const company = model.companies.find(c => c.identity.id === id);
   assert.ok(company.expansionRegistration);
-  assert.ok(company.dimensions.every(d => d.claims.length === 0 && d.relations.length === 0 && d.missingState === 'not-collected'), id+': missing qualitative Evidence is explicit');
-  assert.equal(company.evidenceTrace.companyEvidenceBindingIds.length, 0);
+  const prepared = preparedById.get(id);
+  const claims = company.dimensions.flatMap(d=>d.claims);
+  assert.deepEqual(new Set(claims.map(e=>e.claim.id)),new Set(prepared?.claims.map(c=>c.id) || []),id+': only audited prepared IDs');
+  assert.ok(company.dimensions.every(d=>d.relations.length===0 && d.missingState==='not-collected'),id+': no inferred relation or complete coverage');
+  for(const entry of claims){
+    assert.equal(entry.claim.verificationStatus,'source-linked');
+    assert.ok(entry.bindings.length && entry.sources.length);
+    assert.equal(entry.bindings[0].support,entry.claim.claimType==='fact'?'supports':'context');
+    assert.ok(model.sourceNumberById[entry.sources[0].id]);
+  }
+  assert.equal(company.evidenceTrace.companyEvidenceBindingIds.length, prepared?.claims.length || 0);
   assert.equal(company.evidenceTrace.relationEvidenceBindingIds.length, 0);
   if (company.expandedFinancial.length) {
     financialCompanies++; periods+=company.expandedFinancial.length;
@@ -83,9 +97,11 @@ if (process.argv.includes('--dist')) {
   assert.deepEqual(Object.keys(fixture.sha256ByPath),paths,'successor freezes all 201 paths');
   assert.deepEqual((await readdir(root,{withFileTypes:true})).filter(e=>e.isDirectory()).map(e=>e.name).sort(),[...ids].sort());
   const rawSizes=[];
+  const changedComparedWithPrevious=[];
   for (const path of paths) {
     const bytes=await readFile(new URL(path,root));
     assert.equal(rawSha(bytes),fixture.sha256ByPath[path],path+': full raw SHA');
+    if(rawSha(bytes)!==previousFixture.sha256ByPath[path])changedComparedWithPrevious.push(path);
     if(path==='index.html')continue;
     assert.ok(bytes.length<=size.maximumCompanyAssetRawBytes,path+': raw capacity');
     assert.ok(gzipSync(bytes).length<=size.maximumCompanyAssetGzipBytes,path+': gzip capacity');
@@ -93,14 +109,17 @@ if (process.argv.includes('--dist')) {
     const id=path.split('/')[0];
     if(registry.registeredCompanyIds.includes(id)){
       const text=bytes.toString();
-      assert.ok(text.includes('事業評価の根拠は未収録'));
+      assert.ok(text.includes(preparedById.has(id) ? '人間レビューは未実施' : '事業評価の根拠は未収録'));
       assert.equal((text.match(/data-company-compare-asset/g)||[]).length,1);
       const table=text.match(/<tbody>([\s\S]*?)<\/tbody>/);
       const company=model.companies.find(c=>c.identity.id===id);
       assert.equal((table?.[1].match(/<tr\b/g)||[]).length,company.expandedFinancial.length,id+': all recorded periods');
-      assert.ok(!/data-claim-id=|data-relation-id=/.test(text),id+': no invented qualitative Claim');
+      assert.ok(!/data-relation-id=/.test(text),id+': no invented relation');
+      assert.deepEqual(new Set([...text.matchAll(/data-claim-id="([^"]+)"/g)].map(m=>m[1])),new Set(preparedById.get(id)?.claims.map(c=>c.id)||[]));
+      if(preparedById.has(id))assert.ok(text.includes('一次資料をAIが確認・人間レビュー未実施'));
     }
   }
+  assert.deepEqual(changedComparedWithPrevious.sort(), preparations.companies.map(c=>c.companyId+'/index.html').sort(), 'only prepared-company assets change; shell and all other assets exact');
   // Positive byte sizes: the four largest assets bound EVERY 1-4 company subset,
   // including old/new mixed selections, without 64 million redundant iterations.
   rawSizes.sort((a,b)=>b.bytes-a.bytes);
@@ -115,4 +134,4 @@ if (process.argv.includes('--dist')) {
   for(const company of data.companies) assert.doesNotThrow(()=>compareSelectionCountryLabel(company),company.id+': every selector country renders');
   console.log(JSON.stringify({compareSelectable:200,financialCompanies,periods,qualitativeEvidenceCompleteNew:0,assets:201,shellBytes:Buffer.byteLength(html),worstFour:worst,worstFourIds:rawSizes.slice(0,4).map(r=>r.path),diagnosticBytes:compare.length}));
 }
-console.log('Compare expansion: 200 selectable; 71 new financial-source projections / 537 periods; 29 explicit financial gaps; qualitative Evidence missing; old registry and four-company boundary preserved.');
+console.log(`Compare expansion: 200 selectable; 71 new financial-source projections / 537 periods; 29 explicit financial gaps; ${preparations.companies.length} source-linked qualitative preparations, human-reviewed0; old registry and four-company boundary preserved.`);

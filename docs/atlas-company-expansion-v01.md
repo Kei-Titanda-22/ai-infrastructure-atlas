@@ -2,7 +2,15 @@
 
 The research cutoff remains **2026-12-01 07:01:09 JST**. The selected additional-company set is 100; this branch does not yet complete a 200-company Atlas.
 
-## Current authoritative snapshot — Compare and annual cohort
+## Current authoritative snapshot — prepared Evidence cohort
+
+New source-linked preparations cover74/100 additions:74 product/business facts plus74 separately labelled Atlas analyses; human review remains0/100. They are connected to the selected company's Compare asset, with source/page/check date and missing dimensions retained. Legal identity fields are inherited from registration; exhaustive former-name/parent review is not claimed. See [the preparation contract](atlas-expansion-evidence-v01.md). Active manifest: `nineteenthEvidencePreparationCohort`.
+
+The corpus is now74 issuers/416 original documents/419,879,205B, including two new Nidec correction/status notices. No financial record changed:1,334 records/171 issuers,537 new periods across71 additions;26 original gaps and29 financial-unregistered companies remain. Emerson/Hitachi definition bridges and Nidec corrected-series connection are still held. Selection/ordered URLs/on-demand assets cover200; reviewed qualitative completion is separate.
+
+Only74 prepared-company Compare assets change relative to the preceding checkpoint. Shell, diagnostic Compare1,384,272B, all200 details, chart/shared assets and other127 Compare artifacts remain raw identical. Existing raw/gzip/cold-load limits and all old freezes are retained. Earlier QA is reused only where corresponding artifacts/scripts are unchanged. Final logs/maps and observed3-width Compare QA are recorded separately from the earlier50-company intermediate pipelines. No push/PR/publication.
+
+## Previous authoritative snapshot — Compare and annual cohort
 
 Current total:200 profiles /1,334 financial records across171 issuers. Additional100:537 periods (399quarterly/138annual) across71 issuers;29 identity-only.74 issuers have414 saved originals. All200 are selectable in Compare with ordered URL restoration/on-demand assets; the additional71 expose financial history/source links and29 expose explicit gaps. Reviewed qualitative Evidence for the additional100 remains incomplete; no subjective score is fabricated. The active manifest section is `eighteenthCompareAndAnnualCohort`.
 
