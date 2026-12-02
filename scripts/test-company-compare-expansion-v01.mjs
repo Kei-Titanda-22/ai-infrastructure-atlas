@@ -10,10 +10,11 @@ import { rawSha, restoreLegacyCompareShell } from './lib/company-compare-expansi
 const read = async path => JSON.parse(await readFile(new URL('../'+path, import.meta.url), 'utf8'));
 const registry = await read('src/data/atlas-expansion-v01.json');
 const previousFixture = await read('scripts/fixtures/company-compare-expansion-v01.json');
-const fixture = await read('scripts/fixtures/company-compare-expansion-evidence-v01.json');
+const previousEvidenceFixture = await read('scripts/fixtures/company-compare-expansion-evidence-v01.json');
+const fixture = await read('scripts/fixtures/company-compare-expansion-financial-gaps-v01.json');
 const preparations = await read('src/data/atlas-expansion-evidence-v01.json');
 const preparedById = new Map(preparations.companies.map(c => [c.companyId,c]));
-assert.deepEqual(fixture.allowedChangedCompanyIds, preparations.companies.map(c => c.companyId), 'successor allowlist is the inspected preparation set');
+assert.deepEqual(fixture.allowedChangedCompanyIds,[...new Set([...preparations.companies.map(c=>c.companyId),...fixture.financialGapSupplement.changedCompanyIds,...fixture.financialGapSupplement.holdReasonChangedCompanyIds])].sort(),'successor combines preserved preparation, numeric adoption and explicit hold-reason sets');
 const size = await read('scripts/fixtures/company-compare-on-demand-size-v01.json');
 assert.deepEqual(fixture.legacyCompanyIds, evidenceCompareSupportedCompanyIds);
 assert.deepEqual(fixture.additionalCompanyIds, registry.registeredCompanyIds);
@@ -70,7 +71,7 @@ for (const id of registry.registeredCompanyIds) {
   const over = parseEvidenceCompareSearch('?view=evidence&ids='+[...new Set([id,...ids])].slice(0,5).join(','),ids,ids);
   assert.equal(over.selectedIds.length,4); assert.ok(over.issues.some(issue=>issue.code==='limit'));
 }
-assert.equal(financialCompanies,71); assert.equal(periods,537);
+assert.equal(financialCompanies,91); assert.equal(periods,699);
 if (process.argv.includes('--dist')) {
   const root = new URL('../dist/evidence-fragments/company-compare-evidence-v01/',import.meta.url);
   const html = await readFile(new URL('index.html',root),'utf8');
@@ -98,10 +99,12 @@ if (process.argv.includes('--dist')) {
   assert.deepEqual((await readdir(root,{withFileTypes:true})).filter(e=>e.isDirectory()).map(e=>e.name).sort(),[...ids].sort());
   const rawSizes=[];
   const changedComparedWithPrevious=[];
+  const changedComparedWithPreviousEvidence=[];
   for (const path of paths) {
     const bytes=await readFile(new URL(path,root));
     assert.equal(rawSha(bytes),fixture.sha256ByPath[path],path+': full raw SHA');
     if(rawSha(bytes)!==previousFixture.sha256ByPath[path])changedComparedWithPrevious.push(path);
+    if(rawSha(bytes)!==previousEvidenceFixture.sha256ByPath[path])changedComparedWithPreviousEvidence.push(path);
     if(path==='index.html')continue;
     assert.ok(bytes.length<=size.maximumCompanyAssetRawBytes,path+': raw capacity');
     assert.ok(gzipSync(bytes).length<=size.maximumCompanyAssetGzipBytes,path+': gzip capacity');
@@ -119,7 +122,20 @@ if (process.argv.includes('--dist')) {
       if(preparedById.has(id))assert.ok(text.includes('一次資料をAIが確認・人間レビュー未実施'));
     }
   }
-  assert.deepEqual(changedComparedWithPrevious.sort(), preparations.companies.map(c=>c.companyId+'/index.html').sort(), 'only prepared-company assets change; shell and all other assets exact');
+  assert.deepEqual(changedComparedWithPrevious.sort(), fixture.allowedChangedCompanyIds.map(id=>id+'/index.html').sort(), 'only prepared or financial-adoption assets change; shell and all other assets exact');
+  assert.deepEqual(changedComparedWithPreviousEvidence.sort(),fixture.financialGapSupplement.exactChangedComparedWithEvidence.map(id=>id+'/index.html').sort(),'successor changes exactly adopted issuers, four content/locator corrections and the verified segment-profit hold reason');
+  const oldReasons={
+    'rockwell-automation':'Download scope is for purchasers; copying generally requires written permission. 原形式の保存・同一系列の原表監査は未完了。非開示とは断定しない。',
+    honeywell:'Robot/automatic-means restriction. 原形式の保存・同一系列の原表監査は未完了。非開示とは断定しない。',
+    ibm:'公式サイトのrobot/manual-or-automatic取得制限を保持。決算閲覧と原形式保存・数値系列採用は別判定。',
+  };
+  assert.deepEqual(fixture.financialGapSupplement.holdReasonChangedCompanyIds,Object.keys(oldReasons).sort());
+  for(const [id,oldReason] of Object.entries(oldReasons)){
+    const held=await readFile(new URL(id+'/index.html',root),'utf8');
+    const newReason=registry.quarterlyBlockerReasons[id];
+    assert.equal(held.split(newReason).length-1,2);
+    assert.equal(rawSha(held.split(newReason).join(oldReason)),previousEvidenceFixture.sha256ByPath[id+'/index.html'],id+': only the two financial hold explanations change');
+  }
   // Positive byte sizes: the four largest assets bound EVERY 1-4 company subset,
   // including old/new mixed selections, without 64 million redundant iterations.
   rawSizes.sort((a,b)=>b.bytes-a.bytes);
@@ -134,4 +150,4 @@ if (process.argv.includes('--dist')) {
   for(const company of data.companies) assert.doesNotThrow(()=>compareSelectionCountryLabel(company),company.id+': every selector country renders');
   console.log(JSON.stringify({compareSelectable:200,financialCompanies,periods,qualitativeEvidenceCompleteNew:0,assets:201,shellBytes:Buffer.byteLength(html),worstFour:worst,worstFourIds:rawSizes.slice(0,4).map(r=>r.path),diagnosticBytes:compare.length}));
 }
-console.log(`Compare expansion: 200 selectable; 71 new financial-source projections / 537 periods; 29 explicit financial gaps; ${preparations.companies.length} source-linked qualitative preparations, human-reviewed0; old registry and four-company boundary preserved.`);
+console.log(`Compare expansion: 200 selectable; 91 new financial-source projections / 699 periods; 9 explicit financial gaps; ${preparations.companies.length} source-linked qualitative preparations, human-reviewed0; old registry and four-company boundary preserved.`);

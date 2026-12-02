@@ -2,6 +2,7 @@ import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
 const contract = JSON.parse(readFileSync(new URL('../fixtures/company-compare-expansion-v01.json', import.meta.url)));
+const financialGapContract = JSON.parse(readFileSync(new URL('../fixtures/company-compare-expansion-financial-gaps-v01.json', import.meta.url)));
 export const rawSha = bytes => createHash('sha256').update(bytes).digest('hex');
 const once = (html, before, after) => {
   assert.equal(html.split(before).length - 1, 1, 'exact registration fragment occurs once');
@@ -22,6 +23,10 @@ export function restoreLegacyCompareShell(html) {
   return restored;
 }
 export function restoreLegacyDiagnosticCompare(html) {
+  assert.equal(rawSha(html), financialGapContract.diagnosticCompare.sha256, 'current successor diagnostic raw SHA checked independently');
+  const transition=financialGapContract.diagnosticFinancialRegistryTransition;
+  assert.equal(transition.previousSha256,contract.diagnosticCompare.sha256);
+  html=once(html,transition.afterHtml,transition.beforeHtml);
   assert.equal(rawSha(html), contract.diagnosticCompare.sha256, 'current diagnostic raw SHA checked independently');
   const match = html.match(/<script id="compare-data" type="application\/json">([\s\S]*?)<\/script>/);
   assert.ok(match);

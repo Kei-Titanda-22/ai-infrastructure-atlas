@@ -1,3 +1,4 @@
+import './test-atlas-expansion-sec-xbrl-v01.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
@@ -23,13 +24,13 @@ for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha
   assert.equal(sha(await readFile(resolve(root, path))), expected, `${path}: original 797-record shard bytes`);
 }
 assert.equal(companies.length, 200);
-assert.equal(batch.length, 537);
-assert.equal(financialHistory.length, 1334);
-assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 171);
+assert.equal(batch.length, 699);
+assert.equal(financialHistory.length, 1496);
+assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 191);
 assert.equal(coverage.length, 200);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
 assert.deepEqual([...new Set(batch.map(r => r.companyId))].sort(), contract.financiallyRegisteredCompanyIds);
-assert.equal(contract.identityOnlyCompanyIds.length, 29);
+assert.equal(contract.identityOnlyCompanyIds.length, 9);
 assert.deepEqual(contract.compareEvidenceNewlySupportedCompanyIds, [], 'financial registration does not imply reviewed qualitative Compare Evidence');
 assert.deepEqual(new Set(evidenceCompareSelectableCompanyIds), new Set([...evidenceCompareSupportedCompanyIds, ...contract.registeredCompanyIds]));
 assert.deepEqual(new Set(evidenceCompareSupportedCompanyIds), new Set(Object.keys(contract.baselineCompanySha256)), 'Compare retains its reviewed original 100-company support set');
@@ -100,12 +101,13 @@ for (const id of contract.registeredCompanyIds) {
   const quarters = history.filter(r => r.periodType === 'quarterly');
   const status = coverage.find(r => r.companyId === id);
   assert.equal(status.actualQuarterCount, quarters.length);
-  assert.equal(status.coverageStatus, quarters.length >= 6 ? 'complete-six-quarters' : quarters.length ? 'partial-quarterly' : 'needs-review');
   const chartQuarters = quarters.slice(-6);
+  const contiguous = chartQuarters.length === 6 && chartQuarters.every((r,i) => i===0 || Date.parse(r.startDate)-Date.parse(chartQuarters[i-1].endDate)===86400000);
+  assert.equal(status.coverageStatus, contiguous ? 'complete-six-quarters' : quarters.length ? 'partial-quarterly' : 'needs-review');
   for (let i = 1; i < chartQuarters.length; i++) {
     const gap = Date.parse(chartQuarters[i].startDate) - Date.parse(chartQuarters[i - 1].endDate);
     assert.ok(gap >= 86400000, `${id}: distinct non-overlapping quarters`);
-    if (chartQuarters.length === 6) assert.equal(gap, 86400000, `${id}: a complete history must have six contiguous reporting periods`);
+    if (status.coverageStatus === 'complete-six-quarters') assert.equal(gap, 86400000, `${id}: a complete history must have six contiguous reporting periods`);
   }
 }
 assert.equal(contract.financialProvenance.length, batch.length);
@@ -115,7 +117,7 @@ for (const row of batch) {
   assert.ok(proof?.references.length);
   assert.ok(proof.scope === 'consolidated' || proof.scope === 'standalone');
   assert.ok(proof.references.every(r => /^[a-f0-9]{64}$/.test(r.originalSha256)));
-  const divisor = /thousand/.test(proof.originalUnit) ? 1000 : /billion/.test(proof.originalUnit) ? 0.001 : 1;
+  const divisor = proof.originalFormat === "sec-xbrl-companyfacts-json" ? 1000000 : /thousand/.test(proof.originalUnit) ? 1000 : /billion/.test(proof.originalUnit) ? 0.001 : 1;
   assert.equal(row.metrics.revenue.value, Number(proof.originalRevenue) / divisor);
   assert.equal(row.metrics.operatingProfit.value, Number(proof.originalOperatingIncome) / divisor);
   assert.equal(row.metrics.operatingMargin.value, Math.round(row.metrics.operatingProfit.value / row.metrics.revenue.value * 1000) / 10);
@@ -287,6 +289,7 @@ assert.ok(aehr.every(r=>r.periodType==='annual'&&r.accountingBasis==='US GAAP, c
 assert.deepEqual(aehr.sort((a,b)=>a.endDate.localeCompare(b.endDate)).map(r=>[r.metrics.revenue.value,r.metrics.operatingProfit.value]),[[58.968,-5.677],[50.001,-14.149]]);
 assert.equal(coverage.find(r=>r.companyId==='aehr-test').coverageStatus,'partial-quarterly');
 assert.equal(coverage.find(r=>r.companyId==='aehr-test').actualQuarterCount,2);
+// New Aehr candidates remain private: calendar-derived and XBRL explicit starts conflict. Existing two quarters are retained.
 for(const r of aehr)assert.equal(contract.financialProvenance.find(p=>p.recordId===r.id).fiscalBoundary.days,364);
 for(const id of ['teradyne','onto-innovation']){
  assert.equal((await read('src/data/companies/'+id+'.json')).country,'United States','actual issuer jurisdiction/location replaces copied Germany');
@@ -295,21 +298,26 @@ for(const id of ['teradyne','onto-innovation']){
  assert.match(p.originalSha256,/^[a-f0-9]{64}$/);
 }
 
-const camt=batch.filter(r=>r.companyId==='camtek');assert.equal(camt.length,8);
+const camt=batch.filter(r=>r.companyId==='camtek');assert.equal(camt.length,9);
 const camtQ=camt.filter(r=>r.periodType==='quarterly').sort((a,b)=>a.endDate.localeCompare(b.endDate));
 assert.deepEqual(camtQ.map(r=>[Math.round(r.metrics.revenue.value*1000),Math.round(r.metrics.operatingProfit.value*1000)]),[[118638,32700],[123317,31974],[125993,31845],[128124,31684],[121659,27266],[133243,27227],[161294,39836]]);
 for(const metric of ['revenue','operatingProfit']){
- assert.equal(camtQ.slice(0,4).reduce((s,r)=>s+Math.round(r.metrics[metric].value*1000),0),Math.round(camt.find(r=>r.periodType==='annual').metrics[metric].value*1000));
+ assert.equal(camtQ.slice(0,4).reduce((s,r)=>s+Math.round(r.metrics[metric].value*1000),0),Math.round(camt.find(r=>r.periodLabel==='FY2025').metrics[metric].value*1000));
 }
 assert.deepEqual(camtQ.slice(-6).map(r=>r.periodLabel),['2025 Q2','2025 Q3','2025 Q4','2026 Q1','2026 Q2','2026 Q3']);
-assert.equal(camt.filter(r=>r.periodType==='annual').length,1,'FY2024 remains held; no two-annual completeness claim');
+assert.equal(camt.filter(r=>r.periodType==='annual').length,2,'FY2024 target values confirmed in complete current official comparative');
+const camtAnnual=camt.find(r=>r.periodLabel==='FY2024');assert.deepEqual([camtAnnual.metrics.revenue.value,camtAnnual.metrics.operatingProfit.value],[429.234,108.069]);
+const camtAnnualProof=contract.financialProvenance.find(p=>p.recordId===camtAnnual.id);
+assert.equal(camtAnnualProof.references[0].position.printedPage,'F-7');
+assert.equal(camtAnnualProof.currentOfficialComparison.rawOriginalSaved,false);
+assert.deepEqual(camtAnnualProof.currentOfficialComparison.values,{revenue:429234,operatingProfit:108069});
 const camtQ4=contract.financialProvenance.find(p=>p.recordId==='camtek-quarterly-2025-12-31-expansion-v01');
 assert.equal(camtQ4.references.length,2);
 assert.equal(camtQ4.references[0].sourceId,camtQ4.references[1].sourceId,'same2026Q3 original holds both2025 endpoints');
 assert.deepEqual(camtQ4.references.map(r=>r.position.exactAdoptedColumn),['Year ended December 31, 2025','Nine months ended September 30, 2025']);
 assert.equal(camtQ4.calculation.revenue.minuend-camtQ4.calculation.revenue.subtrahend,128124);
 assert.equal(camtQ4.calculation.operatingProfit.minuend-camtQ4.calculation.operatingProfit.subtrahend,31684);
-assert.ok(contract.heldAnnualPeriods.some(r=>r.companyId==='camtek'&&r.periodLabel==='FY2024'));
+assert.ok(contract.heldAnnualPeriods.some(r=>r.companyId==='camtek'&&r.periodLabel==='FY2024'&&r.status==='resolved-for-target-revenue-and-operating-profit'&&r.originalReason),'original hold reason remains as resolved history');
 
 
 const jae=batch.filter(r=>r.companyId==='japan-aviation-electronics');
@@ -397,11 +405,11 @@ assert.equal(comfort.find(r=>r.periodLabel==='FY2024').metrics.revenue.value,702
 assert.equal(comfort.find(r=>r.periodLabel==='FY2025').metrics.operatingProfit.value,1314.589);
 
 
-const fnRows=batch.filter(r=>r.companyId==='fabrinet');assert.equal(fnRows.length,5);
+const fnRows=batch.filter(r=>r.companyId==='fabrinet'&&!r.sourceId.endsWith('-sec-companyfacts-native-v29'));assert.equal(fnRows.length,5,'preserved native PDF cohort remains unchanged');
 assert.deepEqual(fnRows.filter(r=>r.periodType==='quarterly').map(r=>[r.periodLabel,r.startDate,r.endDate,Math.round(r.metrics.revenue.value*1000),Math.round(r.metrics.operatingProfit.value*1000)]),[['Q1 FY2026','2025-06-28','2025-09-26',978128,94193],['Q1 FY2027','2026-06-27','2026-09-25',1474459,146005]]);
 for(const r of fnRows){const p=contract.financialProvenance.find(p=>p.recordId===r.id);assert.match(p.adoptedColumn,r.periodType==='annual'?/^Years Ended/:/^Three Months Ended/);assert.equal(p.references[0].position.pdfPhysicalPage,r.periodLabel==='FY2026'?57:r.periodType==='annual'?56:4);assert.equal(p.references[0].position.printedPage,r.periodLabel==='FY2026'?55:r.periodType==='annual'?54:null);assert.equal(r.accountingBasis,'US GAAP consolidated');}
-assert.equal(coverage.find(r=>r.companyId==='fabrinet').coverageStatus,'partial-quarterly','non-contiguous 2quarters are not complete');
-const formRows=batch.filter(r=>r.companyId==='formfactor');assert.equal(formRows.length,1);assert.equal(formRows[0].startDate,'2026-06-28');assert.equal(formRows[0].endDate,'2026-09-26');assert.equal(formRows[0].metrics.revenue.value,280.547);assert.equal(formRows[0].metrics.operatingProfit.value,81.597);assert.equal(formRows[0].metrics.operatingMargin.value,29.1);assert.equal(coverage.find(r=>r.companyId==='formfactor').coverageStatus,'partial-quarterly');
+assert.equal(coverage.find(r=>r.companyId==='fabrinet').coverageStatus,'complete-six-quarters','four verified additions close the prior two-quarter gap');
+const formRows=batch.filter(r=>r.companyId==='formfactor'&&r.periodLabel==='2026 Q3');assert.equal(formRows.length,1);assert.equal(formRows[0].startDate,'2026-06-28');assert.equal(formRows[0].endDate,'2026-09-26');assert.equal(formRows[0].metrics.revenue.value,280.547);assert.equal(formRows[0].metrics.operatingProfit.value,81.597);assert.equal(formRows[0].metrics.operatingMargin.value,29.1);assert.equal(coverage.find(r=>r.companyId==='formfactor').coverageStatus,'complete-six-quarters');
 assert.equal(173798-26744-1049,146005);assert.equal(413349-87466-1436,324447);assert.equal(153396-71799,81597);
 
 
@@ -420,9 +428,9 @@ for(const [id,expected] of Object.entries(fifteenthExpected)){
  for(const r of hist){const p=contract.financialProvenance.find(p=>p.recordId===r.id);if(p.method==='direct-original-column')assert.match(p.references[0].position.exactAdoptedColumn,r.periodType==='annual'?/years? ended/i:/three months|7月1日/i);if(id!=='aaon')assert.equal(r.accountingBasis,'IFRS as endorsed by Taiwan FSC, consolidated');}
 }
 for(const r of batch.filter(r=>r.companyId==='aaon'&&['2026 Q1','2026 Q2'].includes(r.periodLabel))){const p=contract.financialProvenance.find(p=>p.recordId===r.id);assert.equal(p.method,'direct-official-restated-column');assert.equal(p.references[0].position.htmlTableIndex0,19);assert.match(p.adoptedColumn,/As Restated$/);assert.equal(p.restatement.oldReportedRevenue+p.restatement.revenueAdjustment,p.originalRevenue);assert.equal(p.restatement.oldReportedOperatingProfit+p.restatement.operatingProfitAdjustment,p.originalOperatingIncome);assert.notEqual(p.originalOperatingIncome,p.restatement.oldReportedOperatingProfit);assert.equal(r.accountingBasis,'US GAAP consolidated');}
-const hubbellRows=batch.filter(r=>r.companyId==='hubbell');assert.equal(hubbellRows.length,2);assert.ok(hubbellRows.every(r=>r.periodType==='annual'));assert.deepEqual(hubbellRows.map(r=>[r.periodLabel,r.metrics.revenue.value,r.metrics.operatingProfit.value]),[['FY2024',5628.5,1093.1],['FY2025',5844.6,1208.8]]);
+const hubbellRows=batch.filter(r=>r.companyId==='hubbell'&&r.periodType==='annual');assert.equal(hubbellRows.length,2);assert.ok(hubbellRows.every(r=>r.periodType==='annual'));assert.deepEqual(hubbellRows.map(r=>[r.periodLabel,r.metrics.revenue.value,r.metrics.operatingProfit.value]),[['FY2024',5628.5,1093.1],['FY2025',5844.6,1208.8]]);
 for(const r of hubbellRows){const p=contract.financialProvenance.find(p=>p.recordId===r.id);assert.equal(p.references[0].position.pdfPhysicalPage,41);assert.equal(p.references[0].position.printedPage,40);assert.match(p.annualReconciliation,/FIFO/);assert.ok(Math.abs(p.restatement.oldReportedOperatingProfit+p.restatement.operatingProfitAdjustment-p.originalOperatingIncome)<1e-9);}
-assert.equal(coverage.find(r=>r.companyId==='hubbell').coverageStatus,'needs-review','two annuals do not imply quarterly completion');
+assert.equal(coverage.find(r=>r.companyId==='hubbell').coverageStatus,'complete-six-quarters','six new same-series quarters accompany unchanged annuals');
 
 
 // Sixteenth cohort: exact original columns, qualified/scope notes, losses and explicit rounded residuals.
@@ -513,6 +521,6 @@ assert.deepEqual([fn2026.startDate,fn2026.endDate,fn2026.periodType,fn2026.metri
 assert.equal(fn2026.sourceId,'fabrinet-expansion-v01-fy2026-official-sec-filing-original-v23');
 assert.equal(fn2026.metrics.freeCashFlow.value,null);assert.equal(fn2026.metrics.capex.value,null);
 assert.equal(556511-93507-117,462887);assert.equal(4641097-4084586,556511);
-assert.equal(batch.filter(r=>r.companyId==='fabrinet'&&r.periodType==='quarterly').length,2);
+assert.equal(batch.filter(r=>r.companyId==='fabrinet'&&r.periodType==='quarterly').length,6);
 
 const fnProof=contract.financialProvenance.find(p=>p.recordId===fn2026.id);assert.equal(fnProof.scopeReference.pdfPhysicalPage,61);assert.equal(fnProof.scopeReference.printedPage,59);assert.match(fnProof.calendarEvidence,/physical61\/printed59/);assert.ok(!fnProof.calendarEvidence.includes('FY2027'));assert.equal((Date.parse(fn2026.endDate)-Date.parse(fn2026.startDate))/86400000+1,364);

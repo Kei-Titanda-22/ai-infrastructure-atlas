@@ -60,7 +60,13 @@ const coverageEntry = company => {
     };
   }
 
-  if (quarterly.length >= 6) {
+  // The expansion successor requires a contiguous latest window. Preserve the
+  // dated original-100 coverage contract; this is not a retrospective re-audit.
+  const latestWindow = quarterly.slice(-6);
+  const hasSixContiguousQuarters = latestWindow.length === 6 && latestWindow.every((record, index) =>
+    index === 0 || Date.parse(record.startDate) - Date.parse(latestWindow[index - 1].endDate) === 86400000);
+  const expansionCompany = expansion.registeredCompanyIds.includes(company.id);
+  if (quarterly.length >= 6 && (!expansionCompany || hasSixContiguousQuarters)) {
     return {
       companyId: company.id,
       disclosureCadence: 'quarterly',
@@ -84,7 +90,9 @@ const coverageEntry = company => {
       latestPeriodLabel: latest?.periodLabel ?? null,
       latestEndDate: latest?.endDate ?? null,
       coverageStatus: 'partial-quarterly',
-      blockerReason: reviewedBlockers.reasons[company.id] ?? '一次資料で検証済みの単独四半期は6件未満。未収録期を予想・均等割り・為替換算で補完しない。',
+      blockerReason: expansion.quarterlyBlockerReasons?.[company.id] ?? reviewedBlockers.reasons[company.id] ?? (quarterly.length >= 6
+        ? '単独四半期は6件以上あるが、最新6期に未収録または決算期変更による間隔がある。移行期間を四半期へ混ぜず、連続6期完備とは扱わない。'
+        : '一次資料で検証済みの単独四半期は6件未満。未収録期を予想・均等割り・為替換算で補完しない。'),
       officialSourceUrl: source.url,
       checkedAt,
     };
@@ -130,14 +138,14 @@ const report = [
   `- Registry companies: ${coverage.length}`,
   `- Financial-history shard manifest digest: ${historyDigest}`,
   `- Complete six quarters: ${count('complete-six-quarters')}`,
-  `- Partial quarterly (1–5): ${count('partial-quarterly')}`,
+  `- Partial quarterly (fewer than six, or gaps in latest six): ${count('partial-quarterly')}`,
   `- Awaiting next reported quarter: ${count('awaiting-next-quarter')}`,
   `- Semiannual only: ${count('semiannual-only')}`,
   `- Annual only: ${count('annual-only')}`,
   `- Private/no quarterly disclosure: ${count('private-no-quarterly-disclosure')}`,
   `- Needs review: ${count('needs-review')}`,
   '',
-  '## Companies with six or more actual quarterly records',
+  '## Companies covered by the original six-record contract or the contiguous expansion successor',
   '',
   completeCompanies.length ? completeCompanies.map(id => `- ${id}`).join('\n') : '- None',
   '',

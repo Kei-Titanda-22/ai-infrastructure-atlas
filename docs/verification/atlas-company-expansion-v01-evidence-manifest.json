@@ -29178,5 +29178,1141 @@
     "privateCheckpointIndex": "continuation-v01/evidence-index-checkpoint014-raw-v01.json",
     "nidecFindings": "OfficialNov16application, approval andresultdelay notices saved/read. Dec16deadlineapproval distinctfromsubmission/financialpublication; no completedrestatement assumed.",
     "fabrinetFindings": "NewQ2PDF normal403; officialWebtable2quartercolumns/2sixmonthcolumns read but no savedoriginal/exactcalendarconnection/adoption claim."
+  },
+  "twentyFirstFinancialGapAndRegulatorCohort": {
+    "recordedAtJst": "2026-12-03T00:55:43.233702+09:00",
+    "researchCutoffJst": "2026-12-01T07:01:09+09:00",
+    "baseMain": "37208c197d0a44069118776d68ac6c79df6ca31c",
+    "previousHead": "80edf5be81aab824c94ec420061fc6a588a888f0",
+    "previousLocalCommitCount": 21,
+    "exactAllowlist": [
+      "docs/atlas-company-expansion-v01.md",
+      "docs/company-compare-expansion-v01.md",
+      "docs/company-evidence-coverage-audit-v01.json",
+      "docs/company-evidence-coverage-audit-v01.md",
+      "docs/company-evidence-gap-triage-v02.json",
+      "docs/company-evidence-triage-validation-v02.json",
+      "docs/financial-quality-audit.json",
+      "docs/financial-quality-audit.md",
+      "docs/financial-quarterly-coverage-v01.md",
+      "docs/verification/atlas-company-expansion-v01-evidence-manifest.json",
+      "scripts/fixtures/company-compare-expansion-financial-gaps-v01.json",
+      "scripts/generate-financial-quarterly-coverage.mjs",
+      "scripts/lib/company-compare-expansion-contract.mjs",
+      "scripts/test-atlas-company-expansion-v01.mjs",
+      "scripts/test-atlas-expansion-sec-xbrl-v01.mjs",
+      "scripts/test-company-compare-expansion-v01.mjs",
+      "src/data/atlas-expansion-evidence-v01.json",
+      "src/data/atlas-expansion-v01.json",
+      "src/data/companies/acm-research.json",
+      "src/data/companies/air-products.json",
+      "src/data/companies/alibaba.json",
+      "src/data/companies/american-tower.json",
+      "src/data/companies/bel-fuse.json",
+      "src/data/companies/belden.json",
+      "src/data/companies/camtek.json",
+      "src/data/companies/celestica.json",
+      "src/data/companies/cohu.json",
+      "src/data/companies/fabrinet.json",
+      "src/data/companies/formfactor.json",
+      "src/data/companies/hp-inc.json",
+      "src/data/companies/hubbell.json",
+      "src/data/companies/iron-mountain.json",
+      "src/data/companies/jabil.json",
+      "src/data/companies/mks-instruments.json",
+      "src/data/companies/modine.json",
+      "src/data/companies/nokia.json",
+      "src/data/companies/nova.json",
+      "src/data/companies/novanta.json",
+      "src/data/companies/oracle.json",
+      "src/data/companies/powell-industries.json",
+      "src/data/companies/veeco.json",
+      "src/data/companies/wesco.json",
+      "src/data/document-source-policies-v05-batch24.json",
+      "src/data/document-sources-v05-batch24.json",
+      "src/data/financial-history-v05-batch24.json",
+      "src/data/financial-quarterly-coverage-v01.json"
+    ],
+    "summary": {
+      "recordedAt": "2026-12-03T00:35:58.680807+09:00",
+      "researchCutoffJst": "2026-12-01T07:01:09+09:00",
+      "originals": {
+        "companies": 97,
+        "documents": 451,
+        "uniqueSha256": 451,
+        "bytes": 519840203,
+        "newDocuments": 31,
+        "issuerPdfOrHtmlCompanies": 74,
+        "regulatorJsonOnlyNewCompanies": 23,
+        "supportingMetadataDocuments": 28
+      },
+      "previousFinance": {
+        "additionalCompanies": 71,
+        "additionalPeriods": 537,
+        "totalCompanies": 171,
+        "totalPeriods": 1334
+      },
+      "finance": {
+        "additionalCompanies": 91,
+        "additionalPeriods": 699,
+        "totalCompanies": 191,
+        "totalPeriods": 1496,
+        "newIssuers": 20,
+        "newPeriods": 162,
+        "newQuarterly": 119,
+        "newAnnual": 43,
+        "sixContinuous": 80,
+        "atLeastTwoAnnual": 90,
+        "both": 80,
+        "bothCompanyIds": [
+          "aaon",
+          "acm-research",
+          "advanced-energy",
+          "air-products",
+          "aixtron",
+          "alphabet",
+          "amazon",
+          "american-tower",
+          "applied-optoelectronics",
+          "asustek",
+          "at-and-s",
+          "atlas-copco",
+          "bel-fuse",
+          "belden",
+          "camtek",
+          "celestica",
+          "chipbond",
+          "chipmos",
+          "cognex",
+          "cohu",
+          "comfort-systems-usa",
+          "compal",
+          "dai-nippon-printing",
+          "daikin",
+          "dell-technologies",
+          "delta-electronics",
+          "denka",
+          "emcor",
+          "ericsson",
+          "fabrinet",
+          "flex",
+          "formfactor",
+          "fujifilm",
+          "gigabyte",
+          "hamamatsu-photonics",
+          "hewlett-packard-enterprise",
+          "hirose-electric",
+          "hon-hai",
+          "horiba",
+          "hp-inc",
+          "hubbell",
+          "ichor",
+          "inficon",
+          "inventec",
+          "ipg-photonics",
+          "iron-mountain",
+          "jabil",
+          "japan-aviation-electronics",
+          "kanto-denka-kogyo",
+          "kyec",
+          "lenovo",
+          "lite-on",
+          "meta-platforms",
+          "microsoft",
+          "mitsubishi-chemical-group",
+          "mitsui-chemicals",
+          "mks-instruments",
+          "modine",
+          "nitto-denko",
+          "nlight",
+          "novanta",
+          "onto-innovation",
+          "oracle",
+          "pegatron",
+          "powell-industries",
+          "powertech-technology",
+          "quanta-computer",
+          "sanmina",
+          "stella-chemifa",
+          "sumitomo-bakelite",
+          "super-micro-computer",
+          "teradyne",
+          "tokyo-ohka-kogyo",
+          "toyo-gosei",
+          "ttm-technologies",
+          "ultra-clean",
+          "ushio",
+          "veeco",
+          "wesco",
+          "wiwynn"
+        ],
+        "unregistered": [
+          "comet",
+          "emerson",
+          "hitachi",
+          "honeywell",
+          "ibm",
+          "nidec",
+          "rockwell-automation",
+          "siemens",
+          "tencent"
+        ]
+      },
+      "coverage": {
+        "complete-six-quarters": 175,
+        "needs-review": 22,
+        "partial-quarterly": 3
+      },
+      "qualitative": {
+        "preparedCompanies": 74,
+        "claims": 148,
+        "originalContentReadThisTurn": 148,
+        "humanReviewed": 0,
+        "fullCompareReviewComplete": 0
+      },
+      "legacy537ExactPreserved": true
+    },
+    "sourceCatalogue": "continuation-v01/source-catalogue-v28.json",
+    "companyLedger": "continuation-v01/company-acquisition-and-registration-ledger-v21.json",
+    "adoption": {
+      "newPeriods": 162,
+      "newQuarterly": 119,
+      "newAnnual": 43,
+      "companies": 24,
+      "newFinanceCompanies": 20,
+      "secNativePeriods": 161,
+      "camtekSavedPdfAnnual": 1,
+      "scope": "Company-level consolidated-subtotal semantics from official annual/latest-quarter filings plus every native context/accn/period/unit numerical check; not all historical full filings read."
+    },
+    "build": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "lockfileSha256": "68bccf4cd414b45c7f99b582c6eb46457afd002087e70994ca2e085838997f4b",
+      "kind": "Two clean Pagefind-output-directory-precreated pipelines after final699-period input freeze; NOT standard npm run build success.",
+      "standardBuild": "At preceding697-period input, standard npm run build exit101 Pagefind native PermissionDenied. Not repeated blindly; not counted as success. Current699-period standard build not executed.",
+      "finalInput": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/final-input.json",
+      "inputCount": 591,
+      "inputDigest": "fbf2721d0805802b3253cc248390544faf59bffacf0ac7356b738aca897807e9",
+      "gateInputDigest": "4351565e60874d485f7de226b7785a9d0b86d77a1f9f62b113c8abb18f4d1f57",
+      "maps": [
+        "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-map.json",
+        "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-map.json"
+      ]
+    },
+    "results": {
+      "formalValidate": "Final699 input formal npm run validate exit0 including formal secret scan; no alternative scan substituted.",
+      "focused": "Source/native arithmetic / every additional699 financial HTML row and both quarterly windows /201rawfreeze /200selection andorderedURL/all4companycapacity /Japanese--dist including v17limited shell andnonfinancialdigest /Atlas/search/chart-label gates pass.",
+      "old100CompanyRawShaMatches": 100,
+      "old100Financial797Preserved": true,
+      "priorExpansion537RowsExact": true,
+      "triage779DecisionsAnd87OrderUnchanged": true,
+      "freezeArtifacts": 201,
+      "compareAssetsChanged": 31,
+      "compareAssetsUnchanged": 170,
+      "shellRawUnchanged": true,
+      "detailsOnlyRegistryAttribute": 176,
+      "detailsAdditionalFinancialRegions": 24,
+      "common14RawUnchanged": true,
+      "chartRawUnchanged": true,
+      "routes": 410,
+      "pagefindUrlCount": 205,
+      "distFiles": 672,
+      "compareBytes": 1384458,
+      "compareSha256": "b8ed41c4bb82d0b5ecba08d6774f0f801cb683cab24506c480332c368a364ef0",
+      "diagnosticCap": 1387986,
+      "shellBytes": 38499,
+      "maxFourColdBytes": 308153,
+      "existingCapacityLimitsMaintained": true,
+      "pagefind": "205URLs/decodedfragmentcontents agree between final pipelines; entryJSON rawdiff and3side-only files each. No full byte equivalence or Linux/publication claim."
+    },
+    "preview": {
+      "baseUrl": "http://127.0.0.1:4398/ai-infrastructure-atlas/",
+      "httpRawMatches": 672,
+      "actualFinancialCompanies": [
+        "oracle",
+        "mks-instruments",
+        "modine",
+        "cohu",
+        "camtek",
+        "formfactor",
+        "fabrinet",
+        "hubbell",
+        "nokia",
+        "aptiv",
+        "hexagon",
+        "omron",
+        "aehr-test",
+        "air-liquide",
+        "kioxia"
+      ],
+      "widths": [
+        1024,
+        390,
+        360
+      ],
+      "observedOverflow": 0,
+      "labelOverlap": 0,
+      "svgLabelClipping": 0,
+      "siteConsoleErrors": 0,
+      "keyboardTooltip": "Oracle32% point",
+      "escapeAndFocus": true,
+      "evidenceTarget": "44x44",
+      "screenshotsViewedNotSaved": true,
+      "externalPrimaryTargetsOpened": 0,
+      "scope": "45financial company/width views plus Kioxiareturn; actual mixedCompare/Evidence/directory/Atlas/search and cohu-detail navigation. Notall200browserQA. Oldpreset body/desktopAtlas only inherited for exact corresponding unchanged assets/scripts.",
+      "startupFailure": "Astro auto-agent detached Preview exited; explicit own foreground Preview then served raw-matched finaldist. InitialHTTP128connectionfailures retained separately from672/672 final matches."
+    },
+    "correctionsAndFailures": [
+      "Six newAehr quarters provisionally drafted then withdrawn BEFORE commit after exact-start conflict; original receipts retained.",
+      "Rockwell8provisional API periods withdrawn BEFORE commit: standardtag maps segment earnings. Honeywell never registered; semantic review is separate from numeric-context checks.",
+      "Oracle/MKS two extra Q4 periods accepted after published-million-rounding bound and directOraclecorroboration; no residual forcedtozero.",
+      "Initial narrowed artifact restoration missed derivedmeta description; incomplete debugreceipt retained as superseded. Authoritative comparison is final-input-output-pair-and-prior-differences-v02.json.",
+      "Initialrelativeprivate-scriptcwd failure/stale successor fixture failure and olddiagnostic-helper failure retained; final gates pass without overwriting oldfreeze."
+    ],
+    "limits": [
+      "3newissuers without permitted native originals;9withoutfinancialrecords;20do notmeet both historical6Q/2A conditions.",
+      "74preparedbusinessfacts/74Atlasanalyses are unreviewed by humans.26businesspreparations and exhaustiveparent/former-name review remain.",
+      "Emerson/Hitachi/Nidec definition/revision, Honeywell/Rockwell segment, IBMsubtotal, Aehrperiod andHOYAIFRS18bridges unresolved.",
+      "Snapshot/filed/publication/verification dates remain distinct; originalcopy/reusepermissions do not become blanketSourcePolicyapproval.",
+      "No push/PR/LinuxCI/publication; existingmain andold100/797 protected."
+    ],
+    "evidenceFiles": [
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/aehr-calendar-physical46.png",
+        "bytes": 301691,
+        "sha256": "f1fc2122fd8e382ba0e3b2f0eb0668288e9852bcb4532bde28ec6995eea05136"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/aehr-calendar-physical68.png",
+        "bytes": 260783,
+        "sha256": "7f9e4fd78fd684ddff6a3aa3956d6ffaf082732b5ec6cf6dc5f7fd6b165f836b"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/aehr-new-original-collection-v01.json",
+        "bytes": 17591,
+        "sha256": "fd6a0d8eb66e785668cd1aa5495470d2fdd63c30b9f074c28272e8e5dd57953a"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/aehr-period-date-discrepancy-hold-v01.json",
+        "bytes": 7578,
+        "sha256": "24bb268257c123e0b5bb3e257b1eabc8334407ea2484a2a65f559329cff79b46"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/aehr-specific-three-release-review-v01.json",
+        "bytes": 1465,
+        "sha256": "d0f3ce938a7759e4f218d94bd67ef79cbf754f5f8952725088e6080d434ebe07"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/camtek-current-official-comparative-web-view-v01.json",
+        "bytes": 712,
+        "sha256": "8f26bdb4c097b9a97bdafbfd8f37db80199e566437ef18c75768215fe8c222c6"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/camtek-new-full-sec-route-v01.json",
+        "bytes": 456,
+        "sha256": "bb62dd6014070550afbcc5d287b256294b7e2d673190e00f0de989d01b1dfb50"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/capture-map-financial-gaps.py",
+        "bytes": 4386,
+        "sha256": "e3fbf6171ff39912068200d41507c31f1c1f8eec34793333c5f0534a27ef6a0b"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/collect-aehr-missing.py",
+        "bytes": 4703,
+        "sha256": "9502cecfa1b70edb0c9bda2dafa6e771eb64e473234259111d6776b2f19500f1"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/collect-sec-official-xbrl.py",
+        "bytes": 4490,
+        "sha256": "3fc2d005763ac92658cdf5ba4a5633019a805f5d9ede73b35351d7d2d0c71b4e"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/compare-final-artifacts.py",
+        "bytes": 6573,
+        "sha256": "5aed9ce7cb4b523bc6000d3caf88f0b4923ba3ba87d1d40f7361ae551c7f43da"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/diagnostic-exact-financial-id-restoration-v01.json",
+        "bytes": 4207,
+        "sha256": "0173065038e230e5b9119a9164f551cf35f50e1a790796616d71fb921330f919"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/evidence-content-audit-all74-v02.json",
+        "bytes": 2394,
+        "sha256": "eb14b8352eacaded0c029d0076fab46b7ec7579fbae83538d221292f54e4fd13"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/evidence-content-audit-first12-v01.json",
+        "bytes": 2851,
+        "sha256": "d3c71b3c4417ca4cef25163d0b966d9b362ded8874645574698fa43410c6f10a"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/evidence-content-source-excerpts-0-16.json",
+        "bytes": 30867,
+        "sha256": "5df7291101609bc4d1515dcc7f1d04f1629a3b93887badf7215229c43c161636"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/evidence-content-source-excerpts-16-32.json",
+        "bytes": 29760,
+        "sha256": "b0e8fde7771acfffd4cb310a3d99d54069bb7b454e9c19043ca8197c6165899b"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/evidence-content-source-excerpts-32-48.json",
+        "bytes": 32896,
+        "sha256": "e9917d53586320461c0b347a224af2085d04fdb1432e6ba2baf0ea3ccef56069"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/evidence-content-source-excerpts-48-62.json",
+        "bytes": 33309,
+        "sha256": "d17bebca6a75ccc096d9a520e8c5c32521570f4637d6530fe1d1e821907496fa"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/evidence-two-locator-corrections-v01.json",
+        "bytes": 1815,
+        "sha256": "cca22ed7d39fe54b09275c50f7d7ccfab60dc70f554bac8d4da73f7036f33fb7"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/evidence148-machine-reference-check-v01.json",
+        "bytes": 22667,
+        "sha256": "527e8ce236dc056ca64d25c77812192aa0549a3af0748b7517d206be01a4b038"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/exact-allowlist-modine-registration-receipt-v01.json",
+        "bytes": 1302,
+        "sha256": "b825a59934eea11b7eea84174c0a90a4f2d3bbb270329322b07fc1b75234ebe6"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/exact-allowlist-rounded-registration-receipt-v01.json",
+        "bytes": 1372,
+        "sha256": "6737db952c46ba6649b80eebd89e4987117fda6e454131f017ed4b39f6956129"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/exact-allowlist-v01.json",
+        "bytes": 3525,
+        "sha256": "b6532395a4baf8b15e829235c5ecdcda73be9dad2346971913ea8f0527e831a9"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/exact-allowlist-v02.json",
+        "bytes": 2578,
+        "sha256": "7c2632747b0537c21191f2e333db2661494bcacb75c22350eee6bc133ce4b48c"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/exact-allowlist-v03.json",
+        "bytes": 2628,
+        "sha256": "7718429401667f9ec4cea79d08b59851c3c4a00ace2409c2974bb5e5fe170fb4"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/exact-changed-allowlist-final-v01.json",
+        "bytes": 2416,
+        "sha256": "e578828c28377398c3a708871fa77ff389f57484691c5c50c85423101e1f2c73"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/final-input-output-pair-and-prior-differences-v02.json",
+        "bytes": 81396,
+        "sha256": "a54c751b1fd2a46421363c9f654f422099acce958f71d3e2ca4555e10e547c98"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/finalize-statement-semantics.py",
+        "bytes": 10019,
+        "sha256": "24515e35d4869bdcf0b3498c2ddf80052c1a6c6fbb410cc70cd34a22ed1e4ee5"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/focused-compare-after-hold-reasons-v02.log",
+        "bytes": 650,
+        "sha256": "54dbda8a6a1a28693adf1c5de8a05eaa5c372e7d35765af1893a57b8fbf152b3"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/focused-compare-after-hold-reasons.log",
+        "bytes": 937,
+        "sha256": "18cd789dab69551070514aaa2e93e81eeffa379847209283c8de5ddbdacba428"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/focused-compare-dist-initial.log",
+        "bytes": 650,
+        "sha256": "7ccf589499aaa7c5c8fd238463209f73ee28c97e3ea0eafb696fe6161a54b0fc"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/focused-compare-final-probe.log",
+        "bytes": 650,
+        "sha256": "54dbda8a6a1a28693adf1c5de8a05eaa5c372e7d35765af1893a57b8fbf152b3"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/focused-financial-dist-initial.log",
+        "bytes": 732,
+        "sha256": "37d6da9525ddd838d5294c7aae50bd4ed85e782d00f8c6625074717577709be5"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/focused-financial-final-probe.log",
+        "bytes": 732,
+        "sha256": "e96384354478e30119f835bdec407b17ba51b43461ae1e65e3d64eace2a79ec5"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/focused-japanese-dist-initial.log",
+        "bytes": 1187,
+        "sha256": "72cc1ff5b17236603599e25f1f114e93853daa9fc58ac2f51c2077b9c17c51bf"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/formal-validate-final-699.log",
+        "bytes": 10961,
+        "sha256": "df6641db5b8892d3a5bb37b482201f6e04e40f8a26a43892a1105a28331b1f0a"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/formal-validate-final-source.log",
+        "bytes": 10945,
+        "sha256": "118272c4a4fec26a2fdad92ef8ca460c4a2dc556b2a289b70395aff63f932052"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/formal-validate-pre-final.log",
+        "bytes": 10945,
+        "sha256": "d633ceb58046c6703859fa62ec55b449fea827a1d62497ac11fa857b7568be68"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/fujifilm-business-p5.png",
+        "bytes": 376335,
+        "sha256": "4abe0fcca8f4d38b6e35e44d5adaf7493a890cc39716572ffa581c00787617da"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/fujifilm-business-p6.png",
+        "bytes": 342646,
+        "sha256": "84a6a9440daece1bfae2ee64773f2b0b344b1e64f46de333be9a81fa4d445125"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/github-final-read-0.json",
+        "bytes": 1516,
+        "sha256": "5f645f3ef6a2db32a42787689a843ce1f988a260807d8242eb2e01e02f43ff88"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/github-final-read-1.json",
+        "bytes": 756,
+        "sha256": "eda4fcf289dc2f1e306e5dce1c9b2b1b4abc894b96301c445a4a9b6d51468080"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/hirose-electric-business-p4.png",
+        "bytes": 327151,
+        "sha256": "b1b7af6cb589d6f9b921755ad9e55929362013350fba0a8c4769de2f076076b3"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/hitachi-business-p6.png",
+        "bytes": 137973,
+        "sha256": "950c67b6b25cfc8cc8d84814fc0cc9dfc57f83640d013f10b94acfbfc80de5bb"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/hold-aehr-conflicting-contexts.py",
+        "bytes": 2827,
+        "sha256": "16d80869dbce57598add90548f6df25a8a37524537d3deab123713254a78c9a9"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/hoya-business-p5.png",
+        "bytes": 153081,
+        "sha256": "08c2bea0e5910c8cfe5f4b05a5cd5c2e36c16fcbfcd572d3eb3f8ffc3841e5d5"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/incomplete-debug-artifact-comparison-v01.json",
+        "bytes": 3484,
+        "sha256": "2846881cd4df9258bf20ed28d2a222ba3bab70a03a2ef60a37119e8bb450b531"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/independent-final-source-check.py",
+        "bytes": 4376,
+        "sha256": "8a5faa75f685b48c10477f6ad190a658d188a9a80689ec423d8535091a0aa1b2"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/independent-final-source-verification-v01.json",
+        "bytes": 641,
+        "sha256": "021661177f92051f4164f6ac22b9a6f11619ab5ac311f1646f9466f941ac4030"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/inspect-evidence-remainder.py",
+        "bytes": 1920,
+        "sha256": "a59949528636d1a36a14ddce54ff4467a5f962b7b3c19571101a2c95e54c7c66"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/inspect-new-routes.py",
+        "bytes": 1277,
+        "sha256": "618194866ec5e722088622997004b8fa19af5da82fa83490e8f7c3a7546d5a8c"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/inspect-sec-candidates.py",
+        "bytes": 3036,
+        "sha256": "616a0add96f3ab7cafc3ee74ba92f280e3ec987300059396135101e480e0889e"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/intermediate-astro-probe.log",
+        "bytes": 33225,
+        "sha256": "6c16ccd639fe61d27b7ba43f0ba656bdec661824fd01c03d51ea12b035c34487"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/intermediate-expanded-astro-probe.log",
+        "bytes": 33144,
+        "sha256": "83bd1e660e247ee00d1e3520f82a32e994978ae730282c155cec0e52dbb5b83d"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/intermediate-hold-reason-astro-probe.log",
+        "bytes": 33222,
+        "sha256": "337398ba90be90430c798615e4e60c06686cc3e3fe687c063d21a964667a0e20"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/intermediate-rounded-q4-astro-probe.log",
+        "bytes": 33223,
+        "sha256": "d88f03f1d7b556d7e8d3e393fa856a81a3be18a081293d6412c7b954c454669d"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/intermediate-semantic-final-astro-probe.log",
+        "bytes": 33221,
+        "sha256": "9906e4a96cd134f82df98c04a611d37613614b8a24991000c877e45a33dcdf38"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/lite-on-business-p12.png",
+        "bytes": 252459,
+        "sha256": "45ab0bceb6c8f958b7fb2df6fe40a961bbf66e5d26bdd3816592546c795eb67e"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/nidec-business-p6.png",
+        "bytes": 161522,
+        "sha256": "cec4d7699bd7d9976c6b372d04bd4952fcb65c5f98cb1a12a37cceae7e81af05"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/nitto-denko-business-p4.png",
+        "bytes": 249811,
+        "sha256": "c1f16e113be0e8c9ca35e23fc5149f281ecb620ee39e85087185412fe1ceee50"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/oracle-official-sec-companyfacts-original.json",
+        "bytes": 3964639,
+        "sha256": "fe93b258bc0ba8f3076ddebb5d8bb91c46deaa1f7b06d2ff2e3eaed85fee8a63"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/oracle-sec-companyfacts-alternate-route-v01.json",
+        "bytes": 677,
+        "sha256": "7bbbbdf2acba8ced4b6eaf7221531f3972fc75dec05f4f4425afce3ec66020b5"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/prepare-sec-adoption-ledger.py",
+        "bytes": 6373,
+        "sha256": "a031cccb21447c827f6d5ee55cc004fb67b5e369d00cb5a76b1b24ef8494df8e"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/preview-final-browser-qa-v01.json",
+        "bytes": 6150,
+        "sha256": "cd51c3311722981238660e32d3d318c4220453edc34fb97d3f791d5525f80048"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/preview-final-browser-qa-v02.json",
+        "bytes": 6197,
+        "sha256": "d435a4677cc89c0ec378484b90eff06d0920a43f47e52feeb8d5de2ec682ba63"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/preview-final-http-byte-verification-v01.json",
+        "bytes": 234336,
+        "sha256": "087ada6c704ce302f4c88070a7434a8ea0cb2c358a7b3a278a63d3cbb46cc0f5"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/preview-final-http-byte-verification-v02.json",
+        "bytes": 218454,
+        "sha256": "34294df409bcac81ae2f736da72d3b5d715ed154a8ea7b3bfebf439fdb265c93"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/prior-537-financial-canonical-sha256-v01.json",
+        "bytes": 64001,
+        "sha256": "db83edb8f3859de05dfbc81bb16c2147f52cf9d4be8c99f714db54c2f74130da"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/progress-and-freeze-final-v02.log",
+        "bytes": 3067,
+        "sha256": "e7d67d4865ae743d1e0481438fcf980941e7c8518bafc8b23e4d358f73d52a7c"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/progress-and-freeze-final.log",
+        "bytes": 320,
+        "sha256": "956c8e4ead90b552470d45cb96501c18ca8670db162f31cada9717271297a4db"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/progress-and-freeze-rounded-v03.log",
+        "bytes": 3110,
+        "sha256": "2fea6d75f3af4d17b417d9d3939ad3a936194effaf04a6b037ad383d08b0f1c1"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/progress-delta-from-v13-v01.json",
+        "bytes": 2930,
+        "sha256": "c609649793b1a1b24a288fa05c7d2ac6ef339c0bbc65a2ad5b7e7178841be04b"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/progress-delta-from-v13-v02.json",
+        "bytes": 2971,
+        "sha256": "cadcaf97ca08d5beaa831c3968a1a20b0f0782f84fd3ffc264714b21ed2322eb"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/register-rounded-quarter-endpoints.py",
+        "bytes": 5225,
+        "sha256": "1e7141a4254a7ddc80a2e5499b622e62283d624fbbaeb23405880294c55932b8"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/register-sec-verified-contexts.py",
+        "bytes": 11027,
+        "sha256": "039d34acf26181cfa1d5e7fc8bdd2d5c2e69bbc6454161c556fb9c15e9d51103"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/register-verified-gaps.py",
+        "bytes": 10783,
+        "sha256": "bf9c2ff8c934a81b7f843e8831535633157f0f854763e4e8c5f4ecd1a5011b35"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/registered-12-final-gap-and-adoption-v01.json",
+        "bytes": 19468,
+        "sha256": "9b1c648f1cdb9bc6c502e6a7b0ce41a2268bd7e758acbe99e253e6d818ac9fa4"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/registered-12-final-gap-and-adoption-v01.md",
+        "bytes": 1815,
+        "sha256": "b7a0f773736f35de0449f7146d25445a11adfd6a8fb9fbb2502d1cde75f00bff"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/registered-12-final-gap-and-adoption-v02.json",
+        "bytes": 19468,
+        "sha256": "d39ccb51afefbb10e442de9de5d91ddaadf9550b2d3a8fcf1b0cf21b5ddb739b"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/registered-12-final-gap-and-adoption-v02.md",
+        "bytes": 1815,
+        "sha256": "da4986236c4beca6482517c73a892230d0c365feb7481bc433ba6d73315f09f1"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/registered-12-gap-baseline-v01.json",
+        "bytes": 35187,
+        "sha256": "b61d27df712c82473fcb2532ab170290746279c5d84a68937dc101cfdfb55754"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/remaining-three-original-route-review-v01.json",
+        "bytes": 2839,
+        "sha256": "a2b52b3205007ef8ad7e743606253908223a7a2cae6bbc4998f1fa339fcddf47"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rockwell-exact-hold-reason-restoration-v01.json",
+        "bytes": 670,
+        "sha256": "c5e171dfe210f8d12cb9949f4624d632c3402d2e4ec09ea856b0146bbab43b31"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rockwell-segment-profit-withdrawal-v01.json",
+        "bytes": 16023,
+        "sha256": "cedd0456240c84efc18298a7eef2a63f3a1968cc8fab9d1cc576ae3634fcae2b"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rowBatch1-web-observation.txt",
+        "bytes": 17867,
+        "sha256": "98d5fa1b379457fda014e838353962afc554e3d70b904968b47912cf8fa9d8d4"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rowBatch2-web-observation.txt",
+        "bytes": 17980,
+        "sha256": "fe3430c022c0d1ce065de32d36b93cec7f33966cf34fafd63876073eaed9207d"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rowBatch3-web-observation.txt",
+        "bytes": 20864,
+        "sha256": "e1b44e8d39eaa59ba60ea704b76238af6740e0d37de2fcf50c1eff89aa180597"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rowBatch4-web-observation.txt",
+        "bytes": 19061,
+        "sha256": "256ffed0148cc13b31850a8887566554eef37ebc5ec8283dcfcc8a6fe7d296b4"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rowBatch5-web-observation.txt",
+        "bytes": 18672,
+        "sha256": "c3bf7e9301470d8473e4f76964e9b5397c0e50c3bcb228138d48b4e180b46a3f"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rowBatch6-web-observation.txt",
+        "bytes": 17561,
+        "sha256": "7ec12f1265894015618aaedc915eacf2d9f19b66c4568e5fba4e670654805891"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rowBatch7-web-observation.txt",
+        "bytes": 17515,
+        "sha256": "5693a503bd3789c76edeb618410bc25b5ec9f90447d54152c2ca75176178f965"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rowBatch8-web-observation.txt",
+        "bytes": 21922,
+        "sha256": "724a0ca6220d820a4ff1eedf4b12d1f93001412d1d2f7243de9d74d3129bf786"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rowBatch9-web-observation.txt",
+        "bytes": 19044,
+        "sha256": "5c7b6110b4b2c9bbe3da251201b9638d755750ce344e152c418f8e24611813cb"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/rowCheckRockwell-web-observation.txt",
+        "bytes": 10177,
+        "sha256": "e3372bec0cdc2b19dd9448baf57112b6e7fc2bb4cc7c52a376bfd45a2afd2cb6"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/run-final-financial-gaps-v02.py",
+        "bytes": 4905,
+        "sha256": "8bf82f6a6ad9b2a70b9c2639455a3d6c5773c41b2fd68659b8eb3b909c9bffd4"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/run-final-financial-gaps.py",
+        "bytes": 5541,
+        "sha256": "4c6adee2867cd054afeab33f33afac3025583f76a8c7e7c90d7eb8ffa433da48"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-issuer-statement-row-review-v01.json",
+        "bytes": 27114,
+        "sha256": "f0b2867317f5bdc5f1518c7690696a5547151d9c6625c4c0608917421e8796f2"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-modine-registered-periods-v01.json",
+        "bytes": 42191,
+        "sha256": "ffab8fbc8606ea1d707fcfbaf6dce80bda02cdf1f1e9a3bac9dc8f3f6e004d11"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-new-originals-collection-final-v01.json",
+        "bytes": 116285,
+        "sha256": "b5dd4c0aa9877503cae7ea45c41d2487d3630abdcecc4b788c4cc18a7e813619"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-new-originals-collection-progress-v01.json",
+        "bytes": 116285,
+        "sha256": "b5dd4c0aa9877503cae7ea45c41d2487d3630abdcecc4b788c4cc18a7e813619"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-official-api-source-policy-review-v01.json",
+        "bytes": 840,
+        "sha256": "53c235bf06351f0af9f9611a6f33484c93ced652fab50cf2f90e43431ced25ae"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-original-collection-resume.log",
+        "bytes": 3035,
+        "sha256": "6dae5d7871e3ac31c1094053f385a1d14305a409b836c31bd7db11d4962d10a4"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-original-collection.log",
+        "bytes": 92,
+        "sha256": "90babd9d7547973631cf13606e48a6e0cd039fcedde4a6230d3ae3d31f2720c3"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-period-adoption-proposal-v01.json",
+        "bytes": 436898,
+        "sha256": "2381edee125df2b1680c24592996c956d3a57fdd98cd76f54f26d3bc52300124"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-period-adoption-proposal-v01.txt",
+        "bytes": 9924,
+        "sha256": "ad6102f74d08b98adc060dfe33848dd2577a7a0da674a7892636b5c7f88cc7e6"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-period-adoption-proposal-v02.txt",
+        "bytes": 10429,
+        "sha256": "ec27b0c87696ac40499d55a0534b5001eb36b3499e0951a5ecbd9eb985262343"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-registered-periods-v01.json",
+        "bytes": 843263,
+        "sha256": "43b30352723462bdc102f86f74d0835337f6b6a44131877d71b01c8ec9a4e941"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-rounded-quarter-registered-periods-v01.json",
+        "bytes": 21363,
+        "sha256": "27efed94ce046c40414255ee63c23aa4d8b55c4aec42d9545173ae9a5bfb49e5"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-statement-row-audit-routes-v01.json",
+        "bytes": 9023,
+        "sha256": "e14725a665025f219565f32ffffb10a61e9901938e4cf95b710049c17ee24078"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sec-structured-candidates-v01.json",
+        "bytes": 202493,
+        "sha256": "57f5d2209836feb69abe1dae346c36582556ac10175657aa8a2351a8b89c5e7d"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/seven-period-adoption-v01.json",
+        "bytes": 32469,
+        "sha256": "defff9ff7ac019550d000c54f8b706b74aadde4b4e98e20dfc35c11ea7550451"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/sumitomo-chemical-business-p6.png",
+        "bytes": 195688,
+        "sha256": "842621cbcde948657a34ab4d8a675771a35838c826c34dde3f62b1a2d6a34490"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/summarize-and-freeze.py",
+        "bytes": 12698,
+        "sha256": "657ab190b339d070edffde7203233c95d0fa6d3209abc4a0ebf956b25f2359f2"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/tokyo-ohka-kogyo-business-p15.png",
+        "bytes": 136535,
+        "sha256": "20ec4c4e0942ee7c520df05dbfe03b67c4ec760197206e25d577f5303e904841"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/toppan-business-p5.png",
+        "bytes": 256048,
+        "sha256": "38f6c36e986a1b54ba1a3f5afbc3d88fa59be40b1f71f931bf90a0bb861e893d"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/two-quarter-rounded-endpoint-adoption-v01.json",
+        "bytes": 27767,
+        "sha256": "b01d223850f3c76e21cb5a0f064c300ade90154f9d091201ef6dbf07a6bc8a86"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/ushio-business-p4.png",
+        "bytes": 287144,
+        "sha256": "24687e15d4b195a14143a40071248d15f31ab3033d3171f18d6154d0e7f77988"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/wiwynn-business-p8.png",
+        "bytes": 251885,
+        "sha256": "4a4cb897c7f42db14ab04722d9e431498bebc0b753c3322f9f95b84c3e3e0a21"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/write-final-docs-and-manifest.py",
+        "bytes": 15615,
+        "sha256": "cca6de31667cf4c07b3261160b3441ab0104ada48e4a195da27fb205572629fc"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/capture-input.log",
+        "bytes": 163,
+        "sha256": "1911bf20a7a0211b16d980e8150533358043cb102cf270db22e6ea662fc93b5b"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/environment.json",
+        "bytes": 1216,
+        "sha256": "c0ef4a0937399de9a77e5627919b3a7a6b6c0d7eb490d820f073c7647bc2b00c"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/final-gate-input.json",
+        "bytes": 8447,
+        "sha256": "9726ca059ff4f3b2c503cdcac5918c4948d770e3591014b66e39f52d6e962008"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/final-input.json",
+        "bytes": 68667,
+        "sha256": "deb0bda27772af6787d2ebfdd09326511d658c1864b810dde0a301987c884953"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/pipeline-1-astro.log",
+        "bytes": 32714,
+        "sha256": "73873920a55cfa531ac1d060dff7954a098c5f07c899192b8d7a459de28fab15"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/pipeline-1-compare-dist.log",
+        "bytes": 1710,
+        "sha256": "5b4218eef0505ace0dc9e51052080ffb9d6aebf97b8c554655429b2e5d97e4b0"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/pipeline-1-pagefind.log",
+        "bytes": 18890,
+        "sha256": "d759fdd841007d4613737d775bacf8c9974449a86752666fcfea51ace3b34c9c"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/source-atlas.log",
+        "bytes": 98,
+        "sha256": "6abf9c1d1054088fd58c446c546617858d49396ae86b3fb26e6612f906bd3ca7"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/source-chart-labels.log",
+        "bytes": 92,
+        "sha256": "322b3ee9ddae5bbec1895efaa1ea47feebba14268674104101bb0c29f1fe6c6f"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/source-compare.log",
+        "bytes": 355,
+        "sha256": "c889b74e54552bafdcc9fbd85580b60f26a893c055ef0420134f1da7ae75d15a"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/source-financial.log",
+        "bytes": 555,
+        "sha256": "4020584612995360a7336c657ae4abe1729aa53ed4cd7d0adafe5df8c59971bb"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/source-search.log",
+        "bytes": 181,
+        "sha256": "70d7acc29647f38d36969a993d767bba3535a1ae981bc43ebed9d74c5d59316e"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/standard-build-attempt-1-status.json",
+        "bytes": 194,
+        "sha256": "894855a06157584e9345afb410aece3387514861a9b55768f1baeaadaa4a03c8"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps/standard-build-attempt-1.log",
+        "bytes": 52129,
+        "sha256": "3059e1efdc555a62ae877af1749459fc82850e98f0bf0e87961b0a0571015801"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/capture-input.log",
+        "bytes": 163,
+        "sha256": "708d183c49f92d56eba0129f11efa7da5196871ef8c8cc7a3804abc467298cde"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/environment.json",
+        "bytes": 1216,
+        "sha256": "7c0e42403a37e6db6c1d89eb1e81eaa4637869fee0c1ec57fedfba7df48dd0c1"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/final-gate-input.json",
+        "bytes": 8447,
+        "sha256": "8ea4c3b76cfc13b645b691c42101dd4d6c3d3d2764cc93a574875bc7dac8e4eb"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/final-input.json",
+        "bytes": 68667,
+        "sha256": "cf73097c7bd378a0c1c6fb90ce78c3324364856ab218e32986c468fc60c9893e"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-astro.log",
+        "bytes": 32788,
+        "sha256": "93fb83d8808be7ca209a9cfb364edc0ba747a6ddffc431102b5e6c7c6eddacac"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-capture.log",
+        "bytes": 412,
+        "sha256": "4bb349d8786882bed457b40449ad5cfdcc7d48a53deec68c98d45bbca7ba3456"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-compare-dist.log",
+        "bytes": 2208,
+        "sha256": "6263f344f13d98e42619a0ffcfebc06ae306ace5f4221c0765a4ceaf2229b1c3"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-expansion-compare-dist.log",
+        "bytes": 647,
+        "sha256": "e1ef729980dd34c1d9de8dfb8ec499453806b16fa30c09957e15e956eba7651a"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-financial-dist.log",
+        "bytes": 743,
+        "sha256": "e96cc0a1ec91c912d8da64f761054b1109a2850c27a79112d7a926897beb2fae"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-japanese-dist.log",
+        "bytes": 1154,
+        "sha256": "8f414d2d802f3ca48476055e160feede0af7bd5a2c5493836ac8868ac8178a61"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-map.json",
+        "bytes": 242702,
+        "sha256": "c199c923f9a4b4c732d603551926856b7ff189abf4e391fee4aefb069b7138a7"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-pagefind-fragments.json",
+        "bytes": 5055802,
+        "sha256": "c6010d1bde8993715d5d53e33ae44f86c16af48e25865e41501624a75537d950"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-pagefind.log",
+        "bytes": 18890,
+        "sha256": "737d55b27166ab9a43aca7c15aa4fd25b608e7dade59a870998efb33d7f8f61d"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-search-dist.log",
+        "bytes": 317,
+        "sha256": "04ed08e4a5965e523ca68ddb4f2ed45f884dc264415c44dcfb74e9084506d3c2"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-1-stages.json",
+        "bytes": 478,
+        "sha256": "6d2490f3ce5041105ec939f4b08ed9b93dbf6d054d2765ba908bd03c5d3f6182"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-astro.log",
+        "bytes": 32789,
+        "sha256": "75b1c0197fd48f98b5dd648c1c1d1d597469be400d43904d53addc7f78db2ada"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-capture.log",
+        "bytes": 412,
+        "sha256": "e1dcf0041db65591b83d7beb6ce6524102db38bf8223ab66b46a59dfe22b294a"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-compare-dist.log",
+        "bytes": 2208,
+        "sha256": "ccdbf40a1ec97259b44640c53c5a0aa895b2aea5aa75538a199321c1bfc27343"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-expansion-compare-dist.log",
+        "bytes": 647,
+        "sha256": "e1ef729980dd34c1d9de8dfb8ec499453806b16fa30c09957e15e956eba7651a"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-financial-dist.log",
+        "bytes": 743,
+        "sha256": "b4ce18fdb95ef2abd799a74537a0af72120c18ad209874240209585d08c6a0ea"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-japanese-dist.log",
+        "bytes": 1154,
+        "sha256": "8f414d2d802f3ca48476055e160feede0af7bd5a2c5493836ac8868ac8178a61"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-map.json",
+        "bytes": 242702,
+        "sha256": "f0032cc382bb156a1bc66d79fae00899dbb52639ab0e5a691c3a6f116d9f97d1"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-pagefind-fragments.json",
+        "bytes": 5055802,
+        "sha256": "c6010d1bde8993715d5d53e33ae44f86c16af48e25865e41501624a75537d950"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-pagefind.log",
+        "bytes": 18890,
+        "sha256": "88fe4f8a4a988fd97e231cfa6ead65c5643b9e2d229f0c0c3dcf1257dc413b3a"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-search-dist.log",
+        "bytes": 317,
+        "sha256": "04ed08e4a5965e523ca68ddb4f2ed45f884dc264415c44dcfb74e9084506d3c2"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/pipeline-2-stages.json",
+        "bytes": 478,
+        "sha256": "218643b7d8f75d05a2b33552a513b2c8952ddbb440a0e2dcac4036c901b4f87d"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/source-atlas.log",
+        "bytes": 98,
+        "sha256": "6abf9c1d1054088fd58c446c546617858d49396ae86b3fb26e6612f906bd3ca7"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/source-chart-labels.log",
+        "bytes": 92,
+        "sha256": "322b3ee9ddae5bbec1895efaa1ea47feebba14268674104101bb0c29f1fe6c6f"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/source-compare.log",
+        "bytes": 355,
+        "sha256": "ede5dd6f516acbfaac95d75cc930e5c1ac9b58e6b538b73fdb59bb243b56565e"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/source-financial.log",
+        "bytes": 572,
+        "sha256": "e01601aab9ae910e9a05521f0fe6281e94d762988b286e836ef4c29c622d1568"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/source-search.log",
+        "bytes": 181,
+        "sha256": "70d7acc29647f38d36969a993d767bba3535a1ae981bc43ebed9d74c5d59316e"
+      },
+      {
+        "path": "continuation-v01/cohort-21-financial-gaps/validation-financial-gaps-v02/standard-build-status.json",
+        "bytes": 352,
+        "sha256": "4e1a515232bdf9291e3c15f1b0444baedf5fc3b4a1f64c54286868cd6e359d56"
+      },
+      {
+        "path": "continuation-v01/source-catalogue-v28.json",
+        "bytes": 1075445,
+        "sha256": "8b1d3e7077c3be321de6b4be9423a1ca29eb26fe6147f69042b7bd29d0ff29dc"
+      },
+      {
+        "path": "continuation-v01/company-acquisition-and-registration-ledger-v21.json",
+        "bytes": 481594,
+        "sha256": "66c1f980118b1d86371d2504282de84d5f12b5e96e33e8942fee13e7763bd3c8"
+      }
+    ],
+    "privateCheckpointIndex": "continuation-v01/evidence-index-checkpoint015-raw-v01.json"
   }
 }
