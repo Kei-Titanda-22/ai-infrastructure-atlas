@@ -29373,7 +29373,7 @@
       "legacy537ExactPreserved": true
     },
     "sourceCatalogue": "continuation-v01/source-catalogue-v28.json",
-    "companyLedger": "continuation-v01/company-acquisition-and-registration-ledger-v21.json",
+    "companyLedger": "continuation-v01/company-acquisition-and-registration-ledger-v22.json",
     "adoption": {
       "newPeriods": 162,
       "newQuarterly": 119,
@@ -30311,8 +30311,18 @@
         "path": "continuation-v01/company-acquisition-and-registration-ledger-v21.json",
         "bytes": 481594,
         "sha256": "66c1f980118b1d86371d2504282de84d5f12b5e96e33e8942fee13e7763bd3c8"
+      },
+      {
+        "path": "continuation-v01/company-acquisition-and-registration-ledger-v22.json",
+        "bytes": 485929,
+        "sha256": "4dcff752a3ceeeff448d1a8064181d21300b6fd85ea721c6db930d6c717a07ca"
       }
     ],
-    "privateCheckpointIndex": "continuation-v01/evidence-index-checkpoint015-raw-v01.json"
+    "privateCheckpointIndex": "continuation-v01/evidence-index-checkpoint015-raw-v01.json",
+    "ledgerAggregateCorrection": {
+      "previousLedgerPreserved": "continuation-v01/company-acquisition-and-registration-ledger-v21.json",
+      "reason": "Previous company rows are current but inherited top-level aggregate fields were stale. Successor aggregates699periods/91financialissuers/97original-coveredissuers directly from those rows and source-catalogue-v28. No product input or artifact change.",
+      "previousLedgerRawSha256": "66c1f980118b1d86371d2504282de84d5f12b5e96e33e8942fee13e7763bd3c8"
+    }
   }
 }
