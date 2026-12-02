@@ -22703,7 +22703,9 @@
         "needs-review": 40,
         "partial-quarterly": 5
       },
-      "fullySupportedNewCompareEvidence": 0
+      "fullySupportedNewCompareEvidence": 0,
+      "cumulativeNewQuarterly": 399,
+      "cumulativeNewAnnual": 137
     },
     "originalCorpus": {
       "companies": 74,
@@ -27110,7 +27112,18 @@
         "path": "continuation-v01/cohort-17-audit/evidence-finalization-open-log-correction.json",
         "bytes": 836,
         "sha256": "e7844b8e7355150d4854ff665ef1bc5f036abad93b3090d7dc9d5075a2aa7a05"
+      },
+      {
+        "path": "continuation-v01/prior-cohort-period-type-count-correction-v01.json",
+        "sha256": "7e67de363f6d6da1894f2cc9ec5f11f770f5ba1acdfa37ce50784a745894c573",
+        "bytes": 1981
       }
-    ]
+    ],
+    "priorCohortPeriodTypeSummaryCorrection": {
+      "evidencePath": "continuation-v01/prior-cohort-period-type-count-correction-v01.json",
+      "evidenceSha256": "7e67de363f6d6da1894f2cc9ec5f11f770f5ba1acdfa37ce50784a745894c573",
+      "sixteenthReportedHistorical": "25Q8A retained as historical reporting error; actual27Q6A",
+      "numericRecordsUnchanged": true
+    }
   }
 }
