@@ -1,0 +1,321 @@
+{
+  "schemaVersion": "company-descriptions-v01",
+  "baseline": {
+    "main": "bfb2c984c907ba42b72ce731c82b71d13f28e50d",
+    "tree": "ed73ec43a0bc41a943439941cede681686e26351",
+    "branch": "codex/atlas-company-descriptions-v01",
+    "researchStartedAtJst": "2026-12-03T10:26:47.577768+09:00"
+  },
+  "evidenceDirectoryName": "ai-infrastructure-atlas-company-descriptions-v01-evidence",
+  "change": {
+    "registeredCompanies": 200,
+    "newDescriptions": 100,
+    "productServiceEntries": 191,
+    "basicDescriptionMissingCompanyIds": [],
+    "financeRecordsUnchanged": 1510,
+    "financeCompanies": 191,
+    "legacyFinanceRecordsUnchanged": 797,
+    "inheritedPreparedCompanies": 76,
+    "inheritedPreparedClaims": 152,
+    "newOfficialReferences": 9,
+    "newHumanReviewedCount": 0,
+    "newSourcePolicy": "pending; no standing automated retrieval/republication permission"
+  },
+  "input": {
+    "files": 598,
+    "digest": "e3d6467b13efc3c117c259faa7581e5e70c8fa75b3f01d56e69408af7d3eb20b",
+    "map": {
+      "evidenceRelativePath": "final-build-input-v2.json",
+      "sha256": "2394c58ec4ce2b8bc4650f6fddba631bde4b8c3dca5c229826fb62899359bc57"
+    },
+    "independentVerification": {
+      "evidenceRelativePath": "final-independent-input-dist-verification.json",
+      "sha256": "27e128d1e0e1742c63bf9ef02061c0d4301cfbccfa0f6d150c01aaf6ec0f6a37"
+    },
+    "lockfileSha256": "68bccf4cd414b45c7f99b582c6eb46457afd002087e70994ca2e085838997f4b",
+    "runtime": {
+      "node": "22.23.4",
+      "npm": "10.9.9",
+      "installedEnvironment": {
+        "evidenceRelativePath": "environment-final.json",
+        "sha256": "c16ba37d3bdd5bd23bcd97b4429dd9e81975e476b04decb9c6c3223b990060ca"
+      }
+    }
+  },
+  "build": {
+    "standardNpmRunBuild": {
+      "success": false,
+      "status": "Astro succeeded; Pagefind Windows PermissionDenied exit101 before final directory-payload refinement",
+      "execution": {
+        "evidenceRelativePath": "final-standard-1-execution.json",
+        "sha256": "3124bd1b422830f8e184445492ab3bbc52b5589fcbed9b88a4075ec787b3cadb"
+      },
+      "log": {
+        "evidenceRelativePath": "final-standard-1-npm-run-build.log",
+        "sha256": "ea276301da06d92e774ff2ce89e537228a1726adf521b45fae7287042c679740"
+      },
+      "earlierInput": {
+        "evidenceRelativePath": "final-build-input.json",
+        "sha256": "925f29b0b84b501b7198fd4a163253a79b6cb8d1a848d20fe7f94617a9116ab1"
+      }
+    },
+    "finalPrecreatedPagefindPipelines": [
+      {
+        "phase": "final-pipeline-1",
+        "standardNpmBuild": false,
+        "cleanStart": true,
+        "exitCode": 0,
+        "execution": {
+          "evidenceRelativePath": "final-pipeline-1-execution.json",
+          "sha256": "d7f485577146d21824260000dd6e10afed1cf047abf9829eefb92dc9a52bb2bd"
+        },
+        "map": {
+          "evidenceRelativePath": "final-pipeline-1-map.json",
+          "sha256": "55fa5cc09504912e605f9e5b6731dcbdcf66450ef35464cf887ca415931c6d0a"
+        },
+        "logs": [
+          {
+            "evidenceRelativePath": "final-pipeline-1-astro.log",
+            "sha256": "1e75b879c1eb501752000456bc880e7773dcfb396a4e600126e8f1f2981c6ec1"
+          },
+          {
+            "evidenceRelativePath": "final-pipeline-1-pagefind.log",
+            "sha256": "419fd06e388f408fa3cfb25aa8849a6dd037e0291c41d938641594b5f27ed27c"
+          },
+          {
+            "evidenceRelativePath": "final-pipeline-1-post-build-dist-gates.log",
+            "sha256": "3a7c3440f5a7f125f07bb6d3d0b2573c08f766a1e0f9df13f09cc60373298ee0"
+          },
+          {
+            "evidenceRelativePath": "final-pipeline-1-capture-map.log",
+            "sha256": "17e922cac4cc929d57d4f92839bdbe42c69d99d484fd11d81019438a161b5fe5"
+          }
+        ]
+      },
+      {
+        "phase": "final-pipeline-2",
+        "standardNpmBuild": false,
+        "cleanStart": true,
+        "exitCode": 0,
+        "execution": {
+          "evidenceRelativePath": "final-pipeline-2-execution.json",
+          "sha256": "e39ecf449d2dbf632cd93d84723680397fde53d3d2a238926f1ccfb6081a3188"
+        },
+        "map": {
+          "evidenceRelativePath": "final-pipeline-2-map.json",
+          "sha256": "dffcec9ade7b49b6871738e0c0fdaa757d649fab23da356da9d8fbeb47631d22"
+        },
+        "logs": [
+          {
+            "evidenceRelativePath": "final-pipeline-2-astro.log",
+            "sha256": "52409849e523b6c4c6eb35da1f1b9d8206c61c6105f9e1f11fbdfca69ec31bb3"
+          },
+          {
+            "evidenceRelativePath": "final-pipeline-2-pagefind.log",
+            "sha256": "9dd72e5915f8a2faaf0021b7cda6805a217028c0418edcd2e24faa93b8a800c7"
+          },
+          {
+            "evidenceRelativePath": "final-pipeline-2-post-build-dist-gates.log",
+            "sha256": "64f89dfb49f8735786b93dbd7c631f788dc5a5aed6c7cad320b0ba047a390b44"
+          },
+          {
+            "evidenceRelativePath": "final-pipeline-2-capture-map.log",
+            "sha256": "5df976a87b92893204034617fdb33ed27c4428a1dc9b82dac7607b0bb5323c3b"
+          }
+        ]
+      }
+    ],
+    "distFilesPerPipeline": 675,
+    "freezeArtifacts": 201,
+    "companyDetails": 200,
+    "routes": 410,
+    "commonJsCss": 15,
+    "pagefindUrls": 205,
+    "decodedSearchFragments": 205,
+    "rawPagefindDifference": {
+      "sameName": 1,
+      "eachSideOnly": 3
+    },
+    "pairAndBaselineComparison": {
+      "evidenceRelativePath": "final-pair-and-baseline-comparison.json",
+      "sha256": "89b545041ec284db943641f4d0b3d1ba33f98ac1f02665bb7d1d89a728a1cf57"
+    },
+    "linuxStandardCi": "not-run",
+    "publication": "not-run"
+  },
+  "capacity": {
+    "measured": {
+      "compareDiagnostic": 1385977,
+      "diagnosticLimit": 1387986,
+      "shellBytes": 38499,
+      "shellLimit": 40000,
+      "maxFourColdBytes": 308153,
+      "coldLimit": 330509,
+      "changedAssetRawIncreaseBytes": 301396,
+      "assetIncreaseByExactTransition": {
+        "description-summary": 95565,
+        "description-products": 102441,
+        "description-role": 98378,
+        "review-status-copy": 740,
+        "ai-role-content-state": -24,
+        "ai-role-remaining-review-note": 2160,
+        "key-products-content-state": -24,
+        "key-products-remaining-review-note": 2160
+      },
+      "directoryIncreaseBytes": -27717,
+      "fullNarrativesInCommonComparePayload": 0,
+      "fullNarrativesInDirectorySearchAttributes": 0,
+      "limitsRelaxed": false
+    },
+    "measurement": {
+      "evidenceRelativePath": "capacity-final.json",
+      "sha256": "78dced0e29c46e5d90968a74ca576bf52bbf4a3f22c78c9e002c60fade529fdf"
+    },
+    "compareSha256": "d08fa0ae1bf9ce5d5a8888a751b166ed140c9bbefed362e43268ed73ed0db948",
+    "limitsRelaxed": false
+  },
+  "preservation": {
+    "oldCompanyDetailsExact": 100,
+    "oldCompareAssetsAndShellExact": 101,
+    "newCompanyDetailsChanged": 100,
+    "newCompareAssetsChanged": 100,
+    "directoryChanged": true,
+    "financialHtmlSectionsExact": 200,
+    "commonJsCssExact": 15,
+    "chartScriptExact": true,
+    "triageRecordsExact": 779,
+    "validationRecordsAndOrderExact": 87,
+    "humanDecisionVerification": {
+      "evidenceRelativePath": "human-decision-preservation-final.json",
+      "sha256": "631e16bccca9aace77143c5c64bffc2efcb09e64c2c39155d8fd8a8874c0fbcd"
+    }
+  },
+  "verification": {
+    "formalValidate": "pass; formal secret scan included",
+    "logs": [
+      {
+        "evidenceRelativePath": "formal-validate-final-v2.log",
+        "sha256": "ccb1650e7143517def8a4237c103972151c8ef32952232e310392d1ff3c8491d"
+      },
+      {
+        "evidenceRelativePath": "description-final-extended-gate.log",
+        "sha256": "09fac0b777ef76e511dd1aed87f29a6ae5a1e9082f16bc474cc747e0d3e4c89c"
+      },
+      {
+        "evidenceRelativePath": "compare-and-description-dist-gate.log",
+        "sha256": "c8759b6dfc0a480798aea9c58b36be39dfee9e12f249aa0e53522969b0f78bbf"
+      },
+      {
+        "evidenceRelativePath": "japanese-final-dist.log",
+        "sha256": "72cc1ff5b17236603599e25f1f114e93853daa9fc58ac2f51c2077b9c17c51bf"
+      },
+      {
+        "evidenceRelativePath": "search-focused.log",
+        "sha256": "63f716af21250c00b18e7d8c4536be99f52f524b5275059fb363dc4989f6140a"
+      },
+      {
+        "evidenceRelativePath": "atlas-focused.log",
+        "sha256": "e2f7ea00a3b203478b823d8b5c920f74d1010aed53d823b70bfcdf40df38adb0"
+      },
+      {
+        "evidenceRelativePath": "chart-label-focused.log",
+        "sha256": "47bf8c33a41380bcee7685ee9eea227d06f8419e721008452fe45e1a978f9e2a"
+      }
+    ],
+    "audit": {
+      "evidenceRelativePath": "description-audit-final.json",
+      "sha256": "62593baa4a7f38553fab8bb8047a2277ca6b0e162a1fa713e1623117d1e59479"
+    },
+    "invalidDataCases": 7,
+    "invalidArtifactCases": 5,
+    "predecessorGate": "Current201 raw freeze plus exact per-fragment restoration to whole predecessor SHA; historical freezes and v17 bounded gate retained"
+  },
+  "preview": {
+    "url": "http://127.0.0.1:4449/ai-infrastructure-atlas/",
+    "allFilesHttp200AndRawExact": 675,
+    "httpVerification": {
+      "evidenceRelativePath": "preview-http-all-files-attempt2.json",
+      "sha256": "93f2f435b46bd96844ee5237051c635068d7ce82ae1a38a98d884d298bf7d11e"
+    },
+    "priorConnectionRefusalsRetained": {
+      "evidenceRelativePath": "preview-http-all-files.json",
+      "sha256": "5f701a93783160197dbe4f4cf9eb2b1cb5a16e3e9a1f79185bc687bc2e216e54"
+    },
+    "browserQa": {
+      "evidenceRelativePath": "browser-qa-v01.json",
+      "sha256": "b49090501d73f93adbb766c555445356794a7bad80f4c53a39ecf3a816f82ba6"
+    },
+    "profileCompanies": [
+      "microsoft",
+      "fabrinet",
+      "aaon",
+      "sumitomo-bakelite",
+      "comet",
+      "siemens",
+      "wiwynn",
+      "nitto-denko",
+      "tencent"
+    ],
+    "widths": [
+      1024,
+      390,
+      360
+    ],
+    "profileCompanyWidthChecks": 27,
+    "externalSourceTargetsOpenedFromPreview": 0,
+    "screenshots": "displayed and inspected; no image file saved",
+    "legacyQa": "Inherited only for exact matching old100 pages/all200 financial sections/common scripts; Kioxia/Atlas not freshly exercised",
+    "stoppedOwnedPreview": {
+      "evidenceRelativePath": "preview-stop-record.json",
+      "sha256": "673333c9dea57098cf2ff4be7831764d19245f3c8b3cafda9fd673d4a6ccc482"
+    }
+  },
+  "evidenceIndex": {
+    "index": {
+      "evidenceRelativePath": "evidence-index-raw-v01.json",
+      "sha256": "2c123f6c6290cecb03d5727be8f162ff3cf1cfde0146f473c9afbbadd8806d69"
+    },
+    "sidecar": {
+      "evidenceRelativePath": "evidence-index-raw-v01.json.sha256",
+      "sha256": "397f1b74f63ef7ab99dd7281ba8f97cb52c8103836a908e87446925c51be47a6"
+    },
+    "independentVerification": {
+      "evidenceRelativePath": "evidence-index-independent-verification.json",
+      "sha256": "5c28e9f062acde2feb03ba944aeecd4fdbb6a5507d32a53ca7aa76b79611631c"
+    },
+    "fileCount": 1468,
+    "externalReferenceCount": 752,
+    "mismatches": 0,
+    "method": "Saved closed-file bytes re-read; separately re-read index+sidecar+all references+path set; no normalization/self-hash",
+    "excludedSelfReference": "This committed manifest is not inside the evidence index; the post-commit attestation binds its raw SHA separately"
+  },
+  "exactChangedPaths": [
+    "docs/company-descriptions-v01.md",
+    "docs/company-evidence-coverage-audit-v01.json",
+    "docs/company-evidence-coverage-audit-v01.md",
+    "docs/company-evidence-gap-triage-v02.json",
+    "docs/company-evidence-triage-validation-v02.json",
+    "docs/company-evidence-triage-validation-v02.md",
+    "docs/verification/company-descriptions-v01-evidence-manifest.json",
+    "scripts/fixtures/company-descriptions-v01.json",
+    "scripts/lib/company-description-contract.mjs",
+    "scripts/test-company-compare-expansion-v01.mjs",
+    "scripts/test-company-descriptions.mjs",
+    "src/components/CompanyCompareEvidenceCompanyAsset.astro",
+    "src/components/CompanyDescription.astro",
+    "src/data/company-descriptions-v01.json",
+    "src/data/source-policies-company-descriptions-v01.json",
+    "src/data/source-registry-manifest.json",
+    "src/data/sources-company-descriptions-v01.json",
+    "src/lib/company-descriptions.ts",
+    "src/pages/companies/[id].astro",
+    "src/pages/companies/index.astro"
+  ],
+  "limits": [
+    "Legacy100 structural/rendered audit is not a new exhaustive primary-source content review.",
+    "New100 source-linked basics do not establish exhaustive catalogues, customers, ownership, ranking, competitive advantage or individual risks.",
+    "Human review remains0 for new100. No scores, relationship edges or human judgments were invented.",
+    "Pagefind raw nondeterminism remains distinct from205 URL/decoded-fragment agreement.",
+    "No latest financial re-audit, Linux CI, push, PR or publication performed."
+  ]
+}

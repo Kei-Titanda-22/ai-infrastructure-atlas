@@ -1,7 +1,7 @@
 # 100-company Company Evidence Coverage Audit v0.1
 
 - Data as of: `2026-12-03`
-- Input digest: `sha256:9fe1c74ec67b172fc2ddb7cd628d14df08dc566e7ccd01986540fc1c7d841f07`
+- Input digest: `sha256:776e6c24cb17ff6d24b469f041e955e41ae61567351e4176e5447f83df4313ec`
 - Scope: 100 companies × 11 categories = 1,100 pairs
 - Company Evidence enrichment: **Arm / ASML only**
 - This is a coverage audit, not a Company Evaluation Score.
@@ -73,7 +73,7 @@ A/B/C/D/Eを別集計した結果：
 
 ## Source quality
 
-- Registry records / unique Sources: 1213 / 1211
+- Registry records / unique Sources: 1222 / 1220
 - Company `sourceIds` references / resolved: 121 / 121
 - Financial Source references / resolved: 546 / 546
 - Orphan Source references: 0
@@ -81,7 +81,7 @@ A/B/C/D/Eを別集計した結果：
 - Compatible duplicate Source IDs: 2
 - Conflicting duplicate Source IDs: 0
 - Duplicate URLs across distinct IDs: 33
-- `publishedAt: null`: 411 unique Sources
+- `publishedAt: null`: 420 unique Sources
 - stale-ish (publishedAtがdataAsOfより730日超前): 8 unique Sources
 
 ### Locator audit
