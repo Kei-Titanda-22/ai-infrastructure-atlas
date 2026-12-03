@@ -23,7 +23,7 @@ import sectorKpiDefinitions from '../../data/sector-kpi-definitions.json';
 import roicCalculations from '../../data/roic-calculations.json';
 import metricDefinitions from '../../data/metric-definitions.json';
 import { companyEvidence, companyEvidenceCompanyIds } from '../../lib/company-evidence';
-import { companyDisplayNameParts } from '../../lib/japanese-first-presentation.ts';
+import { companyDisplayNameParts } from '../../lib/company-display-name.ts';
 
 export async function getStaticPaths() {
   const companies = await getCollection('companies');
@@ -154,7 +154,7 @@ const toc = (isEvidencePilot ? [
               {isEvidencePilot && <><span>·</span><a href={`${withBase('companies/')}?layer=${encodeURIComponent(d.primaryLayer)}`}>{layerLabel(d.primaryLayer)}</a></>}
               {isEvidencePilot && <><span>·</span><span class="company-last-reviewed">最終確認日 {d.lastReviewed}</span></>}
             </div>
-            <div class="company-ja">{d.officialName} · 読み：{d.reading}</div>
+            <div class="company-ja">{d.officialName}{company.id === 'hon-hai' && ' · グループブランド：Foxconn'}{/[ぁ-んァ-ヶ]/.test(d.reading ?? '') ? ' · 読み：' + d.reading : ''}</div>
           </div>
         </div>
         {!isEvidencePilot && <div class="tags tag-links" aria-label="技術タグ">

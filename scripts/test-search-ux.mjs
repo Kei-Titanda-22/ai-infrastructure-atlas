@@ -93,7 +93,7 @@ for (const filterInput of mobileFilterVisibility.filterInputs) {
   assert.match(companyDirectorySource, new RegExp(`${selector}\\?\\.addEventListener\\('(input|change)', apply\\)`), `${filterInput} continues to apply the shared hidden-row filter contract`);
 }
 assert.match(companyDirectoryStyles, /\.global-visual-companies \.company-index-table td\.company-col \{[\s\S]*?width: 100% !important;/, 'mobile gives the Company cell its full row width instead of retaining the desktop column ratio');
-assert.match(companyDirectorySource, /data-sort-updated=\{d\.lastReviewed\}/, 'updated-date sort remains a non-visible canonical sort datum');
+assert.match(companyDirectorySource, /data-sort-updated=\{contentDates\[company\.id/, 'updated-date sort remains a non-visible canonical sort datum');
 assert.match(companyDirectorySource, /new Set\(\['name','country','updated'\]\)/, 'all existing sort keys, including updated, remain URL-compatible');
 assert.match(companyDirectorySource, /withBase\(`companies\/\$\{company\.id\}\//, 'each table row retains its canonical Company detail URL');
 const rowTemplate = companyDirectorySource.match(/<tr data-company-row[\s\S]*?<\/tr>/)?.[0] ?? '';
@@ -112,6 +112,7 @@ for (const facility of facilities) {
   list.push(facility);
   facilitiesByCompany.set(facility.companyId, list);
 }
+const contentDates = JSON.parse(await readFile(new URL('../src/data/company-content-dates.json', import.meta.url), 'utf8'));
 const directoryRows = companies.map(company => ({
   id: company.id,
   country: company.country,
@@ -119,7 +120,7 @@ const directoryRows = companies.map(company => ({
   tags: company.tags,
   sortName: company.japaneseName || company.name,
   sortCountry: company.country,
-  sortUpdated: company.lastReviewed,
+  sortUpdated: contentDates[company.id],
   searchText: buildSearchText([
     company.id, company.name, company.japaneseName, company.reading, company.ticker ?? '', company.country,
     company.primaryLayer, company.summary, company.aiRole, ...company.tags, ...company.products,

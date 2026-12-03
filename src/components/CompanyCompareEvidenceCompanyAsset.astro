@@ -133,7 +133,7 @@ const companyContext = {
     </div>
     <dl class="evidence-cell-details" data-expanded-only>
       {company.identity.officialName && <div><dt>正式名称</dt><dd>{company.identity.officialName}</dd></div>}
-      {company.identity.reading && <div><dt>読み</dt><dd>{company.identity.reading}</dd></div>}
+      {company.identity.reading && /[ぁ-んァ-ヶ]/.test(company.identity.reading) && <div><dt>読み</dt><dd>{company.identity.reading}</dd></div>}
       {company.identity.lastReviewed && <div><dt>最終確認日</dt><dd>{company.identity.lastReviewed}</dd></div>}
     </dl>
   </template>

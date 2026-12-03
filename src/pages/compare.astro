@@ -15,7 +15,7 @@ import sources from '../data/sources.json';
 import v02Sources from '../data/sources-v02.json';
 import documentSources from '../data/document-sources.json';
 import DisplayTerminologyHelper from '../components/DisplayTerminologyHelper.astro';
-import { companyDisplayNameParts } from '../lib/japanese-first-presentation.ts';
+import { companyDisplayNameParts, companyNameAliases } from '../lib/company-display-name.ts';
 import { evidenceCompareSupportedCompanyIds, evidenceCompareSelectableCompanyIds } from '../lib/company-compare-evidence-ui.ts';
 import '../styles/compare-v03.css';
 
@@ -62,22 +62,23 @@ for (const facility of facilities) { const list = facilitiesByCompany.get(facili
 const verifiedRoic = new Set(roicCalculations.filter(calc => calc.status === 'verified').map(calc => calc.companyId));
 const allSources = [...sources, ...v02Sources, ...documentSources];
 const sourceMap = Object.fromEntries(allSources.map(source => [source.id, { title: source.title, url: source.url, type: source.sourceType }]));
+// Expanded companies use on-demand Evidence assets; the selector needs identity and search text.
 const compact = companies.map(c => ({
   id:c.id,
   href:withBase(`companies/${c.id}/`),
   name:c.data.name,
   japaneseName:c.data.japaneseName,
-  displayNameParts:companyDisplayNameParts(c.data),
+  displayNameParts:evidenceCompareSupportedCompanyIds.includes(c.id) ? companyDisplayNameParts(c.data) : undefined,
   ticker:c.data.ticker ?? '非上場',
   country:countryLabel(c.data.country),
   primaryLayer:layerLabel(c.data.primaryLayer),
-  products:c.data.products.map(product => productInfo(product).label),
-  technologies:c.data.tags.map(tagLabel),
+  products:evidenceCompareSupportedCompanyIds.includes(c.id) ? c.data.products.map(product => productInfo(product).label) : undefined,
+  technologies:evidenceCompareSupportedCompanyIds.includes(c.id) ? c.data.tags.map(tagLabel) : undefined,
   facilities:(facilitiesByCompany.get(c.id) ?? []).map(site => `${site.city}（${site.region}）`),
   metrics:evidenceCompareSupportedCompanyIds.includes(c.id) ? Object.fromEntries(Object.entries(c.data.metrics).map(([key, metric]) => [key, { ...metric, display:formatMetricValue(metric), state:getMetricState(c.id,key,metric,key === 'roic' && verifiedRoic.has(c.id)) }])) : undefined,
   scores:evidenceCompareSupportedCompanyIds.includes(c.id) ? c.data.scores ?? null : undefined,
   kpis:evidenceCompareSupportedCompanyIds.includes(c.id) ? kpisByCompany.get(c.id) ?? [] : undefined,
-  searchText:buildSearchText([c.id,c.data.name,c.data.japaneseName,c.data.reading,c.data.ticker,c.data.country,layerLabel(c.data.primaryLayer),...c.data.products.map(product => productInfo(product).label),...c.data.tags.map(tagLabel)])
+  searchText:buildSearchText([...new Set([...companyNameAliases(c.data),c.data.officialName,c.id,c.data.name,c.data.japaneseName,c.data.reading,c.data.ticker,c.data.country,layerLabel(c.data.primaryLayer),...c.data.products.map(product => productInfo(product).label),...c.data.tags.map(tagLabel)])])
 }));
 const definitions = Object.fromEntries(sectorKpiDefinitions.map(d => [d.id, d]));
 const commonDefinitions = Object.fromEntries(metricDefinitions.map(d => [d.id, d]));

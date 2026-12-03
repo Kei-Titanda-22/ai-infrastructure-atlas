@@ -2,7 +2,7 @@ import {
   companyDisplayNameParts,
   type CompanyDisplayIdentityLike,
   type CompanyDisplayNameParts,
-} from './japanese-first-presentation.ts';
+} from './company-display-name.ts';
 
 export type CompareDisplayIdentityLike = CompanyDisplayIdentityLike;
 

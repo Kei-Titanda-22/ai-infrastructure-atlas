@@ -1,0 +1,23 @@
+---
+import definitions from '../data/atlas-term-definitions.json';
+interface Props {
+  term: { label: string };
+  href: string;
+}
+const { term, href } = Astro.props;
+const glossary: Readonly<Record<string, string>> = definitions;
+const definition = glossary[term.label];
+if (!definition) throw new Error('Missing Atlas term definition: ' + term.label);
+---
+<details class="atlas-term">
+  <summary>{term.label}</summary>
+  <p>{definition}</p>
+  <a href={href}>{term.label}の企業を見る</a>
+</details>
+<style>
+  .atlas-term { max-width: 100%; }
+  summary { cursor: pointer; padding: .45rem .6rem; color: var(--text); }
+  .atlas-term[open] { flex-basis: 100%; }
+  .atlas-term p { max-width: 46em; padding-inline: .6rem; }
+  @media (max-width: 640px) { summary { min-height: 44px; } }
+</style>

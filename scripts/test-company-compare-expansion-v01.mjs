@@ -1,3 +1,4 @@
+import { discoveryChanges } from './lib/discovery-presentation-contract.mjs';
 import './test-atlas-expansion-evidence-v01.mjs';
 import './test-company-descriptions.mjs';
 import { restoreDescriptionArtifact } from './lib/company-description-contract.mjs';
@@ -172,8 +173,8 @@ if (process.argv.includes('--dist')) {
   assert.ok(worst<=size.maximumColdLoadRawBytes,'all 200-company cold-load combinations bounded by four largest assets');
   const compare=await readFile(new URL('../dist/compare/index.html',import.meta.url));
   assert.ok(compare.length<=1_387_986,'existing diagnostic cap');
-  assert.equal(compare.length,entryFixture.diagnosticCompare.bytes);
-  assert.equal(rawSha(compare),entryFixture.diagnosticCompare.sha256);
+  assert.equal(compare.length,discoveryChanges.compare.bytes);
+  assert.equal(rawSha(compare),discoveryChanges.compare.sha256);
   const data=JSON.parse(compare.toString().match(/<script id="compare-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
   assert.deepEqual(new Set(data.companies.map(c=>c.id)),new Set(ids));
   for(const company of data.companies) assert.doesNotThrow(()=>compareSelectionCountryLabel(company),company.id+': every selector country renders');

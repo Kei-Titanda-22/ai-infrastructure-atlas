@@ -4,11 +4,12 @@ import { getCollection } from 'astro:content';
 import { withBase } from '../lib/paths';
 import { buildPagefindCompanyAliasMap } from '../lib/pagefind-search-adapter';
 import { expansionCompareCompanyIds } from '../lib/company-compare-expansion';
+import { companyDisplayNameParts, companyNameAliases } from '../lib/company-display-name';
 const pagefindPath = withBase('pagefind/pagefind.js');
 const basePath = withBase('');
 const companyAliases = buildPagefindCompanyAliasMap((await getCollection('companies')).map(company => ({
   href: withBase(`companies/${company.id}/`),
-  values: [company.data.name, company.data.japaneseName, company.data.reading, company.data.ticker, company.id],
+  values: [...companyNameAliases(company.data), company.data.officialName, company.data.name, company.data.japaneseName, company.data.reading, company.data.ticker, company.id],
 })));
 const exactAliasQueries = Object.fromEntries((await getCollection('companies'))
   .filter(company => expansionCompareCompanyIds.includes(company.id))

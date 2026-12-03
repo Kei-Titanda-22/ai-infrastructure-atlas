@@ -4,12 +4,15 @@ import { getCollection } from 'astro:content';
 import { withBase } from '../lib/paths';
 import valueChain from '../data/value-chain.json';
 import updateLog from '../data/update-log.json';
+import { financialHistory } from '../lib/financial-history';
+import { equivalentTags } from '../lib/technology-tags';
+import { tagLabel } from '../lib/display-v02';
 import metricAudits from '../data/metric-audits.json';
 import sectorKpis from '../data/sector-kpis.json';
 import roicCalculations from '../data/roic-calculations.json';
 import { buildSearchText } from '../lib/search-normalization';
 import { countryLabel } from '../lib/display-v02';
-import { companyDisplayNameParts } from '../lib/japanese-first-presentation.ts';
+import { companyDisplayNameParts, companyNameAliases } from '../lib/company-display-name.ts';
 
 const companies = await getCollection('companies');
 const companyById = new Map(companies.map(company => [company.id, company]));
@@ -26,7 +29,7 @@ const homeCompanySearchCandidates = companies.map(company => ({
   label: companyDisplayNameParts(company.data).visualName,
   meta: `${company.data.ticker || '非上場'} · ${countryLabel(company.data.country)}`,
   href: withBase(`companies/${company.id}/`),
-  searchText: buildSearchText([company.id, company.data.name, company.data.japaneseName, company.data.reading, company.data.ticker]),
+  searchText: buildSearchText([company.id, company.data.name, company.data.japaneseName, company.data.reading, company.data.ticker, company.data.officialName, ...companyNameAliases(company.data), ...equivalentTags(company.data.tags), ...company.data.tags, ...company.data.tags.map(tagLabel)]),
 }));
 const stageDescriptors: Record<string, string> = {
   compute: 'AIの計算を担うチップ',
@@ -60,6 +63,8 @@ const linkHref = (link: any) => link.technology
       </div>
       <dl class="db-status" aria-label="データベース収録状況">
         <div><dt>収録企業</dt><dd>{companies.length}社</dd></div>
+        <div><dt>決算収録企業</dt><dd>{new Set(financialHistory.map(record => record.companyId)).size}社</dd></div>
+        <div><dt>決算収録期間</dt><dd>{financialHistory.length.toLocaleString('ja-JP')}件</dd></div>
         <div><dt>検証済み数値あり</dt><dd>{verifiedCompanyIds.size}社</dd></div>
         <div><dt>対応国・地域</dt><dd>{countryCount}</dd></div>
         <div><dt>工程区分</dt><dd>{processCount}</dd></div>
@@ -95,7 +100,7 @@ const linkHref = (link: any) => link.technology
             {updateLog.map(entry => {
               const company = entry.companyId ? companyById.get(entry.companyId) : null;
               const companyName = company ? companyDisplayNameParts(company.data) : null;
-              return <tr><td class="mono">{entry.date}</td><td>{company && companyName ? <a href={withBase(`companies/${company.id}/`)} aria-label={companyName.accessibleName}>{companyName.visualName}</a> : 'データベース'}</td><td>{entry.title}</td><td>{entry.detail}</td></tr>;
+              return <tr><td class="mono">{entry.date}</td><td>{company && companyName ? <a href={withBase(`companies/${company.id}/`)} aria-label={companyName.accessibleName}>{companyName.visualName}</a> : 'データベース'}</td><td>{entry.url ? <a href={entry.url}>{entry.title}</a> : entry.title}</td><td>{entry.detail}</td></tr>;
             })}
           </tbody>
         </table>
