@@ -1,3 +1,4 @@
+import './test-company-research.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -82,10 +83,11 @@ const policies=read('src/data/source-policies-company-descriptions-v01.json');
 for(const s of read('src/data/sources-company-descriptions-v01.json')) {const p=policies.find(p=>p.sourceId===s.id);assert.equal(p.reviewStatus,'pending');assert.notEqual(p.automatedRetrieval,'allowed');}
 if(process.argv.includes('--dist')) {
   const freeze=read('scripts/fixtures/company-descriptions-v01.json');
+  const successor=read('scripts/fixtures/company-research-v01.json');
   const base='dist/evidence-fragments/company-compare-evidence-v01/';
   const cap=read('scripts/fixtures/company-compare-on-demand-size-v01.json');
   const sizes=[];
-  for(const[path,expected]of Object.entries(freeze.sha256ByPath)) {
+  for(const[path,expected]of Object.entries(successor.sha256ByPath)) {
     const bytes=readFileSync(new URL(base+path,root));assert.equal(sha(bytes),expected,path+': active exact SHA');
     if(path!=='index.html'){assert.ok(bytes.length<=cap.maximumCompanyAssetRawBytes,path);assert.ok(gzipSync(bytes).length<=cap.maximumCompanyAssetGzipBytes,path);sizes.push(bytes.length);}
     const id=path.split('/')[0]; const d=registry.companies.find(c=>c.companyId===id);
