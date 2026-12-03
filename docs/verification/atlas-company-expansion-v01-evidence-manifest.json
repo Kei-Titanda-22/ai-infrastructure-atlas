@@ -31402,4 +31402,344 @@
       "previousPairWasNotRewritten": true
     }
   }
+,
+  "compareEntryReviewCorrection": {
+    "previousHead": "bca8fdacff31a91378f4cd276f4cc83e4be7b901",
+    "previousTree": "0cd04b8de1ddb0aaca7efe529be4b5ff6b248777",
+    "baseMain": "37208c197d0a44069118776d68ac6c79df6ca31c",
+    "scope": "Legacy original100/five vs Evidence200/four selection, route and copy only; no financial values or definitions changed.",
+    "exactAllowlist": [
+      "src/pages/compare.astro",
+      "src/lib/company-compare-entry.ts",
+      "scripts/test-company-compare-entry.mjs",
+      "scripts/lib/company-compare-expansion-contract.mjs",
+      "scripts/test-company-compare-expansion-v01.mjs",
+      "scripts/test-company-compare-evidence-ui.mjs",
+      "scripts/fixtures/company-compare-entry-v01.json",
+      "docs/company-compare-entry-v01.md",
+      "docs/verification/atlas-company-expansion-v01-evidence-manifest.json"
+    ],
+    "financialRecords": 1510,
+    "financialIssuers": 191,
+    "oldFinancialRecords": 797,
+    "newFinancialRecords": 713,
+    "productInputCount": 592,
+    "productInputDigest": "cf03c1a15ba43ab3c8c570827da1b7741d215942a296b354390aa5e1ceacd6fd",
+    "gateInputDigest": "13c92fb988f5036108fdd4799949fa8adacdd0116587c2b0128fb1b1bb3333c7",
+    "formalValidate": "Initial inherited-Python PATH failure retained. Existing runtime used in corrected child PATH. Formal validate passed before and after final EOF cleanup, including formal secret scan.",
+    "standardWindowsBuild": "exit101 at Pagefind output/mod.rs422 PermissionDenied after Astro. Not a successful standard build; cause not established; same standard command not repeated.",
+    "successfulBuildEvidence": "Final LF-cleanup input: two separate clean Astro+Pagefind+Compare --dist pipelines under pr212-legacy-entry-handoff-v01/final-lf-validation, with Pagefind output directories precreated. Not standard npm run build twice. Earlier pair retained unchanged as history.",
+    "oldLinuxRun": {
+      "runId": 46992336670,
+      "head": "bca8fdacff31a91378f4cd276f4cc83e4be7b901",
+      "conclusion": "success",
+      "scope": "old head only; original evidence retained"
+    },
+    "finalHeadLinuxValidation": "Pending normal fast-forward push and automatic Verify locked build. PR body is not updated to claim final-head success yet.",
+    "freeze201AndDetails200RawUnchanged": true,
+    "other409HtmlAndChartRawUnchanged": true,
+    "routes": 410,
+    "pagefindUrlAndDecodedContentCount": 205,
+    "fullDistFiles": 673,
+    "commonJsCssCount": 15,
+    "entryOnlyJsChanges": {
+      "old12RawUnchanged": true,
+      "replacedEntryScripts": 2,
+      "newSharedEntryModule": 1
+    },
+    "diagnosticCompare": {
+      "previousBytes": 1384458,
+      "bytes": 1385977,
+      "delta": 1519,
+      "maximumBytes": 1387986,
+      "sha256": "d08fa0ae1bf9ce5d5a8888a751b166ed140c9bbefed362e43268ed73ed0db948",
+      "restorationFixture": "scripts/fixtures/company-compare-entry-v01.json",
+      "wholePreviousSha256": "b8ed41c4bb82d0b5ecba08d6774f0f801cb683cab24506c480332c368a364ef0",
+      "negativeCases": 6
+    },
+    "existingV17ShellAndSevenNegativeCases": "preserved and passed",
+    "capacity": {
+      "shellBytes": 38499,
+      "shellCap": 40000,
+      "maximumFourCompanyColdLoad": 308153,
+      "coldLoadCap": 330509,
+      "individualRawCap": 100000,
+      "individualGzipCap": 15000,
+      "limitsUnchanged": true
+    },
+    "browserQa": {
+      "baseUrl": "http://127.0.0.1:4401/ai-infrastructure-atlas/",
+      "httpRawMatches": 673,
+      "actualWidths": [
+        1024,
+        390,
+        360
+      ],
+      "oldFiveUrlAndOrder": true,
+      "expandedUrlAndFreeSelection": true,
+      "evidenceFourLimitAndOrderRestore": true,
+      "copyMatchesEachMode": true,
+      "observedDocumentOverflow": 0,
+      "siteConsoleErrors": 0,
+      "all200BrowserQaNotClaimed": true,
+      "externalSourceTargetsOpened": 0,
+      "screenshotImageFilesSaved": false,
+      "reuseAfterFinalWhitespaceCleanup": "Final Compare HTML, all15 common JS/CSS and201 Evidence assets are raw identical to actual browser QA dist. That scoped browser QA applies; Pagefind raw differences are recorded separately.673 HTTP receipt belongs to the actual QA dist, not a fresh final-LF all-file receipt."
+    },
+    "pagefindRawCaveat": "Same-name entryJSON differs between final Windows pipelines;3side-only each.205 URLs and decoded contents agree. No normalization, full byte equality or runtime-equivalence claim.",
+    "privateEvidenceDirectory": "pr212-legacy-entry-correction-v01",
+    "closedIndex": {
+      "path": "pr212-legacy-entry-correction-v01/evidence-index-raw-v01.json",
+      "rawSha256": "1db0a63661729d682049e2ff9209476df168d0270b323299a98307cc077640a9",
+      "selfReferenceExcluded": true,
+      "independentVerification": "separate Python process after saved bytes were re-read"
+    },
+    "evidenceFiles": [
+      {
+        "path": "pr212-legacy-entry-correction-v01/reproduced-before.json",
+        "bytes": 1154,
+        "sha256": "51339cc521d410251038f615eed1bad8caf59970253b8a6179e9eac4bd143322"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/final-input.json",
+        "bytes": 77504,
+        "sha256": "b12d93d1530f108708bef11940527c3196b4be2597a4317b6622e0ac6bbaf8f9"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/environment.json",
+        "bytes": 1704,
+        "sha256": "c13482a149f1877c79bb51f203c68a2ea2e0afe15901737eecd3e85793d84a18"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/formal-validate-result.json",
+        "bytes": 687,
+        "sha256": "7920fa7ffc78891343284b527b3cb4246a5d52f0f1e7272205da03505cb8c750"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/formal-validate-2-result.json",
+        "bytes": 689,
+        "sha256": "a614ac5c53bb721c7449b40769634acc7dd08c0aa0b51b5fb127e87a4fa599c7"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/formal-validate-first-attempt-note.json",
+        "bytes": 325,
+        "sha256": "485eda836020a331d2de7b30d5280cbefe9426acf444fa0bc1265445c3392785"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/standard-build-1-result.json",
+        "bytes": 687,
+        "sha256": "45304b46302c8b684df53e9234361544ef6cd0010a8a47b228d6d993a0f63993"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/standard-pagefind-failure-investigation.json",
+        "bytes": 412,
+        "sha256": "e27312dac1558a1cb7ef1bb6b0fd588983195916d57a098c52ef0c058c755e0e"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/precreated-pipeline-1-result.json",
+        "bytes": 240,
+        "sha256": "30a7e630fb770524a3d87a84d6f4a826c9a835b9b804cfd8f4b7e601e8b5a764"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/precreated-pipeline-2-result.json",
+        "bytes": 240,
+        "sha256": "30a7e630fb770524a3d87a84d6f4a826c9a835b9b804cfd8f4b7e601e8b5a764"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/precreated-pipeline-1-map.json",
+        "bytes": 174560,
+        "sha256": "8f7fe11b8f17b8df4f70ed2a247318a64d82db90a8316705fe6546a04896935b"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/precreated-pipeline-2-map.json",
+        "bytes": 174560,
+        "sha256": "1f7210b06625ffd3f87697b80778b9051fb55faed3991b389bec3444263e6fac"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/final-artifact-differences.json",
+        "bytes": 2088,
+        "sha256": "0b826d6b563112699175b2b2829070db88f72366bca63d5cc560542191d6625d"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/japanese-dist-final.log",
+        "bytes": 1187,
+        "sha256": "72cc1ff5b17236603599e25f1f114e93853daa9fc58ac2f51c2077b9c17c51bf"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/search-final.log",
+        "bytes": 183,
+        "sha256": "63f716af21250c00b18e7d8c4536be99f52f524b5275059fb363dc4989f6140a"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/atlas-final.log",
+        "bytes": 99,
+        "sha256": "e2f7ea00a3b203478b823d8b5c920f74d1010aed53d823b70bfcdf40df38adb0"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/chart-final.log",
+        "bytes": 93,
+        "sha256": "47bf8c33a41380bcee7685ee9eea227d06f8419e721008452fe45e1a978f9e2a"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/preview-final-browser-qa.json",
+        "bytes": 6044,
+        "sha256": "9fb281439892c7b7ad99714894898568b28cb14be0d88ae9390168bdbd003a63"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/preview-final-http-map-4401.json",
+        "bytes": 150048,
+        "sha256": "fb36bd2d3e6d125eccc2611f567eef181ec3b260a1674ff096879fa673eed6c4"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/preview-port-selection-note.json",
+        "bytes": 421,
+        "sha256": "cf259fc283363deb75be7bbee24408489fa2d5a471b68f0a393c51ddd01a7d23"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/correction-summary.json",
+        "bytes": 2880,
+        "sha256": "b11b28e6886350453825b8d7d5a2e563a1ecb5fa3d5941cc7916cd98e54bde4f"
+      },
+      {
+        "path": "pr212-legacy-entry-correction-v01/final-capacity-from-gate.json",
+        "bytes": 352,
+        "sha256": "e18862b1a6be0dec2f6d75361a31c64c51fab3d0fc643cdab5f2478d3c9e8da2"
+      }
+    ],
+    "postCommitEvidenceDirectory": "pr212-legacy-entry-handoff-v01",
+    "readyMergeDeploy": false,
+    "finalWhitespaceCleanup": {
+      "reason": "Staged whitespace check detected extra blank EOF in three new files, corrected before commit; historical sealed evidence not changed.",
+      "sourceChanges": {
+        "src/lib/company-compare-entry.ts": "one terminal LF removed"
+      },
+      "gateChanges": {
+        "scripts/test-company-compare-entry.mjs": "one terminal LF removed"
+      },
+      "docChange": "docs/company-compare-entry-v01.md extra terminal LF removed; final digest description updated",
+      "productInputDigest": "cf03c1a15ba43ab3c8c570827da1b7741d215942a296b354390aa5e1ceacd6fd",
+      "gateInputDigest": "13c92fb988f5036108fdd4799949fa8adacdd0116587c2b0128fb1b1bb3333c7",
+      "closedIndex": {
+        "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/evidence-index-raw-v01.json",
+        "sha256": "ac71ae400db0459dc397bfb4bcf40208785c47d943f50a8616ec3e9277aae764",
+        "fileCount": 1376,
+        "savedBytesAndSeparateProcessVerified": true
+      },
+      "result": {
+        "recordedAtJst": "2026-12-03T09:12:28.576607+09:00",
+        "oldClosedFilesVerified": 1414,
+        "historicalIndexRawUnchanged": true,
+        "inputChangesOnlyTerminalLf": {
+          "product": [
+            "src/lib/company-compare-entry.ts"
+          ],
+          "gate": [
+            "scripts/test-company-compare-entry.mjs"
+          ]
+        },
+        "productDigest": "cf03c1a15ba43ab3c8c570827da1b7741d215942a296b354390aa5e1ceacd6fd",
+        "gateDigest": "13c92fb988f5036108fdd4799949fa8adacdd0116587c2b0128fb1b1bb3333c7",
+        "financialRecords": 1510,
+        "financialIssuers": 191,
+        "allDataRawUnchanged": true,
+        "sameFrozen201": true,
+        "sameDetails200": true,
+        "sameRoutes410": true,
+        "same205PagefindUrlAndDecodedContent": true,
+        "sameCommon15AndCompare": true,
+        "compareBytes": 1385977,
+        "compareSha256": "d08fa0ae1bf9ce5d5a8888a751b166ed140c9bbefed362e43268ed73ed0db948",
+        "finalPipelinesRawDifference": {
+          "sameNameRawChanged": [
+            "pagefind/pagefind-entry.json"
+          ],
+          "leftOnly": [
+            "pagefind/filter/ja_164d84a.pf_filter",
+            "pagefind/filter/ja_6a218c5.pf_filter",
+            "pagefind/pagefind.ja_b0b2b1af28.pf_meta"
+          ],
+          "rightOnly": [
+            "pagefind/filter/ja_4d677cb.pf_filter",
+            "pagefind/filter/ja_7b831a8.pf_filter",
+            "pagefind/pagefind.ja_934acbb16a.pf_meta"
+          ]
+        },
+        "versusActualBrowserQaDist": {
+          "sameNameRawChanged": [
+            "pagefind/pagefind-entry.json"
+          ],
+          "leftOnly": [
+            "pagefind/filter/ja_1cd57d6.pf_filter",
+            "pagefind/filter/ja_9c6e86c.pf_filter",
+            "pagefind/pagefind.ja_5a81449c56.pf_meta"
+          ],
+          "rightOnly": [
+            "pagefind/filter/ja_4d677cb.pf_filter",
+            "pagefind/filter/ja_7b831a8.pf_filter",
+            "pagefind/pagefind.ja_934acbb16a.pf_meta"
+          ]
+        },
+        "qaReuseScope": "All Compare HTML, 15 common JS/CSS, 201 Evidence assets and 200 details byte unchanged; previous actual Compare QA applies. Pagefind raw equality and fresh full-browser QA are not claimed.",
+        "standardBuildSuccess": false,
+        "precreatedCleanPipelinesSuccess": 2
+      },
+      "evidenceFiles": [
+        {
+          "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/final-input.json",
+          "bytes": 77653,
+          "sha256": "6b7f1edc1471a621040d40e827af52a0e31b9e030b324039b0ab6cfa58b65747"
+        },
+        {
+          "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/formal-validate-result.json",
+          "bytes": 687,
+          "sha256": "170ca834c1df5e77250f73a014450721134141b18d28959cf9982f12c9be5e3e"
+        },
+        {
+          "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/formal-validate.log",
+          "bytes": 11238,
+          "sha256": "6a36ef69ee670fb4faa86ce47d86e78588db449b1fdd8194188a6313be052068"
+        },
+        {
+          "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/environment.json",
+          "bytes": 1704,
+          "sha256": "27d3db010694f2a0d5a1861c875b65481cb71c4260071ab85494e8b73808369d"
+        },
+        {
+          "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/precreated-pipeline-1-result.json",
+          "bytes": 240,
+          "sha256": "30a7e630fb770524a3d87a84d6f4a826c9a835b9b804cfd8f4b7e601e8b5a764"
+        },
+        {
+          "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/precreated-pipeline-2-result.json",
+          "bytes": 240,
+          "sha256": "30a7e630fb770524a3d87a84d6f4a826c9a835b9b804cfd8f4b7e601e8b5a764"
+        },
+        {
+          "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/precreated-pipeline-1-map.json",
+          "bytes": 174560,
+          "sha256": "2c98ec6e52498c35e549855e7105e1d745c5469a1d08db3f55ae0606329d1b34"
+        },
+        {
+          "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/precreated-pipeline-2-map.json",
+          "bytes": 174560,
+          "sha256": "93fbddff880566c3969cdda3c558f0ca26ceed3ccfd7792ef8605de7e0b32288"
+        },
+        {
+          "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/final-lf-independent-comparison.json",
+          "bytes": 1995,
+          "sha256": "6aec0b850bc970406f1eccd2fd484d881b32f2d88b9d1ee55d8c92049eb12dec"
+        },
+        {
+          "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/japanese-dist-final.log",
+          "bytes": 1541,
+          "sha256": "668959891c5ef5cf925d819914f91d86440ba2fd60ecb5002dcac3a751549cce"
+        },
+        {
+          "path": "pr212-legacy-entry-handoff-v01/final-lf-validation/entry-dist-final.log",
+          "bytes": 257,
+          "sha256": "7c8522c56463c43510e32f71cc47e77d6a6bdbf182458c2c0c3bd625bb2b5b23"
+        }
+      ]
+    }
+  }
 }

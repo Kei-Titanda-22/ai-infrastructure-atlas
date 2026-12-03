@@ -1477,7 +1477,7 @@ assert.throws(
   'unresolved Shared Source must fail',
 );
 
-assert.match(comparePage, /!evidenceMode/, 'legacy script must be gated only for the opt-in route');
+assert.match(comparePage, /!evidenceMode/, 'legacy script excludes explicit Evidence and expanded-company URLs');
 assert.match(comparePage, /<BaseLayout title="企業比較">/, 'Compare retains the pre-Pilot non-indexable contract');
 assert.doesNotMatch(comparePage, /<BaseLayout title="企業比較" indexable>/, 'Compare must not become a Pagefind result');
 assert.match(comparePage, /id="compare-company-search"[^>]*placeholder="企業名で検索"[^>]*aria-label="企業名で検索"/, 'Company Compare search uses one concise company-name label for visual and assistive presentation');

@@ -1,4 +1,5 @@
 import './test-atlas-expansion-evidence-v01.mjs';
+import './test-company-compare-entry.mjs';
 import { compareSelectionCountryLabel } from '../src/lib/company-compare-expansion.ts';
 import assert from 'node:assert/strict';
 import { readFile, readdir } from 'node:fs/promises';
@@ -13,6 +14,7 @@ const previousFixture = await read('scripts/fixtures/company-compare-expansion-v
 const previousEvidenceFixture = await read('scripts/fixtures/company-compare-expansion-evidence-v01.json');
 const priorFinancialFixture = await read('scripts/fixtures/company-compare-expansion-financial-gaps-v01.json');
 const fixture = await read('scripts/fixtures/company-compare-expansion-financial-closure-v01.json');
+const entryFixture = await read('scripts/fixtures/company-compare-entry-v01.json');
 const preparations = await read('src/data/atlas-expansion-evidence-v01.json');
 const preparedById = new Map(preparations.companies.map(c => [c.companyId,c]));
 assert.deepEqual(fixture.allowedChangedCompanyIds,[...new Set([...preparations.companies.map(c=>c.companyId),...fixture.financialGapSupplement.changedCompanyIds,...fixture.financialGapSupplement.holdReasonChangedCompanyIds])].sort(),'successor combines preserved preparation, numeric adoption and explicit hold-reason sets');
@@ -159,8 +161,8 @@ if (process.argv.includes('--dist')) {
   assert.ok(worst<=size.maximumColdLoadRawBytes,'all 200-company cold-load combinations bounded by four largest assets');
   const compare=await readFile(new URL('../dist/compare/index.html',import.meta.url));
   assert.ok(compare.length<=1_387_986,'existing diagnostic cap');
-  assert.equal(compare.length,fixture.diagnosticCompare.bytes);
-  assert.equal(rawSha(compare),fixture.diagnosticCompare.sha256);
+  assert.equal(compare.length,entryFixture.diagnosticCompare.bytes);
+  assert.equal(rawSha(compare),entryFixture.diagnosticCompare.sha256);
   const data=JSON.parse(compare.toString().match(/<script id="compare-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
   assert.deepEqual(new Set(data.companies.map(c=>c.id)),new Set(ids));
   for(const company of data.companies) assert.doesNotThrow(()=>compareSelectionCountryLabel(company),company.id+': every selector country renders');

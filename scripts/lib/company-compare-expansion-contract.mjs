@@ -8,6 +8,16 @@ const once = (html, before, after) => {
   assert.equal(html.split(before).length - 1, 1, 'exact registration fragment occurs once');
   return html.replace(before, after);
 };
+const entryContract = JSON.parse(readFileSync(new URL('../fixtures/company-compare-entry-v01.json', import.meta.url)));
+export function restoreCompareEntryDiagnostic(html, contract = entryContract) {
+  assert.equal(rawSha(html), contract.diagnosticCompare.sha256, 'entry successor raw SHA must match before bounded restoration');
+  for (const transition of contract.transitions) {
+    assert.equal(html.split(transition.after).length - 1, transition.count, transition.id + ': exact entry fragment count');
+    html = html.replace(transition.after, transition.before);
+  }
+  assert.equal(rawSha(html), contract.previousDiagnostic.sha256, 'only recorded entry fragments restore the whole previous diagnostic');
+  return html;
+}
 export function restoreLegacyCompareShell(html) {
   const match = html.match(/<script id="compare-evidence-ui-data" type="application\/json">([\s\S]*?)<\/script>/);
   assert.ok(match);
@@ -23,6 +33,7 @@ export function restoreLegacyCompareShell(html) {
   return restored;
 }
 export function restoreLegacyDiagnosticCompare(html) {
+  html = restoreCompareEntryDiagnostic(html);
   assert.equal(rawSha(html), financialGapContract.diagnosticCompare.sha256, 'current successor diagnostic raw SHA checked independently');
   const transition=financialGapContract.diagnosticFinancialRegistryTransition;
   assert.equal(transition.previousSha256,contract.diagnosticCompare.sha256);
