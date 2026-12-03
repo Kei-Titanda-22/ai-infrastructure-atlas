@@ -34,7 +34,7 @@ assert.match(styles, /grid-template-columns: 190px minmax\(240px, \.9fr\) minmax
 assert.match(styles, /@media \(max-width: 640px\) \{[\s\S]*?\.global-visual-atlas \.value-chain-map \{[\s\S]*?display: block;/, 'mobile switches the shared map DOM to one column');
 assert.match(styles, /\.global-visual-atlas \.value-chain-stage-head \{[\s\S]*?min-height: 44px;/, 'the stage filter entry has a 44px mobile target');
 assert.match(styles, /\.global-visual-atlas \.value-chain-links a \{[\s\S]*?min-height: 44px;[\s\S]*?min-width: 44px;/, 'technology filters have 44px mobile targets');
-assert.match(styles, /\.global-visual-atlas \.atlas-more-technologies summary \{[\s\S]*?min-height: 44px;/, 'the native summary has a 44px mobile target');
+assert.match(styles, /\.global-visual-atlas \.atlas-more-technologies > summary \{[\s\S]*?min-height: 44px;/, 'the native summary has a 44px mobile target');
 assert.match(styles, /\.global-visual-atlas \.value-chain-arrow \{[\s\S]*?left: calc\(50% - 11px\);/, 'mobile arrows show a vertical flow between cards');
 
 console.log(`Atlas mobile map contract passed: ${fixture.stageCount} stages, one shared DOM, ${fixture.breakpoints.desktopColumns}-column desktop and ${fixture.breakpoints.mobileColumns}-column mobile.`);

@@ -2772,3 +2772,5 @@ if (process.argv.includes('--dist')) {
 }
 
 console.log(`Company Compare Evidence UI tests OK: six purpose presets / routing / URL state / 57 rendered markers / ${claimMarkerCount + relationMarkerCount} unique grounding entries / Financial 0/2/2 / semantic snapshot`);
+
+if (process.argv.includes('--dist')) await import('./test-discovery-dist.mjs');

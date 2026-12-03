@@ -1,6 +1,6 @@
 ---
 import BaseLayout from '../layouts/BaseLayout.astro';
-import DisplayTerminologyHelper from '../components/DisplayTerminologyHelper.astro';
+import AtlasTerm from '../components/AtlasTerm.astro';
 import valueChain from '../data/value-chain.json';
 import { withBase } from '../lib/paths';
 
@@ -39,13 +39,13 @@ const linkHref = (link: any) => link.technology
           <div class="value-chain-links">
             <span class="atlas-primary-tech-label">主要技術</span>
             <div class="atlas-primary-tech-links">
-              {stage.links.slice(0, 3).map(link => <a href={linkHref(link)}>{link.label}</a>)}
+              {stage.links.slice(0, 3).map(link => <AtlasTerm term={link} href={linkHref(link)} />)}
             </div>
             {stage.links.length > 3 && (
               <details class="atlas-more-technologies" data-atlas-more-technologies open>
                 <summary>詳細技術を表示</summary>
                 <div class="atlas-more-tech-links">
-                  {stage.links.slice(3).map(link => <a href={linkHref(link)}>{link.label}</a>)}
+                  {stage.links.slice(3).map(link => <AtlasTerm term={link} href={linkHref(link)} />)}
                 </div>
               </details>
             )}
@@ -54,7 +54,6 @@ const linkHref = (link: any) => link.technology
         </div>
       ))}
     </div>
-    <DisplayTerminologyHelper />
   </div>
 </BaseLayout>
 

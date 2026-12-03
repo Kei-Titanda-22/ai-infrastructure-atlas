@@ -1,3 +1,4 @@
+import { restoreDiscoveryPresentation } from './discovery-presentation-contract.mjs';
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { readFileSync } from 'node:fs';
@@ -10,6 +11,7 @@ const once = (html, before, after) => {
 };
 const entryContract = JSON.parse(readFileSync(new URL('../fixtures/company-compare-entry-v01.json', import.meta.url)));
 export function restoreCompareEntryDiagnostic(html, contract = entryContract) {
+  html = restoreDiscoveryPresentation('compare', Buffer.from(html)).toString();
   assert.equal(rawSha(html), contract.diagnosticCompare.sha256, 'entry successor raw SHA must match before bounded restoration');
   for (const transition of contract.transitions) {
     assert.equal(html.split(transition.after).length - 1, transition.count, transition.id + ': exact entry fragment count');

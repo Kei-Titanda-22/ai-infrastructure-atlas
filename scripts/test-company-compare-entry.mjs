@@ -1,3 +1,4 @@
+import { discoveryChanges } from './lib/discovery-presentation-contract.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { evidenceCompareSupportedCompanyIds, evidenceCompareSelectableCompanyIds, parseEvidenceCompareSearch } from '../src/lib/company-compare-evidence-ui.ts';
@@ -46,7 +47,7 @@ if(process.argv.includes('--dist')){
  const html=readFileSync(new URL('../dist/compare/index.html',import.meta.url),'utf8');
  const fixture=JSON.parse(readFileSync(new URL('./fixtures/company-compare-entry-v01.json',import.meta.url)));
  const restored=restoreCompareEntryDiagnostic(html);
- assert.equal(Buffer.byteLength(html),fixture.diagnosticCompare.bytes);
+ assert.equal(Buffer.byteLength(html),discoveryChanges.compare.bytes);
  assert.equal(Buffer.byteLength(restored),fixture.previousDiagnostic.bytes);
  const data=JSON.parse(html.match(/<script id="compare-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
  assert.deepEqual(data.legacyCompanyIds,old);assert.deepEqual(new Set(data.companies.map(c=>c.id)),new Set(ids));

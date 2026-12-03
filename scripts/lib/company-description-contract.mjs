@@ -1,3 +1,4 @@
+import { discoveryChanges, restoreDiscoveryPresentation } from './discovery-presentation-contract.mjs';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { createHash } from 'node:crypto';
@@ -16,7 +17,15 @@ for (const [path, change] of Object.entries(changes)) {
   }
 }
 
+export const activeAssetShas = { ...research.sha256ByPath };
+for (const [path, change] of Object.entries(discoveryChanges)) {
+  if (path === 'compare') continue;
+  assert.equal(change.previousSha256, research.sha256ByPath[path], path + ': published research baseline');
+  activeAssetShas[path] = change.sha256;
+}
+
 export function restoreResearchArtifact(path, bytes, contract = research) {
+  bytes = restoreDiscoveryPresentation(path, bytes);
   assert.equal(sha(bytes), contract.sha256ByPath[path], path + ': current research raw SHA');
   const expected = contract.sectionDigests[path] ?? {};
   const seen = new Set();

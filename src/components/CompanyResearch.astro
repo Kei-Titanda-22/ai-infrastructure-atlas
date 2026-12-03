@@ -1,7 +1,7 @@
 ---
 import { researchCheckedAt, researchSources, type CompanyResearchRecord, type ResearchCategory } from '../lib/company-research';
 import { getEntry } from 'astro:content';
-import { companyDisplayNameParts } from '../lib/japanese-first-presentation';
+import { companyDisplayNameParts } from '../lib/company-display-name';
 import { withBase } from '../lib/paths';
 interface Props { research: CompanyResearchRecord; category: ResearchCategory; }
 const { research, category } = Astro.props;

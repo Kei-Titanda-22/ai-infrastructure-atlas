@@ -301,7 +301,7 @@
   display: block;
 }
 
-.global-visual-atlas .atlas-more-technologies summary {
+.global-visual-atlas .atlas-more-technologies > summary {
   display: none;
 }
 
@@ -515,7 +515,7 @@
     margin-top: 2px;
   }
 
-  .global-visual-atlas .atlas-more-technologies summary {
+  .global-visual-atlas .atlas-more-technologies > summary {
     display: flex;
     align-items: center;
     min-height: 44px;
@@ -526,7 +526,7 @@
     text-decoration: underline;
   }
 
-  .global-visual-atlas .atlas-more-technologies[open] summary {
+  .global-visual-atlas .atlas-more-technologies[open] > summary {
     margin-bottom: 2px;
   }
 
