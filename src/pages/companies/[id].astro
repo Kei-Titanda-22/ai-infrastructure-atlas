@@ -186,7 +186,7 @@ const toc = (isEvidencePilot ? [
                 {pilotMainRiskClaims.length > 0 && <section class="pilot-summary-unit pilot-risk-summary"><h3>リスク・確認点</h3>{hasAtlasAnalysis(['risks'], ['P1','P2']) && <p class="pilot-analysis-label">Atlasによる分析</p>}<CompanyEvidenceClaims claims={pilotClaims} evidence={pilotEvidence} sources={companySources} sourceNumberById={sourceNumberById} categories={['risks']} priorities={['P1','P2']} showCoverage={false} compact flattenSecondary /></section>}
               </div></>
             : description ? <CompanyDescription description={description} part="summary" /> : <p class="lead">{d.summary}</p>}
-          {description && <details class="company-financial-quality" data-description-research-status><summary>財務収録・追加調査・レビュー状況</summary><p>{d.summary}</p><p>事業説明は一次資料へ接続済み。人間レビューは未実施です。</p><p>{description.review.additionalAssessment}</p></details>}
+          {description && <details class="company-financial-quality" data-description-research-status><summary>財務収録・追加調査・レビュー状況</summary><p>{d.summary}</p><p>事業説明は一次資料へ接続済み。人間レビューは未実施です。</p><p>{description.review.additionalAssessment}</p>{description.review.financialAuditNote && <p>財務監査注記：{description.review.financialAuditNote}</p>}</details>}
           {isEvidencePilot && <details class="pilot-research-supplement">
             <summary>補足リサーチ</summary>
             <div class="pilot-supplement-grid">

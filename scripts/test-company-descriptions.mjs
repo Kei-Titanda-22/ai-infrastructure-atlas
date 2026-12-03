@@ -51,6 +51,22 @@ export function validateDescriptions(value) {
   }
 }
 validateDescriptions(registry);
+const microsoft = registry.companies.find(c => c.companyId === 'microsoft');
+const microsoftUseSources = [
+  ['Azure', 'azure-use', 'https://azure.microsoft.com/en-us/resources/cloud-computing-dictionary/what-is-azure'],
+  ['Microsoft 365クラウド', 'm365-use', 'https://www.microsoft.com/en-us/microsoft-365/business/microsoft-365-business-standard'],
+];
+assert.equal(microsoft.references.find(r => r.id === 'primary').heading, 'PRODUCT AND SERVICE OFFERINGS REVENUE');
+for (const [product, referenceId, url] of microsoftUseSources) {
+  assert.deepEqual(microsoft.products.find(p => p.name === product).referenceIds, ['primary', referenceId]);
+  assert.equal(sources.get(microsoft.references.find(r => r.id === referenceId).sourceId).url, url);
+}
+const siemens = registry.companies.find(c => c.companyId === 'siemens');
+assert.equal(siemens.references[0].heading, '1. Organisation des Siemens-Konzerns und Grundlagen der Berichterstattung');
+assert.equal(siemens.references[0].page, 'PDF physical5 / management report printed3');
+for (const company of registry.companies) {
+  assert.doesNotMatch(company.aiRole.statement, /営業利益|部門利益|連結全体の財務値|財務再表示|未確認の利益定義/);
+}
 const broken = [v=>v.companies[0].products=[],v=>v.companies[0].summary='四半期を収録しました。年次も収録済みです。',v=>v.companies[1].summary=v.companies[0].summary,v=>v.companies[0].references[0].sourceId=registry.companies[1].references[0].sourceId,v=>v.companies[0].references[0].heading='',v=>v.companies[0].products[0].referenceIds=['absent'],v=>v.companies[0].review.humanReviewStatus='reviewed'];
 for(const mutate of broken){const v=structuredClone(registry);mutate(v);assert.throws(()=>validateDescriptions(v));}
 const allSummaryTemplates = new Set();
@@ -79,6 +95,16 @@ if(process.argv.includes('--dist')) {
     assert.ok(profile.includes(d.summary) && html.includes(d.summary));
     for(const product of d.products)assert.ok(profile.includes(product.name) && html.includes(product.name));
     assert.ok(profile.includes('data-description-research-status'));
+    if (d.review.financialAuditNote) {
+      const supplement = profile.match(/<details\b[^>]*data-description-research-status[^>]*>[\s\S]*?<\/details>/)?.[0];
+      assert.ok(supplement?.includes(d.review.financialAuditNote), id + ': audit note belongs in the supplement');
+      assert.ok(!html.includes(d.review.financialAuditNote), id + ': audit note stays out of the Compare role');
+    }
+    if (id === 'microsoft') {
+      for (const [, , url] of microsoftUseSources) {
+        assert.ok(profile.includes(url) && html.includes(url), 'Product use source present in profile and Compare');
+      }
+    }
   }
   const shell=readFileSync(new URL(base+'index.html',root));assert.ok(shell.length<=cap.maximumShellRawBytes);
   sizes.sort((a,b)=>b-a);const worst=shell.length+sizes.slice(0,4).reduce((a,b)=>a+b,0);assert.ok(worst<=cap.maximumColdLoadRawBytes);
