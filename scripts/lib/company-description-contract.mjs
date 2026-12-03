@@ -4,7 +4,17 @@ import { createHash } from 'node:crypto';
 const fixture=JSON.parse(readFileSync(new URL('../fixtures/company-descriptions-v01.json',import.meta.url),'utf8'));
 const previous=JSON.parse(readFileSync(new URL('../fixtures/company-compare-expansion-financial-closure-v01.json',import.meta.url),'utf8'));
 const sha=value=>createHash('sha256').update(value).digest('hex');
-const research = JSON.parse(readFileSync(new URL('../fixtures/company-research-v01.json', import.meta.url), 'utf8'));
+const priorResearch = JSON.parse(readFileSync(new URL('../fixtures/company-research-v01.json', import.meta.url), 'utf8'));
+const changes = JSON.parse(readFileSync(new URL('../fixtures/company-research-risk-review-v01.json', import.meta.url), 'utf8'));
+export const research = structuredClone(priorResearch);
+for (const [path, change] of Object.entries(changes)) {
+  assert.ok(priorResearch.sectionDigests[path], 'only expansion company sections may change');
+  research.sha256ByPath[path] = change.sha256;
+  for (const [category, digest] of Object.entries(change.sections)) {
+    assert.ok(['risk', 'comparison'].includes(category), 'scope of risk and peer review');
+    research.sectionDigests[path][category] = digest;
+  }
+}
 
 export function restoreResearchArtifact(path, bytes, contract = research) {
   assert.equal(sha(bytes), contract.sha256ByPath[path], path + ': current research raw SHA');

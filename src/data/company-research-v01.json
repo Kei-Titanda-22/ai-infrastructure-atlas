@@ -23,8 +23,17 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "会社は販売の一部が大口顧客に集中すると説明する。",
+          "locations": [
+            3,
+            4
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "会社は販売の一部が大口顧客に集中すると説明する。主要な販売先の案件が遅れると、工場の受注にも影響する。",
+          "statement": "主要な販売先の案件が遅れると、工場の受注にも影響する。",
           "locations": [
             3,
             4
@@ -71,7 +80,8 @@
           "location": "PDF 物理8ページ"
         }
       ],
-      "openQuestion": "冷却機種別の採算"
+      "openQuestion": "冷却機種別の採算",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "acm-research",
@@ -90,6 +100,14 @@
           "claimType": "atlas-analysis",
           "statement": "一枚ずつ扱う洗浄から実装向けめっきまで、顧客が異なる工程で装置を評価できる。洗浄の採用実績だけでめっきの受注は決まらない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "中国向け輸出規制を受け、ACMと上海子会社は米国人従業員の業務に制限を設け、調達手順を変更した。規制対象が拡大すれば中国本土の顧客との事業にも影響しうる。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -120,9 +138,14 @@
         {
           "sourceId": "acm-research-research-6376ef6446",
           "location": "本文「mainland China」掲載箇所"
+        },
+        {
+          "sourceId": "acm-research-research-6376ef6446",
+          "location": "Form 10-K · enhanced export restrictions / activities of U.S. persons"
         }
       ],
-      "openQuestion": "地域別の洗浄装置採用率"
+      "openQuestion": "地域別の洗浄装置採用率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "adeka",
@@ -142,6 +165,14 @@
           "claimType": "atlas-analysis",
           "statement": "レジストを構成する化合物と基板加工の薬剤を扱う。露光材料の研究から生産へ移せる点が比較軸だが、材料開発と量産採用の間には評価がある。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "ロシアとウクライナに生産・販売拠点はないものの、原燃料の高値や物流停滞を通じて間接的に業績が影響を受けうると説明する。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -178,9 +209,15 @@
         {
           "sourceId": "adeka-expansion-v01-latest-annual-gbiz-s100ybcu-v13",
           "location": "PDF 物理131ページ"
+        },
+        {
+          "sourceId": "adeka-expansion-v01-latest-annual-gbiz-s100ybcu-v13",
+          "location": "PDF 物理28ページ · 原燃料価格・物流への間接的影響",
+          "pdfPage": 28
         }
       ],
-      "openQuestion": "金属化合物の量産採用先"
+      "openQuestion": "金属化合物の量産採用先",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "advanced-energy",
@@ -200,6 +237,14 @@
           "statement": "顧客の装置設計に電源を組み込めば、同じ機種の生産が続く間は供給機会が生まれる。設計採用は販売数量の約束ではない。",
           "locations": [
             0
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "次世代装置に採用される機会は設計期間に限られる。また設計を獲得しても、売上や粗利益は採用先の製品が市場で売れるかに左右される。",
+          "locations": [
+            2
           ]
         },
         {
@@ -233,9 +278,14 @@
         {
           "sourceId": "advanced-energy-research-b5b093805e",
           "location": "本文「manufacturing facilities」掲載箇所"
+        },
+        {
+          "sourceId": "advanced-energy-research-b5b093805e",
+          "location": "Form 10-K · design windows / success of our customers’ solutions"
         }
       ],
-      "openQuestion": "設計採用から量産までの期間"
+      "openQuestion": "設計採用から量産までの期間",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "aehr-test",
@@ -259,11 +309,18 @@
         },
         {
           "category": "risk",
-          "claimType": "atlas-analysis",
-          "statement": "接触具の設計が進んでも顧客の認定・量産が遅れれば、評価用から量産用への注文は増えにくい。車載用SiCとAIプロセッサーで需要の時期も異なる。",
+          "claimType": "issuer-account",
+          "statement": "標準仕様から外れる試験装置は、顧客の環境で要求仕様を満たしたと実証できるまで売上の認識を繰り延べる。",
           "locations": [
-            2,
-            2
+            3
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "atlas-analysis",
+          "statement": "顧客が量産条件を変えて検証が長引くと、装置の納入と売上計上の時期がずれ、後続の接触具の発注も遅れうる。",
+          "locations": [
+            3
           ]
         },
         {
@@ -293,9 +350,15 @@
         {
           "sourceId": "aehr-test-expansion-v01-fy2026-annual-report-v9",
           "location": "PDF 物理5ページ"
+        },
+        {
+          "sourceId": "aehr-test-expansion-v01-fy2026-annual-report-v9",
+          "location": "PDF 物理21ページ · Item 1A · non-standard products / customer specifications",
+          "pdfPage": 21
         }
       ],
-      "openQuestion": "評価品の量産移行件数"
+      "openQuestion": "評価品の量産移行件数",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "air-products",
@@ -315,6 +378,14 @@
           "statement": "運転を含めて連続供給を担えるのがオンサイト方式の特徴。供給設備を別の顧客へ容易に移せない点は、容器で販売するガスと異なる。",
           "locations": [
             0
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "空気分離でガスを製造する最大の費用項目は電力で、水素などの製造には天然ガスも使う。価格算式、割増料金、費用転嫁条項などの契約条件で変動を抑えている。",
+          "locations": [
+            2
           ]
         },
         {
@@ -348,9 +419,14 @@
         {
           "sourceId": "air-products-research-3b2a73db78",
           "location": "本文「geographic」掲載箇所"
+        },
+        {
+          "sourceId": "air-products-research-3b2a73db78",
+          "location": "Form 10-K · Raw Materials and Energy · atmospheric gases"
         }
       ],
-      "openQuestion": "半導体用途だけのオンサイト契約条件"
+      "openQuestion": "半導体用途だけのオンサイト契約条件",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "aixtron",
@@ -371,6 +447,22 @@
           "claimType": "atlas-analysis",
           "statement": "成膜条件を装置として提供し、導入後は稼働中の装置群が保守の対象となる。電力変換用デバイスの製造投資は、AI用計算チップの需要とは時期が異なる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "2025年は想定を下回った工場稼働率と為替の影響で採算が前年を下回った。",
+          "locations": [
+            4
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "atlas-analysis",
+          "statement": "装置を作れる能力があっても受注の減少が工場の負担になる。",
+          "locations": [
+            4
+          ]
         },
         {
           "category": "risk",
@@ -411,9 +503,15 @@
         {
           "sourceId": "aixtron-expansion-v01-report-04",
           "location": "PDF 物理72ページ"
+        },
+        {
+          "sourceId": "aixtron-expansion-v01-report-04",
+          "location": "PDF 物理87ページ",
+          "pdfPage": 87
         }
       ],
-      "openQuestion": "材料別の装置稼働率"
+      "openQuestion": "材料別の装置稼働率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "alibaba",
@@ -435,10 +533,26 @@
         },
         {
           "category": "risk",
-          "claimType": "atlas-analysis",
-          "statement": "グループ内利用と外部販売があるため、AI基盤への投資額だけでは外部顧客から回収できる収益を判断しにくい。",
+          "claimType": "issuer-account",
+          "statement": "通信基盤の信頼性や安全性を維持・改善できるか、ネットワークやシステムの中断がサービスにどのように影響するかを事業リスクに挙げる。",
           "locations": [
-            0
+            3
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "電子商取引の多くで決済処理と代金の預かりをAlipayに依存しており、同社との利害の不一致もリスクとして挙げる。",
+          "locations": [
+            2
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "atlas-analysis",
+          "statement": "決済や代金の受け渡しが滞ると、買い手が注文できても取引を完了できず、出店者の販売機会が減る。クラウド設備の稼働率とは別の経路で商取引事業に影響する。",
+          "locations": [
+            2
           ]
         },
         {
@@ -464,9 +578,18 @@
         {
           "sourceId": "alibaba-research-c983e59111",
           "location": "本文「China」掲載箇所"
+        },
+        {
+          "sourceId": "alibaba-research-c983e59111",
+          "location": "Form 20-F · Item 3.D Risk Factors · Alipay / payment processing and escrow services"
+        },
+        {
+          "sourceId": "alibaba-research-c983e59111",
+          "location": "Form 20-F · Item 3.D Risk Factors · performance, reliability and security of the Internet infrastructure"
         }
       ],
-      "openQuestion": "外部顧客のAI計算資源利用率"
+      "openQuestion": "外部顧客のAI計算資源利用率。グループ内利用と外部販売があるため、AI基盤への投資額だけでは外部顧客から回収できる収益を判断しにくい。",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "alphabet",
@@ -483,6 +606,14 @@
           "claimType": "atlas-analysis",
           "statement": "計算環境と業務用アプリを同じ顧客に提案できる。一方、社員が使うアプリの普及が、そのまま大規模なモデル学習の受注に結び付くわけではない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "インフラ投資を拡大する一方、取引先が契約を履行できなかったり業界需要が落ち込んだりすると、余った能力を他用途へ振り替えられず負担が残ると説明する。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -514,9 +645,15 @@
         {
           "sourceId": "alphabet-expansion-v01-widget-2025-q4-fy",
           "location": "PDF 物理25ページ"
+        },
+        {
+          "sourceId": "alphabet-expansion-v01-widget-2025-q4-fy",
+          "location": "PDF 物理10ページ",
+          "pdfPage": 10
         }
       ],
-      "openQuestion": "CloudのうちAI処理だけの採算"
+      "openQuestion": "CloudのうちAI処理だけの採算",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "amazon",
@@ -535,6 +672,14 @@
           "claimType": "atlas-analysis",
           "statement": "基盤の運用を任せたい開発者に、計算資源からモデル利用までを提供できる。小売の物流網はクラウドの処理能力とは別の資産。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "既存・将来の事業向け電力について最長20年の契約を結ぶものがある。実際の消費が契約量に届かなければ、現物を受け取る代わりに差額の受け払いが発生する場合がある。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -567,9 +712,14 @@
         {
           "sourceId": "amazon-research-3357ec0457",
           "location": "本文「North America」掲載箇所"
+        },
+        {
+          "sourceId": "amazon-research-3357ec0457",
+          "location": "Form 10-K · Energy Contracts · committed quantities"
         }
       ],
-      "openQuestion": "モデル利用サービス固有の利益率"
+      "openQuestion": "モデル利用サービス固有の利益率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "american-tower",
@@ -588,6 +738,14 @@
           "claimType": "atlas-analysis",
           "statement": "既設の通信サイトを複数の設備利用者に貸せることが特徴。データセンターの電力・床の賃貸と、電波を届ける鉄塔の契約では必要設備が違う。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "通信事業者の統合やネットワークの共用が進むと、別々の拠点を借りる必要が減る。テナントの退去・未更新によって失う賃料を追跡している。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -620,9 +778,14 @@
         {
           "sourceId": "american-tower-research-87ef37f34c",
           "location": "本文「United States and Canada」掲載箇所"
+        },
+        {
+          "sourceId": "american-tower-research-87ef37f34c",
+          "location": "Form 10-K · tenant churn / network sharing"
         }
       ],
-      "openQuestion": "データセンターと鉄塔の契約更新条件の差"
+      "openQuestion": "データセンターと鉄塔の契約更新条件の差",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "applied-optoelectronics",
@@ -641,6 +804,14 @@
           "claimType": "atlas-analysis",
           "statement": "光源を作る工程を持ち、部品とモジュールの両方で設計を調整できる。完成品を組み立てるだけの企業とは原価の生じる工程が異なる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "2025年には2顧客がそれぞれ売上の1割を超えた。データセンター顧客の規模から、最大手への売上集中が続くと見ている。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -671,9 +842,14 @@
         {
           "sourceId": "applied-optoelectronics-research-b27ffbab57",
           "location": "本文「Sugar Land」掲載箇所"
+        },
+        {
+          "sourceId": "applied-optoelectronics-research-b27ffbab57",
+          "location": "Form 10-K · revenue concentration · data center customers"
         }
       ],
-      "openQuestion": "拠点別の製品歩留まり"
+      "openQuestion": "拠点別の製品歩留まり",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "asustek",
@@ -693,7 +869,7 @@
         },
         {
           "category": "risk",
-          "claimType": "atlas-analysis",
+          "claimType": "issuer-account",
           "statement": "新製品の投入が速い市場では旧製品の価格が下がり、在庫の価値を見直す必要があると財務諸表は説明している。",
           "locations": [
             0
@@ -724,7 +900,8 @@
           "location": "Geographical information"
         }
       ],
-      "openQuestion": "サーバー用途に限った製品構成"
+      "openQuestion": "サーバー用途に限った製品構成",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "at-and-s",
@@ -744,6 +921,14 @@
           "claimType": "atlas-analysis",
           "statement": "微細配線を必要とするパッケージ基板と機器側の配線板の双方を持つ。製造ラインは顧客仕様に合わせるため、同じ面積の基板でも相互に置き換えられない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "基板の棚卸資産は販売によって回収できる額まで評価を引き下げる場合があり、2026年3月期にも評価減を費用に計上した。",
+          "locations": [
+            4
+          ]
         },
         {
           "category": "risk",
@@ -784,9 +969,15 @@
         {
           "sourceId": "at-and-s-expansion-v01-report-03",
           "location": "PDF 物理39ページ"
+        },
+        {
+          "sourceId": "at-and-s-expansion-v01-report-03",
+          "location": "PDF 物理216ページ",
+          "pdfPage": 216
         }
       ],
-      "openQuestion": "新工場の顧客別稼働状況"
+      "openQuestion": "新工場の顧客別稼働状況",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "atlas-copco",
@@ -811,8 +1002,16 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "重要な供給元の中断は装置の製造・修理の両方に及ぶ。",
+          "locations": [
+            2
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "重要な供給元の中断は装置の製造・修理の両方に及ぶ。交換部品の供給とサービス拠点の対応力を見る必要がある。",
+          "statement": "交換部品の供給とサービス拠点の対応力を見る必要がある。",
           "locations": [
             2
           ]
@@ -850,7 +1049,8 @@
           "location": "Asan"
         }
       ],
-      "openQuestion": "半導体向けポンプの保守契約率"
+      "openQuestion": "半導体向けポンプの保守契約率",
+      "comparisonKind": "工程で補完する製品・サービス"
     },
     {
       "companyId": "bel-fuse",
@@ -869,6 +1069,14 @@
           "claimType": "atlas-analysis",
           "statement": "一台の機器の給電・接続・保護をそれぞれ部品として提案できる。部品の定格や実装場所が違うため、一製品の採用で他の採用が決まるわけではない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "銅、金、銀などを製品に用いるため、金属の相場上昇で製造原価が大幅に上がる可能性があると説明している。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -899,9 +1107,14 @@
         {
           "sourceId": "bel-fuse-research-656730119e",
           "location": "本文「manufacturing facilities」掲載箇所"
+        },
+        {
+          "sourceId": "bel-fuse-research-656730119e",
+          "location": "Form 10-K · prices of copper, gold and other commodities"
         }
       ],
-      "openQuestion": "電源装置の用途別販売構成"
+      "openQuestion": "電源装置の用途別販売構成",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "belden",
@@ -923,9 +1136,19 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "配線製品に使う銅の値上がりに対し、通常は販売価格の改定で対応し、一部は将来引渡し分の仕入価格を固定している。",
+          "locations": [
+            2
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "配線方式を変えるには既存設備との接続や敷設工事が伴う。顧客の更新計画が後ろ倒しになれば、機器の販売だけ先に進めにくい。",
-          "locations": []
+          "statement": "銅を仕入れる時期とケーブルの価格を改定する時期がずれると、その間に納入する製品の粗利益が圧迫される。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "comparison",
@@ -950,9 +1173,14 @@
         {
           "sourceId": "belden-research-66cdbb8a7e",
           "location": "本文「manufacturing facilities」掲載箇所"
+        },
+        {
+          "sourceId": "belden-research-66cdbb8a7e",
+          "location": "Form 10-K · copper price management strategy"
         }
       ],
-      "openQuestion": "配線とシステム提案の収益内訳"
+      "openQuestion": "配線とシステム提案の収益内訳",
+      "comparisonKind": "工程で補完する製品・サービス"
     },
     {
       "companyId": "camtek",
@@ -971,6 +1199,14 @@
           "claimType": "atlas-analysis",
           "statement": "目視に頼らず欠陥を見つけ、量産ラインから得た検査結果を後続工程へ戻せる。検査対象の材質や形状が変われば、必要な検出条件も変わる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "顧客の所在地の貿易・投資規制が変わると、中国を含む一部の市場で検査装置とサービスを販売できる範囲が狭まるおそれがある。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -1007,9 +1243,15 @@
         {
           "sourceId": "camtek-expansion-v01-2024-form20f-v10",
           "location": "PDF 物理29ページ"
+        },
+        {
+          "sourceId": "camtek-expansion-v01-2024-form20f-v10",
+          "location": "PDF 物理7ページ · foreign trade, manufacturing, development and investment",
+          "pdfPage": 7
         }
       ],
-      "openQuestion": "同じ試料・条件での欠陥検出性能"
+      "openQuestion": "同じ試料・条件での欠陥検出性能",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "celestica",
@@ -1028,6 +1270,14 @@
           "claimType": "atlas-analysis",
           "statement": "部品実装だけでなく、ネットワーク機器や計算機の仕様をシステム単位で詰められる。顧客独自の設計部分によって受託側の裁量は変わる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "顧客がデータセンターの増設を延期・縮小した場合、設計・製造を引き受けた機器の発注減、量産開始の遅れ、取り消しにつながると説明する。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -1058,9 +1308,14 @@
         {
           "sourceId": "celestica-research-358c3269a7",
           "location": "本文「Thailand」掲載箇所"
+        },
+        {
+          "sourceId": "celestica-research-358c3269a7",
+          "location": "Form 10-K · deployment deferrals / data center expansions"
         }
       ],
-      "openQuestion": "顧客プログラムごとの設計権限"
+      "openQuestion": "顧客プログラムごとの設計権限",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "chipbond",
@@ -1079,6 +1334,14 @@
           "claimType": "atlas-analysis",
           "statement": "実装と検査を続けて受託できれば、接続後の不良を同じ流れの中で確認できる。検査対象と実装仕様が違えば設備の共用には限界がある。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "蘇州工場のバンプ形成ラインが火災で被災し、顧客への連絡と対策が必要になった。元のラインの生産再開は2026年7月だった。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -1115,9 +1378,15 @@
         {
           "sourceId": "chipbond-expansion-v01-2024-fy-en-v12",
           "location": "PDF 物理70ページ"
+        },
+        {
+          "sourceId": "chipbond-expansion-v01-2026-q3-en-v12",
+          "location": "PDF 物理18ページ",
+          "pdfPage": 18
         }
       ],
-      "openQuestion": "製品別の設備復旧期間と稼働率"
+      "openQuestion": "製品別の設備復旧期間と稼働率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "chipmos",
@@ -1136,6 +1405,14 @@
           "claimType": "atlas-analysis",
           "statement": "組立、バンプ形成、試験を別々の工程として扱える。ディスプレイドライバーでは表示機器の生産計画が加工需要の手掛かりになる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "工場の通常稼働を前提に製造間接費を配分し、能力を使い切れなかったことによる費用は発生期に計上する。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -1166,9 +1443,15 @@
         {
           "sourceId": "chipmos-research-d936c328bb",
           "location": "PDF 物理65ページ"
+        },
+        {
+          "sourceId": "chipmos-research-d936c328bb",
+          "location": "PDF 物理20ページ",
+          "pdfPage": 20
         }
       ],
-      "openQuestion": "デバイス別の試験時間と設備稼働"
+      "openQuestion": "デバイス別の試験時間と設備稼働",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "cognex",
@@ -1188,6 +1471,14 @@
           "claimType": "atlas-analysis",
           "statement": "カメラの画像を現場の合否判定や荷物識別へつなぐ。半導体用の専用計測器と違い、自動車・包装・物流の導入案件も重要になる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "画像認識機器の設計には集積回路などの電子・機械部品が欠かせず、調達できない場合は製品供給と業績に影響するとしている。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -1222,9 +1513,15 @@
         {
           "sourceId": "cognex-expansion-v01-2025-annual-official-ir",
           "location": "PDF 物理11ページ"
+        },
+        {
+          "sourceId": "cognex-expansion-v01-2025-annual-official-ir",
+          "location": "PDF 物理15ページ",
+          "pdfPage": 15
         }
       ],
-      "openQuestion": "用途別の導入・調整工数"
+      "openQuestion": "用途別の導入・調整工数",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "cohu",
@@ -1243,6 +1540,14 @@
           "claimType": "atlas-analysis",
           "statement": "試験機、デバイスを位置決めする機構、結果の分析を組み合わせられる。搬送の速さだけでは測定の正確さは決まらない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "半導体メーカーとテスト受託会社が将来のチップ需要をどう見て設備投資するかで装置需要が変わり、売上や営業キャッシュフローの予測が難しくなると説明する。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -1273,9 +1578,14 @@
         {
           "sourceId": "cohu-research-d205f2b1c5",
           "location": "本文「Malaysia」掲載箇所"
+        },
+        {
+          "sourceId": "cohu-research-d205f2b1c5",
+          "location": "Form 10-K · semiconductor manufacturers and test subcontractors / capital expenditures"
         }
       ],
-      "openQuestion": "温度条件別の試験処理量"
+      "openQuestion": "温度条件別の試験処理量",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "comet",
@@ -1294,6 +1604,14 @@
           "claimType": "atlas-analysis",
           "statement": "RFで製造条件を作る事業と、X線で完成品の内部を調べる事業の二つの入口がある。両方が同じ装置世代の受注になるわけではない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "2022年には材料・部品・物流費の上昇が産業用X線モジュールの利益率を圧迫し、安全在庫の積み増しが運転資金を拘束した。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -1324,9 +1642,15 @@
         {
           "sourceId": "comet-research-d70f572457",
           "location": "Penang"
+        },
+        {
+          "sourceId": "comet-research-f1586b74a2",
+          "location": "PDF 物理10ページ · 2022 Annual Report · Industrial X-ray Modules",
+          "pdfPage": 10
         }
       ],
-      "openQuestion": "RFとX線それぞれの半導体向け比率"
+      "openQuestion": "RFとX線それぞれの半導体向け比率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "comfort-systems-usa",
@@ -1345,6 +1669,14 @@
           "claimType": "atlas-analysis",
           "statement": "建設現場で機械設備と電気設備の両方を施工できることが特徴。装置の出荷だけでなく施工人員と工程の調整が受注の前提になる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "固定価格契約では、入札時の作業量や資材費の見積りが低すぎると、増加分が工事会社の負担になり得る。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -1382,9 +1714,14 @@
         {
           "sourceId": "comfort-systems-usa-research-5da4d64a41",
           "location": "本文「prefabrication」掲載箇所"
+        },
+        {
+          "sourceId": "comfort-systems-usa-research-5da4d64a41",
+          "location": "Form 10-K · fixed price contracts / cost estimates"
         }
       ],
-      "openQuestion": "データセンター案件の工事採算"
+      "openQuestion": "データセンター案件の工事採算",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "compal",
@@ -1403,6 +1740,14 @@
           "claimType": "atlas-analysis",
           "statement": "完成機の組立と部品・周辺機器を扱うため、発注側は製品構成と組立工程を合わせて相談できる。消費者向けブランドの利益とは異なる収入源。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "fact",
+          "statement": "連結財務諸表の監査報告では、部材を先に買うため、需要変化や減注で在庫が陳腐化するおそれが在庫評価の主要な検討事項に挙がっている。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -1433,9 +1778,15 @@
         {
           "sourceId": "compal-expansion-v01-2025-annual-consolidated-v20",
           "location": "PDF 物理100ページ"
+        },
+        {
+          "sourceId": "compal-expansion-v01-2025-annual-consolidated-v20",
+          "location": "連結財務諸表 · 監査上の主要な検討事項 · PDF 物理5ページ",
+          "pdfPage": 5
         }
       ],
-      "openQuestion": "注文主別の生産・調達条件"
+      "openQuestion": "注文主別の生産・調達条件",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "dai-nippon-printing",
@@ -1452,6 +1803,22 @@
           "claimType": "atlas-analysis",
           "statement": "印刷で培うパターン形成を、半導体とディスプレイの二つの製造工程へ展開する。精細さが必要という共通点だけで両方の製造設備を共用できるわけではない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "半導体市場の回復に伴い製造用フォトマスクの販売が伸びたと報告している。",
+          "locations": [
+            1
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "atlas-analysis",
+          "statement": "半導体の生産計画はこの原版の受注に結び付く。",
+          "locations": [
+            1
+          ]
         },
         {
           "category": "risk",
@@ -1478,9 +1845,15 @@
         {
           "sourceId": "dai-nippon-printing-research-771dcc6fb3",
           "location": "PDF 物理11ページ"
+        },
+        {
+          "sourceId": "dai-nippon-printing-research-771dcc6fb3",
+          "location": "PDF 物理7ページ",
+          "pdfPage": 7
         }
       ],
-      "openQuestion": "露光方式別の量産採用"
+      "openQuestion": "露光方式別の量産採用",
+      "comparisonKind": "工程で補完する製品・サービス"
     },
     {
       "companyId": "daikin",
@@ -1500,6 +1873,22 @@
           "claimType": "atlas-analysis",
           "statement": "建物全体の熱を処理する設備を展開できる。住宅用の台数と、大型施設で必要な冷却能力は尺度が違う。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "データセンター向け特注空調機は新工場の稼働による能力増強が増収に寄与した。",
+          "locations": [
+            3
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "atlas-analysis",
+          "statement": "受注の動きと生産能力の立ち上げは別々の条件になる。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -1534,9 +1923,15 @@
         {
           "sourceId": "daikin-expansion-v01-coverage-03",
           "location": "PDF 物理21ページ"
+        },
+        {
+          "sourceId": "daikin-expansion-v01-coverage-03",
+          "location": "PDF 物理6ページ",
+          "pdfPage": 6
         }
       ],
-      "openQuestion": "施設冷却の機種別収益"
+      "openQuestion": "施設冷却の機種別収益",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "dell-technologies",
@@ -1553,6 +1948,14 @@
           "claimType": "atlas-analysis",
           "statement": "計算ノードとデータ保存を組み合わせて導入できる。サーバーの販売額は構成部品の価格にも左右され、販売額だけでは設計・サービスの付加価値は測れない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "入手先が一つまたは少数に限られる部品がある。こうした部品の供給が遅れると、構成済みの製品を顧客に予定どおり引き渡せないことがある。",
+          "locations": [
+            1
+          ]
         },
         {
           "category": "risk",
@@ -1579,9 +1982,14 @@
         {
           "sourceId": "dell-technologies-research-8fa3bd8c44",
           "location": "本文「manufacturing」掲載箇所"
+        },
+        {
+          "sourceId": "dell-technologies-research-8fa3bd8c44",
+          "location": "Form 10-K · Item 1A · single-source or limited-source suppliers"
         }
       ],
-      "openQuestion": "AI向け構成別のサービス収入"
+      "openQuestion": "AI向け構成別のサービス収入",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "delta-electronics",
@@ -1600,6 +2008,14 @@
           "claimType": "atlas-analysis",
           "statement": "給電と排熱の両方を扱い、負荷と冷却条件を合わせて提案できる。車両や工場の自動化需要はデータセンター増設からは説明できない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "2025年はDIBT-USとTB&Cの売上が想定を下回った。買収で計上したのれんの評価に使う事業価値は、事業の利益率、成長率、割引率などに左右される。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -1630,9 +2046,15 @@
         {
           "sourceId": "delta-electronics-research-7d496b0a41",
           "location": "PDF 物理95ページ"
+        },
+        {
+          "sourceId": "delta-electronics-research-7d496b0a41",
+          "location": "PDF 物理65ページ · Goodwill · impairment testing",
+          "pdfPage": 65
         }
       ],
-      "openQuestion": "ラック単位で採用される製品範囲"
+      "openQuestion": "ラック単位で採用される製品範囲",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "denka",
@@ -1649,6 +2071,14 @@
           "claimType": "atlas-analysis",
           "statement": "粒子の材質・形状によって熱の逃げ方や樹脂の加工性を調整できる。シリカとアルミナは同じ粉体でも用途が同一ではない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "中東情勢によるアセチレンブラックの減産を業績見通しに織り込んだ。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -1680,9 +2110,15 @@
         {
           "sourceId": "denka-research-a288efd16c",
           "location": "PDF 物理23ページ"
+        },
+        {
+          "sourceId": "denka-research-a288efd16c",
+          "location": "PDF 物理3ページ · Acetylene black · production reduction",
+          "pdfPage": 3
         }
       ],
-      "openQuestion": "樹脂配合別の採用量"
+      "openQuestion": "樹脂配合別の採用量",
+      "comparisonKind": "工程で補完する製品・サービス"
     },
     {
       "companyId": "emcor",
@@ -1701,6 +2137,14 @@
           "claimType": "atlas-analysis",
           "statement": "新設工事と既設設備の更新・保守に参加できる点が特徴。データセンター新築の発注額だけでは工事会社の継続業務を捉えにくい。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "追加工事や仕様変更について発注者との金額交渉がまとまらない場合、資金繰りや工事の採算に影響すると開示している。",
+          "locations": [
+            4
+          ]
         },
         {
           "category": "risk",
@@ -1742,9 +2186,15 @@
         {
           "sourceId": "emcor-expansion-v01-2025-annual-report-v8",
           "location": "PDF 物理13ページ"
+        },
+        {
+          "sourceId": "emcor-expansion-v01-2025-annual-report-v8",
+          "location": "PDF 物理20ページ · change orders and claims",
+          "pdfPage": 20
         }
       ],
-      "openQuestion": "施設用途別の保守契約比率"
+      "openQuestion": "施設用途別の保守契約比率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "emerson",
@@ -1763,6 +2213,14 @@
           "claimType": "atlas-analysis",
           "statement": "個々の計測点とプラント全体の制御を結び付ける。設備オーナーには既設機器との接続や制御更新時の停止時間が選定条件になる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "制御・計測機器には鋼、鋳鉄、電子部品、希土類などが必要で、複数調達を進めても自然災害などで供給が中断しうると説明する。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -1793,9 +2251,14 @@
         {
           "sourceId": "emerson-research-0b7a85113a",
           "location": "本文「geographic」掲載箇所"
+        },
+        {
+          "sourceId": "emerson-research-0b7a85113a",
+          "location": "Form 10-K · Raw Materials · supply of materials"
         }
       ],
-      "openQuestion": "制御ソフトの契約形態別収入"
+      "openQuestion": "制御ソフトの契約形態別収入",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "ericsson",
@@ -1815,6 +2278,14 @@
           "claimType": "atlas-analysis",
           "statement": "通信網の機器と更新・運用を継続して扱える。データセンター内で計算機同士をつなぐスイッチとは設置場所も購入者も違う。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "通信設備の部材には単一または少数の供給元に頼る品目があり、十分な数量を適正な価格で確保できない可能性を挙げる。",
+          "locations": [
+            4
+          ]
         },
         {
           "category": "risk",
@@ -1855,9 +2326,15 @@
         {
           "sourceId": "ericsson-expansion-v01-coverage-01",
           "location": "PDF 物理126ページ"
+        },
+        {
+          "sourceId": "ericsson-expansion-v01-coverage-01",
+          "location": "PDF 物理154ページ",
+          "pdfPage": 154
         }
       ],
-      "openQuestion": "無線網の地域別更新時期"
+      "openQuestion": "無線網の地域別更新時期",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "fabrinet",
@@ -1877,7 +2354,7 @@
         },
         {
           "category": "risk",
-          "claimType": "atlas-analysis",
+          "claimType": "issuer-account",
           "statement": "年報は重要材料の調達先が限られること、大口顧客への債権集中、顧客が余剰生産能力を持つと内製に切り替えうることを挙げる。",
           "locations": [
             0,
@@ -1923,7 +2400,8 @@
           "location": "PDF 物理39ページ"
         }
       ],
-      "openQuestion": "発注者の内製・外注比率"
+      "openQuestion": "発注者の内製・外注比率",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "ferrotec",
@@ -1945,7 +2423,7 @@
         },
         {
           "category": "risk",
-          "claimType": "atlas-analysis",
+          "claimType": "issuer-account",
           "statement": "原材料の産地・輸出方針に伴う価格変動と、装置技術の変化で既存部材が置き換わる可能性を開示している。",
           "locations": [
             1,
@@ -1985,7 +2463,8 @@
           "location": "PDF 物理121ページ"
         }
       ],
-      "openQuestion": "装置世代ごとの交換需要"
+      "openQuestion": "装置世代ごとの交換需要",
+      "comparisonKind": "工程で補完する製品・サービス"
     },
     {
       "companyId": "flex",
@@ -2005,6 +2484,14 @@
           "claimType": "atlas-analysis",
           "statement": "ラックから基板まで電力供給と液冷を計算機と一緒に設計できる。一方、どの部分まで設計を担うかは個々の製造契約で変わる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "売上が少数の顧客に集中するため、主要顧客の注文の取り消し・減額・延期で生産計画と売上が影響を受ける。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -2035,9 +2522,15 @@
         {
           "sourceId": "flex-research-34e543f644",
           "location": "PDF 物理39ページ"
+        },
+        {
+          "sourceId": "flex-research-34e543f644",
+          "location": "PDF 物理14ページ",
+          "pdfPage": 14
         }
       ],
-      "openQuestion": "データセンター案件での自社設計範囲"
+      "openQuestion": "データセンター案件での自社設計範囲",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "formfactor",
@@ -2056,6 +2549,14 @@
           "claimType": "atlas-analysis",
           "statement": "同じウェハでも研究段階の特性測定と量産時の選別では必要な温度・接触条件が違う。両段階を扱える点が顧客にとっての選択肢になる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "大口顧客が注文を減らしたり延期したりすると、個別のウェハ設計に合わせたプローブカードの仕掛品を転用できず、在庫評価損や未回収費用が生じうる。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -2086,9 +2587,14 @@
         {
           "sourceId": "formfactor-research-04bd2eef6e",
           "location": "本文「Livermore」掲載箇所"
+        },
+        {
+          "sourceId": "formfactor-research-04bd2eef6e",
+          "location": "Form 10-K · Item 1A · We derive a substantial portion of our revenues from a small number of customers"
         }
       ],
-      "openQuestion": "製品別の再設計・交換周期"
+      "openQuestion": "製品別の再設計・交換周期",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "fujifilm",
@@ -2110,9 +2616,19 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "大分工場で研磨後のウェハを洗う薬液の新設備を稼働させ、先端半導体向けの生産能力を3倍にする計画を開示した。",
+          "locations": [
+            2
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "配線材料や膜構成の変更は既存スラリーの適合性を変える。半導体全体の増産が特定の研磨剤の需要増に直結するわけではない。",
-          "locations": []
+          "statement": "先端ウェハの量産開始が遅れれば、薬液の受注が新しい洗浄剤ラインの能力に届かず、設備稼働率の回復が遅れる。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "comparison",
@@ -2137,9 +2653,15 @@
         {
           "sourceId": "fujifilm-research-5a469c0b0a",
           "location": "Belgium"
+        },
+        {
+          "sourceId": "fujifilm-expansion-v01-fy2026-h1",
+          "location": "PDF 物理5ページ · Electronics · Semiconductor Materials · Oita Factory",
+          "pdfPage": 5
         }
       ],
-      "openQuestion": "材料別の顧客認定状況"
+      "openQuestion": "材料別の顧客認定状況",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "gigabyte",
@@ -2158,6 +2680,14 @@
           "claimType": "atlas-analysis",
           "statement": "基板からラックまで異なる納入単位を選べる。個々のGPUの演算性能より、給電・冷却・配線を同じ構成で動かせるかがシステム選定の焦点。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "fact",
+          "statement": "監査報告は電子機器の価格変動と在庫の陳腐化を評価上のリスクに挙げる。グループは長期滞留品などについて評価減を認識する。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -2188,9 +2718,15 @@
         {
           "sourceId": "gigabyte-research-fc9f8db7db",
           "location": "PDF 物理95ページ"
+        },
+        {
+          "sourceId": "gigabyte-research-fc9f8db7db",
+          "location": "連結財務諸表 · 監査上の主要な検討事項 · PDF 物理7ページ",
+          "pdfPage": 7
         }
       ],
-      "openQuestion": "ラック単位の受注・出荷構成"
+      "openQuestion": "ラック単位の受注・出荷構成",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "hamamatsu-photonics",
@@ -2209,6 +2745,14 @@
           "claimType": "atlas-analysis",
           "statement": "検出素子と計測装置の双方を持つ。必要な波長や微弱光への感度、撮像範囲で機種を選ぶため、汎用カメラの台数とは違う尺度で需要を考える。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "生成AI向け投資に伴いウェハ切断向け需要が伸びた一方、買収に伴うのれん償却なども増え、レーザ事業では増収と営業損失が同時に生じた。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -2239,9 +2783,15 @@
         {
           "sourceId": "hamamatsu-photonics-research-140309ecfe",
           "location": "PDF 物理15ページ"
+        },
+        {
+          "sourceId": "hamamatsu-photonics-research-140309ecfe",
+          "location": "PDF 物理4ページ",
+          "pdfPage": 4
         }
       ],
-      "openQuestion": "素子と完成解析装置の用途別売上"
+      "openQuestion": "素子と完成解析装置の用途別売上",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "hewlett-packard-enterprise",
@@ -2260,6 +2810,14 @@
           "claimType": "atlas-analysis",
           "statement": "企業が個々の機器を選定・検証する作業をまとめて引き受けられる。必要な性能やデータの保管場所は顧客ごとに違い、同じ構成をすべての案件に売れるわけではない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "希少な部品を市場で確保できても、通常より高い調達価格が粗利益率に響く場合がある。",
+          "locations": [
+            4
+          ]
         },
         {
           "category": "risk",
@@ -2301,9 +2859,15 @@
         {
           "sourceId": "hewlett-packard-enterprise-expansion-v01-annual-2025",
           "location": "PDF 物理107ページ"
+        },
+        {
+          "sourceId": "hewlett-packard-enterprise-expansion-v01-annual-2025",
+          "location": "PDF 物理9ページ · scarce components",
+          "pdfPage": 9
         }
       ],
-      "openQuestion": "共同設計システムの保守収益"
+      "openQuestion": "共同設計システムの保守収益",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "hirose-electric",
@@ -2322,6 +2886,14 @@
           "claimType": "atlas-analysis",
           "statement": "端子数、信号の周波数、実装面積の組合せで用途を分ける。装置に設計採用された部品には継続需要がある一方、異なる実装寸法の製品は交換しにくい。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "スマートフォン向けの比重が高く、大口顧客の注文が業績を左右する。実需を上回るコネクター発注に合わせて生産すると在庫が残り、逆に能力を上回ると納期遅延や失注につながる。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -2352,9 +2924,15 @@
         {
           "sourceId": "hirose-electric-expansion-v01-latest-annual-gbiz-s100yjdw-v13",
           "location": "PDF 物理17ページ"
+        },
+        {
+          "sourceId": "hirose-electric-expansion-v01-latest-annual-gbiz-s100yjdw-v13",
+          "location": "PDF 物理16ページ · 事業等のリスク（2）～（4）",
+          "pdfPage": 16
         }
       ],
-      "openQuestion": "用途別の設計採用件数"
+      "openQuestion": "用途別の設計採用件数",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "hitachi",
@@ -2373,6 +2951,14 @@
           "claimType": "atlas-analysis",
           "statement": "計算基盤の導入だけでなく、工場・社会インフラのデータを業務に戻す部分まで対象にできる。受託システムと機器の販売では契約の期間も役割も違う。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "Lumadaの事業モデルは、稼働中の社会インフラ設備とそこで蓄積した運用知識をデジタル技術に結び付け、顧客や外部パートナーと協働することを前提に置く。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -2405,9 +2991,15 @@
         {
           "sourceId": "hitachi-research-5ce412936c",
           "location": "GlobalLogic"
+        },
+        {
+          "sourceId": "hitachi-research-8be8e04ccf",
+          "location": "PDF 物理2ページ · Lumada: A Growth Model for Maximizing Hitachi’s Strengths",
+          "pdfPage": 2
         }
       ],
-      "openQuestion": "デジタルサービスの継続利用率"
+      "openQuestion": "デジタルサービスの継続利用率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "hon-hai",
@@ -2426,6 +3018,14 @@
           "claimType": "atlas-analysis",
           "statement": "量産組立とサーバー冷却の双方に携われるため、機器と冷却を組み合わせる案件に接点がある。どこまで設計責任を負うかは発注仕様による。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "fact",
+          "statement": "監査報告は、情報・通信・家電製品の世代交代が速く、在庫の陳腐化や価格低下を踏まえた評価を監査上の検討事項としている。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -2456,9 +3056,15 @@
         {
           "sourceId": "hon-hai-research-bbfb63c36e",
           "location": "PDF 物理129ページ"
+        },
+        {
+          "sourceId": "hon-hai-research-bbfb63c36e",
+          "location": "PDF 物理3ページ · Key audit matters · inventory valuation",
+          "pdfPage": 3
         }
       ],
-      "openQuestion": "液冷を含む構成の顧客別契約範囲"
+      "openQuestion": "液冷を含む構成の顧客別契約範囲",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "honeywell",
@@ -2477,6 +3083,14 @@
           "claimType": "atlas-analysis",
           "statement": "計測点から建物全体の設定・管理までを結ぶことで、運用中の施設にも導入機会がある。建物の制御性能とサーバーの演算性能は別の指標。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "進捗に応じて売上を計上する長期契約では、原価の見積変更が当期利益に反映され、損失が見込まれる時点で認識する。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -2507,9 +3121,14 @@
         {
           "sourceId": "honeywell-research-e2da5ea9f2",
           "location": "本文「geographic」掲載箇所"
+        },
+        {
+          "sourceId": "honeywell-research-e2da5ea9f2",
+          "location": "Form 10-K · Sales Recognition on Long-Term Contracts"
         }
       ],
-      "openQuestion": "半導体工場向け施設制御の売上比率"
+      "openQuestion": "半導体工場向け施設制御の売上比率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "horiba",
@@ -2532,8 +3151,16 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "会社は自動車の電動化・構造変化に伴う顧客の研究開発・設備投資が業績に影響すると説明する。",
+          "locations": [
+            1
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "会社は自動車の電動化・構造変化に伴う顧客の研究開発・設備投資が業績に影響すると説明する。半導体市況だけでは全社の需要を読めない。",
+          "statement": "半導体市況だけでは全社の需要を読めない。",
           "locations": [
             1
           ]
@@ -2567,7 +3194,8 @@
           "location": "PDF 物理120ページ"
         }
       ],
-      "openQuestion": "半導体用と他用途で共用する研究設備"
+      "openQuestion": "半導体用と他用途で共用する研究設備",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "hoya",
@@ -2587,8 +3215,16 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "情報技術セグメントでは大口顧客グループへの売上が開示基準に該当する。",
+          "locations": [
+            0
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "情報技術セグメントでは大口顧客グループへの売上が開示基準に該当する。HDD基板とマスク材料の双方に同じ顧客がいるとまでは読み取れない。",
+          "statement": "HDD基板とマスク材料の双方に同じ顧客がいるとまでは読み取れない。",
           "locations": [
             0
           ]
@@ -2618,7 +3254,8 @@
           "location": "PDF 物理93ページ"
         }
       ],
-      "openQuestion": "顧客集中の対象となる製品内訳"
+      "openQuestion": "顧客集中の対象となる製品内訳",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "hp-inc",
@@ -2637,6 +3274,14 @@
           "claimType": "atlas-analysis",
           "statement": "PCは利用者が計算を行う端末、プリンターは設置後の消耗品にも売上機会がある装置。端末更新と印刷利用量の双方を見る必要がある。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "2026年7月期の四半期にはプリンターの設置台数と利用量が落ち、消耗品売上が減少した。値付けと為替による押し上げは減少の一部を補うにとどまった。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -2669,9 +3314,14 @@
         {
           "sourceId": "hp-inc-research-7649352c0c",
           "location": "本文「manufacturing」掲載箇所"
+        },
+        {
+          "sourceId": "hp-inc-research-7649352c0c",
+          "location": "Form 10-Q · Printing · three months ended July 31, 2026"
         }
       ],
-      "openQuestion": "AI対応端末の用途別利用状況"
+      "openQuestion": "AI対応端末の用途別利用状況",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "hubbell",
@@ -2688,6 +3338,14 @@
           "claimType": "atlas-analysis",
           "statement": "電力会社側と需要家側の双方に製品がある。送配電網の更新は一施設の建設だけで決まらず、一般の工事・系統投資も需要を支える。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "受配電機器などに使う金属や電子部品の一部は仕入先が限られ、価格・品質・供給量の変化が製造に影響する。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -2720,9 +3378,15 @@
         {
           "sourceId": "hubbell-expansion-v01-2025-annual-official-direct-v20",
           "location": "PDF 物理4ページ"
+        },
+        {
+          "sourceId": "hubbell-expansion-v01-2025-annual-official-direct-v20",
+          "location": "PDF 物理9ページ · Item 1A · manufacturing and sourcing",
+          "pdfPage": 9
         }
       ],
-      "openQuestion": "施設向けと電力網向けの個別採算"
+      "openQuestion": "施設向けと電力網向けの個別採算",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "ibm",
@@ -2744,10 +3408,18 @@
         },
         {
           "category": "risk",
-          "claimType": "atlas-analysis",
-          "statement": "新技術が顧客の既存環境に接続できても、移行費用と人材育成の負担が大きければ本番導入は遅れる。会社も技術革新への投資が成果を生まない可能性を記載する。",
+          "claimType": "issuer-account",
+          "statement": "採用しているオープンソースの保守や改良が止まると、新技術の開発や既存製品の改善が遅れ、品質・価格に関する顧客の要求を満たせないおそれがある。",
           "locations": [
-            0
+            2
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "atlas-analysis",
+          "statement": "顧客の既存環境と新しいクラウドをつなぐソフトでは、外部の開発者による保守が止まると、IBM側で互換性を検証し直す作業が増える。",
+          "locations": [
+            2
           ]
         },
         {
@@ -2773,9 +3445,14 @@
         {
           "sourceId": "ibm-research-3d2f951366",
           "location": "本文「geographic」掲載箇所"
+        },
+        {
+          "sourceId": "ibm-research-3d2f951366",
+          "location": "Form 10-K · Risk Factors · open source code / developer ecosystem"
         }
       ],
-      "openQuestion": "移行後のサービス契約期間"
+      "openQuestion": "移行後のサービス契約期間",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "ichor",
@@ -2798,8 +3475,16 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "特定の部材は単一または限られた仕入先から調達する。",
+          "locations": [
+            2
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "特定の部材は単一または限られた仕入先から調達する。小さな部品の欠品でも、流体供給系全体の納入を止めうる。",
+          "statement": "小さな部品の欠品でも、流体供給系全体の納入を止めうる。",
           "locations": [
             2
           ]
@@ -2837,7 +3522,8 @@
           "location": "PDF 物理11ページ"
         }
       ],
-      "openQuestion": "装置メーカー別の内外製範囲"
+      "openQuestion": "装置メーカー別の内外製範囲",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "inficon",
@@ -2857,8 +3543,16 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "会社はアジア市場で国際物流や政治情勢への依存を挙げる。",
+          "locations": [
+            0
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "会社はアジア市場で国際物流や政治情勢への依存を挙げる。計測器の交換が必要な時に供給できるかも、現場での採用条件となる。",
+          "statement": "計測器の交換が必要な時に供給できるかも、現場での採用条件となる。",
           "locations": [
             0
           ]
@@ -2888,7 +3582,8 @@
           "location": "PDF 物理60ページ"
         }
       ],
-      "openQuestion": "製品別の校正・交換収入"
+      "openQuestion": "製品別の校正・交換収入",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "inventec",
@@ -2907,6 +3602,14 @@
           "claimType": "atlas-analysis",
           "statement": "設計、検証、量産を同じ発注先へ委ねられる。サービス利用料を得るクラウド運営者と違い、製品構成と出荷数量が受託収入に効く。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "主要顧客はコンピューター産業に集中する。売掛金を回収できるか、顧客の財務状況を定期的に評価している。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -2944,9 +3647,15 @@
         {
           "sourceId": "inventec-research-b5e95c0710",
           "location": "PDF 物理60ページ"
+        },
+        {
+          "sourceId": "inventec-research-b5e95c0710",
+          "location": "PDF 物理63ページ",
+          "pdfPage": 63
         }
       ],
-      "openQuestion": "大口顧客名とサーバーの内訳"
+      "openQuestion": "大口顧客名とサーバーの内訳",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "ipg-photonics",
@@ -2966,6 +3675,14 @@
           "statement": "上流の光部品と完成レーザーの特性を合わせられる。垂直統合は外部調達への依存を下げる一方、自社で維持すべき製造工程も増やす。",
           "locations": [
             0
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "部材からレーザーまで自社生産するため、需要が落ちても製造部門の固定費を短期間で減らしにくく、在庫も粗利益の負担になり得る。",
+          "locations": [
+            2
           ]
         },
         {
@@ -2997,9 +3714,14 @@
         {
           "sourceId": "ipg-photonics-research-ffe4349a7f",
           "location": "本文「manufacturing facilities」掲載箇所"
+        },
+        {
+          "sourceId": "ipg-photonics-research-ffe4349a7f",
+          "location": "Form 10-K · Item 1A · vertically integrated business / fixed costs"
         }
       ],
-      "openQuestion": "内製部品ごとの設備稼働率"
+      "openQuestion": "内製部品ごとの設備稼働率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "iron-mountain",
@@ -3018,6 +3740,14 @@
           "claimType": "atlas-analysis",
           "statement": "情報の物理保管、デジタル化、IT資産管理まで扱え、既存顧客に複数のサービスを提供できる。文書保管の契約が計算設備の賃貸に自動で移るわけではない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "データセンターのテナント獲得では、供給できる電力、立地、接続性、安全性、賃料を競争条件に挙げる。比較可能な施設を保有する他社と同じ都市圏で競っている。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -3050,9 +3780,14 @@
         {
           "sourceId": "iron-mountain-research-747a9ac00a",
           "location": "本文「data center facilities」掲載箇所"
+        },
+        {
+          "sourceId": "iron-mountain-research-747a9ac00a",
+          "location": "Form 10-K · Competition · availability of power"
         }
       ],
-      "openQuestion": "データセンター新設分の賃料開始時期"
+      "openQuestion": "データセンター新設分の賃料開始時期",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "jabil",
@@ -3071,6 +3806,14 @@
           "claimType": "atlas-analysis",
           "statement": "顧客が持つ設計を量産しやすくする支援と、製品設計から担う受託を選べる。製造台数が同じでも設計への関与で契約の責任は変わる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "顧客が生産量や設計を変えたり、委託を取りやめたりした際、作る予定だった機器の部材が余った。こうした在庫の費用を回収できる範囲は顧客や業界で異なる。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -3103,9 +3846,14 @@
         {
           "sourceId": "jabil-research-c938d4f4b9",
           "location": "本文「manufacturing facilities」掲載箇所"
+        },
+        {
+          "sourceId": "jabil-research-c938d4f4b9",
+          "location": "Form 10-K · Item 1A · customer orders / excess or obsolete inventory"
         }
       ],
-      "openQuestion": "案件ごとの部品在庫負担"
+      "openQuestion": "案件ごとの部品在庫負担",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "japan-aviation-electronics",
@@ -3122,6 +3870,14 @@
           "claimType": "atlas-analysis",
           "statement": "車載、産機、インフラなど条件の異なる用途へ接続技術を供給できる。特定の端末に採用された部品がサーバーにもそのまま使えるとは限らない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "車載向けでは電動車の成長鈍化と欧州・中国の一部メーカーの販売不振があり、産機向けも一部の工場自動化需要の回復にとどまったと説明する。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -3153,9 +3909,15 @@
         {
           "sourceId": "japan-aviation-electronics-expansion-v01-fy2026-annual-ja-v11",
           "location": "PDF 物理13ページ"
+        },
+        {
+          "sourceId": "japan-aviation-electronics-expansion-v01-fy2026-annual-ja-v11",
+          "location": "PDF 物理4ページ",
+          "pdfPage": 4
         }
       ],
-      "openQuestion": "サーバー向け機種の採用先"
+      "openQuestion": "サーバー向け機種の採用先",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "kanto-denka-kogyo",
@@ -3177,8 +3939,16 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "会社は電力を含む原燃料の価格と調達状況が業績に影響すると説明している。",
+          "locations": [
+            1
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "会社は電力を含む原燃料の価格と調達状況が業績に影響すると説明している。値上がりを販売価格に反映する時期が重要になる。",
+          "statement": "値上がりを販売価格に反映する時期が重要になる。",
           "locations": [
             1
           ]
@@ -3212,7 +3982,8 @@
           "location": "PDF 物理98ページ"
         }
       ],
-      "openQuestion": "製品ごとの価格転嫁条件"
+      "openQuestion": "製品ごとの価格転嫁条件",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "kyec",
@@ -3229,6 +4000,14 @@
           "claimType": "atlas-analysis",
           "statement": "試験を外注したい顧客にとって、対象デバイスに合わせて設備と作業を用意できる点が比較軸。検査後の包装まで必要かで依頼範囲は変わる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "2025年の連結売上のうち、甲顧客が36%、乙顧客が15%を占めた。財務諸表はこの表で両社を匿名で記載している。",
+          "locations": [
+            1
+          ]
         },
         {
           "category": "risk",
@@ -3255,9 +4034,15 @@
         {
           "sourceId": "kyec-expansion-v01-2025-annual-official-consolidated-v20",
           "location": "PDF 物理91ページ"
+        },
+        {
+          "sourceId": "kyec-expansion-v01-2025-annual-official-consolidated-v20",
+          "location": "PDF 物理91ページ · 3. 重要客戶資訊",
+          "pdfPage": 91
         }
       ],
-      "openQuestion": "試験単体と包装を含む受注の内訳"
+      "openQuestion": "試験単体と包装を含む受注の内訳",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "lenovo",
@@ -3276,6 +4061,14 @@
           "claimType": "atlas-analysis",
           "statement": "サーバーと冷却を同時に設計すれば施設側の熱の条件に合わせられる。PCを多数販売することと、液冷設備を運転できることは別の能力。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "AI基盤の大型案件では信用リスクを管理する一方、業界全体の部品コスト上昇に直面したと説明している。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -3306,9 +4099,15 @@
         {
           "sourceId": "lenovo-research-f1c935d40b",
           "location": "Ullo"
+        },
+        {
+          "sourceId": "lenovo-expansion-v01-fy2627-q2-official-release-v21",
+          "location": "PDF 物理1ページ",
+          "pdfPage": 1
         }
       ],
-      "openQuestion": "液冷採用案件の保守費用"
+      "openQuestion": "液冷採用案件の保守費用",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "lite-on",
@@ -3328,6 +4127,14 @@
           "claimType": "atlas-analysis",
           "statement": "電源が途切れた時に電力を補う機能と熱処理の両方を提案できる。ラック全体の運用では部品の定格だけでなく切替時の挙動も選定条件になる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "2025年は1顧客が売上の1割を超えた一方、仕入額の1割を超える単一の仕入先はなかった。販売先への依存と調達先の分散は区別する必要がある。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -3364,9 +4171,15 @@
         {
           "sourceId": "lite-on-research-52b778e481",
           "location": "PDF 物理12ページ"
+        },
+        {
+          "sourceId": "lite-on-research-52b778e481",
+          "location": "PDF 物理152ページ",
+          "pdfPage": 152
         }
       ],
-      "openQuestion": "バックアップ電源と液冷の個別販売額"
+      "openQuestion": "バックアップ電源と液冷の個別販売額",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "meta-platforms",
@@ -3389,8 +4202,17 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "年報はAIへの投資が期待した成果を生まない可能性を挙げる。",
+          "locations": [
+            0,
+            2
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "年報はAIへの投資が期待した成果を生まない可能性を挙げる。推薦改善や広告効果につながらないまま計算資源の負担が残ることが確認点。",
+          "statement": "推薦改善や広告効果につながらないまま計算資源の負担が残ることが確認点。",
           "locations": [
             0,
             2
@@ -3429,7 +4251,8 @@
           "location": "PDF 物理31ページ"
         }
       ],
-      "openQuestion": "推薦と広告それぞれのAI投資回収"
+      "openQuestion": "推薦と広告それぞれのAI投資回収",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "microsoft",
@@ -3449,8 +4272,16 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "年報は電力供給の不足、系統への接続遅延、建設・運転を担う技術者の不足をデータセンターの制約に挙げる。",
+          "locations": [
+            0
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "年報は電力供給の不足、系統への接続遅延、建設・運転を担う技術者の不足をデータセンターの制約に挙げる。需要があっても新設能力をすぐには提供できない。",
+          "statement": "需要があっても新設能力をすぐには提供できない。",
           "locations": [
             0
           ]
@@ -3480,7 +4311,8 @@
           "location": "本文「datacenters」掲載箇所"
         }
       ],
-      "openQuestion": "地域別の電力確保と実稼働までの期間"
+      "openQuestion": "地域別の電力確保と実稼働までの期間",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "mitsubishi-chemical-group",
@@ -3497,6 +4329,14 @@
           "claimType": "atlas-analysis",
           "statement": "化学材料の性質を、液体・膜などの工程材料にも機械部品の素材にも活用できる。樹脂の採用がすべて半導体の新工場案件に結び付くわけではない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "原料安に連動した販売単価の低下とポリオレフィンなどの販売量減少が減収要因になった。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -3529,9 +4369,15 @@
         {
           "sourceId": "mitsubishi-chemical-group-research-806ca4d5b7",
           "location": "PDF 物理6ページ"
+        },
+        {
+          "sourceId": "mitsubishi-chemical-group-expansion-v01-coverage-02",
+          "location": "PDF 物理6ページ · Carbon / Petrochemicals",
+          "pdfPage": 6
         }
       ],
-      "openQuestion": "装置部品用材料の半導体向け構成"
+      "openQuestion": "装置部品用材料の半導体向け構成",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "mitsui-chemicals",
@@ -3551,10 +4397,18 @@
         },
         {
           "category": "risk",
-          "claimType": "atlas-analysis",
-          "statement": "原料ナフサなどの値上がりと販売価格の改定に時間差がある。先端電子材料の採用拡大だけでグループ全体の採算が決まるわけではない。",
+          "claimType": "issuer-account",
+          "statement": "ナフサなどの原料高に応じて販売価格を改定した。2026年度上期の利益には在庫の評価差と価格改定による交易条件の改善が寄与した。",
           "locations": [
-            0
+            2
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "atlas-analysis",
+          "statement": "原料を仕入れる時期と製品価格を改定する時期がずれると、販売数量が同じでも材料の加工で得る利益が変わる。",
+          "locations": [
+            2
           ]
         },
         {
@@ -3580,9 +4434,15 @@
         {
           "sourceId": "mitsui-chemicals-expansion-v01-fy2026-h1-summary",
           "location": "PDF 物理17ページ"
+        },
+        {
+          "sourceId": "mitsui-chemicals-expansion-v01-fy2026-h1-summary",
+          "location": "PDF 物理3ページ · Operating Results · Overview",
+          "pdfPage": 3
         }
       ],
-      "openQuestion": "個々の電子材料の原料価格転嫁条件"
+      "openQuestion": "個々の電子材料の原料価格転嫁条件",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "mks-instruments",
@@ -3601,6 +4461,14 @@
           "claimType": "atlas-analysis",
           "statement": "工程を測る部品と条件を変える制御機器の双方を持つ。装置に組み込む機器と繰り返し使われる化学品では販売のタイミングが違う。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "2023年のランサムウェア被害では調査・対応費用が発生し、データに関連する訴訟にも対応した。追加の請求や当局調査が生じる可能性を挙げている。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -3631,9 +4499,14 @@
         {
           "sourceId": "mks-instruments-research-672680d697",
           "location": "本文「Asia」掲載箇所"
+        },
+        {
+          "sourceId": "mks-instruments-research-672680d697",
+          "location": "Form 10-K · Risks Related to Cybersecurity, Data Privacy and Intellectual Property Protection"
         }
       ],
-      "openQuestion": "装置用サブシステムに含まれる自社製部品"
+      "openQuestion": "装置用サブシステムに含まれる自社製部品",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "modine",
@@ -3652,6 +4525,14 @@
           "claimType": "atlas-analysis",
           "statement": "熱を移す部品から施設の冷却まで扱い、発熱量と設備の運転条件に合わせて構成を考えられる。従来の業務空調と高密度ラック用設備の条件は違う。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "大手データセンター顧客の海外展開に合わせて、生産地域と能力を拡大している。大口顧客には商用車やオフハイウェイ車両のメーカーも含まれる。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -3682,9 +4563,14 @@
         {
           "sourceId": "modine-research-ec3c35a7d1",
           "location": "本文「manufacturing facilities」掲載箇所"
+        },
+        {
+          "sourceId": "modine-research-ec3c35a7d1",
+          "location": "Item 1 · Customers and Product Groups / Competition"
         }
       ],
-      "openQuestion": "冷却方式別の設置・運転条件"
+      "openQuestion": "冷却方式別の設置・運転条件",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "nidec",
@@ -3701,6 +4587,14 @@
           "claimType": "atlas-analysis",
           "statement": "回転を精密に制御する技術を小型機器へ組み込める。ただしモーターを使わない記憶方式には同じ部品は搭載されない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "在庫の過大計上、引当金や固定資産の減損などをめぐる問題が判明し、過年度の会計処理を訂正した。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -3732,9 +4626,15 @@
         {
           "sourceId": "nidec-expansion-v01-fy2025-fy-statements",
           "location": "PDF 物理50ページ"
+        },
+        {
+          "sourceId": "nidec-expansion-v01-fy2025-fy-statements",
+          "location": "PDF 物理3ページ · prior-period corrections",
+          "pdfPage": 3
         }
       ],
-      "openQuestion": "HDD用途に限った出荷先別数量"
+      "openQuestion": "HDD用途に限った出荷先別数量",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "nitto-denko",
@@ -3754,9 +4654,19 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "生成AI用データセンターで大容量HDDの需要が伸び、そのヘッドを支える回路付きサスペンションの販売が堅調だった。",
+          "locations": [
+            1
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "ウェハの厚みや切断方式が変わると、従来の固定材料が同じ条件で使えるとは限らない。HDD材料は半導体加工用テープとは別の機器需要に連動する。",
-          "locations": []
+          "statement": "データセンター事業者がHDDの増設時期を延ばせば、記憶容量の長期需要が増えていてもサスペンションの発注は先送りされうる。",
+          "locations": [
+            1
+          ]
         },
         {
           "category": "comparison",
@@ -3777,9 +4687,15 @@
         {
           "sourceId": "nitto-denko-expansion-v01-fy2025-annual",
           "location": "PDF 物理8ページ"
+        },
+        {
+          "sourceId": "nitto-denko-expansion-v01-fy2025-annual",
+          "location": "PDF 物理4ページ · 情報機能材料 · CIS",
+          "pdfPage": 4
         }
       ],
-      "openQuestion": "工程別テープの認定・切替期間"
+      "openQuestion": "工程別テープの認定・切替期間",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "nlight",
@@ -3799,6 +4715,14 @@
           "claimType": "atlas-analysis",
           "statement": "光源とシステムの両方から顧客の加工要件に合わせられる。産業用レーザーの出荷を、そのままAI向け設備投資の規模とは読めない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "研究開発サービスでは固定価格の契約も受けており、完了までの見積原価が変わると期間ごとの粗利益が変動する。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -3833,9 +4757,15 @@
         {
           "sourceId": "nlight-research-3fcfd0580e",
           "location": "PDF 物理25ページ"
+        },
+        {
+          "sourceId": "nlight-research-3fcfd0580e",
+          "location": "PDF 物理23ページ",
+          "pdfPage": 23
         }
       ],
-      "openQuestion": "先進製造のうち電子部品加工の比率"
+      "openQuestion": "先進製造のうち電子部品加工の比率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "nokia",
@@ -3854,6 +4784,14 @@
           "claimType": "atlas-analysis",
           "statement": "光で距離をつなぐ部分と、IPで通信先を選ぶ部分を扱える。通信網の既設設備との接続やソフトウェア運用も採用判断に関わる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "通信事業者が設備を共用し、機器を共同調達すると、整備するネットワークの数や投資額が減り、装置メーカーとの価格交渉でも買い手の力が強くなりうる。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -3884,9 +4822,15 @@
         {
           "sourceId": "nokia-research-d1debba746",
           "location": "Oulu"
+        },
+        {
+          "sourceId": "nokia-research-76fe7057d5",
+          "location": "Form 20-F 2025 · Risk factors · 印刷101ページ · asset sharing arrangements / joint procurement",
+          "pdfPage": null
         }
       ],
-      "openQuestion": "顧客層別の光・IP案件構成"
+      "openQuestion": "顧客層別の光・IP案件構成",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "nova",
@@ -3905,6 +4849,14 @@
           "claimType": "atlas-analysis",
           "statement": "工程内に測定を組み込むと、加工後の状態から次の条件調整に情報を戻せる。光で測る形状と化学組成では使える手法が違う。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "輸出規制や制裁、海外の供給網に生じる支障を、会社が見通しを達成できなくなる要因に挙げている。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -3937,9 +4889,14 @@
         {
           "sourceId": "nova-expansion-v01-2025-fy-release-v30",
           "location": "PDF 物理4ページ"
+        },
+        {
+          "sourceId": "nova-research-84c1c887a1",
+          "location": "Form 6-K · full year 2025 results · Forward-Looking Statements"
         }
       ],
-      "openQuestion": "採用事例の対象ラインと横展開"
+      "openQuestion": "採用事例の対象ラインと横展開",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "novanta",
@@ -3956,6 +4913,14 @@
           "claimType": "atlas-analysis",
           "statement": "顧客機器の動作や位置決めに組み込まれるため、部品単体の性能と機器全体での動作確認の両方が必要になる。最終製品の販売権を持つこととは別。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "部品の調達先が一つか少数に限られる場合があり、別の事業で競合する会社から買う部品もある。仕入先が供給を制限したり価格を上げたりすれば、納期を守れず受注を失うおそれがある。",
+          "locations": [
+            1
+          ]
         },
         {
           "category": "risk",
@@ -3982,9 +4947,14 @@
         {
           "sourceId": "novanta-research-8c697741c4",
           "location": "本文「OEM customers」掲載箇所"
+        },
+        {
+          "sourceId": "novanta-research-8c697741c4",
+          "location": "Form 10-K · Item 1A · sole or limited source suppliers"
         }
       ],
-      "openQuestion": "製品別の最終装置と認定期間"
+      "openQuestion": "製品別の最終装置と認定期間",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "onto-innovation",
@@ -4006,8 +4976,16 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "会社は一部の部品やサブアセンブリを単一の供給元に依存するとしている。",
+          "locations": [
+            1
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "会社は一部の部品やサブアセンブリを単一の供給元に依存するとしている。代替部品の再評価が必要なら装置全体の納入が遅れる。",
+          "statement": "代替部品の再評価が必要なら装置全体の納入が遅れる。",
           "locations": [
             1
           ]
@@ -4041,7 +5019,8 @@
           "location": "PDF 物理23ページ"
         }
       ],
-      "openQuestion": "装置別の単一調達部品"
+      "openQuestion": "装置別の単一調達部品",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "oracle",
@@ -4060,6 +5039,14 @@
           "claimType": "atlas-analysis",
           "statement": "データ管理とアプリ運用を合わせて提案できる点が特徴。データベースの既存利用者が同社のクラウドへ移る時期や移行範囲は個別に決まる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "需要に合わせてデータセンター容量を確保する時期を誤ることや、契約上のサービス水準を守れないことをリスクに挙げている。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -4090,9 +5077,14 @@
         {
           "sourceId": "oracle-research-54d5c42de8",
           "location": "本文「data centers」掲載箇所"
+        },
+        {
+          "sourceId": "oracle-research-54d5c42de8",
+          "location": "Form 10-K · Item 1A · future data center capacity needs / contractual service level commitments"
         }
       ],
-      "openQuestion": "クラウド移行済みワークロードの構成"
+      "openQuestion": "クラウド移行済みワークロードの構成",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "pegatron",
@@ -4111,6 +5103,22 @@
           "claimType": "atlas-analysis",
           "statement": "発注側が自社工場を持たずに製品を量産する手段を提供する。購買力や量産体制は比較軸だが、販売ブランドの顧客基盤をそのまま受託側の強みとはできない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "2025年末には売掛金の67%が上位3顧客に集中した。",
+          "locations": [
+            2
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "atlas-analysis",
+          "statement": "これらの顧客の支払遅延は販売数量に変化がなくても資金回収に響く。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -4143,9 +5151,15 @@
         {
           "sourceId": "pegatron-expansion-v01-2025-annual-official-consolidated-v20",
           "location": "PDF 物理94ページ"
+        },
+        {
+          "sourceId": "pegatron-expansion-v01-2025-annual-official-consolidated-v20",
+          "location": "PDF 物理97ページ",
+          "pdfPage": 97
         }
       ],
-      "openQuestion": "特定ブランドとの契約・設計分担"
+      "openQuestion": "特定ブランドとの契約・設計分担",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "powell-industries",
@@ -4164,6 +5178,14 @@
           "claimType": "atlas-analysis",
           "statement": "設置する場所の電力条件に合わせて複数の電気機器を一体にできる。部品のカタログ価格だけでなく、現地の配線・保護要件への適合が選定条件。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "固定価格の受注では、入札段階で将来の資材費や作業費を見誤ると、製作を終えても契約単位で損失が生じうる。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -4196,9 +5218,14 @@
         {
           "sourceId": "powell-industries-research-ddef525a22",
           "location": "本文「Houston」掲載箇所"
+        },
+        {
+          "sourceId": "powell-industries-research-ddef525a22",
+          "location": "Form 10-K · Item 1A · costs / fixed-price contracts"
         }
       ],
-      "openQuestion": "個別案件の設計変更費用の負担"
+      "openQuestion": "個別案件の設計変更費用の負担",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "powertech-technology",
@@ -4215,6 +5242,14 @@
           "claimType": "atlas-analysis",
           "statement": "組立後の試験まで任せられるため、発注者は工程ごとに異なる委託先へ搬送する手間を減らせる。一括委託の範囲はチップとパッケージの仕様で変わる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "fact",
+          "statement": "監査報告は、封止・試験の進捗に応じて契約資産と売上を毎月認識する過程で、手入力と見積りの誤りが生じるリスクを挙げる。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -4251,9 +5286,15 @@
         {
           "sourceId": "powertech-technology-research-6bea27d383",
           "location": "PDF 物理23ページ"
+        },
+        {
+          "sourceId": "powertech-technology-research-6bea27d383",
+          "location": "PDF 物理4ページ · 監査報告 · Packaging services / Testing services",
+          "pdfPage": 4
         }
       ],
-      "openQuestion": "パッケージ方式ごとの設備転用可能性"
+      "openQuestion": "パッケージ方式ごとの設備転用可能性",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "quanta-computer",
@@ -4270,6 +5311,22 @@
           "claimType": "atlas-analysis",
           "statement": "携帯機器とサーバーではともに基板・筐体の量産を使うが、高密度サーバーは給電・冷却・保守を含むシステムの検証が重要になる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "連結財務諸表は売掛金が主要顧客に集中していると記載する。",
+          "locations": [
+            2
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "atlas-analysis",
+          "statement": "特定顧客への出荷が増えた際は、台数とともに代金の回収に対する依存も高まる。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -4301,9 +5358,15 @@
         {
           "sourceId": "quanta-computer-research-67238a565c",
           "location": "PDF 物理107ページ"
+        },
+        {
+          "sourceId": "quanta-computer-research-67238a565c",
+          "location": "PDF 物理86ページ",
+          "pdfPage": 86
         }
       ],
-      "openQuestion": "顧客ごとのラック組立・保守範囲"
+      "openQuestion": "顧客ごとのラック組立・保守範囲",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "rockwell-automation",
@@ -4322,6 +5385,14 @@
           "claimType": "atlas-analysis",
           "statement": "機械を作る段階の制御設計と、稼働後のデータ利用の両方に関われる。販売網・導入業者を通じて現場へ届くため、ソフトの機能だけで採用は決まらない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "主要な販売店2社への販売が全セグメント合計の売上の約2割を占める。大口のシステムやサービスは主に直販し、通常の機器販売とは販売経路が異なる。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -4354,9 +5425,14 @@
         {
           "sourceId": "rockwell-automation-research-29abdd9c4a",
           "location": "本文「North America」掲載箇所"
+        },
+        {
+          "sourceId": "rockwell-automation-research-29abdd9c4a",
+          "location": "Notes to consolidated financial statements · Sales to our two largest distributors"
         }
       ],
-      "openQuestion": "地域別の販売店経由率"
+      "openQuestion": "地域別の販売店経由率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "sanmina",
@@ -4373,6 +5449,14 @@
           "claimType": "atlas-analysis",
           "statement": "組立だけでなく修理や物流まで引き受ければ、出荷後の不具合を製造側へ戻せる。一方、どの工程を外注するかは顧客が決める。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "少数の顧客が売上の大きな部分を占め、国際的な生産・調達活動では供給網の変化にもさらされる。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -4405,9 +5489,15 @@
         {
           "sourceId": "sanmina-expansion-v01-fy2026-10k",
           "location": "PDF 物理8ページ"
+        },
+        {
+          "sourceId": "sanmina-expansion-v01-fy2026-10k",
+          "location": "PDF 物理4ページ",
+          "pdfPage": 4
         }
       ],
-      "openQuestion": "修理・物流を含む受託案件の構成"
+      "openQuestion": "修理・物流を含む受託案件の構成",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "sanyo-denki",
@@ -4429,8 +5519,16 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "会社は災害による部品供給・物流の中断を挙げる。",
+          "locations": [
+            1
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "会社は災害による部品供給・物流の中断を挙げる。顧客装置に適合したファンや駆動系を期限内に納入できるかが影響する。",
+          "statement": "顧客装置に適合したファンや駆動系を期限内に納入できるかが影響する。",
           "locations": [
             1
           ]
@@ -4464,7 +5562,8 @@
           "location": "PDF 物理25ページ"
         }
       ],
-      "openQuestion": "ファンの機器用途別構成"
+      "openQuestion": "ファンの機器用途別構成",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "siemens",
@@ -4481,6 +5580,14 @@
           "claimType": "atlas-analysis",
           "statement": "設備を設計する人と稼働させる人の両方に提案できる。工場のデジタル化とデータセンターの受配電は同じ投資案件であっても別の工程。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "自動車業界では在庫圧縮や中国の過剰能力に伴う価格圧力で自動化の需要が落ちた一方、電動化・デジタル化に使うソフトの需要は伸びた。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -4512,9 +5619,15 @@
         {
           "sourceId": "siemens-expansion-v01-fy2025-bundestag-native-v30",
           "location": "PDF 物理8ページ"
+        },
+        {
+          "sourceId": "siemens-expansion-v01-fy2025-bundestag-native-v30",
+          "location": "PDF 物理10ページ · 印刷8ページ · Digital Industries",
+          "pdfPage": 10
         }
       ],
-      "openQuestion": "自動化の機器販売と継続サービスの内訳"
+      "openQuestion": "自動化の機器販売と継続サービスの内訳",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "stella-chemifa",
@@ -4533,6 +5646,14 @@
           "claimType": "atlas-analysis",
           "statement": "電子材料では不純物の管理と輸送時の品質維持が一続きの条件になる。特殊物流の売上と半導体用薬品の売上は別の役務を表す。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "高純度薬品の主原料である無水フッ酸では円安による仕入価格の上昇を見込み、製品への価格転嫁を業績見通しの前提に置いた。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -4563,9 +5684,15 @@
         {
           "sourceId": "stella-chemifa-research-b48503aedd",
           "location": "Singapore"
+        },
+        {
+          "sourceId": "stella-chemifa-expansion-v01-fy2026-annual-results-v9",
+          "location": "PDF 物理6ページ",
+          "pdfPage": 6
         }
       ],
-      "openQuestion": "薬品別の供給・配送網"
+      "openQuestion": "薬品別の供給・配送網",
+      "comparisonKind": "同じ用途・設備需要から比較"
     },
     {
       "companyId": "sumitomo-bakelite",
@@ -4582,6 +5709,14 @@
           "claimType": "atlas-analysis",
           "statement": "接着と封止の両方に製品があり、組立後の熱や機械応力を考えて材料を選ぶ顧客に接点がある。パッケージ形状が変われば同じ樹脂配合を流用できるとは限らない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "北米では採算の低い製品からの撤退が売上を押し下げた。国内の半導体関連需要とは別に産業用製品の採算を見直している。",
+          "locations": [
+            1
+          ]
         },
         {
           "category": "risk",
@@ -4608,9 +5743,15 @@
         {
           "sourceId": "sumitomo-bakelite-expansion-v01-coverage-02",
           "location": "PDF 物理4ページ"
+        },
+        {
+          "sourceId": "sumitomo-bakelite-expansion-v01-coverage-02",
+          "location": "PDF 物理4ページ · 高機能プラスチック",
+          "pdfPage": 4
         }
       ],
-      "openQuestion": "次世代パッケージでの材料認定"
+      "openQuestion": "次世代パッケージでの材料認定",
+      "comparisonKind": "工程で補完する製品・サービス"
     },
     {
       "companyId": "sumitomo-chemical",
@@ -4629,6 +5770,14 @@
           "claimType": "atlas-analysis",
           "statement": "工程で消費される材料とデバイスを構成する材料の双方を供給できる。光学製品や農業向け製品は異なる顧客・生産条件を持つ。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "エッセンシャル＆グリーンマテリアルズの主要原料であるナフサが急騰した場合、製品価格への転嫁が遅れて採算が悪化しうる。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -4665,9 +5814,15 @@
         {
           "sourceId": "sumitomo-chemical-expansion-v01-latest-annual-gbiz-s100yauo-v13",
           "location": "PDF 物理46ページ"
+        },
+        {
+          "sourceId": "sumitomo-chemical-expansion-v01-latest-annual-gbiz-s100yauo-v13",
+          "location": "PDF 物理36ページ",
+          "pdfPage": 36
         }
       ],
-      "openQuestion": "ICT分野の半導体・光学別採算"
+      "openQuestion": "ICT分野の半導体・光学別採算",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "super-micro-computer",
@@ -4687,6 +5842,14 @@
           "statement": "同じ設計要素を複数のサーバー構成に使えると、新しい部品への対応や仕様の選択を速められる。部品メーカーからの供給時期には依存する。",
           "locations": [
             0
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "GPUなどを必要に応じて購入するため、市場が拡大すると部材が揃わず、受注品の引き渡しや保証交換が遅れることがある。先行発注を増やした部材は在庫として残る。",
+          "locations": [
+            2
           ]
         },
         {
@@ -4718,9 +5881,14 @@
         {
           "sourceId": "super-micro-computer-expansion-v01-widget-2026-q2",
           "location": "PDF 物理3ページ"
+        },
+        {
+          "sourceId": "super-micro-computer-research-5d7ef78841",
+          "location": "Form 10-K · Item 1A · materials and key components · 印刷17ページ"
         }
       ],
-      "openQuestion": "ラック一式とサーバー単体の契約構成"
+      "openQuestion": "ラック一式とサーバー単体の契約構成",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "tencent",
@@ -4742,10 +5910,26 @@
         },
         {
           "category": "risk",
-          "claimType": "atlas-analysis",
-          "statement": "FinTechと企業サービスを含む区分の伸びからクラウド単体の設備回収は読み取りにくい。自社サービス向け処理と外販の利用量を分ける必要がある。",
+          "claimType": "issuer-account",
+          "statement": "データの越境移転やオンラインゲームに適用される規則は地域ごとに異なる。海外での規制変更が法令対応の費用を押し上げ、地域展開に影響しうると説明している。",
           "locations": [
-            0
+            3
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "サーバーや通信設備の障害、電力供給の中断が事業継続を脅かし、金融サービスや産業向けインターネットでは特に影響が大きいと報告する。",
+          "locations": [
+            2
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "atlas-analysis",
+          "statement": "障害時には決済処理や企業向けサービスを継続するため、処理を別拠点に切り替える必要がある。利用者数が変わらなくても、予備設備の維持や復旧対応が負担になる。",
+          "locations": [
+            2
           ]
         },
         {
@@ -4771,13 +5955,24 @@
         {
           "sourceId": "tencent-research-a70f6ca6e0",
           "location": "List of Regions and AZs"
+        },
+        {
+          "sourceId": "tencent-research-d96c358d04",
+          "location": "Corporate Governance Report · 7. Business continuity risk · 印刷109ページ",
+          "pdfPage": 110
+        },
+        {
+          "sourceId": "tencent-research-d96c358d04",
+          "location": "Corporate Governance Report · 3. Regulatory and compliance risk · 印刷107ページ",
+          "pdfPage": 108
         }
       ],
-      "openQuestion": "クラウド単体の外販収入・設備利用率"
+      "openQuestion": "クラウド単体の外販収入・設備利用率。FinTechと企業サービスを含む区分の伸びからクラウド単体の設備回収は読み取りにくい。自社サービス向け処理と外販の利用量を分ける必要がある。",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "teradyne",
-      "peerId": "cohu",
+      "peerId": "advantest",
       "claims": [
         {
           "category": "business",
@@ -4795,6 +5990,14 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "顧客は納期を延期したり、違約金を伴う場合を含めて発注を取り消したりできる。一部の専用部品は単一の供給元から調達しており、欠品で試験装置の納入が遅れうる。",
+          "locations": [
+            2
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
           "statement": "試験項目が複雑になると必要な試験時間は伸びる一方、顧客が既存装置を再利用できれば新品の購入は遅れる。",
           "locations": []
@@ -4802,8 +6005,10 @@
         {
           "category": "comparison",
           "claimType": "atlas-analysis",
-          "statement": "自動試験装置を比較する。試験機、ハンドラー、接触部材をどこまで提供するかで装置の機能と価格の範囲が変わる。",
-          "locations": []
+          "statement": "Teradyneは半導体テスト部門で競合する企業としてAdvantestとCohuを挙げる。AdvantestとはSoC・メモリーの電気試験装置で比較できる。Teradyneの産業用ロボットはこの比較の範囲外。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "operations",
@@ -4822,9 +6027,18 @@
         {
           "sourceId": "teradyne-research-47c5191d1a",
           "location": "本文「Asia」掲載箇所"
+        },
+        {
+          "sourceId": "teradyne-research-47c5191d1a",
+          "location": "Form 10-K · Item 1 Business · Backlog / Raw Materials"
+        },
+        {
+          "sourceId": "teradyne-research-47c5191d1a",
+          "location": "Form 10-K · Item 1 Business · Competition · Semiconductor Test"
         }
       ],
-      "openQuestion": "デバイス別テスター再利用率"
+      "openQuestion": "デバイス別テスター再利用率",
+      "comparisonKind": "会社が挙げる直接競合"
     },
     {
       "companyId": "tokyo-ohka-kogyo",
@@ -4844,9 +6058,19 @@
         },
         {
           "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "先端半導体と中国向けの需要が拡大した2024年には増産を見越した投資を進め、年末の棚卸資産も前年から増えた。",
+          "locations": [
+            2
+          ]
+        },
+        {
+          "category": "risk",
           "claimType": "atlas-analysis",
-          "statement": "露光世代や顧客の材料配合が切り替わると認定を取り直す必要がある。工場の生産量と特定世代のレジスト使用量は区別する。",
-          "locations": []
+          "statement": "需要の伸びが投資計画を下回れば、レジストや高純度薬品の工場に固定費が残る。半導体全体の増産と、顧客が採用した世代の材料消費量は別々に見る必要がある。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "comparison",
@@ -4872,9 +6096,15 @@
         {
           "sourceId": "tokyo-ohka-kogyo-expansion-v01-fy2024-q4-fy",
           "location": "PDF 物理16ページ"
+        },
+        {
+          "sourceId": "tokyo-ohka-kogyo-expansion-v01-fy2024-q4-fy",
+          "location": "PDF 物理4ページ · 経営成績等の概況 · 財政状態",
+          "pdfPage": 4
         }
       ],
-      "openQuestion": "露光世代ごとの量産認定"
+      "openQuestion": "露光世代ごとの量産認定",
+      "comparisonKind": "工程で補完する製品・サービス"
     },
     {
       "companyId": "toppan",
@@ -4894,6 +6124,14 @@
           "claimType": "atlas-analysis",
           "statement": "微細配線を用いる電子部材と、印刷・フィルムなどの加工技術が事業の複数箇所にある。包装材の設備増強はパッケージ基板の増産とは別の出来事。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "洪水などで自社拠点が被災するほか、取引先を含む供給網が寸断され、資材調達が停滞するリスクを挙げる。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -4928,9 +6166,15 @@
         {
           "sourceId": "toppan-expansion-v01-latest-annual-gbiz-s100yiay-v13",
           "location": "PDF 物理175ページ"
+        },
+        {
+          "sourceId": "toppan-expansion-v01-latest-annual-gbiz-s100yiay-v13",
+          "location": "PDF 物理43ページ · 気候変動及び生物多様性の損失に関するリスク",
+          "pdfPage": 43
         }
       ],
-      "openQuestion": "FC-BGAの用途別設備稼働"
+      "openQuestion": "FC-BGAの用途別設備稼働",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "toyo-gosei",
@@ -4949,6 +6193,14 @@
           "claimType": "atlas-analysis",
           "statement": "感光する成分と溶剤という異なる役割の材料を扱う。最終的なレジストの配合・露光条件は顧客側にもあるため、原料販売と完成材料の販売は分けて見る。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "大型設備と生産情報システムの稼働に伴い、減価償却費や人員増強による固定費が期初から増加したと報告している。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -4979,9 +6231,15 @@
         {
           "sourceId": "toyo-gosei-research-6cdd6d3390",
           "location": "Chiba"
+        },
+        {
+          "sourceId": "toyo-gosei-expansion-v01-coverage-02",
+          "location": "PDF 物理4ページ",
+          "pdfPage": 4
         }
       ],
-      "openQuestion": "半導体と表示用途別の材料構成"
+      "openQuestion": "半導体と表示用途別の材料構成",
+      "comparisonKind": "工程で補完する製品・サービス"
     },
     {
       "companyId": "ttm-technologies",
@@ -5000,6 +6258,14 @@
           "claimType": "atlas-analysis",
           "statement": "試作段階で必要な短納期対応と、量産時の高密度配線を扱う。高周波部品は単なる基板面積とは異なる指標で性能を評価する。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "基板の製造・試験には材料費、人件費、外注費、間接費がかかり、工場の稼働率や製品構成によって粗利益率が変動すると説明する。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -5030,9 +6296,14 @@
         {
           "sourceId": "ttm-technologies-research-c9d6830cc4",
           "location": "Commercial Sector Headquarters"
+        },
+        {
+          "sourceId": "ttm-technologies-research-eb69575b24",
+          "location": "Cost of Goods Sold · capacity utilization, product mix, production volume"
         }
       ],
-      "openQuestion": "試作から量産に移る案件の比率"
+      "openQuestion": "試作から量産に移る案件の比率",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "ultra-clean",
@@ -5049,6 +6320,14 @@
           "claimType": "atlas-analysis",
           "statement": "装置を組み立てる工程と、使用後に清浄な状態へ戻す工程の両方を扱う。顧客の設備稼働が続いても、新規装置と洗浄の需要は同じ割合では増えない。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "多くの部材で調達先が一つに限られ、顧客が仕入先を指定している場合もある。欠品時に自社判断で別の部品へ切り替えにくい。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -5080,9 +6359,15 @@
         {
           "sourceId": "ultra-clean-expansion-v01-fy2025-form10k-v5",
           "location": "PDF 物理13ページ"
+        },
+        {
+          "sourceId": "ultra-clean-expansion-v01-fy2025-form10k-v5",
+          "location": "PDF 物理17ページ",
+          "pdfPage": 17
         }
       ],
-      "openQuestion": "装置の新設と部品整備からの収入内訳"
+      "openQuestion": "装置の新設と部品整備からの収入内訳",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "ushio",
@@ -5099,6 +6384,14 @@
           "claimType": "atlas-analysis",
           "statement": "ランプ・光学機器から装置・保守までの異なる接点がある。光源の方式が変わると交換部品と保守の仕事内容も変わる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "映画館の映写用ランプが想定より早く固体光源に置き換わると業績に影響する。消耗品を載せる装置の稼働状況も交換需要を左右する。",
+          "locations": [
+            1
+          ]
         },
         {
           "category": "risk",
@@ -5126,9 +6419,15 @@
         {
           "sourceId": "ushio-expansion-v01-latest-annual-gbiz-s100ykrt-v13",
           "location": "PDF 物理36ページ"
+        },
+        {
+          "sourceId": "ushio-expansion-v01-latest-annual-gbiz-s100ykrt-v13",
+          "location": "PDF 物理25ページ",
+          "pdfPage": 25
         }
       ],
-      "openQuestion": "光源方式別の既設機・保守構成"
+      "openQuestion": "光源方式別の既設機・保守構成",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "vat-group",
@@ -5148,6 +6447,14 @@
           "claimType": "atlas-analysis",
           "statement": "装置の構成に合うバルブを納めた後も、真空を維持するための保守に接点が残る。交換部品の価格だけでなく、装置を止めずに整備できる時期も顧客の選定条件。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "バルブと保守サービスの大口顧客3社がそれぞれ連結売上の約16%、14%、13%を占めた。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -5182,9 +6489,15 @@
         {
           "sourceId": "vat-group-expansion-v01-2025-annual-report-v6",
           "location": "PDF 物理32ページ"
+        },
+        {
+          "sourceId": "vat-group-expansion-v01-2025-annual-report-v6",
+          "location": "PDF 物理122ページ",
+          "pdfPage": 122
         }
       ],
-      "openQuestion": "保守契約の対象となる既設機の割合"
+      "openQuestion": "保守契約の対象となる既設機の割合",
+      "comparisonKind": "工程で補完する製品・サービス"
     },
     {
       "companyId": "veeco",
@@ -5204,10 +6517,18 @@
         },
         {
           "category": "risk",
-          "claimType": "atlas-analysis",
-          "statement": "年報はレーザーアニールや成膜装置などの輸出管理と、出荷の審査を記載している。顧客の需要があっても納入地域と許可時期が売上を制約しうる。",
+          "claimType": "issuer-account",
+          "statement": "輸出許可の取得には顧客の協力と時間を要し、許可や例外が得られなければ装置の出荷や既設機へのサービスを提供できないことがある。",
           "locations": [
-            0
+            2
+          ]
+        },
+        {
+          "category": "risk",
+          "claimType": "atlas-analysis",
+          "statement": "成膜装置の需要があっても、許可の対象となる顧客では装置納入と保守の開始が後ろにずれる。",
+          "locations": [
+            2
           ]
         },
         {
@@ -5233,9 +6554,14 @@
         {
           "sourceId": "veeco-research-1a48be4873",
           "location": "本文「China」掲載箇所"
+        },
+        {
+          "sourceId": "veeco-research-1a48be4873",
+          "location": "Form 10-K · export license exceptions / order fulfillment process"
         }
       ],
-      "openQuestion": "輸出区分ごとの納入所要期間"
+      "openQuestion": "輸出区分ごとの納入所要期間",
+      "comparisonKind": "製品市場が重なる比較対象"
     },
     {
       "companyId": "wesco",
@@ -5254,6 +6580,14 @@
           "claimType": "atlas-analysis",
           "statement": "メーカーをまたいで資材をそろえられることが顧客の発注負担を減らす。製造技術より、調達と必要時に届ける能力が比較軸になる。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "仕入先からの数量割引や販売奨励金が利益と資金収支を支える。仕入先が条件を変えたり、販売量・品目構成が基準に届かなかったりすると受取額が減る。",
+          "locations": [
+            2
+          ]
         },
         {
           "category": "risk",
@@ -5284,9 +6618,14 @@
         {
           "sourceId": "wesco-research-5139b5ad40",
           "location": "Canada"
+        },
+        {
+          "sourceId": "wesco-research-5139b5ad40",
+          "location": "Form 10-K · supplier rebates, volume discounts and incentive arrangements"
         }
       ],
-      "openQuestion": "プロジェクト単位の在庫負担と回転"
+      "openQuestion": "プロジェクト単位の在庫負担と回転",
+      "comparisonKind": "工程で補完する製品・サービス"
     },
     {
       "companyId": "wiwynn",
@@ -5306,6 +6645,14 @@
           "claimType": "atlas-analysis",
           "statement": "個々のサーバーをばらばらに調達する代わりに、クラウド運用側がラック単位で構成を選べる。汎用PCの量産とは設置・保守の要件が違う。",
           "locations": []
+        },
+        {
+          "category": "risk",
+          "claimType": "issuer-account",
+          "statement": "信用リスクの注記は、取引先がクラウド基盤と大規模データセンターに集中するとしている。与信を定期的に見直し、必要に応じて担保を求める。",
+          "locations": [
+            3
+          ]
         },
         {
           "category": "risk",
@@ -5342,9 +6689,15 @@
         {
           "sourceId": "wiwynn-research-3e470925a1",
           "location": "PDF 物理15ページ"
+        },
+        {
+          "sourceId": "wiwynn-research-3e470925a1",
+          "location": "PDF 物理52ページ",
+          "pdfPage": 52
         }
       ],
-      "openQuestion": "匿名の大口顧客別の製品・契約条件"
+      "openQuestion": "匿名の大口顧客別の製品・契約条件",
+      "comparisonKind": "製品市場が重なる比較対象"
     }
   ]
 }

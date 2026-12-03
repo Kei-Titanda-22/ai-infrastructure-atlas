@@ -3,7 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
-import { restoreDescriptionArtifact } from './lib/company-description-contract.mjs';
+import { research as successor, restoreDescriptionArtifact } from './lib/company-description-contract.mjs';
 const root = new URL('../', import.meta.url);
 const read = path => JSON.parse(readFileSync(new URL(path, root), 'utf8'));
 const registry = read('src/data/company-descriptions-v01.json');
@@ -83,7 +83,6 @@ const policies=read('src/data/source-policies-company-descriptions-v01.json');
 for(const s of read('src/data/sources-company-descriptions-v01.json')) {const p=policies.find(p=>p.sourceId===s.id);assert.equal(p.reviewStatus,'pending');assert.notEqual(p.automatedRetrieval,'allowed');}
 if(process.argv.includes('--dist')) {
   const freeze=read('scripts/fixtures/company-descriptions-v01.json');
-  const successor=read('scripts/fixtures/company-research-v01.json');
   const base='dist/evidence-fragments/company-compare-evidence-v01/';
   const cap=read('scripts/fixtures/company-compare-on-demand-size-v01.json');
   const sizes=[];

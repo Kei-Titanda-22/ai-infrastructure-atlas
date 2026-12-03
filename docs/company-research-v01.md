@@ -117,7 +117,7 @@ ASMLの初期ページでは、露光装置がウェハに回路を転写する�
 | SUMITOMO CHEMICAL COMPANY, LIMITED | 半導体プロセス・化合物半導体材料、光学製品・高純度材料 | Mitsui Chemicals | ICT分野の半導体・光学別採算 | [資料](https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100YAUO) PDF 物理6ページ |
 | Super Micro Computer | サーバー・ストレージ・スイッチ、電源・冷却を含むシステム | GIGA-BYTE Technology Co., Ltd. | ラック一式とサーバー単体の契約構成 | [資料](https://www.sec.gov/Archives/edgar/data/1375365/000137536525000027/smci-20250630.htm) 本文「building block」掲載箇所 |
 | Tencent Holdings Limited | Tencent Cloud | Alibaba Group Holding Limited | クラウド単体の外販収入・設備利用率 | [資料](https://static.www.tencent.com/uploads/2026/04/09/62d786fcf3d3c8cb7e54791ee95439ac.pdf#page=130) 本文「FinTech」掲載箇所 |
-| Teradyne | 自動テスト装置、ロボティクス | Cohu, Inc. | デバイス別テスター再利用率 | [資料](https://www.sec.gov/Archives/edgar/data/97210/000119312526059002/ter-20251231.htm) 本文「semiconductor test」掲載箇所 |
+| Teradyne | 自動テスト装置、ロボティクス | Advantest | デバイス別テスター再利用率 | [資料](https://www.sec.gov/Archives/edgar/data/97210/000119312526059002/ter-20251231.htm) 本文「semiconductor test」掲載箇所 |
 | Tokyo Ohka Kogyo | フォトレジスト等の電子機能材料、高純度化学薬品 | Toyo Gosei | 露光世代ごとの量産認定 | [資料](https://www.tok.co.jp/application/files/1517/7061/1184/q4_2512.pdf) 経営成績に関する説明 / フォトレジスト; セグメント情報 / 高純度化学薬品 PDF physical4 / printed2 and physical15 / printed13 |
 | TOPPAN Holdings Inc. | 情報・生活産業向け製品、半導体パッケージ基板（FC-BGA） | AT&S | FC-BGAの用途別設備稼働 | [資料](https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100YIAY) PDF 物理5ページ |
 | Toyo Gosei | 感光性材料、高純度溶剤 | Tokyo Ohka Kogyo | 半導体と表示用途別の材料構成 | [資料](https://www.toyogosei.co.jp/news/20260508_FY2025financial_results.pdf) PDF 物理4ページ |
@@ -129,10 +129,29 @@ ASMLの初期ページでは、露光装置がウェハに回路を転写する�
 | WESCO International, Inc. | 電気・通信インフラ製品の流通、物流・サプライチェーン支援 | Belden Inc. | プロジェクト単位の在庫負担と回転 | [資料](https://www.sec.gov/Archives/edgar/data/929008/000092900826000008/wcc-20251231.htm) 本文「supply chain」掲載箇所 |
 | Wiwynn | 計算・ストレージ製品、ラックソリューション | Quanta Computer | 匿名の大口顧客別の製品・契約条件 | [資料](https://doc.twse.com.tw/pdf/202504_6669_AIA_20261202_064604.pdf) PDF 物理71ページ |
 
-## 検証とレビュー状態
+## 先行commit fe1e9f5 の検証とレビュー状態
 
 - 正式validateと標準buildが最終入力で成功。制限環境での先行実行はPagefindの出力時にWindowsのアクセス拒否で終了した。通常のファイルアクセスで成功した最終実行には、Pagefindディレクトリの事前作成を使っていない。
 - 追加100社の500項目を個社とCompareの両方で検査した。両画面合計1,000項目のリンク先と資料位置の組み合わせを、出力HTMLから独立に読み戻して照合した。
 - 基準版から変わった企業別HTMLは追加100社の個社ページとCompare用企業別asset各100件。初期100社の個社・asset、Compare共通画面、共通JS/CSSは実バイト一致。検索は205 URL。検索本文の追加に伴いPagefindの索引は更新される。
 - 追加100社のCompare個社asset合計で583,623 B増えた。共通shellは38,499 B、最大4社の初回取得は308,153 Bで、既存上限330,509 B以内。診断HTMLは1,385,977 B。財務は191社・1,510件のまま。人間による既存779判断と検証サンプル87件も維持した。
 - 3幅の実ブラウザQAは未完了。レビュー対象はComet、EMCOR、Wiwynn、MicrosoftおよびCompare。専用Previewから取得した個社200件・追加企業asset100件・Compareの計301ファイルは最終distとSHA一致した。Computer UseがWindowsで現在URLを確定できず、今回の画面操作・折り返し・出典開閉の合格は記録していない。
+
+## 比較対象とリスクの再調査
+
+比較対象に指定できるのは200社。追加100社には製品説明が参照する資料を、初期100社には製品の主張を直接支えるEvidenceの資料と該当箇所を使う。事業上の関係を選ぶ際には会社自身の競合記述、製品市場の重なり、工程上の補完、共通の設備需要を区別した。今回の100組は順に1組、71組、10組、18組。
+
+| レビューする箇所 | 原資料の記述 | Atlasで検討した影響 |
+| --- | --- | --- |
+| Tencentの事業継続 | 年報Corporate Governance Report「7. Business continuity risk」（印刷109ページ）。サーバーや通信・電源の中断は、金融サービスと産業向けサービスを特に脅かす。越境データ規制は同報告「3. Regulatory and compliance risk」（印刷107ページ）で別に扱う。 | 障害中に決済や企業向けサービスを継続するには、代替拠点と復旧対応に費用がかかる。 |
+| Alibabaの取引成立 | Form 20-FのItem 3.Dに、Alipayへの決済処理・代金預かりの依存と利害が一致しないリスクがある。通信基盤の中断についても別の記述がある。 | 買い手が注文しても決済が完了しなければ、出店者の販売機会が失われる。設備投資を部門別に追跡する際の限界は追加の確認項目に残した。 |
+| TeradyneとAdvantest | Teradyneの10-K「Item 1 · Competition · Semiconductor Test」は競合としてAdvantestとCohuを挙げる。Advantest側のテスターの説明には、初期100社にある同社の製品Evidenceを結び付けた。 | SoC・メモリーの電気試験装置で比較する。産業用ロボットにはこの競合判断を広げない。 |
+| Powertech Technologyの封止・試験 | 2025年連結財務諸表の監査報告（PDF物理4ページ）は、契約資産と売上を毎月の進捗で認識する際の手作業と見積りに触れる。 | 監査人の指摘にはその旨を表示した。パッケージ方式が変わったときの設備転用の難しさはAtlasの分析として別に読める。 |
+
+100社のリスク欄は204の記述を含む。会社側の説明98件には明示されたリスクのほか、顧客集中、材料費の上昇、設備計画など会社が報告した事業条件も含む。一次資料で確認した事実4件とAtlas分析102件には別のラベルを付けた。資料の見出し・ページと確認日は記述ごとに開ける。分析に用いた製品資料は分析の前提を支える。発生確率、損失額、顧客の実名、全製品での競合関係は推計していない。人間によるこの研究本文の評価は未実施。
+
+### 訂正後の検証と残る確認範囲
+
+Node 22.23.4・npm 10.9.9で正式validate（secret scanを含む）と標準buildが成功した。個社とCompareの生成HTMLで各604件の本文・表示区分・資料位置を検査した。先行commitの全201成果物を基準に、追加100社のriskとcomparisonだけに新しいSHAを記録した。初期100社の個社・Compare用HTML、共通shellとJS/CSS、および追加100社のbusiness・operations・positionの各節は先行版と一致した。検索の205 URLを維持し、追加100社の検索本文が更新された。Compare診断HTMLは1,385,977 B、shellは38,499 B、最大4社の初回取得は308,153 Bだった。
+
+今回の専用Previewでは、Tencent、Alibaba、Teradyneの各ページで会社側の説明・Atlas分析・資料の展開を1024／390／360pxで操作した。Teradyneの比較先リンクからAdvantestのページへ移動でき、2社を指定したCompare詳細でも両社の根拠を開けた。確認した幅でdocumentの横はみ出しは0。残り97社は生成HTMLを検査した。先行版で行った画面確認は、実バイトが一致した部分だけに適用できる。今回は外部の出典リンクをすべて画面から開く検査や、リスクの発生確率の評価は行っていない。
