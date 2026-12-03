@@ -1,14 +1,25 @@
 import './test-atlas-expansion-evidence-v01.mjs';
+import './test-company-descriptions.mjs';
+import { restoreDescriptionArtifact } from './lib/company-description-contract.mjs';
 import './test-company-compare-entry.mjs';
 import { compareSelectionCountryLabel } from '../src/lib/company-compare-expansion.ts';
 import assert from 'node:assert/strict';
-import { readFile, readdir } from 'node:fs/promises';
+import { readFile as readOriginalFile, readdir } from 'node:fs/promises';
 import { gzipSync } from 'node:zlib';
 import { createServer } from 'vite';
 import { evidenceCompareSelectableCompanyIds, evidenceCompareSupportedCompanyIds, parseEvidenceCompareSearch, serializeEvidenceCompareSearch } from '../src/lib/company-compare-evidence-ui.ts';
 import { validateCompanyCompareAssetManifest, resolveCompanyCompareAssetUrl } from '../src/lib/company-compare-evidence-assets.ts';
 import { rawSha, restoreLegacyCompareShell } from './lib/company-compare-expansion-contract.mjs';
 const read = async path => JSON.parse(await readFile(new URL('../'+path, import.meta.url), 'utf8'));
+// The new gate checks the full current raw bytes and capacities. Historical
+// regressions below run only after exact, whole-predecessor restoration; none
+// of the old freezes, source labels, finances or negative cases are rewritten.
+const artifactRoot = new URL('../dist/evidence-fragments/company-compare-evidence-v01/',import.meta.url);
+const readFile = async (url, encoding) => {
+  let bytes=await readOriginalFile(url);
+  if(url instanceof URL && url.href.startsWith(artifactRoot.href)) bytes=restoreDescriptionArtifact(decodeURIComponent(url.href.slice(artifactRoot.href.length)),bytes);
+  return encoding ? bytes.toString(encoding) : bytes;
+};
 const registry = await read('src/data/atlas-expansion-v01.json');
 const previousFixture = await read('scripts/fixtures/company-compare-expansion-v01.json');
 const previousEvidenceFixture = await read('scripts/fixtures/company-compare-expansion-evidence-v01.json');

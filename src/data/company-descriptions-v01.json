@@ -1,0 +1,5314 @@
+{
+  "schemaVersion": "company-descriptions-v01",
+  "baselineMain": "bfb2c984c907ba42b72ce731c82b71d13f28e50d",
+  "scope": "New100 factual business descriptions and separately labelled Atlas role interpretation. Existing financial/human-reviewed registries unchanged.",
+  "companies": [
+    {
+      "companyId": "aaon",
+      "summary": "業務用の空調・暖房機器を設計・製造する会社です。建物の屋上に置く空調機から、データセンター冷却やクリーンルームの空調まで扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "屋上設置型空調機",
+          "description": "商業・産業施設の室温や換気を調整する機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "データセンター冷却",
+          "description": "計算機器が発する熱を建物の空調系で処理する設備。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "冷却設備の供給を通じ、サーバーを運転できる温度環境を支えます。半導体そのものを製造する会社ではありません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "aaon-expansion-v01-2026-q3-official-filing-v20",
+          "heading": "heating",
+          "page": "PDF physical 8; printed 6",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-aaon-products",
+            "expansion-evidence-v01-aaon-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "acm-research",
+      "summary": "半導体メーカー向けに、ウェハの洗浄などを行う製造装置を提供する会社です。ウェット処理、電気めっき、成膜、ウェハレベル実装向けの装置群を展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "ウェット処理・洗浄装置",
+          "description": "ウェハ表面を薬液などで処理し、製造工程で必要な清浄度を確保する装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "電気めっき装置",
+          "description": "ウェハや実装工程で金属層を形成するための装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体の製造・実装工程を支える装置側に位置します。AI専用の売上や特定顧客への採用は、この事業説明からは確定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "acm-research-company-description-v01",
+          "heading": "Tools & Processes / Wet Processing; Electrochemical Plating",
+          "page": "Official HTML",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "adeka",
+      "summary": "半導体材料や樹脂、化学品を製造・販売する会社です。電子分野では高純度半導体材料、光酸発生剤、電子回路基板のエッチング装置・薬剤などを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "高純度半導体材料・光酸発生剤",
+          "description": "半導体の成膜や微細なパターン形成を支える材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "基板エッチング装置・薬剤",
+          "description": "回路基板上の不要部分を除去し、配線を作る工程に使う装置と薬剤。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造と回路基板加工に必要な材料を供給します。環境材料なども含む事業全体を、AI専用とみなしてはいません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "adeka-expansion-v01-latest-annual-gbiz-s100ybcu-v13",
+          "heading": "半導体材料製",
+          "page": "PDF physical 7; printed 7",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-adeka-products",
+            "expansion-evidence-v01-adeka-role"
+          ],
+          "sourceAsOf": "2026-03-31"
+        }
+      ]
+    },
+    {
+      "companyId": "advanced-energy",
+      "summary": "電力を用途に合う形へ変換し、精密に計測・制御する機器を作る会社です。半導体装置、産業生産、医療、データセンター計算、通信などの機器メーカーに電源ソリューションを提供します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "精密電力変換機器",
+          "description": "装置が必要とする電圧・電流などを供給する電源。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "電力の計測・制御ソリューション",
+          "description": "製造装置や計算機器で使う電力を監視・調整する機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "製造装置の電源とデータセンターの計算・通信機器向け電力供給の両側に関わります。用途別のAI売上比率は未確定です。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "advanced-energy-expansion-v01-2026-q3",
+          "heading": "About Advanced Energy",
+          "page": "PDF physical 2; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-advanced-energy-products",
+            "expansion-evidence-v01-advanced-energy-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "aehr-test",
+      "summary": "半導体の性能・信頼性を確認する試験装置を提供する会社です。ウェハの状態、切り出したチップ、パッケージ後のデバイスを対象に、テストやバーンインを行います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "テスト・バーンイン装置",
+          "description": "負荷をかけて半導体の初期不良や動作の安定性を確認する装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "ウェハ用接触・位置合わせ機器",
+          "description": "試験対象のウェハと測定系を接続し、適切な位置に合わせる機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AIプロセッサーや光通信用半導体などを含むデバイスの信頼性試験を支えます。試験用途と実際の顧客・売上の構成は別の情報です。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "aehr-test-expansion-v01-fy2027-q1-results-v9",
+          "heading": "About Aehr",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-aehr-test-products",
+            "expansion-evidence-v01-aehr-test-role"
+          ],
+          "sourceAsOf": "2026-09-25"
+        }
+      ]
+    },
+    {
+      "companyId": "air-products",
+      "summary": "窒素、酸素、水素、アルゴンなどの工業用ガスと、その供給設備・サービスを扱う会社です。ガスを容器や液体で届ける方法だけでなく、顧客の敷地内で製造する設備やパイプライン供給も提供します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "工業用ガス",
+          "description": "製造・加工などで必要となる窒素、酸素、水素、アルゴン等のガス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "オンサイト製造・供給設備",
+          "description": "需要家の敷地などでガスを作り、継続して供給する設備。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "製造業のガス供給基盤を支える間接的な位置付けです。この資料だけで半導体用の全品種や、AI向け供給契約を確定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "air-products-expansion-issuer-view-v17",
+          "heading": "Gas Supply / Gases / Modes of Supply",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "aixtron",
+      "summary": "化合物半導体を製造する成膜装置を提供する会社です。半導体材料を層として形成する工程を担い、光データ伝送、レーザー、LED、SiC・GaNパワー半導体などの製造用途を対象にします。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "化合物半導体向け成膜装置",
+          "description": "基板上に必要な材料層を形成し、光・電力用デバイスの製造に使う装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "光通信部品や電力変換用半導体を作る前段の設備に関わります。装置の対象用途と、AI向けの確定した受注・売上は区別します。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "aixtron-expansion-v01-report-04",
+          "heading": "Company Profile",
+          "page": "PDF physical 5; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-aixtron-products",
+            "expansion-evidence-v01-aixtron-role"
+          ],
+          "sourceAsOf": "2025-12-31"
+        }
+      ]
+    },
+    {
+      "companyId": "alibaba",
+      "summary": "電子商取引と、AI・クラウドサービスを提供する技術企業です。企業や消費者向けに、アプリケーションから計算基盤、Qwen系モデルを使うAI機能まで展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "AI・クラウド基盤",
+          "description": "企業がアプリケーションやAI処理を動かすための計算資源とサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "電子商取引プラットフォーム",
+          "description": "販売者・ブランドと購入者をつなぎ、販売やマーケティングを支援するサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "クラウド・AIサービスの提供者であり、計算設備を利用する需要側でもあります。商取引を含むグループ全体の収益をAI収益とは扱いません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "alibaba-expansion-issuer-view-v17",
+          "heading": "About / business or product sections",
+          "page": "Linked PDF physical27 / printed27; ABOUT ALIBABA GROUP",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "alphabet",
+      "summary": "Googleのサービスやクラウド事業などを持つ企業グループです。Google Cloudでは計算・データ分析・AI基盤を提供し、Google Workspaceでは企業の連絡や共同作業を支援します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "Google Cloud Platform",
+          "description": "企業が計算、データ分析、AIアプリケーションを実行するためのクラウド基盤。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "Google Workspace",
+          "description": "メール、文書、予定表などの共同作業サービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AIを実行するクラウド基盤を提供する側に位置します。資料にあるTPUシステム販売を、全ての半導体の外販や個別供給関係へ拡張しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "alphabet-expansion-v01-widget-2026-q3",
+          "heading": "Google Cloud revenues consist",
+          "page": "PDF physical 12; printed 12",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-alphabet-products",
+            "expansion-evidence-v01-alphabet-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "amazon",
+      "summary": "電子商取引などに加え、AWSのクラウドサービスを提供する会社です。AI分野ではAmazon Bedrockを通じて、企業がモデルを利用して推論を行うためのサービスを展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "Amazon Bedrock",
+          "description": "企業がAIモデルを利用してアプリケーションを作り、推論を実行するためのサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "AWSの計算基盤",
+          "description": "企業のシステムやデータ処理を動かすためのクラウドサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AI計算サービスの提供者・需要家として位置付けます。半導体の調達数量やAI向け売上比率は、この事業紹介から推定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "amazon-expansion-v01-fy2026-q3",
+          "heading": "Amazon Bedrock",
+          "page": "PDF physical 2; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-amazon-products",
+            "expansion-evidence-v01-amazon-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "american-tower",
+      "summary": "複数の利用者が使う通信設備用不動産を開発・保有・運営する会社です。通信タワーなどに加え、相互接続性を持つ米国のデータセンター施設も事業に含みます。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "通信サイト",
+          "description": "通信事業者などが設備を設置するための場所と施設。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "データセンター施設",
+          "description": "サーバー設置とネットワーク接続のための施設基盤。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AIサービスを支える通信・データセンターの場所を提供する立場です。通信タワーとAI計算用サーバーの供給を同一の事業とは扱いません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "american-tower-expansion-issuer-view-v17",
+          "heading": "About American Tower",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "applied-optoelectronics",
+      "summary": "光ネットワークとHFCネットワーク向けの機器・部品を開発・製造する会社です。AIデータセンター、CATV、ブロードバンド光アクセスなどを対象市場としています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "光ネットワーク製品",
+          "description": "データセンターや通信網で光による情報伝送に使う部品・機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "HFCネットワーク製品",
+          "description": "光ファイバーと同軸ケーブルを組み合わせた放送・通信網を支える機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AIデータセンターの光接続に関係する供給側です。対象市場への言及を、特定顧客との取引やAI専用売上の比率に置き換えません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "applied-optoelectronics-expansion-v01-2026-q3",
+          "heading": "About Applied",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-applied-optoelectronics-products",
+            "expansion-evidence-v01-applied-optoelectronics-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "asustek",
+      "summary": "PC、マザーボード、各種基板・カード、携帯機器などを設計・開発・販売する会社です。利用者向けの完成品と、コンピューター内部で使う基板類の両方を扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "PC・携帯機器",
+          "description": "利用者が計算・通信などに使う完成品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "マザーボード・基板・カード",
+          "description": "コンピューター内部の部品をつなぎ、機能を構成する製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "計算機器や基板の供給を通じる関与です。この沿革資料だけで現在のAIサーバー機種やAI売上を確定してはいません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "asustek-expansion-v01-2026-q3-official-mops-consolidated-v28",
+          "heading": "HISTORY AND ORGANIZATION",
+          "page": "PDF physical 11; printed 11",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-asustek-products",
+            "expansion-evidence-v01-asustek-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "at-and-s",
+      "summary": "IC基板やプリント基板などの相互接続製品を作る会社です。半導体や電子部品を実装し、機器の中で信号や電力をやり取りするための接続基盤を提供します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "IC基板",
+          "description": "半導体チップをパッケージ内で接続するための基板。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "プリント基板",
+          "description": "電子部品を載せて配線でつなぐための板。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "高性能計算を含む電子機器の実装・配線工程を支えます。会社が述べる優位性や共同開発計画は、独立確認した評価とは分けます。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "at-and-s-expansion-v01-report-03",
+          "heading": "Who we are",
+          "page": "PDF physical 5; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-at-and-s-products",
+            "expansion-evidence-v01-at-and-s-role"
+          ],
+          "sourceAsOf": "2026-03-31"
+        }
+      ]
+    },
+    {
+      "companyId": "atlas-copco",
+      "summary": "産業用の機器とサービスを展開する企業グループです。半導体との接点ではVacuum Technique部門が、半導体・ディスプレイ、産業・科学用途の真空装置とサービスを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "真空装置",
+          "description": "製造や研究の工程で、必要な低圧環境を作り維持するための装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "真空装置向けサービス",
+          "description": "設備を運用・保守するための支援。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造装置の真空環境を支える周辺設備側に位置します。真空部門が扱う用途は、グループ全体のAI向け事業範囲を示すものではありません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。",
+        "financialAuditNote": "真空部門の利益を、グループ全体のAI売上・営業利益として扱いません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "atlas-copco-expansion-v01-2026-q3-report-v6",
+          "heading": "Vacuum Technique",
+          "page": "PDF physical 5; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-atlas-copco-products",
+            "expansion-evidence-v01-atlas-copco-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "bel-fuse",
+      "summary": "電源、コネクター、ケーブルなどの電子部品・システムを設計・製造する会社です。産業機器やデータ関連市場などの機器メーカーに、標準品と用途に合わせた製品を提供します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "電源システム",
+          "description": "機器が必要とする電力を供給・変換する製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "コネクター・ケーブル・回路保護",
+          "description": "機器内外の接続と、回路の保護に使う部品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "計算・通信機器の電源と接続部材の供給に関わります。高信頼性などの会社表現を、Atlas独自の競争優位スコアへ変換しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "bel-fuse-expansion-issuer-view-v17",
+          "heading": "About Bel",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "belden",
+      "summary": "ケーブルやネットワーク基盤の製品・ソリューションを提供する会社です。データセンター向けには光配線基盤や、電力・冷却系の制御ネットワークなどを案内しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "データセンター向け光配線",
+          "description": "機器や区画の間を光で結ぶための配線基盤。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "制御ネットワーク",
+          "description": "冷却や電力などの設備を監視・制御するための通信基盤。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "サーバー間の接続と施設制御を支える通信・配線側に関わります。製品の対象用途から、個別顧客や採用数量は推定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "belden-company-description-v01",
+          "heading": "Data Centers / fiber cabling; control networks",
+          "page": "Official HTML",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "camtek",
+      "summary": "半導体ウェハの検査・計測装置を開発・製造する会社です。先端パッケージ、異種集積、メモリ・HBMなどを対象に、欠陥の検査や形状の測定を行います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "ウェハ検査装置",
+          "description": "製造途中の半導体にある欠陥などを調べる装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "形状・寸法計測装置",
+          "description": "ウェハ上の構造を測り、工程の品質確認に使う装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AI向け半導体にも使われる先端実装・メモリの検査工程を支えます。HBM対応は、特定顧客の契約や売上構成そのものの証拠ではありません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "camtek-expansion-v01-2026-q3-results-v10",
+          "heading": "ABOUT CAMTEK",
+          "page": "PDF physical 4; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-camtek-products",
+            "expansion-evidence-v01-camtek-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "celestica",
+      "summary": "設計、エンジニアリング、製造、サプライチェーン管理を組み合わせて提供する会社です。AI・クラウド・ハイブリッドクラウドのデータセンター基盤を含む機器やプラットフォームを支えます。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "設計・製造サービス",
+          "description": "顧客の製品を設計し、部品調達から製造までつなぐ支援。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "データセンター向け基盤・プラットフォーム",
+          "description": "AIやクラウドの計算環境を構成する製品群。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "データセンター機器の設計・製造・供給を担います。顧客名や製品ごとのAI売上は、この会社紹介から補完しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "celestica-expansion-issuer-view-v15",
+          "heading": "About Celestica",
+          "page": "PDF physical3 / printed3",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "chipbond",
+      "summary": "ドライバーICと、それ以外のICの実装・試験サービスを提供する会社です。半導体を使える形に仕上げ、動作を検査する後工程を事業としています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "IC実装サービス",
+          "description": "チップをパッケージなどに組み込むための加工・製造。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "IC試験サービス",
+          "description": "実装した半導体の動作や品質を確認する試験。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体の後工程を支える企業です。ドライバーIC等の区分だけで、AI用チップの受注や顧客関係があるとは確定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "chipbond-expansion-v01-2026-q3-en-v12",
+          "heading": "HISTORY AND ORGANISATION",
+          "page": "PDF physical 10; printed 10",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-chipbond-products",
+            "expansion-evidence-v01-chipbond-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "chipmos",
+      "summary": "半導体の組立・試験を主な事業とする会社です。試験、組立、ディスプレイドライバー関連の組立・試験、バンプ形成などのサービスを区別して提供します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "組立・試験",
+          "description": "半導体を機器に使える形へ組み立て、動作を確認するサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "バンプ形成",
+          "description": "チップの接続端子を形成し、実装へつなぐ工程。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体の後工程を担います。この事業区分だけでAI専用の生産能力や用途別売上は確定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "chipmos-expansion-v01-2026-q3-official-mops-consolidated-v32",
+          "heading": "SEGMENT INFORMATION",
+          "page": "PDF physical 54; printed 54",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-chipmos-products",
+            "expansion-evidence-v01-chipmos-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "cognex",
+      "summary": "画像センサーや画像処理システムを使ったマシンビジョンを提供する会社です。製造・物流での検査や自動化を支え、半導体、電子機器、自動車、包装などを対象市場としています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "画像センサー・ビジョンシステム",
+          "description": "対象の画像を取り込み、製造・物流での品質確認や自動化を支える製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体などの検査・工場自動化を支える位置付けです。製品でのAI利用と、AI半導体専用の売上を同一視しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "cognex-expansion-v01-2026-q3-official-ir",
+          "heading": "About Cognex",
+          "page": "PDF physical 12; printed 12",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-cognex-products",
+            "expansion-evidence-v01-cognex-role"
+          ],
+          "sourceAsOf": "2026-10-04"
+        }
+      ]
+    },
+    {
+      "companyId": "cohu",
+      "summary": "半導体業界向けにテスト、自動化、検査・計測機器とソフトウェアを提供する会社です。デバイスの品質確認や、生産工程の分析・改善に使う製品・サービスを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "テスト・検査計測製品",
+          "description": "半導体の動作や外観・寸法などを確認する機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "自動化・分析ソフトウェア",
+          "description": "試験工程の運用やデータ分析を支援する製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体の試験・品質管理工程を支えます。AI向けの比率や特定顧客への取引を、この概要から推測しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "cohu-expansion-issuer-view-v15",
+          "heading": "About Cohu",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "comet",
+      "summary": "高周波とX線の技術を使う部品・システムを作る会社です。半導体工程の制御、材料の非破壊検査、セキュリティ検査などに製品を提供します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "RF電源・プラズマ制御",
+          "description": "半導体製造で使うプラズマを制御するための高周波関連機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "X線モジュール・検査システム",
+          "description": "部品の内部などを壊さずに調べるための光源・装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造のプラズマ制御と検査を支える装置周辺に位置します。材料検査など他用途を含むため、全事業をAI専用とは扱いません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "comet-company-description-v01",
+          "heading": "What we do / RF Power; X-Ray Modules; X-Ray Systems",
+          "page": "Official HTML",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "comfort-systems-usa",
+      "summary": "商業・産業・公共施設向けに空調と電気設備の工事を行う会社です。暖房・換気・空調と電気工事を、建物や施設の稼働に必要なサービスとして提供します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "暖房・換気・空調工事",
+          "description": "施設で温度や空気の流れを管理する設備の施工。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "電気工事",
+          "description": "建物・産業施設で電力を使うための設備施工。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "データセンターも必要とする冷却・電力設備の施工に関係する位置付けです。一般的な工事の説明から、AI専用の受注や売上比率は確定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "comfort-systems-usa-expansion-v01-2026-q3-native-browser-release-v17",
+          "heading": "heating, ventilation",
+          "page": "PDF physical 1; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-comfort-systems-usa-products",
+            "expansion-evidence-v01-comfort-systems-usa-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "compal",
+      "summary": "ノートPC、モニター、携帯機器などを製造・販売する会社です。完成品だけでなく、各種部品や周辺機器も扱う情報機器の製造企業です。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "ノートPC・モニター",
+          "description": "利用者が計算や情報表示に使う機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "携帯機器・周辺部品",
+          "description": "通信端末と、それらを構成・接続する部材。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "情報機器の製造・組立側に位置します。この年次報告の説明だけで、現在のAIサーバー売上や特定顧客の契約は確定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "compal-expansion-v01-2025-annual-consolidated-v20",
+          "heading": "Company history",
+          "page": "PDF physical 12; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-compal-products",
+            "expansion-evidence-v01-compal-role"
+          ],
+          "sourceAsOf": "2025-12-31"
+        }
+      ]
+    },
+    {
+      "companyId": "dai-nippon-printing",
+      "summary": "印刷技術を応用した製品・サービスを展開する会社です。エレクトロニクス分野では、半導体用フォトマスク、OLED用メタルマスク、ディスプレイ用光学フィルムなどを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "半導体用フォトマスク",
+          "description": "半導体回路のパターンをウェハへ転写する工程で使う原版。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "メタルマスク・光学フィルム",
+          "description": "ディスプレイの製造や光の制御に使う部材。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体の微細加工と電子材料の供給を支えます。将来の技術投資を、量産済みの能力や市場順位と混同しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "dai-nippon-printing-expansion-v01-financial-26q2-v3",
+          "heading": "Electronics",
+          "page": "PDF physical 6; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-dai-nippon-printing-products",
+            "expansion-evidence-v01-dai-nippon-printing-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "daikin",
+      "summary": "空調・冷凍機器を提供する会社です。住宅用に加え、オフィスや商業施設などの空調を扱い、温度環境を維持する設備を供給します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "空調機器",
+          "description": "建物の温度などを調整するための機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "冷凍・冷却関連機器",
+          "description": "必要な低温環境を作り、熱を移動させるための設備。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "施設の空調・冷却を支える間接的な位置付けです。確認した事業区分全体を、データセンターやAI専用の売上とは扱いません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "daikin-expansion-v01-fy2026-h1",
+          "heading": "Air-Conditioning and Refrigeration Equipment",
+          "page": "PDF physical 5; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-daikin-products",
+            "expansion-evidence-v01-daikin-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "dell-technologies",
+      "summary": "サーバー、ネットワーク、ストレージとPCなどを提供する会社です。インフラ部門ではAI向けに構成したサーバー、従来型サーバー・ネットワーク、ストレージを分けて扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "AI向け・汎用サーバー",
+          "description": "AI処理や業務システムを動かすための計算機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "ネットワーク・ストレージ",
+          "description": "計算機器をつなぎ、データを保存するための製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AI計算用サーバーと周辺の基盤を供給する立場です。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。",
+        "financialAuditNote": "部門の製品区分と、連結全体の財務値を区別します。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "dell-technologies-expansion-v01-release-1665",
+          "heading": "AI-Optimized Servers",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-dell-technologies-products",
+            "expansion-evidence-v01-dell-technologies-role"
+          ],
+          "sourceAsOf": "2026-10-30"
+        }
+      ]
+    },
+    {
+      "companyId": "delta-electronics",
+      "summary": "電源電子、モビリティ、自動化、インフラの製品を提供する会社です。電源制御やファン・熱管理から、ICTインフラや建物・工場の自動化までを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "電源・ファン・熱管理製品",
+          "description": "電子機器への給電と、発生する熱の処理を支える部品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "ICT・エネルギーインフラ",
+          "description": "通信・計算設備や電力設備を構成する製品・システム。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "計算機器の電源・冷却と施設制御の双方に関わります。多様な事業を持つため、全製品の売上をAI向けとはみなしません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "delta-electronics-expansion-v01-2026-q3-official-mops-consolidated-v32",
+          "heading": "OPERATING SEGMENT INFORMATION",
+          "page": "PDF physical 97; printed 97",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-delta-electronics-products",
+            "expansion-evidence-v01-delta-electronics-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "denka",
+      "summary": "化学品や電子材料を製造する会社です。電子分野では球状シリカ・アルミナ、高機能フィルム、低誘電の絶縁樹脂など、熱や電気的な特性に関わる材料を扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "球状シリカ・球状アルミナ",
+          "description": "電子部材の材料として配合される無機粒子。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "フィルム・絶縁樹脂",
+          "description": "電子部材の構成や絶縁を支える材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体・電子機器に必要な材料の供給側です。需要の増加という会社説明と、AI向けの売上構成や採用先の確定は分けます。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "denka-expansion-v01-financial-01",
+          "heading": "spherical silica",
+          "page": "PDF physical 5; printed 2",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-denka-products",
+            "expansion-evidence-v01-denka-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "emcor",
+      "summary": "機械・電気設備の工事と建物のサービスを提供する会社です。産業・エネルギー基盤や建物を対象に、設備の施工と運用を支える業務を展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "機械・電気設備工事",
+          "description": "建物や産業施設の設備を施工するサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "建物サービス",
+          "description": "施設の継続的な運用・維持を支えるサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "電力・冷却などの施設工事を通じる関与です。この資料の一般的な工事範囲だけでは、AI向けの売上や設備能力は確定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "emcor-expansion-v01-2026-q3-release-v8",
+          "heading": "mechanical",
+          "page": "PDF physical 4; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-emcor-products",
+            "expansion-evidence-v01-emcor-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "emerson",
+      "summary": "産業用の機器、制御システム、設計・最適化ソフトウェアを提供する会社です。発電・化学などのプロセス産業から、半導体などの製造業まで、自動化を支える製品群を持ちます。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "インテリジェント機器・制御システム",
+          "description": "設備の状態を把握し、運転を制御するための製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "設計・最適化ソフトウェア",
+          "description": "設備や工程の設計、運用改善を支援するソフトウェア。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体工場などの設備制御を支える位置付けです。一般的な自動化事業をAI専用とは扱いません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。",
+        "financialAuditNote": "会社の事業説明を、未確認の利益定義へ読み替えません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "emerson-expansion-v01-fy2026-10k",
+          "heading": "comprehensive automation portfolio",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-emerson-products",
+            "expansion-evidence-v01-emerson-role"
+          ],
+          "sourceAsOf": "2026-11-09"
+        }
+      ]
+    },
+    {
+      "companyId": "ericsson",
+      "summary": "通信ネットワークと、その運用に使うソフトウェア・サービスを提供する会社です。Networks、Cloud Software and Services、Enterpriseなどの事業を区別して展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "通信ネットワーク製品",
+          "description": "通信事業者などのネットワークを構成する機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "クラウドソフトウェア・サービス",
+          "description": "通信網の機能や運用を支えるソフトウェアとサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AIサービスへのアクセスを支える通信インフラ側に位置します。移動通信向けの製品を、データセンター内部の接続製品と同一視しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "ericsson-expansion-v01-results-9month26-en",
+          "heading": "Cloud Software",
+          "page": "PDF physical 1; printed 1",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-ericsson-products",
+            "expansion-evidence-v01-ericsson-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "fabrinet",
+      "summary": "光学・電気機械・電子分野の精密な製造サービスを提供する会社です。光通信部品・モジュール、産業用レーザーなどの機器メーカーに、工程設計から組立・試験までを提供します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "光学パッケージング",
+          "description": "光部品を組み合わせてモジュールなどに仕上げる製造サービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "精密製造・組立・試験",
+          "description": "顧客の複雑な部品・機器を作り、完成品の機能を確認する支援。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "データセンターの光接続に関わる部品の製造・実装側です。複数市場を対象とするため、全売上をAI向けとは扱いません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "fabrinet-expansion-v01-fy2026-official-sec-filing-original-v23",
+          "heading": "Overview",
+          "page": "PDF physical 6; printed 4",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-fabrinet-products",
+            "expansion-evidence-v01-fabrinet-role"
+          ],
+          "sourceAsOf": "2026-06-26"
+        }
+      ]
+    },
+    {
+      "companyId": "ferrotec",
+      "summary": "半導体などの製造装置に使う部品・材料を開発・製造・販売する会社です。真空シール、石英、セラミックス、CVD-SiC製品や、温度調整用サーモモジュールなどを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "真空シール・石英・セラミックス部品",
+          "description": "製造装置の真空環境や工程を構成する部材。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "サーモモジュール",
+          "description": "機器の温度を調整するための部品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造装置の周辺部品を供給する側に位置します。会社名や決算期の変更とは別に、製品の事実を扱います。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "ferrotec-expansion-v01-latest-annual-gbiz-s100yjvg-v13",
+          "heading": "事業の内容",
+          "page": "PDF physical 5; printed 5",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-ferrotec-products",
+            "expansion-evidence-v01-ferrotec-role"
+          ],
+          "sourceAsOf": "2026-03-31"
+        }
+      ]
+    },
+    {
+      "companyId": "flex",
+      "summary": "顧客向けに設計・エンジニアリングと製造サービスを提供する会社です。クラウド・冷却分野の計算システム、液冷ソリューション、設備・ラック・基板レベルの電力供給などを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "計算システム・液冷ソリューション",
+          "description": "高密度の計算設備と、その熱を処理する仕組み。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "電力インフラ・電源システム",
+          "description": "施設からラック・基板まで電力を供給するための製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "計算機器の製造統合と電源・冷却の双方に関わります。資料にある将来の事業分離計画を、完了済みの法人関係には置き換えません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "flex-expansion-v01-fy2027-q2-form10q-v3",
+          "heading": "Cloud and Power Infrastructure",
+          "page": "PDF physical 10; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-flex-products",
+            "expansion-evidence-v01-flex-role"
+          ],
+          "sourceAsOf": "2026-09-25"
+        }
+      ]
+    },
+    {
+      "companyId": "formfactor",
+      "summary": "半導体の開発から量産まで、試験・計測の技術とサービスを提供する会社です。特性評価、信頼性評価、設計の不具合確認、認定、量産試験などを対象としています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "試験・計測技術",
+          "description": "半導体の性能や動作を測り、設計・製造時の問題を調べる製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "信頼性・量産試験支援",
+          "description": "製品の品質確認や製造歩留まりの改善を支えるサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体の評価・テスト工程を支えます。会社が述べる技術上の優位性を、独立に検証した競争評価としては扱いません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "formfactor-expansion-v01-2026-q3-publisher-native-pdf-recovered-v19",
+          "heading": "About FormFactor",
+          "page": "PDF physical 2; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-formfactor-products",
+            "expansion-evidence-v01-formfactor-role"
+          ],
+          "sourceAsOf": "2026-09-26"
+        }
+      ]
+    },
+    {
+      "companyId": "fujifilm",
+      "summary": "複数の事業を持ち、エレクトロニクス分野では半導体材料を提供する会社です。半導体の配線形成や研磨・洗浄に使う材料を、ロジック・メモリなどの製造工程へ供給します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "CMPスラリー・CMP後洗浄剤",
+          "description": "表面を平坦にする研磨工程と、その後の洗浄に使う材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "現像液・層間絶縁膜材料",
+          "description": "パターン形成や配線層の絶縁に使う材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造の材料・薬液工程に関わります。会社が述べる市場順位や増産計画は、確定した実績とは分けて扱います。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "fujifilm-expansion-v01-fy2026-h1",
+          "heading": "Electronics",
+          "page": "PDF physical 5; printed 3",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-fujifilm-products",
+            "expansion-evidence-v01-fujifilm-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "gigabyte",
+      "summary": "コンピューター製品を提供し、企業向けにはAI・GPUサーバー、ラックサーバー、ストレージサーバーなどを展開する会社です。サーバー用マザーボードや、ラック規模の計算基盤も案内しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "AI・GPUサーバー",
+          "description": "AI処理などの計算を実行するためのサーバー。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "ラックサーバー・サーバー用基板",
+          "description": "データセンターに設置する機器と、その内部を構成する基板。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AI計算基盤を構成するサーバー・基板の供給側に位置します。製品の掲載だけで、顧客別の販売数量や性能優位は確定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "gigabyte-company-description-products-v01",
+          "heading": "Enterprise / AI Server; Rack Server; Server Motherboard",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        },
+        {
+          "id": "prior-preparation",
+          "sourceId": "gigabyte-expansion-v01-2026-q3-official-mops-consolidated-v28",
+          "heading": "公司沿",
+          "page": "PDF physical 13; printed 13",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-gigabyte-products",
+            "expansion-evidence-v01-gigabyte-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "hamamatsu-photonics",
+      "summary": "光を検出する素子や画像センサー、計測機器を提供する会社です。半導体製造・検査装置や産業用ロボットの制御など、光を使って対象を調べる用途に製品を供給します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "フォトダイオード・画像センサー",
+          "description": "光を電気信号へ変え、検出や画像の取得に使う素子。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "計測機器",
+          "description": "光を使う観測・検査などを行う機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造・検査の光検出と計測を支えます。用途の記述から、特定顧客との取引やAI向け比率は推定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "hamamatsu-photonics-expansion-v01-fy2026-annual-results",
+          "heading": "Opto-semiconductor",
+          "page": "PDF physical 3; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-hamamatsu-photonics-products",
+            "expansion-evidence-v01-hamamatsu-photonics-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "hewlett-packard-enterprise",
+      "summary": "企業向けのサーバー、クラウド、ネットワークと関連サービスを提供する会社です。機器からクラウドまでのデータ利用を扱い、ITの導入・運用を支えるサービスも展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "サーバー・ネットワーク製品",
+          "description": "業務やAIなどの計算処理と、その接続を担う機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "ハイブリッドクラウド",
+          "description": "自社設備とクラウドを組み合わせたデータ利用を支える製品・サービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "企業向け計算インフラの供給側です。金融サービスなどを含む事業全体と、AI関連の範囲は区別します。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "hewlett-packard-enterprise-expansion-v01-annual-2025",
+          "heading": "Our Business Segments, Products and Services",
+          "page": "PDF physical 6; printed 4",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-hewlett-packard-enterprise-products",
+            "expansion-evidence-v01-hewlett-packard-enterprise-role"
+          ],
+          "sourceAsOf": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "companyId": "hirose-electric",
+      "summary": "電子機器の信号や電力をつなぐコネクターを提供する会社です。多極・同軸コネクターなどを扱い、産業機器、通信インフラ、携帯機器、自動車などに使われます。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "多極コネクター",
+          "description": "基板やケーブルなどの間で複数の接点をつなぐ部品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "同軸コネクター・半導体テスト製品",
+          "description": "信号の接続や半導体の試験に使う製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "通信・計算機器の接続と、半導体検査装置の部材に関わります。幅広い用途の売上を、すべてAI関連とみなしません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "hirose-electric-expansion-v01-2027-h1-official-ifrs-v22",
+          "heading": "コネクタ",
+          "page": "PDF physical 4; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-hirose-electric-products",
+            "expansion-evidence-v01-hirose-electric-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "hitachi",
+      "summary": "IT、エネルギー、鉄道、産業システムなどを展開する企業グループです。デジタル分野ではシステム構築・クラウド・ソフトウェア、ストレージやサーバーを扱い、産業分野では計測・半導体製造装置なども扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "IT製品・デジタルサービス",
+          "description": "企業のデータ保存、計算、システム構築を支える機器とサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "エネルギー・計測システム",
+          "description": "電力網や製造・検査を支える設備・機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "計算基盤、電力、産業設備の複数の工程に関わります。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。",
+        "financialAuditNote": "事業部門の組替えや管理利益と、連結の未調整営業利益の接続は別に扱います。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "hitachi-expansion-v01-fy2026-q2-results-v4",
+          "heading": "primary products and services",
+          "page": "PDF physical 6; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-hitachi-products",
+            "expansion-evidence-v01-hitachi-role"
+          ],
+          "sourceAsOf": "2026-10-28"
+        }
+      ]
+    },
+    {
+      "companyId": "hon-hai",
+      "summary": "クラウド・ネットワーク機器、端末、部品などを製造する企業グループです。会社沿革では、AIサーバーや液冷システムを含む製品群を説明しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "クラウド・ネットワーク機器",
+          "description": "計算処理やデータ通信を行うサーバーなどの機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "液冷システム",
+          "description": "計算機器の熱を液体を使って処理する仕組み。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "サーバーと周辺機器の製造を担う立場です。グループ全体の製品範囲から特定顧客の注文量は確定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。",
+        "financialAuditNote": "グループ全体の製品範囲を発行体単体の売上へ読み替えません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "hon-hai-expansion-v01-2026-q3-official-mops-consolidated-v28",
+          "heading": "公司沿革",
+          "page": "PDF physical 12; printed 12",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-hon-hai-products",
+            "expansion-evidence-v01-hon-hai-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "honeywell",
+      "summary": "建物、産業、プロセス向けの自動化製品・システムを提供する会社です。建物制御・エネルギー管理、産業設備の制御、センシングや半導体製造の安全対策などを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "建物自動化・エネルギー管理",
+          "description": "建物の状態や設備運転を監視・制御する製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "産業制御・検知製品",
+          "description": "工場の工程、安全性、ガスなどを管理する機器・システム。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "施設や半導体工場の制御・安全を支える立場です。分離した航空宇宙事業を現行の自動化事業に混ぜず、AI専用売上は推測しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "honeywell-expansion-issuer-view-v17",
+          "heading": "Major Businesses / Building Automation / Industrial Automation",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "horiba",
+      "summary": "計測・分析の機器を提供する会社です。材料・半導体、エネルギー・環境、バイオ・医療などの分野を区別し、対象を測って工程や研究を支える製品を展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "材料・半導体向け計測",
+          "description": "半導体などの製造・研究で材料や工程を調べるための機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "環境・医療向け分析",
+          "description": "ガスや試料などを測定・分析するための機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体の計測・制御を支える位置付けです。事業分野の名称だけで、特定装置への採用やAI向けの売上を確定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "horiba-expansion-v01-2026-q3-updated-en-v12",
+          "heading": "Materials & Semiconductor",
+          "page": "PDF physical 3; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-horiba-products",
+            "expansion-evidence-v01-horiba-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "hoya",
+      "summary": "光学・電子分野の部材と医療関連製品などを扱う会社です。電子分野では半導体用マスクブランクス、ディスプレイ用フォトマスク、HDD用ガラス基板を供給します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "半導体用マスクブランクス",
+          "description": "回路パターンを形成するフォトマスクを作るために使う素材。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "HDD用ガラス基板",
+          "description": "ハードディスクの記録媒体を構成する基板。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体のリソグラフィとデータ保存媒体の部材に関わります。医療など他の事業を含む全社の活動をAI専用とは扱いません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "hoya-expansion-v01-financial-01",
+          "heading": "マスクブランクス",
+          "page": "PDF physical 5; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-hoya-products",
+            "expansion-evidence-v01-hoya-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "hp-inc",
+      "summary": "PCなどのパーソナルシステムとプリンティング製品・サービスを提供する会社です。企業・個人の仕事で使う端末や印刷を扱い、機器、ソフトウェア、サービス、サブスクリプションを展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "パーソナルシステム",
+          "description": "個人や企業が業務・情報処理に使うPCなどの端末。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "プリンティング",
+          "description": "印刷機器、消耗品と関連サービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AIを利用する端末側の間接的な関与として整理します。サーバー事業を持つ別会社HPEと同一視しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "hp-inc-expansion-issuer-view-v15",
+          "heading": "Fiscal 2026 fourth quarter segment results / About HP",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "hubbell",
+      "summary": "電力会社や産業・商業施設向けに電力・電気設備の製品を提供する会社です。送配電から需要家側まで、電力を安全に届けて使うための部材・ソリューションを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "電力会社向け製品",
+          "description": "送配電設備や電力供給を支える部材。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "電気設備製品",
+          "description": "需要家の建物や産業設備で電気を使用するための製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "データセンターも利用する電力供給基盤を支える位置付けです。幅広い電力用途を、データセンター専用と推定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "hubbell-expansion-v01-2025-annual-official-direct-v20",
+          "heading": "electrical",
+          "page": "PDF physical 4; printed 3",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-hubbell-products",
+            "expansion-evidence-v01-hubbell-role"
+          ],
+          "sourceAsOf": "2025-12-31"
+        }
+      ]
+    },
+    {
+      "companyId": "ibm",
+      "summary": "ソフトウェア、ITインフラ、コンサルティングなどを提供する会社です。企業がシステムを動かし、クラウドやAIを業務へ導入するための製品・サービスを展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "ソフトウェア・ITインフラ",
+          "description": "企業システムの実行やデータ利用を支える製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "コンサルティング",
+          "description": "企業のシステム導入・業務変革を支援するサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "企業のAI利用と計算基盤の導入側に関わります。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。",
+        "financialAuditNote": "部門利益と未確認の連結営業利益の定義は別に扱います。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "ibm-expansion-issuer-view-v15",
+          "heading": "Revenue by segment / Software, Consulting, Infrastructure",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "ichor",
+      "summary": "流体供給サブシステムや溶接品などの部品を提供する会社です。製造装置の中で液体・ガスなどを扱う仕組みを、部品や組み立てたシステムとして供給します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "流体供給サブシステム",
+          "description": "装置内で必要な液体・ガスを届けるための機構。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "溶接品・関連部品",
+          "description": "配管などの流体経路を構成するための部材。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造装置の流体制御を支える周辺部品側です。部品の種類だけで、特定顧客や装置への採用を確定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "ichor-expansion-v01-2026-q3-10q-official-pdf-v16",
+          "heading": "fluid delivery subsystems",
+          "page": "PDF physical 9; printed 7",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-ichor-products",
+            "expansion-evidence-v01-ichor-role"
+          ],
+          "sourceAsOf": "2026-09-25"
+        }
+      ]
+    },
+    {
+      "companyId": "inficon",
+      "summary": "ガス分析、漏れ検査、薄膜監視、工程制御などの計測技術を提供する会社です。製造工程の状態を測り、異常や条件の変化を把握するための製品・ソフトウェアを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "ガス分析・漏れ検査",
+          "description": "気体の成分や、装置からの漏れを調べる機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "薄膜監視・工程制御",
+          "description": "成膜などの工程を測定し、管理を支援する製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造工程の計測・監視を支えます。資料にある市場順位や優位性は、会社見解と独立した評価を分けます。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "inficon-expansion-v01-2026-q3-presentation-v6",
+          "heading": "gas analysis",
+          "page": "PDF physical 5; printed 5",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-inficon-products",
+            "expansion-evidence-v01-inficon-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "inventec",
+      "summary": "ノートPCやデスクトップと、企業・クラウド向けデータセンター機器を設計・製造する会社です。製造、検証設備、個別サービスを組み合わせて、顧客の情報機器を支えます。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "ノートPC・デスクトップ",
+          "description": "利用者の仕事や情報処理に使うコンピューター。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "企業・クラウド向けデータセンター機器",
+          "description": "データセンターでの計算や運用を担うハードウェア。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "クラウドの計算設備を作る製造側に位置します。会社が掲げる品質上の優位性や、顧客・AI向け比率は独立確認したものではありません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "inventec-company-description-products-v01",
+          "heading": "Personal Systems / Enterprise & Cloud Data Center",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        },
+        {
+          "id": "prior-preparation",
+          "sourceId": "inventec-expansion-v01-2026-q3-official-mops-consolidated-v28",
+          "heading": "Company History",
+          "page": "PDF physical 10; printed 8",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-inventec-products",
+            "expansion-evidence-v01-inventec-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "ipg-photonics",
+      "summary": "製造や医療などに使うレーザー技術の製品を提供する会社です。光を利用する処理・加工や機器の機能を支えるレーザーソリューションを展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "レーザーソリューション",
+          "description": "製造・医療などの装置で光源や処理に使う製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "光源・加工技術を通じる間接的な位置付けです。一般的なレーザー用途の説明だけでは、AI通信用部品への直接供給は確定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "ipg-photonics-expansion-v01-2026-q3",
+          "heading": "About IPG",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-ipg-photonics-products",
+            "expansion-evidence-v01-ipg-photonics-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "iron-mountain",
+      "summary": "企業の情報管理やデジタル化、データセンターなどのサービスを提供する会社です。物理的な情報とデジタル情報の管理に加え、IT資産のライフサイクルを扱うサービスも展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "情報管理・デジタルサービス",
+          "description": "企業の情報を保管・管理し、業務で使える形にする支援。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "データセンター・IT資産管理",
+          "description": "計算設備の施設と、IT資産の利用・管理を支えるサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "計算設備の場所と情報運用を支える位置付けです。情報保管などを含む全事業をAIインフラ専用とは扱いません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "iron-mountain-expansion-issuer-view-v17",
+          "heading": "About Iron Mountain",
+          "page": "PDF physical3 / printed3",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "jabil",
+      "summary": "機器メーカーなどにエンジニアリング、調達・供給網管理、製造のソリューションを提供する会社です。顧客の製品を作るために、設計から生産までをつなぐサービスを展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "エンジニアリング・製造",
+          "description": "製品の設計と生産を支援するサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "サプライチェーン支援",
+          "description": "部品調達や供給を含む製造の流れを管理するサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AIインフラを含む電子機器の製造を支える立場です。一般的な製造サービスから、特定顧客の注文やAI専用比率は算出しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "jabil-expansion-issuer-view-v15",
+          "heading": "About Jabil",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "japan-aviation-electronics",
+      "summary": "電子機器をつなぐコネクターを主力とする会社です。携帯機器、自動車、産業機器・インフラ、航空・宇宙など、さまざまな市場の接続用途を扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "コネクター",
+          "description": "機器や基板・配線の間で信号・電力をつなぐ部品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "産業機器や半導体製造装置などの接続部材を支えます。製品の用途と現在の親子関係は別に確認し、旧法人情報から所有関係を推測しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "japan-aviation-electronics-expansion-v01-fy2027-h1-ja-v11",
+          "heading": "コネクタ",
+          "page": "PDF physical 4; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-japan-aviation-electronics-products",
+            "expansion-evidence-v01-japan-aviation-electronics-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "kanto-denka-kogyo",
+      "summary": "半導体用特殊ガスや電池材料、基礎化学品などを提供する化学会社です。半導体分野では三フッ化窒素、硫化カルボニル、六フッ化タングステンなどを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "半導体用特殊ガス",
+          "description": "洗浄・加工・材料形成などの製造工程に使うガス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "電池材料・化学品",
+          "description": "電池や産業用途の材料となる化学製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造工程で必要なガスの供給側に位置します。製品別の会社説明から、AI専用需要や特定取引先の採用は推計しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "kanto-denka-kogyo-expansion-v01-fy2027-h1-results-v4",
+          "heading": "半導体用特殊ガス",
+          "page": "PDF physical 4; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-kanto-denka-kogyo-products",
+            "expansion-evidence-v01-kanto-denka-kogyo-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "kyec",
+      "summary": "集積回路の試験・加工などを主要業務とする会社です。会社沿革では、ICの設計、製造、試験、包装などに関連する業務を記載しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "ICテスト",
+          "description": "半導体が必要な動作を行うか確認する試験。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "IC加工・包装関連",
+          "description": "チップを製品として扱うための加工・実装関連業務。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体のテスト工程に関連する企業として整理します。沿革に記載された全業務の売上規模やAI向け比率は確定していません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "kyec-expansion-v01-2026-q3-official-consolidated-v20",
+          "heading": "主要業務",
+          "page": "PDF physical 10; printed 10",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-kyec-products",
+            "expansion-evidence-v01-kyec-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "lenovo",
+      "summary": "PCやスマートフォンなどの端末と、企業向けの計算インフラを提供する会社です。サーバー、ストレージ、エッジ、高性能計算などの機器に加え、ソフトウェアとサービスも扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "PC・ワークステーション等の端末",
+          "description": "利用者の計算や業務に使う機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "サーバー・ストレージ",
+          "description": "企業の計算処理やデータ保存を担うインフラ製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AIを使う端末とAI処理を支える計算インフラの両側に位置します。会社のハイブリッドAI戦略を、確定したAI売上比率とはみなしません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "lenovo-expansion-v01-fy2627-q2-official-release-v21",
+          "heading": "About Lenovo",
+          "page": "PDF physical 3; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-lenovo-products",
+            "expansion-evidence-v01-lenovo-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "lite-on",
+      "summary": "電源管理、光電子、通信機器や電子モジュールなどを開発・製造する会社です。クラウド計算向け電源管理、熱・エネルギー管理、LEDやネットワーク関連製品を扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "クラウド計算向け電源管理",
+          "description": "サーバーなどへの電力供給を支えるシステム。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "光電子・ネットワークモジュール",
+          "description": "光や通信の機能を電子機器へ組み込むための製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "計算設備の電源と電子モジュールの供給に関わります。会社沿革や製品一覧から、用途別のAI売上は推定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "lite-on-expansion-v01-2026-q3-issuer-consolidated-v20",
+          "heading": "公 司 沿 革",
+          "page": "PDF physical 12; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-lite-on-products",
+            "expansion-evidence-v01-lite-on-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "meta-platforms",
+      "summary": "人々の交流や情報共有に使うアプリと、新しいデジタル機器・プラットフォームを提供する会社です。アプリ群と新プラットフォームの双方でAI技術を開発し、利用者や事業者向けの機能を展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "アプリ・コミュニケーションサービス",
+          "description": "人々のつながり、コンテンツ共有、事業活動を支えるサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "VR・AI関連プラットフォーム",
+          "description": "新しい機器やAI技術を使う体験・機能。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "大規模なAIサービスを運用する需要側として位置付けます。事業紹介を、半導体製造やデータセンター能力の証拠に置き換えません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "meta-platforms-expansion-v01-2025-annual-10k-official-v14",
+          "heading": "Our mission is to build",
+          "page": "PDF physical 7; printed 6",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-meta-platforms-products",
+            "expansion-evidence-v01-meta-platforms-role"
+          ],
+          "sourceAsOf": "2025-12-31"
+        }
+      ]
+    },
+    {
+      "companyId": "microsoft",
+      "summary": "企業・個人向けにソフトウェアとクラウドサービスを提供する会社です。Azureの計算基盤、Microsoft 365の業務用クラウド、サーバー関連製品などを展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "Azure",
+          "description": "企業がアプリケーションやデータ処理を動かすためのクラウド基盤。",
+          "referenceIds": [
+            "primary",
+            "azure-use"
+          ]
+        },
+        {
+          "name": "Microsoft 365クラウド",
+          "description": "企業の文書作成や共同作業などを支える業務サービス。",
+          "referenceIds": [
+            "primary",
+            "m365-use"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "クラウド基盤を提供し、AI計算資源を利用する需要側にも位置します。AI向け設備・収益の比率や個別顧客の関係は、この資料だけでは確定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "microsoft-expansion-v01-fy2027-q1",
+          "heading": "PRODUCT AND SERVICE OFFERINGS REVENUE",
+          "page": "Official HTML; no PDF page · 製品・サービス区分の根拠",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-microsoft-products",
+            "expansion-evidence-v01-microsoft-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        },
+        {
+          "id": "azure-use",
+          "sourceId": "microsoft-azure-use-description-v01",
+          "heading": "What is Microsoft Azure? / What does Azure do?",
+          "page": "Official HTML · 製品用途の根拠",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        },
+        {
+          "id": "m365-use",
+          "sourceId": "microsoft-m365-use-description-v01",
+          "heading": "What’s included / Productivity apps; Chat, calling, and collaboration; Cloud storage",
+          "page": "Official HTML · 製品用途の根拠",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "mitsubishi-chemical-group",
+      "summary": "化学品や高機能材料などを展開する企業グループです。情報電子分野の半導体関連製品・サービスや、半導体製造装置向けエンジニアリングプラスチックを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "情報電子向け機能材料",
+          "description": "半導体や電子機器の製造・構成に関わる材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "高機能エンジニアリングプラスチック",
+          "description": "製造装置などの部品用途に使う樹脂材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造と電子機器に必要な材料を供給する側です。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。",
+        "financialAuditNote": "管理指標であるCore operating income等と、未調整営業利益の定義は別に扱います。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "mitsubishi-chemical-group-expansion-v01-fy2026-h1",
+          "heading": "Information Electronics",
+          "page": "PDF physical 4; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-mitsubishi-chemical-group-products",
+            "expansion-evidence-v01-mitsubishi-chemical-group-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "mitsui-chemicals",
+      "summary": "化学材料を提供し、半導体・光学材料やICTフィルム・シートなどを扱う会社です。電子機器を構成する材料と、さまざまな産業向けの樹脂・化学品を展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "半導体・光学材料",
+          "description": "半導体や光学部材の製造・構成に関わる材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "ICTフィルム・シート",
+          "description": "情報通信機器などで使用する薄い材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体・電子機器の材料供給側に位置します。品目群の説明から、AI専用売上や個別製品の採用先は確定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "mitsui-chemicals-expansion-v01-fy2026-h1-summary",
+          "heading": "ICT films",
+          "page": "PDF physical 4; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-mitsui-chemicals-products",
+            "expansion-evidence-v01-mitsui-chemicals-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "mks-instruments",
+      "summary": "半導体製造、電子機器・実装、産業用途に使う計測・制御技術を提供する会社です。機器、サブシステム、工程制御ソリューション、特殊化学品の技術を組み合わせています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "圧力・流量・ガスの計測制御",
+          "description": "真空や流体を使う製造工程の条件を測り、調整する機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "RF電源・工程ソリューション",
+          "description": "プラズマなどを使う加工や実装を支える製品・技術。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体・実装工程の装置周辺と材料を支える立場です。会社の技術優位性の表現を、独立した競争評価へ変換しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "mks-instruments-expansion-issuer-view-v17",
+          "heading": "Products / About MKS Inc.",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "modine",
+      "summary": "データセンター冷却と商業施設向け空調を扱う熱管理の会社です。掲載資料では、データセンター事業と商業空調事業を区別し、冷却装置や空調関連製品を説明しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "データセンター冷却製品",
+          "description": "計算設備の熱を処理する空調機などの冷却設備。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "商業空調関連製品",
+          "description": "建物の温度管理に使う設備・部材。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AI計算設備の冷却を担う供給側に位置します。ModineからModexusへの改称と、Performance Technologies事業の分離は別の出来事として扱います。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "modine-company-description-v01",
+          "heading": "Data Centers / Commercial HVAC; Performance Technologies separation",
+          "page": "Exhibit99.2 slides4–6; HTML transcription",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "nidec",
+      "summary": "小型精密モーターなどを製造する会社です。製品別説明ではHDD用スピンドルモーターと、それ以外の小型精密モーターを分けて扱っています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "HDD用スピンドルモーター",
+          "description": "ハードディスクの記録媒体を回転させるためのモーター。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "その他の小型精密モーター",
+          "description": "機器の駆動・回転を担う小型部品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "データ保存装置などの駆動部品に関係する立場です。製品説明からAI用途の比率は推定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。",
+        "financialAuditNote": "財務再表示の接続は未解決です。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "nidec-expansion-v01-fy2025-fy-statements",
+          "heading": "Small precision motors",
+          "page": "PDF physical 6; printed 3",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-nidec-products",
+            "expansion-evidence-v01-nidec-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "nitto-denko",
+      "summary": "半導体や電子機器の製造に使う機能材料を提供する会社です。ウェハの研削・切断・成形に使う粘着テープや封止材、HDDの固定・導電・振動対策などの材料を扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "半導体工程用テープ・封止材",
+          "description": "ウェハの研削・切断や成形などの工程で使う材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "HDD周辺材料",
+          "description": "記憶装置の部品の固定、導電、振動対策などに使う材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体の製造工程とデータ保存装置の材料を支えます。用途の一覧から、AI専用売上や特定顧客の採用は推定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "nitto-denko-company-description-products-v01",
+          "heading": "Electronic Devices Related Products / Semiconductor and HDD materials",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        },
+        {
+          "id": "prior-preparation",
+          "sourceId": "nitto-denko-expansion-v01-fy2026-h1-complete",
+          "heading": "materials used in data centers",
+          "page": "PDF physical 4; printed 2",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-nitto-denko-products",
+            "expansion-evidence-v01-nitto-denko-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "nlight",
+      "summary": "高出力レーザーを提供する会社です。指向性エネルギー、光センシング、先進製造などの用途に向けて、レーザーの部品からシステムまでを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "高出力レーザー",
+          "description": "光をエネルギー源や検出・加工に使うための製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "光源・先進加工に関連する間接的な位置付けです。防衛なども含む対象用途から、AIインフラ専用の供給や収益は推定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "nlight-expansion-v01-2026-q3-release-v3",
+          "heading": "About nLIGHT",
+          "page": "PDF physical 3; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-nlight-products",
+            "expansion-evidence-v01-nlight-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "nokia",
+      "summary": "固定・移動・伝送ネットワークの機器やソリューションを提供する会社です。AI・クラウド事業者向けには、光伝送、IPルーティング、データセンタースイッチと運用自動化などを案内しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "光伝送・IPネットワーク",
+          "description": "拠点間やネットワーク内で大量のデータを運ぶための機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "データセンタースイッチ・運用自動化",
+          "description": "計算機器同士の接続とネットワーク管理を支える製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AI計算設備の内部・拠点間をつなぐ通信側に位置します。幅広い通信事業全体をAI専用とは扱いません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "nokia-expansion-issuer-view-v17",
+          "heading": "Solutions / AI and cloud providers",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "nova",
+      "summary": "半導体製造向けに材料・光学・化学の計測ソリューションを提供する会社です。製造工程の状態を測り、先端デバイスのプロセス制御に必要な情報を得る装置を扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "材料・光学・化学計測",
+          "description": "ウェハや製造工程の特性を測定する機器・ソリューション。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造の計測・工程制御を支える装置側です。製品の対象分野からAI売上比率や個別顧客との関係を推定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "nova-expansion-v01-2026-q3-release-v30",
+          "heading": "About Nova",
+          "page": "PDF physical3 / no printed page; About Nova paragraph",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-nova-products",
+            "expansion-evidence-v01-nova-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "novanta",
+      "summary": "医療・生命科学・先端産業の機器メーカー向けに技術ソリューションを提供する会社です。精密製造、ロボティクス・自動化、医療などの分野で、装置へ組み込むための機能を展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "精密製造向け技術",
+          "description": "産業機器の精密な作業や処理を支える機能・ソリューション。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "ロボティクス・自動化技術",
+          "description": "装置の動作や自動化を支える技術。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "製造装置・自動化を通じる間接的な位置付けです。この会社説明だけでAI半導体向けの個別採用を確定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "novanta-expansion-issuer-view-v17",
+          "heading": "About Novanta",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "onto-innovation",
+      "summary": "半導体製造のプロセス制御に使う装置・ソフトウェアを提供する会社です。ウェハ品質、3D計測、欠陥検査、工場分析、先端実装向け露光などを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "3D計測・欠陥検査",
+          "description": "チップやウェハ・パッケージの形状や欠陥を測定・確認する装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "工場分析・露光",
+          "description": "製造情報の分析と、先端実装でのパターン形成を支える製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造・実装の検査計測工程を担います。説明された機能から、個別顧客や性能上の優位を推測しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "onto-innovation-expansion-v01-2026-q3",
+          "heading": "About Onto Innovation",
+          "page": "PDF physical 6; printed 6",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-onto-innovation-products",
+            "expansion-evidence-v01-onto-innovation-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "oracle",
+      "summary": "企業向けアプリケーションとクラウド基盤を提供する会社です。Oracle Cloudで、企業のシステムやデータを動かすインフラと統合したソフトウェア群を展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "Oracle Cloud",
+          "description": "業務やデータ処理を動かすためのクラウド基盤。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "企業向けアプリケーション",
+          "description": "企業の業務を支援するソフトウェア群。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "クラウド・AI計算の基盤供給と需要側に位置付けます。会社の将来計画やクラウド成長率を、設備能力の確定値には置き換えません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "oracle-expansion-issuer-view-v15",
+          "heading": "About Oracle",
+          "page": "PDF physical4 / printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "pegatron",
+      "summary": "OEM方式でコンピューター関連製品を製造・販売する会社です。顧客の製品を作る情報機器の製造企業として、会社沿革に事業を説明しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "コンピューター関連OEM",
+          "description": "顧客のブランドなどで販売される機器を製造するサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "情報機器の製造・組立側に位置します。この沿革資料だけでは、現在のAIサーバー機種や顧客別の契約・売上は確定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "pegatron-expansion-v01-2026-q3-official-consolidated-v20",
+          "heading": "principally engaged",
+          "page": "PDF physical 11; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-pegatron-products",
+            "expansion-evidence-v01-pegatron-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "powell-industries",
+      "summary": "電力を配分・制御・監視する設備やシステムを設計・製造し、サービスを提供する会社です。モーターや変圧器などの保護を含め、電力会社、産業・商業施設などの電気設備を扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "配電・制御・監視システム",
+          "description": "電力の流れを配分し、状態を管理する設備。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "電気機器の保護設備",
+          "description": "モーターや変圧器などを保護するための装置・システム。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "大電力を使う計算施設にも関係する電力設備側に位置します。多様な産業用途をAI専用の事業とはみなしません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "powell-industries-expansion-issuer-view-v17",
+          "heading": "About Powell Industries",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "powertech-technology",
+      "summary": "集積回路の実装・試験などを提供する会社です。実装と試験をまとめて引き受けるターンキーサービスも扱い、チップを製品として使える形へ仕上げます。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "IC実装・組立",
+          "description": "チップをパッケージなどに組み込む製造工程。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "ICテスト・ターンキー",
+          "description": "動作確認と実装を一体で提供するサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体の実装・テスト工程に位置します。製品群の説明から、特定顧客やAI用途の構成は推定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "powertech-technology-expansion-v01-2026-q3-official-mops-consolidated-v31",
+          "heading": "GENERAL INFORMATION",
+          "page": "PDF physical 10; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-powertech-technology-products",
+            "expansion-evidence-v01-powertech-technology-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "quanta-computer",
+      "summary": "ノートPCやサーバー・クラウド計算関連製品を製造・加工・販売する会社です。利用者向け機器とデータセンター向け機器を扱うコンピューターの製造企業です。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "ノートPC",
+          "description": "利用者が計算や業務に使う機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "サーバー・クラウド計算関連製品",
+          "description": "データセンターなどで処理を行うための計算機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "サーバーと計算機器の製造側に位置します。一般的な業務範囲を、特定AI機種や顧客契約の確定値へ読み替えません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "quanta-computer-expansion-v01-2026-q3-official-mops-consolidated-v28",
+          "heading": "公司沿革",
+          "page": "PDF physical 10; printed 8",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-quanta-computer-products",
+            "expansion-evidence-v01-quanta-computer-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "rockwell-automation",
+      "summary": "産業用の自動化とデジタル変革を支援する会社です。製造現場の制御や情報利用をつなぐ製品・サービスを、産業企業向けに展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "産業用自動化",
+          "description": "製造設備の動作や工程を制御するための製品・ソリューション。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "製造のデジタル化",
+          "description": "設備情報を業務や運用改善へつなぐための支援。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "工場・産業設備の制御を通じる間接的な関与です。この一般的な会社説明から、AI向けの直接供給や売上を確定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "rockwell-automation-expansion-issuer-view-v17",
+          "heading": "About Rockwell Automation",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "sanmina",
+      "summary": "電子機器などの設計・製造から修理・物流までを提供する会社です。通信網、クラウド・AIインフラ、産業・エネルギーなどの企業に、部品やシステムの製造を含む統合サービスを提供します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "設計・部品・システム製造",
+          "description": "顧客製品の設計と生産を支援するサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "修理・物流・アフターサービス",
+          "description": "製造後の機器の維持や供給を支えるサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "クラウド・AI機器の製造支援に関わります。他の対象産業も含む連結売上全体をAIインフラ売上とは扱いません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "sanmina-expansion-v01-fy2026-10k",
+          "heading": "Business Overview",
+          "page": "PDF physical 4; printed 4",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-sanmina-products",
+            "expansion-evidence-v01-sanmina-role"
+          ],
+          "sourceAsOf": "2026-12-01"
+        }
+      ]
+    },
+    {
+      "companyId": "sanyo-denki",
+      "summary": "冷却ファン、電源機器、サーボアンプやモーターを製造・販売する会社です。機器の熱を逃がす製品、電源、機械の動きを制御する製品を展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "冷却ファン・電源機器",
+          "description": "電子機器の冷却と電力供給を支える製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "サーボモーター・アンプ",
+          "description": "機械の位置や速度などを制御するための駆動製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "計算設備の冷却・電源と、製造装置の駆動を支える立場です。各製品の売上をAI用途へ一括して帰属させません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "sanyo-denki-expansion-v01-latest-annual-gbiz-s100yceq-v13",
+          "heading": "冷却ファン",
+          "page": "PDF physical 7; printed 7",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-sanyo-denki-products",
+            "expansion-evidence-v01-sanyo-denki-role"
+          ],
+          "sourceAsOf": "2026-03-31"
+        }
+      ]
+    },
+    {
+      "companyId": "siemens",
+      "summary": "産業用デジタル技術とインフラ向け技術などを提供する企業グループです。事業説明では産業の自動化・デジタル化と、建物・エネルギーなどのインフラを区別して説明しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "産業自動化・デジタル技術",
+          "description": "工場や工程の制御、設計・運用のデジタル化を支える製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "インフラ技術",
+          "description": "建物や電力設備の運用を支える製品・ソリューション。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "工場や計算施設を支える制御・設備基盤側の位置付けです。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。",
+        "financialAuditNote": "事業利益や親会社単体利益を、未確認の連結営業利益に代用しません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "siemens-expansion-v01-fy2025-bundestag-native-v30",
+          "heading": "1. Organisation des Siemens-Konzerns und Grundlagen der Berichterstattung",
+          "page": "PDF physical5 / management report printed3",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-siemens-products",
+            "expansion-evidence-v01-siemens-role"
+          ],
+          "sourceAsOf": "2025-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "stella-chemifa",
+      "summary": "フッ化物製品などの化学品を提供する会社です。化学品の供給に加え、特殊貨物を扱うノウハウを使った物流事業も展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "フッ化物製品",
+          "description": "電子・産業用途などで用いられるフッ素系の化学材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "化学品物流",
+          "description": "特殊な取り扱いを必要とする化学品を輸送するサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "化学材料とその供給を支える位置付けです。この資料の幅広い品目説明だけでは、先端半導体向けの個別仕様や数量は確定していません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "stella-chemifa-expansion-v01-fy2027-h1-results-v9",
+          "heading": "フッ化物製品",
+          "page": "PDF physical 4; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-stella-chemifa-products",
+            "expansion-evidence-v01-stella-chemifa-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "sumitomo-bakelite",
+      "summary": "半導体関連材料や高機能プラスチックなどを提供する会社です。半導体分野ではエポキシ封止材、感光性材料、ボンディングペースト、基板材料を扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "半導体封止材・ボンディングペースト",
+          "description": "チップの保護や接合に使う材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "感光性材料・基板材料",
+          "description": "パターン形成や部品の実装を支える材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体の実装・材料工程に関わります。AI専用売上比率は推定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。",
+        "financialAuditNote": "会社の事業利益と未調整営業利益は区別します。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "sumitomo-bakelite-expansion-v01-fy2026-h1",
+          "heading": "半導体関連材料",
+          "page": "PDF physical 4; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-sumitomo-bakelite-products",
+            "expansion-evidence-v01-sumitomo-bakelite-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "sumitomo-chemical",
+      "summary": "化学品、電子材料、医薬・農業関連などを展開する企業グループです。ICT・モビリティ分野には半導体プロセス材料、化合物半導体材料、光学製品などを含みます。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "半導体プロセス・化合物半導体材料",
+          "description": "半導体を製造・構成するための材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "光学製品・高純度材料",
+          "description": "電子機器の光学機能や製造工程に使う材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造と電子機器の材料供給側です。子会社の事業と発行体を区別し、全社をAI専用事業とみなしません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "sumitomo-chemical-expansion-v01-latest-annual-gbiz-s100yauo-v13",
+          "heading": "事業の内容 / ICT＆モビリティソリューション",
+          "page": "PDF physical 6; printed 6",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-sumitomo-chemical-products",
+            "expansion-evidence-v01-sumitomo-chemical-role"
+          ],
+          "sourceAsOf": "2026-03-31"
+        }
+      ]
+    },
+    {
+      "companyId": "super-micro-computer",
+      "summary": "サーバーを中心とするITシステムを提供する会社です。AI、ストレージ、スイッチ、ソフトウェア・支援サービスと、電源や冷却を含む構成要素を組み合わせます。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "サーバー・ストレージ・スイッチ",
+          "description": "計算処理、データ保存、機器間接続を担う製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "電源・冷却を含むシステム",
+          "description": "計算設備を一体として導入するための構成。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AIサーバーとラック周辺を統合する供給側です。会社の優位性表現や将来の供給能力を、検証済みの実績とは扱いません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "super-micro-computer-expansion-v01-fy2027-q1",
+          "heading": "About Super Micro Computer",
+          "page": "PDF physical 3; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-super-micro-computer-products",
+            "expansion-evidence-v01-super-micro-computer-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "tencent",
+      "summary": "インターネットサービスなどを展開し、Tencent Cloudを通じて企業向けクラウドを提供するグループです。クラウドでは計算資源、データ、AIなどのアプリケーションを支えるサービスを扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "Tencent Cloud",
+          "description": "企業がシステムやアプリケーションを実行するためのクラウドサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AIを実行するクラウドの提供・利用側として位置付けます。報告親会社、事業地域、サービスの運営主体を同一視して所有関係を補完しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "tencent-company-description-v01",
+          "heading": "Products / IaaS, PaaS and SaaS",
+          "page": "Official HTML",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "teradyne",
+      "summary": "半導体や電子製品向けの自動テスト装置と、ロボティクスのシステムを提供する会社です。製品の品質確認を行う試験と、現場の自動化を支える事業を区別しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "自動テスト装置",
+          "description": "半導体・電子製品の動作を自動で測定・確認する装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "ロボティクス",
+          "description": "製造などの作業の自動化を支えるシステム。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体テストと工場自動化を支えます。ロボット事業全体をAI半導体向けの需要と同一視しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "teradyne-expansion-v01-2026-q3",
+          "heading": "About Teradyne",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-teradyne-products",
+            "expansion-evidence-v01-teradyne-role"
+          ],
+          "sourceAsOf": "2026-09-27"
+        }
+      ]
+    },
+    {
+      "companyId": "tokyo-ohka-kogyo",
+      "summary": "フォトレジストなどの電子機能材料と、高純度化学薬品を製造・販売する会社です。光を使って回路のパターンを形成する工程など、半導体製造に必要な材料・薬品を供給します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "フォトレジスト等の電子機能材料",
+          "description": "光を使って微細なパターンを形成する工程を支える材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "高純度化学薬品",
+          "description": "製造工程で不純物の影響を抑えて処理するための薬品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "リソグラフィなどの半導体製造工程に必要な材料の供給側です。将来の技術目標や設備投資を量産実績と混同しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "tokyo-ohka-kogyo-expansion-v01-fy2025-q4-fy",
+          "heading": "経営成績に関する説明 / フォトレジスト; セグメント情報 / 高純度化学薬品",
+          "page": "PDF physical4 / printed2 and physical15 / printed13",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-tokyo-ohka-kogyo-products",
+            "expansion-evidence-v01-tokyo-ohka-kogyo-role"
+          ],
+          "sourceAsOf": "2025-12-31"
+        }
+      ]
+    },
+    {
+      "companyId": "toppan",
+      "summary": "情報コミュニケーション、生活・産業、エレクトロニクスを展開する企業グループです。印刷・情報処理のサービスから包装・電子部材まで、複数の分野の製品を扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "情報・生活産業向け製品",
+          "description": "情報伝達、業務、包装などを支える製品・サービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "半導体パッケージ基板（FC-BGA）",
+          "description": "半導体チップと周囲の回路を接続するための実装用基板。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "電子部材を通じて半導体・電子機器の工程に関係します。グループ全体をAI専用とせず、個別製品の性能・数量はこの事業分野だけで確定しません。",
+        "involvement": "indirect",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "toppan-expansion-v01-latest-annual-gbiz-s100yiay-v13",
+          "heading": "事業の内容 / 3事業分野; 半導体パッケージ戦略 / 既存FC-BGAと次世代技術",
+          "page": "PDF physical5 / printed5; physical21 / printed21",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-toppan-products",
+            "expansion-evidence-v01-toppan-role"
+          ],
+          "sourceAsOf": "2026-03-31"
+        }
+      ]
+    },
+    {
+      "companyId": "toyo-gosei",
+      "summary": "感光性材料と高純度溶剤などの化成品を提供する会社です。先端半導体向けフォトレジストの材料など、光を使って微細なパターンを形成する工程を支えます。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "感光性材料",
+          "description": "フォトレジストなどに使い、光への反応を利用する材料。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "高純度溶剤",
+          "description": "電子材料の製造・処理などに使う高純度の溶剤。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "露光・半導体製造工程の材料供給に関わります。新工場の計画を稼働済みの設備とは扱わず、特定顧客の採用も推定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "toyo-gosei-expansion-v01-fy2026-h1-results",
+          "heading": "感光性材料",
+          "page": "PDF physical 4; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-toyo-gosei-products",
+            "expansion-evidence-v01-toyo-gosei-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "ttm-technologies",
+      "summary": "プリント基板・基板とRF部品などの技術製品を製造する会社です。高機能な相互接続製品に加え、マイクロ電子組立やミッションシステムなども扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "PCB・基板",
+          "description": "電子部品を接続し、信号や電力を伝えるための製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "RF部品・マイクロ電子組立",
+          "description": "高周波の信号処理や電子機能の実装に使う製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "電子機器の実装・配線基板側を支えます。防衛なども含む複数の用途を、すべてAI向けの需要へまとめません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "ttm-technologies-expansion-v01-results-2026-10-22",
+          "heading": "About TTM",
+          "page": "PDF physical 3; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-ttm-technologies-products",
+            "expansion-evidence-v01-ttm-technologies-role"
+          ],
+          "sourceAsOf": "2026-09-28"
+        }
+      ]
+    },
+    {
+      "companyId": "ultra-clean",
+      "summary": "主に半導体業界向けのサブシステム、部品、洗浄・分析サービスを提供する会社です。装置に組み込む製品と、高純度洗浄・コーティング・汚染分析を扱います。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "装置用サブシステム・部品",
+          "description": "半導体製造装置の機能を構成する製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "高純度洗浄・分析サービス",
+          "description": "装置部品の汚れを除き、汚染などを調べるサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造装置の周辺部材と保守・分析を支えます。製品の説明から、未確認の装置メーカー・顧客との関係を追加しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "ultra-clean-expansion-v01-fy2026-q3-release",
+          "heading": "About Ultra",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-ultra-clean-products",
+            "expansion-evidence-v01-ultra-clean-role"
+          ],
+          "sourceAsOf": "2026-09-25"
+        }
+      ]
+    },
+    {
+      "companyId": "ushio",
+      "summary": "産業用の光源や光学装置などを提供する会社です。半導体関連では露光用ランプ、光学機器用ランプ、露光装置やEUV光源の保守などを説明しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "露光用ランプ・光学光源",
+          "description": "製造や加工の工程で必要な光を発生させる製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "露光装置・光源保守",
+          "description": "パターン形成と、光源の継続運用を支える装置・サービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体・実装工程の光源と装置を支える側です。需要見通しや保守売上を、出荷台数・市場シェアの確定値へ読み替えません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "ushio-expansion-v01-2027-h1-official-v23",
+          "heading": "露光用ランプ",
+          "page": "PDF physical 4; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-ushio-products",
+            "expansion-evidence-v01-ushio-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    },
+    {
+      "companyId": "vat-group",
+      "summary": "真空バルブを提供する会社です。半導体などの製造設備で真空環境を制御するための製品を扱い、装置の工程を支えます。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "真空バルブ",
+          "description": "真空装置内の流れや区画を開閉・制御するための部品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体製造装置の真空制御を担う供給側です。会社が述べる市場・技術上の優位性は、そのままAtlasの評価には採用しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "vat-group-expansion-v01-2025-annual-report-v6",
+          "heading": "Annual-report introduction and vacuum-valve discussion",
+          "page": "PDF physical 2 and 10; printed not separately verified",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-vat-group-products",
+            "expansion-evidence-v01-vat-group-role"
+          ],
+          "sourceAsOf": "2025-12-31"
+        }
+      ]
+    },
+    {
+      "companyId": "veeco",
+      "summary": "半導体の製造・実装に使うプロセス装置を提供する会社です。レーザーアニール、イオンビーム、MOCVD、単枚ウェハのエッチング・洗浄、露光などの技術を展開しています。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "レーザーアニール・成膜装置",
+          "description": "熱処理や材料層の形成などを行う装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "エッチング・洗浄・露光",
+          "description": "ウェハの加工や実装向けパターン形成を支える装置。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "半導体の製造・実装工程を支える装置側です。将来の事業統合計画や技術順位を、完了済みの事実・独立評価とは扱いません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "veeco-expansion-issuer-view-v17",
+          "heading": "About Veeco",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "wesco",
+      "summary": "企業向けに電気・電子、通信・セキュリティ、電力・ブロードバンド関連の製品を流通させる会社です。物流やサプライチェーンのサービスも組み合わせ、顧客の設備投資に必要な物品を届けます。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "電気・通信インフラ製品の流通",
+          "description": "施設の電力やデータ接続に必要な部材・機器の供給。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "物流・サプライチェーン支援",
+          "description": "調達から配備までの物品の流れを管理するサービス。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "データセンターの電力・配線設備などの調達・供給を支えます。製品メーカーそのものと同一視せず、AI専用の構成比も推定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "wesco-expansion-issuer-view-v17",
+          "heading": "Opening / company description: Electrical and Electronic Solutions; Communications and Security Solutions",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        }
+      ]
+    },
+    {
+      "companyId": "wiwynn",
+      "summary": "クラウド向けの計算・ストレージ製品とラックソリューションを開発する会社です。データセンターに使うIT機器を、計算処理やデータ保存、ラックでの統合という形で提供します。",
+      "summaryReferenceIds": [
+        "primary"
+      ],
+      "products": [
+        {
+          "name": "計算・ストレージ製品",
+          "description": "データセンターで計算を実行し、情報を保存するための機器。",
+          "referenceIds": [
+            "primary"
+          ]
+        },
+        {
+          "name": "ラックソリューション",
+          "description": "複数の機器をラック単位で構成・導入するための製品。",
+          "referenceIds": [
+            "primary"
+          ]
+        }
+      ],
+      "aiRole": {
+        "statement": "AI・クラウドの計算設備を構成する供給側に位置します。過去の子会社という説明を現在の所有比率へ読み替えず、顧客契約も推定しません。",
+        "involvement": "direct",
+        "claimType": "atlas-analysis",
+        "referenceIds": [
+          "primary"
+        ]
+      },
+      "features": [],
+      "risks": [],
+      "review": {
+        "factualStatus": "source-linked",
+        "contentReviewedBy": "AI",
+        "humanReviewStatus": "not-reviewed",
+        "additionalAssessment": "競争優位・個別顧客・所有関係・市場順位は、この説明では新たに評価していません。"
+      },
+      "references": [
+        {
+          "id": "primary",
+          "sourceId": "wiwynn-company-description-products-v01",
+          "heading": "Company Info / cloud IT infrastructure; compute, storage and rack solutions",
+          "page": "Official HTML; no PDF page",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "official-web-body-read",
+          "inheritedClaimIds": []
+        },
+        {
+          "id": "prior-preparation",
+          "sourceId": "wiwynn-expansion-v01-2026-q3-official-mops-chinese-v31",
+          "heading": "公司沿革",
+          "page": "PDF physical 8; printed 8",
+          "checkedAt": "2026-12-03",
+          "reviewMethod": "saved-original-body-read",
+          "inheritedClaimIds": [
+            "expansion-evidence-v01-wiwynn-products",
+            "expansion-evidence-v01-wiwynn-role"
+          ],
+          "sourceAsOf": "2026-09-30"
+        }
+      ]
+    }
+  ]
+}

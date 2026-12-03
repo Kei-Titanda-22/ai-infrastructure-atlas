@@ -8,6 +8,7 @@ import { layerLabel, countryLabel, tagLabel, productInfo } from '../../lib/displ
 import { withBase } from '../../lib/paths';
 import { buildSearchText } from '../../lib/search-normalization';
 import { companyDisplayNameParts } from '../../lib/japanese-first-presentation.ts';
+import { getCompanyDescription, companyDescriptionProductLabels } from '../../lib/company-descriptions';
 
 const companies = (await getCollection('companies')).sort((a,b) => (a.data.japaneseName || a.data.name).localeCompare(b.data.japaneseName || b.data.name, 'ja'));
 const layers = [...new Set(companies.map(c => c.data.primaryLayer))].sort();
@@ -78,12 +79,13 @@ const technologyIdsForTags = (companyTags: string[]) => Object.entries(filterCon
         const d = company.data;
         const companyName = companyDisplayNameParts(d);
         const sites = facilitiesByCompany.get(company.id) ?? [];
-        const productLabels = d.products.map(product => productInfo(product).label);
+        const description = getCompanyDescription(company.id);
+        const productLabels = companyDescriptionProductLabels(company.id, d.products.map(product => productInfo(product).label));
         const stageIds = stageIdsForLayers(d.layers);
         const technologyIds = technologyIdsForTags(d.tags);
         const searchText = buildSearchText([
           company.id, d.name, d.japaneseName, d.reading, d.ticker ?? '', d.country, countryLabel(d.country),
-          d.primaryLayer, layerLabel(d.primaryLayer), d.summary, d.aiRole,
+          d.primaryLayer, layerLabel(d.primaryLayer), description ? '' : d.summary, description ? '' : d.aiRole,
           ...d.tags, ...d.tags.map(tagLabel), ...d.products, ...productLabels,
           ...stageIds.map(id => stageLabelById.get(id) || id), ...sites.flatMap(site => [site.name, site.city, site.region, site.country])
         ]);

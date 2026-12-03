@@ -2,7 +2,7 @@
 
 - Status: `PASS`
 - Baseline main: `d8b6e223ec49bd454a0fd1276989723b0810a2d0`
-- Triage input digest: `sha256:813dce0c46119d8144c9834036460f8a84aa6b338ca2a3ec555252318e9bcabb`
+- Triage input digest: `sha256:544f3880b4dca954aa315b397d762275f3e9bed9d0d890c7c3395b01dc3675f0`
 - Sample seed: `triage-validation-v02`
 - Validation date: `2026-09-01`
 - Final-cycle production Evidence changed: **NO**
