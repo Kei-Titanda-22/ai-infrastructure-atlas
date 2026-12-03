@@ -1,14 +1,14 @@
 ---
 import { descriptionReferences, type CompanyDescription } from '../lib/company-descriptions';
-interface Props { description: CompanyDescription; part: 'summary' | 'products' | 'role'; }
-const { description, part } = Astro.props;
+interface Props { description: CompanyDescription; part: 'summary' | 'products' | 'role'; compactSummary?: boolean; }
+const { description, part, compactSummary = false } = Astro.props;
 const ids = part === 'summary' ? description.summaryReferenceIds
   : part === 'role' ? description.aiRole.referenceIds
   : [...new Set(description.products.flatMap(product => product.referenceIds))];
 const references = descriptionReferences(description, ids);
 ---
 <div data-company-description={description.companyId} data-description-part={part}>
-  {part === 'summary' && <p class="lead">{description.summary}</p>}
+  {part === 'summary' && <p class={compactSummary ? 'claim-statement' : 'lead'}>{description.summary}</p>}
   {part === 'products' && <dl class="product-list">{description.products.map(product => <div class="product-row"><dt>{product.name}</dt><dd>{product.description}</dd></div>)}</dl>}
   {part === 'role' && <><p class="pilot-analysis-label">Atlas分析 · {description.aiRole.involvement === 'direct' ? '製品・サービスの工程への直接的な関与' : '関連設備・用途を通じる間接的な関与'}</p><p>{description.aiRole.statement}</p></>}
   <details class="company-financial-quality"><summary>説明の根拠・確認日</summary>
