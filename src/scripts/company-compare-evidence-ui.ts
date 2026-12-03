@@ -1,3 +1,4 @@
+import { expansionCompareCompanyIds, compareSelectionCountryLabel } from '../lib/company-compare-expansion.ts';
 import {
   evidenceCompareMaxCompanies,
   parseEvidenceCompareSearch,
@@ -334,7 +335,8 @@ async function initializeCompanyCompareEvidenceUi(): Promise<boolean> {
       const allSelectedLoaded = selectedLoaded.length === state.selectedIds.length;
       const allMissing = selectionReady && allSelectedLoaded && selectedCells.length > 0
         && selectedCells.every(cell => cell.dataset.hasContent !== 'true');
-      const unresolvedFinancial = row.dataset.dimensionId === 'financial' && !setRecord;
+      const expansionSelection = state.selectedIds.some(id => expansionCompareCompanyIds.includes(id));
+      const unresolvedFinancial = row.dataset.dimensionId === 'financial' && !setRecord && !expansionSelection;
       row.hidden = allMissing || unresolvedFinancial;
       if (allMissing) allMissingDimensions.push(row.dataset.dimensionId || 'unknown');
     });
@@ -342,7 +344,11 @@ async function initializeCompanyCompareEvidenceUi(): Promise<boolean> {
     root.querySelectorAll<HTMLElement>('[data-financial-set-id]').forEach(panel => { panel.hidden = panel.dataset.financialSetId !== setRecord?.setId; });
     root.querySelectorAll<HTMLElement>('[data-quality-set-id]').forEach(panel => { panel.hidden = panel.dataset.qualitySetId !== setRecord?.setId; });
     const runtimeMessages: string[] = [];
-    if (selectionReady && !setRecord) runtimeMessages.push('この選択には比較用の財務データがないため、財務比較はできません。');
+    if (selectionReady && !setRecord) {
+      runtimeMessages.push(state.selectedIds.some(id => expansionCompareCompanyIds.includes(id))
+        ? '確認済みの個社財務を表示しています。この組合せの期間・会計基準・事業範囲の比較条件は未確認です。欠損値や事業評価は補完していません。'
+        : 'この選択には比較用の財務データがないため、財務比較はできません。');
+    }
     if (allMissingDimensions.length) runtimeMessages.push(`全社未収録・比較対象外：${allMissingDimensions.map(id => uiData.dimensionLabels?.[id] || id).join('、')}`);
     runtimeQuality.replaceChildren();
     runtimeMessages.forEach(message => runtimeQuality.append(text('p', message)));
@@ -454,7 +460,7 @@ async function initializeCompanyCompareEvidenceUi(): Promise<boolean> {
       const name = text('span', '', 'compare-suggestion-name');
       appendCompanyName(name, company);
       button.append(name);
-      button.append(text('span', `${company.ticker} · ${localizeCompareLocation(company.country)} · ${company.primaryLayer}`, 'compare-suggestion-meta'));
+      button.append(text('span', `${company.ticker} · ${compareSelectionCountryLabel(company)} · ${company.primaryLayer}`, 'compare-suggestion-meta'));
       return button;
     },
     select: company => addCompany(company.id),

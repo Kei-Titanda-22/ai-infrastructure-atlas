@@ -1,3 +1,4 @@
+import expansionHistory from '../data/financial-history-v05-batch24.json';
 import baseFinancialHistory from '../data/financial-history.json';
 import equipmentFinancialHistory from '../data/financial-history-v04-batch2.json';
 import computeNetworkDcHistory from '../data/financial-history-v04-batch3.json';
@@ -63,7 +64,7 @@ import metricDefinitions from '../data/financial-metric-definitions-v04.json';
 
 const overrideById = new Map(cashFlowOverrides.map(item => [item.id, item]));
 
-export const financialHistory = [...baseFinancialHistory, ...equipmentFinancialHistory, ...computeNetworkDcHistory, ...networkStorageHistory, ...kioxiaHistory, ...tokyoElectronHistory, ...samsungMarvellCredoHistory, ...westernDigitalHistory, ...foundryAnalogHistory, ...opticalPowerHistory, ...osatSubstrateHistory, ...materialsHistory, ...powerInfrastructureHistory, ...powerHvacHistory, ...legrandHistory, ...schneiderSiemensEnergyHistory, ...osatMaterialsHistory, ...edaPowerSemisHistory, ...powerSemiconductorHistory, ...equipmentExpansionHistory, ...equipmentContinuationHistory, ...equipmentPackagingHistory, ...equipmentInspectionHistory, ...equipmentBondingHistory, ...interconnectDataCenterHistory, ...physicalAiHistory, ...industrialAutomationHistory, ...omronHistory, ...mitsubishiElectricHistory, ...secExpansionHistory, ...japanExpansionHistory, ...furukawaElectricHistory, ...mediatekSmicHistory, ...industrialMaterialsHistory, ...privateIndustrialHistory, ...cableBuildingHistory, ...substrateHistory, ...sixPeriodHistory, ...sixPeriodHistoryBatch02, ...sixPeriodHistoryBatch03, ...sixPeriodHistoryBatch04, ...sixPeriodHistoryBatch05, ...sixPeriodHistoryBatch06, ...sixPeriodHistoryBatch07, ...sixPeriodHistoryBatch08, ...sixPeriodHistoryBatch09, ...sixPeriodHistoryBatch10, ...sixPeriodHistoryBatch11, ...sixPeriodHistoryBatch12, ...sixPeriodHistoryBatch13, ...sixPeriodHistoryBatch14, ...sixPeriodHistoryBatch15, ...sixPeriodHistoryBatch16, ...sixPeriodHistoryBatch17, ...sixPeriodHistoryBatch18, ...sixPeriodHistoryBatch19, ...sixPeriodHistoryBatch20, ...sixPeriodHistoryBatch21, ...sixPeriodHistoryBatch22, ...financialResultsRefresh].map(record => {
+export const financialHistory = [...baseFinancialHistory, ...equipmentFinancialHistory, ...computeNetworkDcHistory, ...networkStorageHistory, ...kioxiaHistory, ...tokyoElectronHistory, ...samsungMarvellCredoHistory, ...westernDigitalHistory, ...foundryAnalogHistory, ...opticalPowerHistory, ...osatSubstrateHistory, ...materialsHistory, ...powerInfrastructureHistory, ...powerHvacHistory, ...legrandHistory, ...schneiderSiemensEnergyHistory, ...osatMaterialsHistory, ...edaPowerSemisHistory, ...powerSemiconductorHistory, ...equipmentExpansionHistory, ...equipmentContinuationHistory, ...equipmentPackagingHistory, ...equipmentInspectionHistory, ...equipmentBondingHistory, ...interconnectDataCenterHistory, ...physicalAiHistory, ...industrialAutomationHistory, ...omronHistory, ...mitsubishiElectricHistory, ...secExpansionHistory, ...japanExpansionHistory, ...furukawaElectricHistory, ...mediatekSmicHistory, ...industrialMaterialsHistory, ...privateIndustrialHistory, ...cableBuildingHistory, ...substrateHistory, ...sixPeriodHistory, ...sixPeriodHistoryBatch02, ...sixPeriodHistoryBatch03, ...sixPeriodHistoryBatch04, ...sixPeriodHistoryBatch05, ...sixPeriodHistoryBatch06, ...sixPeriodHistoryBatch07, ...sixPeriodHistoryBatch08, ...sixPeriodHistoryBatch09, ...sixPeriodHistoryBatch10, ...sixPeriodHistoryBatch11, ...sixPeriodHistoryBatch12, ...sixPeriodHistoryBatch13, ...sixPeriodHistoryBatch14, ...sixPeriodHistoryBatch15, ...sixPeriodHistoryBatch16, ...sixPeriodHistoryBatch17, ...sixPeriodHistoryBatch18, ...sixPeriodHistoryBatch19, ...sixPeriodHistoryBatch20, ...sixPeriodHistoryBatch21, ...sixPeriodHistoryBatch22, ...financialResultsRefresh, ...expansionHistory].map(record => {
   const override = overrideById.get(record.id);
   if (!override) return record;
   return {
@@ -103,7 +104,7 @@ export function financialCoverage() {
 }
 
 export function unitLabel(record: FinancialRecord) {
-  const currency: Record<string, string> = { USD: '米ドル', JPY: '円', TWD: '台湾ドル', KRW: '韓国ウォン', EUR: 'ユーロ', CNY: '人民元', HKD: '香港ドル' };
+  const currency: Record<string, string> = { USD: '米ドル', SEK: 'スウェーデンクローナ', CHF: 'スイスフラン', JPY: '円', TWD: '台湾ドル', KRW: '韓国ウォン', EUR: 'ユーロ', CNY: '人民元', HKD: '香港ドル' };
   const scale: Record<string, string> = { million: '百万', billion: '十億', trillion: '兆' };
   return `${currency[record.currency] ?? record.currency}・${scale[record.unit] ?? record.unit}`;
 }

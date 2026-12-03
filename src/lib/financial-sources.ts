@@ -1,3 +1,4 @@
+import expansionSources from '../data/document-sources-v05-batch24.json';
 import sources from '../data/sources.json';
 import v02Sources from '../data/sources-v02.json';
 import documentSources from '../data/document-sources.json';
@@ -59,6 +60,7 @@ import v05Batch22DocumentSources from '../data/document-sources-v05-batch22.json
 import financialResultsRefreshSources from '../data/document-sources-v05-batch23.json';
 
 export const financialSources = [
+  ...expansionSources,
   ...sources,
   ...v02Sources,
   ...documentSources,

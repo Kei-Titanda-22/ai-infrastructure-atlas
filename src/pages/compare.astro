@@ -16,6 +16,7 @@ import v02Sources from '../data/sources-v02.json';
 import documentSources from '../data/document-sources.json';
 import DisplayTerminologyHelper from '../components/DisplayTerminologyHelper.astro';
 import { companyDisplayNameParts } from '../lib/japanese-first-presentation.ts';
+import { evidenceCompareSupportedCompanyIds, evidenceCompareSelectableCompanyIds } from '../lib/company-compare-evidence-ui.ts';
 import '../styles/compare-v03.css';
 
 type PurposePreset = { id: string; name: string; perspective: string; companyIds: readonly string[] };
@@ -41,7 +42,9 @@ const validatePurposePresets = (value: unknown): readonly PurposePreset[] => {
   }));
 };
 
-const companies = (await getCollection('companies')).sort((a,b) => (a.data.japaneseName || a.data.name).localeCompare(b.data.japaneseName || b.data.name, 'ja'));
+// Financial-first registration does not imply complete Compare Evidence support.
+const compareCompanyIds = new Set<string>(evidenceCompareSelectableCompanyIds);
+const companies = (await getCollection('companies')).filter(company => compareCompanyIds.has(company.id)).sort((a,b) => (a.data.japaneseName || a.data.name).localeCompare(b.data.japaneseName || b.data.name, 'ja'));
 const companyById = new Map(companies.map(company => [company.id, company]));
 const purposePresets = validatePurposePresets(purposePresetDefinitions);
 const purposePresetViews = purposePresets.map(preset => ({
@@ -71,9 +74,9 @@ const compact = companies.map(c => ({
   products:c.data.products.map(product => productInfo(product).label),
   technologies:c.data.tags.map(tagLabel),
   facilities:(facilitiesByCompany.get(c.id) ?? []).map(site => `${site.city}（${site.region}）`),
-  metrics:Object.fromEntries(Object.entries(c.data.metrics).map(([key, metric]) => [key, { ...metric, display:formatMetricValue(metric), state:getMetricState(c.id,key,metric,key === 'roic' && verifiedRoic.has(c.id)) }])),
-  scores:c.data.scores ?? null,
-  kpis:kpisByCompany.get(c.id) ?? [],
+  metrics:evidenceCompareSupportedCompanyIds.includes(c.id) ? Object.fromEntries(Object.entries(c.data.metrics).map(([key, metric]) => [key, { ...metric, display:formatMetricValue(metric), state:getMetricState(c.id,key,metric,key === 'roic' && verifiedRoic.has(c.id)) }])) : undefined,
+  scores:evidenceCompareSupportedCompanyIds.includes(c.id) ? c.data.scores ?? null : undefined,
+  kpis:evidenceCompareSupportedCompanyIds.includes(c.id) ? kpisByCompany.get(c.id) ?? [] : undefined,
   searchText:buildSearchText([c.id,c.data.name,c.data.japaneseName,c.data.reading,c.data.ticker,c.data.country,layerLabel(c.data.primaryLayer),...c.data.products.map(product => productInfo(product).label),...c.data.tags.map(tagLabel)])
 }));
 const definitions = Object.fromEntries(sectorKpiDefinitions.map(d => [d.id, d]));
@@ -115,7 +118,7 @@ const evidenceFragmentUrl = withBase('evidence-fragments/company-compare-evidenc
     <div class="shell">
       <span class="eyebrow">企業横断比較</span>
       <h1>企業比較</h1>
-      <p class="lead" id="compare-page-lead">100社から最大5社を選び、事業・技術・拠点・財務・業種固有KPIを横並びで確認します。財務指標は比較条件を自動判定し、期間や定義が揃わない場合は理由を表示します。</p>
+      <p class="lead" id="compare-page-lead">旧100社から2～5社を選ぶ比較です。保存済みURLの企業と順序を維持します。追加企業の財務と根拠は、200社対応の根拠付き比較で確認できます。</p>
     </div>
   </header>
 
@@ -125,7 +128,8 @@ const evidenceFragmentUrl = withBase('evidence-fragments/company-compare-evidenc
         <div>
           <span class="eyebrow">目的別比較</span>
           <h2 id="compare-builder-title">比較テーマを選ぶ</h2>
-          <p class="meta" id="compare-builder-meta">3〜5社を推奨。2社でも比較できます。同じ企業の重複追加はできません。</p>
+          <p class="meta" id="compare-builder-meta">旧100社から2～5社を選択できます。同じ企業の重複追加はできません。</p>
+          <p class="meta" id="compare-evidence-entry-note"><a id="compare-evidence-entry" href={withBase('compare/?view=evidence')}>200社の根拠付き比較へ</a>：追加企業の財務はこちらで確認できます。上限は4社です。5社指定時は先頭4社を使用し、超過理由を表示します。</p>
         </div>
         <button class="text-button" id="copy-compare-url" type="button">比較URLをコピー</button>
       </div>
@@ -212,19 +216,22 @@ const evidenceFragmentUrl = withBase('evidence-fragments/company-compare-evidenc
     </details>
     </div>
 
-    <script id="compare-data" type="application/json" set:html={JSON.stringify({ companies: compact, definitions, commonDefinitions, sourceMap, defaults })}></script>
+    <script id="compare-data" type="application/json" set:html={JSON.stringify({ companies: compact, definitions, commonDefinitions, sourceMap, defaults, legacyCompanyIds: evidenceCompareSupportedCompanyIds })}></script>
   </div>
 
   <script>
     import { searchTokens } from '../lib/search-normalization';
     import { createSearchComboboxController } from '../scripts/search-combobox-controller';
+    import { legacyCompareCompanies, legacyCompareMaxCompanies, evidenceCompareEntrySearch, resolveCompareEntry } from '../lib/company-compare-entry';
 
     const root = document.querySelector('#compare-app');
     const dataNode = document.querySelector('#compare-data');
-    const evidenceMode = new URLSearchParams(location.search).get('view') === 'evidence';
+    const payload = JSON.parse(dataNode?.textContent || '{}');
+    const entry = resolveCompareEntry(location.search, payload.legacyCompanyIds || [], (payload.companies || []).map(company => company.id));
+    const evidenceMode = entry.mode === 'evidence';
     if (root && dataNode && !evidenceMode) {
-      const payload = JSON.parse(dataNode.textContent || '{}');
-      const companies = payload.companies || [];
+      root.dataset.compareMode = 'legacy';
+      const companies = legacyCompareCompanies(payload.companies || [], payload.legacyCompanyIds || []);
       const definitions = payload.definitions || {};
       const commonDefinitions = payload.commonDefinitions || {};
       const sourceMap = payload.sourceMap || {};
@@ -245,8 +252,8 @@ const evidenceFragmentUrl = withBase('evidence-fragments/company-compare-evidenc
       const missingSummary = root.querySelector('#compare-missing-summary');
       const missingMetrics = root.querySelector('#compare-missing-metrics');
       const params = new URLSearchParams(location.search);
-      const requested = (params.get('ids') || '').split(',').filter(id => byId.has(id)).slice(0,5);
-      let selectedIds = params.has('ids') ? requested : defaults.filter(id => byId.has(id)).slice(0,5);
+      const requested = (params.get('ids') || '').split(',').filter(id => byId.has(id)).slice(0,legacyCompareMaxCompanies);
+      let selectedIds = params.has('ids') ? requested : defaults.filter(id => byId.has(id)).slice(0,legacyCompareMaxCompanies);
       const normalize = value => String(value || '').trim().toLowerCase().normalize('NFKC');
       const periodKind = metric => {
         const text = normalize(metric?.period);
@@ -381,6 +388,8 @@ const evidenceFragmentUrl = withBase('evidence-fragments/company-compare-evidenc
         const next=new URLSearchParams(location.search);
         next.set('ids',selectedIds.join(','));
         history.replaceState(null,'',`${location.pathname}${next.toString()?`?${next}`:''}`);
+        const evidenceEntry = root.querySelector<HTMLAnchorElement>('#compare-evidence-entry');
+        if (evidenceEntry) evidenceEntry.href = `${location.pathname}${evidenceCompareEntrySearch(next.toString())}${location.hash}`;
       };
       const renderSelected = () => {
         clear(selectedRoot);
@@ -395,7 +404,7 @@ const evidenceFragmentUrl = withBase('evidence-fragments/company-compare-evidenc
           const remove=document.createElement('button'); remove.type='button'; remove.className='text-button compare-remove'; remove.textContent='外す'; remove.dataset.removeId=company.id; row.append(remove);
           selectedRoot.append(row);
         });
-        selectionStatus.textContent=`${picked.length}/5社を選択中${picked.length<3 ? ' — 3〜5社での比較を推奨' : ''}`;
+        selectionStatus.textContent=`${picked.length}/${legacyCompareMaxCompanies}社を選択中${picked.length<2 ? ' — 2社以上を選択してください' : ''}`;
         clearButton.textContent='すべて解除';
         clearButton.hidden=picked.length<2;
         clearButton.disabled=picked.length<2;
@@ -406,11 +415,11 @@ const evidenceFragmentUrl = withBase('evidence-fragments/company-compare-evidenc
         return companies.filter(company => !selectedIds.includes(company.id) && tokens.every(token => company.searchText.includes(token))).slice(0,10);
       };
       const addCompany = id => {
-        if(!byId.has(id) || selectedIds.includes(id) || selectedIds.length>=5) return;
+        if(!byId.has(id) || selectedIds.includes(id) || selectedIds.length>=legacyCompareMaxCompanies) return;
         selectedIds.push(id); searchInput.value=''; searchCombobox.close(); render(); searchInput.focus();
       };
       const removeCompany = id => { selectedIds=selectedIds.filter(item=>item!==id); render(); };
-      const applyTemplate = ids => { selectedIds=ids.filter(id=>byId.has(id)).slice(0,5); render(); };
+      const applyTemplate = ids => { selectedIds=ids.filter(id=>byId.has(id)).slice(0,legacyCompareMaxCompanies); render(); };
       const renderQualitySummary = states => {
         root.querySelector('#summary-companies').textContent=`${selectedIds.length}社`;
         root.querySelector('#summary-ok').textContent=String(states.filter(state=>state.code==='ok').length);
@@ -527,12 +536,18 @@ const evidenceFragmentUrl = withBase('evidence-fragments/company-compare-evidenc
       fetchEvidenceCompareFragment,
       mountEvidenceCompareFragment,
     } from '../lib/company-compare-evidence-bootstrap';
+    import { resolveCompareEntry } from '../lib/company-compare-entry';
 
     const mountEvidenceCompare = async () => {
       const app = document.querySelector<HTMLElement>('#compare-app');
       const mount = document.querySelector<HTMLElement>('#company-compare-evidence-mount');
       const legacy = document.querySelector<HTMLElement>('#legacy-compare-view');
       if (!app || !mount || !legacy) return;
+      const pageData = JSON.parse(document.querySelector('#compare-data')?.textContent || '{}');
+      const entry = resolveCompareEntry(location.search, pageData.legacyCompanyIds || [], (pageData.companies || []).map(company => company.id));
+      if (entry.mode === 'evidence' && !evidenceCompareViewRequested(location.search)) {
+        history.replaceState(null, '', `${location.pathname}${entry.search}${location.hash}`);
+      }
 
       await mountEvidenceCompareFragment({
         enabled: evidenceCompareViewRequested(location.search),
@@ -541,6 +556,8 @@ const evidenceFragmentUrl = withBase('evidence-fragments/company-compare-evidenc
           app.dataset.compareMode = 'evidence-loading';
           app.dataset.evidencePayloadRequested = 'true';
           legacy.hidden = true;
+          const entryNote = document.querySelector<HTMLElement>('#compare-evidence-entry-note');
+          if (entryNote) entryNote.hidden = true;
           mount.setAttribute('aria-busy', 'true');
           mount.setAttribute('role', 'status');
           mount.textContent = '根拠付き比較を読み込んでいます。';

@@ -3,12 +3,16 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 import { getCollection } from 'astro:content';
 import { withBase } from '../lib/paths';
 import { buildPagefindCompanyAliasMap } from '../lib/pagefind-search-adapter';
+import { expansionCompareCompanyIds } from '../lib/company-compare-expansion';
 const pagefindPath = withBase('pagefind/pagefind.js');
 const basePath = withBase('');
 const companyAliases = buildPagefindCompanyAliasMap((await getCollection('companies')).map(company => ({
   href: withBase(`companies/${company.id}/`),
   values: [company.data.name, company.data.japaneseName, company.data.reading, company.data.ticker, company.id],
 })));
+const exactAliasQueries = Object.fromEntries((await getCollection('companies'))
+  .filter(company => expansionCompareCompanyIds.includes(company.id))
+  .map(company => [withBase(`companies/${company.id}/`), company.data.name]));
 ---
 <BaseLayout title="全文検索" pageClass="global-visual-pilot global-visual-search">
   <header class="page-head">
@@ -18,7 +22,7 @@ const companyAliases = buildPagefindCompanyAliasMap((await getCollection('compan
       <p class="lead">企業ページ、決算データ、製品・技術、バリューチェーン、主要拠点、財務指標、競争優位、リスクなど、Atlas内の情報を横断して検索します。</p>
     </div>
   </header>
-  <div class="shell section" id="search-app" data-pagefind-path={pagefindPath} data-base-path={basePath} data-company-aliases={JSON.stringify(companyAliases)}>
+  <div class="shell section" id="search-app" data-pagefind-path={pagefindPath} data-base-path={basePath} data-company-aliases={JSON.stringify(companyAliases)} data-company-alias-queries={JSON.stringify(exactAliasQueries)}>
     <form class="search-box" id="full-search-form" action={withBase('search/')} method="get">
       <input id="full-search-input" class="control" type="search" name="q" placeholder="企業名・技術・製品・工程・地域・財務指標・リスクなどを検索" aria-label="全文検索" />
       <button class="primary-button" type="submit">検索</button>
@@ -38,6 +42,7 @@ const companyAliases = buildPagefindCompanyAliasMap((await getCollection('compan
       const pagefindPath = root.dataset.pagefindPath;
       const basePath = root.dataset.basePath || '/';
       const aliases = JSON.parse(root.dataset.companyAliases || '{}');
+      const exactAliasQueries = JSON.parse(root.dataset.companyAliasQueries || '{}');
       let composing = false;
       let pagefind;
       const load = async () => {
@@ -46,7 +51,7 @@ const companyAliases = buildPagefindCompanyAliasMap((await getCollection('compan
         pagefind = await import(pagefindPath);
         return pagefind;
       };
-      const adapter = createPagefindSearchAdapter({ search: async query => (await load()).search(query), aliases });
+      const adapter = createPagefindSearchAdapter({ search: async query => (await load()).search(query), aliases, exactAliasQueries });
       const render = (items) => {
         if (!results) return;
         results.replaceChildren();

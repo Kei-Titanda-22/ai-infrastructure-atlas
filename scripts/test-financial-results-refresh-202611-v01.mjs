@@ -9,7 +9,7 @@ const batch=await read('src/data/financial-history-v05-batch23.json');
 const sources=await read('src/data/document-sources-v05-batch23.json');
 const policies=await read('src/data/document-source-policies-v05-batch23.json');
 const audit=await read('src/data/financial-results-refresh-202611-v01.json');
-const loader=await loadFinancialModule();
+const loader=await loadFinancialModule(audit.companies.map(row=>row.companyId));
 // Adopted primary-table values, independently reviewable without generated HTML.
 const adopted = [
   [

@@ -932,7 +932,7 @@ def render_count_table(title: str, counts: dict[str, int], descriptions: dict[st
 def render_markdown(report: dict[str, Any]) -> str:
     summary = report["summary"]
     lines = [
-        "# 100社財務品質監査",
+        f"# {report['summary']['companies']}社財務品質監査",
         "",
         f"データ基準日: **{report['dataAsOf']}**",
         "",

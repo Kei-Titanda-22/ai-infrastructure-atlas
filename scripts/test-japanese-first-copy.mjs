@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { restoreLegacyCompareShell } from './lib/company-compare-expansion-contract.mjs';
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
 import {
@@ -902,7 +903,7 @@ const financialHistorySixPeriodCoverageV07 = fixture.financialHistorySixPeriodCo
 assert.ok(financialHistorySixPeriodCoverageV07 && typeof financialHistorySixPeriodCoverageV07 === 'object', 'financial-history v07 freeze contract is present');
 const financialHistorySixPeriodCoverageV08 = fixture.financialHistorySixPeriodCoverageV08;
 assert.ok(financialHistorySixPeriodCoverageV08 && typeof financialHistorySixPeriodCoverageV08 === 'object', 'financial-history v08 freeze contract is present');
-assert.equal(freezes.length, 31, 'fixture preserves all predecessors and adds the dated maintenance successor');
+assert.equal(freezes.length, 32, 'fixture preserves all predecessors and adds the exact Atlas freshness successor');
 assert.equal(githubPagesBaseDeterminism.version, 'github-pages-base-determinism-v01', 'GitHub Pages base determinism audit records its explicit version');
 assert.equal(githubPagesBaseDeterminism.predecessorVersion, corningAppliedFreeze.version, 'GitHub Pages base determinism audit records its immediate predecessor');
 const githubPagesBaseFreeze = freezes.find(freeze => freeze.version === githubPagesBaseDeterminism.version);
@@ -1135,7 +1136,7 @@ for (const path of expectedArtifactPaths.filter(path => !terminologyChangedPaths
 assert.equal(shaMapDigest(terminologyFreeze), terminologyFreeze.metadata.shaMapDigest, 'the terminology SHA map digest is reproducible');
 const financialHistoryFreezeV10 = freezes.find(freeze => freeze.version === 'financial-history-six-period-coverage-v10');
 assert.ok(financialHistoryFreezeV10, 'the tenth financial-history successor freeze is present');
-assert.equal(activeFreeze.version, 'financial-results-refresh-202611-v01', 'the reviewed maintenance freeze is active');
+assert.equal(activeFreeze.version, 'atlas-company-expansion-v01', 'the reviewed partial-registration successor freeze is active');
 assert.equal(financialHistoryFreezeV10.previousVersion, terminologyFreeze.version, 'v10 directly succeeds the Japanese-first terminology freeze');
 assert.equal(financialHistoryFreezeV10.metadata.baseMain, 'ad13e2a85e91c9ecd5850495f7427f04c646658a', 'v10 records the audited Japanese-first main');
 assert.equal(financialHistoryFreezeV10.metadata.shaMismatchFallbackAllowed, false, 'v10 rejects SHA fallback');
@@ -1345,6 +1346,15 @@ assert.equal(resultsRefreshFreeze.metadata.expectedUnchangedArtifactCount, 25, '
 assert.equal(resultsRefreshFreeze.sha256ByPath['index.html'], financialHistoryFreezeV19.sha256ByPath['index.html']);
 assert.equal(resultsRefreshFreeze.metadata.nonFinancialShaMapDigest, financialHistoryFreezeV19.metadata.nonFinancialShaMapDigest);
 assert.equal(shaMapDigest(resultsRefreshFreeze), resultsRefreshFreeze.metadata.shaMapDigest);
+const expansionFreeze = freezes.find(freeze => freeze.version === 'atlas-company-expansion-v01');
+assert.equal(expansionFreeze.previousVersion, resultsRefreshFreeze.version);
+assert.deepEqual(expectedArtifactPaths.filter(path => expansionFreeze.sha256ByPath[path] !== resultsRefreshFreeze.sha256ByPath[path]), ['fujikura/index.html', 'tsmc/index.html']);
+assert.equal(expansionFreeze.metadata.expectedChangedArtifactCount, 2);
+assert.equal(expansionFreeze.metadata.expectedUnchangedArtifactCount, 99, 'unchanged 99 includes shell');
+assert.equal(expansionFreeze.sha256ByPath['index.html'], resultsRefreshFreeze.sha256ByPath['index.html']);
+assert.equal(shaMapDigest(expansionFreeze), expansionFreeze.metadata.shaMapDigest);
+const expansionFreshness = fixture.atlasExpansionFreshnessTransition;
+assert.deepEqual(expansionFreshness.fragments.map(fragment => fragment.path), ['fujikura/index.html', 'tsmc/index.html']);
 const shellTransitionV17 = fixture.financialV17ShellTransition;
 assert.equal(shellTransitionV17?.setId, 'first-batch-stage-2', 'the shell exception belongs only to the reviewed comparison set');
 assert.deepEqual(
@@ -1355,6 +1365,19 @@ assert.deepEqual(
 const shellFragment = (fragment, version) => `<${fragment.element} ${fragment.setAttribute}="${shellTransitionV17.setId}" hidden>${fragment[version]}</${fragment.element}>`;
 const sha256Text = value => createHash('sha256').update(value).digest('hex');
 const occurrenceCount = (text, fragment) => text.split(fragment).length - 1;
+const restoreExpansionFreshnessToRefresh = (path, html) => {
+  const fragment = expansionFreshness.fragments.find(fragment => fragment.path === path);
+  let restored = html;
+  if (fragment) {
+    assert.equal(fragment.reviewDeadline, '2026-11-29');
+    assert.equal(fragment.expectedOccurrences, 1);
+    assert.equal(occurrenceCount(html, fragment.afterHtml), 1, `${path}: exact overdue span and deadline occurs once`);
+    assert.equal(occurrenceCount(html, fragment.beforeHtml), 0, `${path}: previous same-deadline span is absent`);
+    restored = html.replace(fragment.afterHtml, fragment.beforeHtml);
+  }
+  assert.equal(sha256Text(restored), resultsRefreshFreeze.sha256ByPath[path], `${path}: exact freshness-only restoration reproduces the preceding complete asset SHA`);
+  return restored;
+};
 const restoreV17ShellToV16 = html => {
   let restored = html;
   for (const fragment of shellTransitionV17.fragments) {
@@ -1370,9 +1393,24 @@ let shellLimitedDiffEvidence = null;
 if (process.argv.includes('--dist')) {
   const artifactRoot = new URL('../dist/evidence-fragments/company-compare-evidence-v01/', import.meta.url);
   const financialTemplateRe = /<template\b[^>]*data-company-slot="(?:expanded-)?financial"[\s\S]*?<\/template>/g;
-  const shellHtml = readFileSync(new URL('index.html', artifactRoot), 'utf8');
+  const shellHtml = restoreLegacyCompareShell(readFileSync(new URL('index.html', artifactRoot), 'utf8'));
   assert.equal(sha256Text(shellHtml), financialHistoryFreezeV17.sha256ByPath['index.html'], 'v17 shell still matches the active exact SHA freeze');
   const restoredShell = restoreV17ShellToV16(shellHtml);
+  const firstFreshness = expansionFreshness.fragments[0];
+  const freshHtml = readFileSync(new URL(firstFreshness.path, artifactRoot), 'utf8');
+  const invalidFreshness = [
+    freshHtml.replace(firstFreshness.afterHtml, ''),
+    freshHtml.replace(firstFreshness.afterHtml, firstFreshness.afterHtml + firstFreshness.afterHtml),
+    freshHtml.replace(firstFreshness.afterHtml, firstFreshness.afterHtml.replace('2026-11-29', '2026-11-30')),
+    freshHtml.replace('data-astro-cid-agvdrwqe', 'data-astro-cid-unexpected'),
+    freshHtml.replace(/href="([^"]+)"/, (_, url) => `href="${url}#unexpected"`),
+    freshHtml.replace('一次資料', '一次資料変更'),
+    freshHtml + ' ',
+  ];
+  for (const html of invalidFreshness) {
+    assert.notEqual(html, freshHtml, 'the negative fixture actually mutates an observed byte sequence');
+    assert.throws(() => restoreExpansionFreshnessToRefresh(firstFreshness.path, html), /exact overdue|freshness-only restoration|same-deadline/);
+  }
   for (const fragment of shellTransitionV17.fragments) {
     const current = shellFragment(fragment, 'afterInnerHtml');
     assert.throws(() => restoreV17ShellToV16(shellHtml.replace(current, '')), /allowed HTML occurs exactly once/, 'a missing allowed fragment fails');
@@ -1385,7 +1423,10 @@ if (process.argv.includes('--dist')) {
   assert.ok(shellHtml.includes('data-detail="summary"'), 'the reviewed shell has an attribute to protect');
   assert.throws(() => restoreV17ShellToV16(shellHtml.replace('data-detail="summary"', 'data-detail="expanded"')), /reproduces the v16 shell SHA/, 'an unrelated attribute change fails');
   const nonFinancialShaByPath = Object.fromEntries(expectedArtifactPaths.map(path => {
-    const html = readFileSync(new URL(path, artifactRoot), 'utf8');
+    const fileHtml = readFileSync(new URL(path, artifactRoot), 'utf8');
+    const rawHtml = path === 'index.html' ? restoreLegacyCompareShell(fileHtml) : fileHtml;
+    assert.equal(sha256Text(rawHtml), activeFreeze.sha256ByPath[path], `${path}: active raw SHA is checked before the independent historical restoration`);
+    const html = restoreExpansionFreshnessToRefresh(path, rawHtml);
     const financialTemplates = [...html.matchAll(financialTemplateRe)];
     assert.equal(financialTemplates.length, path === 'index.html' ? 0 : 2, `${path}: only the primary and expanded Financial templates are omitted`);
     if (path !== 'index.html') {
@@ -1463,7 +1504,7 @@ for (const [version, expectedDigest] of Object.entries(historicalArtifactFreezeD
 }
 
 const shaBlocks = [...fixtureSource.matchAll(/"sha256ByPath"\s*:\s*\{([\s\S]*?)\n\s{4}\}/g)];
-assert.equal(shaBlocks.length, 31, 'fixture source preserves all predecessor SHA maps and the maintenance successor');
+assert.equal(shaBlocks.length, 32, 'fixture source preserves all predecessor SHA maps and the exact expansion successor');
 for (const [index, block] of shaBlocks.entries()) {
   const rawPaths = [...block[1].matchAll(/^\s*"([^"]+)"\s*:/gm)].map(match => match[1]);
   assert.equal(rawPaths.length, 101, `freeze ${index}: raw JSON contains 101 paths`);

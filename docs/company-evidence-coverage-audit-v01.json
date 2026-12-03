@@ -1,8 +1,114 @@
 {
   "schemaVersion": "0.1",
-  "generatedAt": "2026-11-23T00:00:00Z",
-  "dataAsOf": "2026-11-23",
-  "inputDigest": "sha256:0925552a8922d884ae2435c19e844ab784ff280a1ca48f7446996a3c882aabfb",
+  "generatedAt": "2026-12-03T00:00:00Z",
+  "dataAsOf": "2026-12-03",
+  "inputDigest": "sha256:9fe1c74ec67b172fc2ddb7cd628d14df08dc566e7ccd01986540fc1c7d841f07",
+  "registryScope": {
+    "kind": "retained-100-company-evidence-regression",
+    "excludedFinancialFirstCompanyIds": [
+      "aaon",
+      "acm-research",
+      "adeka",
+      "advanced-energy",
+      "aehr-test",
+      "air-products",
+      "aixtron",
+      "alibaba",
+      "alphabet",
+      "amazon",
+      "american-tower",
+      "applied-optoelectronics",
+      "asustek",
+      "at-and-s",
+      "atlas-copco",
+      "bel-fuse",
+      "belden",
+      "camtek",
+      "celestica",
+      "chipbond",
+      "chipmos",
+      "cognex",
+      "cohu",
+      "comet",
+      "comfort-systems-usa",
+      "compal",
+      "dai-nippon-printing",
+      "daikin",
+      "dell-technologies",
+      "delta-electronics",
+      "denka",
+      "emcor",
+      "emerson",
+      "ericsson",
+      "fabrinet",
+      "ferrotec",
+      "flex",
+      "formfactor",
+      "fujifilm",
+      "gigabyte",
+      "hamamatsu-photonics",
+      "hewlett-packard-enterprise",
+      "hirose-electric",
+      "hitachi",
+      "hon-hai",
+      "honeywell",
+      "horiba",
+      "hoya",
+      "hp-inc",
+      "hubbell",
+      "ibm",
+      "ichor",
+      "inficon",
+      "inventec",
+      "ipg-photonics",
+      "iron-mountain",
+      "jabil",
+      "japan-aviation-electronics",
+      "kanto-denka-kogyo",
+      "kyec",
+      "lenovo",
+      "lite-on",
+      "meta-platforms",
+      "microsoft",
+      "mitsubishi-chemical-group",
+      "mitsui-chemicals",
+      "mks-instruments",
+      "modine",
+      "nidec",
+      "nitto-denko",
+      "nlight",
+      "nokia",
+      "nova",
+      "novanta",
+      "onto-innovation",
+      "oracle",
+      "pegatron",
+      "powell-industries",
+      "powertech-technology",
+      "quanta-computer",
+      "rockwell-automation",
+      "sanmina",
+      "sanyo-denki",
+      "siemens",
+      "stella-chemifa",
+      "sumitomo-bakelite",
+      "sumitomo-chemical",
+      "super-micro-computer",
+      "tencent",
+      "teradyne",
+      "tokyo-ohka-kogyo",
+      "toppan",
+      "toyo-gosei",
+      "ttm-technologies",
+      "ultra-clean",
+      "ushio",
+      "vat-group",
+      "veeco",
+      "wesco",
+      "wiwynn"
+    ],
+    "successorContract": "src/data/atlas-expansion-v01.json"
+  },
   "companyCount": 100,
   "categoryCount": 11,
   "pairCount": 1100,
@@ -27,7 +133,7 @@
     "priorityRule": "Coverage deficit is primary; existing AI importance signals, broad-source leverage, and migration ease only break ties. Top one-fifth of non-C companies is A; mature Pilot baseline is C; the remainder is B.",
     "priorityIsCompanyEvaluation": false,
     "coverageQualityFloor": false,
-    "inputFileCount": 276
+    "inputFileCount": 279
   },
   "summary": {
     "coverage": {
@@ -93,8 +199,8 @@
       }
     },
     "sourceQuality": {
-      "registryRecordCount": 803,
-      "uniqueSourceCount": 801,
+      "registryRecordCount": 1213,
+      "uniqueSourceCount": 1211,
       "duplicateSourceIdCount": 2,
       "duplicateSourceIds": [
         "earnings-arista-2026-08-04-q2-2026",
@@ -102,8 +208,88 @@
       ],
       "conflictingDuplicateSourceIdCount": 0,
       "conflictingDuplicateSourceIds": [],
-      "duplicateUrlCount": 23,
+      "duplicateUrlCount": 33,
       "duplicateUrls": [
+        {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2308&year=115",
+          "sourceIds": [
+            "delta-electronics-expansion-v01-2026-q1-official-mops-consolidated-v38",
+            "delta-electronics-expansion-v01-2026-q2-official-mops-consolidated-v38",
+            "delta-electronics-expansion-v01-2026-q3-official-mops-consolidated-v32"
+          ]
+        },
+        {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2317&year=115",
+          "sourceIds": [
+            "hon-hai-expansion-v01-2026-q1-official-mops-consolidated-v38",
+            "hon-hai-expansion-v01-2026-q2-official-mops-consolidated-v38",
+            "hon-hai-expansion-v01-2026-q3-official-mops-consolidated-v28"
+          ]
+        },
+        {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2356&year=115",
+          "sourceIds": [
+            "inventec-expansion-v01-2026-q1-official-mops-consolidated-v38",
+            "inventec-expansion-v01-2026-q2-official-mops-consolidated-v38",
+            "inventec-expansion-v01-2026-q3-official-mops-consolidated-v28"
+          ]
+        },
+        {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2357&year=115",
+          "sourceIds": [
+            "asustek-expansion-v01-2026-q1-official-mops-consolidated-v38",
+            "asustek-expansion-v01-2026-q2-official-mops-consolidated-v38",
+            "asustek-expansion-v01-2026-q3-official-mops-consolidated-v28"
+          ]
+        },
+        {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2376&year=115",
+          "sourceIds": [
+            "gigabyte-expansion-v01-2026-q1-official-mops-consolidated-v38",
+            "gigabyte-expansion-v01-2026-q2-official-mops-consolidated-v38",
+            "gigabyte-expansion-v01-2026-q3-official-mops-consolidated-v28"
+          ]
+        },
+        {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2382&year=115",
+          "sourceIds": [
+            "quanta-computer-expansion-v01-2026-q1-official-mops-consolidated-v38",
+            "quanta-computer-expansion-v01-2026-q2-official-mops-consolidated-v38",
+            "quanta-computer-expansion-v01-2026-q3-official-mops-consolidated-v28"
+          ]
+        },
+        {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=6239&year=115",
+          "sourceIds": [
+            "powertech-technology-expansion-v01-2026-q1-official-mops-consolidated-v38",
+            "powertech-technology-expansion-v01-2026-q2-official-mops-chinese-v60",
+            "powertech-technology-expansion-v01-2026-q3-official-mops-consolidated-v31"
+          ]
+        },
+        {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=6669&year=114",
+          "sourceIds": [
+            "wiwynn-expansion-v01-2025-annual-official-mops-consolidated-v24",
+            "wiwynn-expansion-v01-2025-q3-official-mops-consolidated-v24"
+          ]
+        },
+        {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=6669&year=115",
+          "sourceIds": [
+            "wiwynn-expansion-v01-2026-q1-official-mops-consolidated-v24",
+            "wiwynn-expansion-v01-2026-q2-official-mops-consolidated-v24",
+            "wiwynn-expansion-v01-2026-q3-official-mops-chinese-v31",
+            "wiwynn-expansion-v01-2026-q3-official-mops-consolidated-v24"
+          ]
+        },
+        {
+          "url": "https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=8150&year=115",
+          "sourceIds": [
+            "chipmos-expansion-v01-2026-q1-official-mops-consolidated-v38",
+            "chipmos-expansion-v01-2026-q2-official-mops-consolidated-v38",
+            "chipmos-expansion-v01-2026-q3-official-mops-consolidated-v32"
+          ]
+        },
         {
           "url": "https://hdjp-corporateweb-files.screen.co.jp/1017/7865/4129/FY2026Q4_Fr_E.pdf",
           "sourceIds": [
@@ -267,8 +453,8 @@
           ]
         }
       ],
-      "publishedAtNullUniqueSources": 280,
-      "staleIshUniqueSources": 7,
+      "publishedAtNullUniqueSources": 411,
+      "staleIshUniqueSources": 8,
       "staleIshThresholdDays": 730,
       "companySourceIdReferences": 121,
       "companySourceIdResolved": 121,

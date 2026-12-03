@@ -1,4 +1,6 @@
 import assert from 'node:assert/strict';
+import './test-company-compare-expansion-v01.mjs';
+import { restoreLegacyCompareShell, restoreLegacyDiagnosticCompare } from './lib/company-compare-expansion-contract.mjs';
 import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import {
@@ -1475,7 +1477,7 @@ assert.throws(
   'unresolved Shared Source must fail',
 );
 
-assert.match(comparePage, /!evidenceMode/, 'legacy script must be gated only for the opt-in route');
+assert.match(comparePage, /!evidenceMode/, 'legacy script excludes explicit Evidence and expanded-company URLs');
 assert.match(comparePage, /<BaseLayout title="企業比較">/, 'Compare retains the pre-Pilot non-indexable contract');
 assert.doesNotMatch(comparePage, /<BaseLayout title="企業比較" indexable>/, 'Compare must not become a Pagefind result');
 assert.match(comparePage, /id="compare-company-search"[^>]*placeholder="企業名で検索"[^>]*aria-label="企業名で検索"/, 'Company Compare search uses one concise company-name label for visual and assistive presentation');
@@ -1731,7 +1733,7 @@ assert.match(styles, /@media \(max-width: 600px\)[\s\S]*?\.evidence-company-cont
 assert.match(styles, /@media \(max-width: 600px\)[\s\S]*?\.evidence-matrix tbody > tr \{[\s\S]*?position: relative/, 'each mobile section establishes a bounded sticky containing block');
 
 if (process.argv.includes('--dist')) {
-  const compareHtml = await readFile(new URL('../dist/compare/index.html', import.meta.url), 'utf8');
+  const compareHtml = restoreLegacyDiagnosticCompare(await readFile(new URL('../dist/compare/index.html', import.meta.url), 'utf8'));
   const financialsHtml = await readFile(new URL('../dist/financials/index.html', import.meta.url), 'utf8');
   const currentFinancialModule = await (await import('./generate-financial-results-refresh-202611-v01.mjs')).loadFinancialModule();
   const currentFinancialHistory = currentFinancialModule.financialHistory;
@@ -1762,7 +1764,7 @@ if (process.argv.includes('--dist')) {
       assert.ok(section.includes(`href="${source.url}"`), `${companyId}: table links the primary document ${source.id}`);
     }
   }
-  const shellHtml = await readFile(new URL('../dist/evidence-fragments/company-compare-evidence-v01/index.html', import.meta.url), 'utf8');
+  const shellHtml = restoreLegacyCompareShell(await readFile(new URL('../dist/evidence-fragments/company-compare-evidence-v01/index.html', import.meta.url), 'utf8'));
   const builtAssetNames = await readdir(new URL('../dist/_astro/', import.meta.url));
   const controllerAssetName = builtAssetNames.find(name => /^company-compare-evidence-ui\..+\.js$/.test(name));
   assert.ok(controllerAssetName, 'built Company Compare controller asset is present');
@@ -1826,6 +1828,11 @@ if (process.argv.includes('--dist')) {
   assert.equal(foundationFreeze.metadata?.pathBase, `dist/${artifactRoot}`, 'PR #173 Japanese-first foundation freeze retains its path base');
   assert.equal(activeFreeze.metadata?.pathBase, `dist/${artifactRoot}`, `${activeVersion}: active Japanese-first artifact freeze records its path base`);
   const expectedArtifactSha256ByPath = activeFreeze.sha256ByPath;
+  assert.equal(activeVersion, 'atlas-company-expansion-v01', 'partial registration has its own exact successor, without rewriting old freezes');
+  const previousExpansionFreeze = artifactFreezes.find(freeze => freeze.version === activeFreeze.previousVersion);
+  assert.equal(previousExpansionFreeze.version, 'financial-results-refresh-202611-v01');
+  assert.deepEqual(Object.keys(expectedArtifactSha256ByPath).filter(path => expectedArtifactSha256ByPath[path] !== previousExpansionFreeze.sha256ByPath[path]), ['fujikura/index.html', 'tsmc/index.html'], 'only the two measured deadline-derived freshness fragments change');
+  assert.equal(expectedArtifactSha256ByPath['index.html'], previousExpansionFreeze.sha256ByPath['index.html'], 'Compare shell remains byte-exact');
   assert.ok(expectedArtifactSha256ByPath && typeof expectedArtifactSha256ByPath === 'object' && !Array.isArray(expectedArtifactSha256ByPath), `${activeVersion}: exact artifact SHA-256 map is present`);
   const expectedArtifactPaths = Object.keys(expectedArtifactSha256ByPath);
   const actualArtifactPaths = Object.keys(actualArtifactHtmlByPath).sort();
@@ -1969,10 +1976,35 @@ if (process.argv.includes('--dist')) {
   assert.ok(financialPayload, 'Compare retains the isolated financial JSON payload');
   assert.equal(994_090-862_566,131_524,'historical 82-record financial payload increment retained');
   assert.equal(Buffer.byteLength(financialPayload), 995728, 'metadata correction payload measured from original-basis and date updates');
-  const normalizedNonFinancialHtml = normalizeViteAssetFingerprints(compareHtml.replace(financialPayloadRe, '$1$2'));
+  const diagnosticRegistration = japaneseFirstCopyFixture.atlasExpansionFreshnessTransition.diagnosticCompare;
+  const registryAttribute = diagnosticRegistration.financialRegistryAttribute;
+  assert.equal(createHash('sha256').update(compareHtml).digest('hex'), diagnosticRegistration.currentCompareSha256, 'current diagnostic raw SHA is independent of historical restoration');
+  assert.equal(Buffer.byteLength(compareHtml), diagnosticRegistration.currentBytes);
+  const restoreDiagnosticRegistryAttribute = html => {
+    assert.equal(html.split(registryAttribute.afterHtml).length - 1, 1, 'the exact financial registry attribute occurs once');
+    assert.equal(html.split(registryAttribute.beforeHtml).length - 1, 0, 'the previous registry attribute is absent');
+    const restored = html.replace(registryAttribute.afterHtml, registryAttribute.beforeHtml);
+    assert.equal(createHash('sha256').update(restored).digest('hex'), diagnosticRegistration.previousCompareSha256, 'restoring only the single exact registry attribute reproduces the previous complete diagnostic raw SHA');
+    return restored;
+  };
+  const previousDiagnosticHtml = restoreDiagnosticRegistryAttribute(compareHtml);
+  const previousDiagnosticBytes = Buffer.byteLength(previousDiagnosticHtml);
+    assert.equal(registryAttribute.byteIncrease, 838);
+  assert.equal(Buffer.byteLength(compareHtml) - Buffer.byteLength(previousDiagnosticHtml), registryAttribute.byteIncrease);
+  for (const changed of [
+    compareHtml.replace(registryAttribute.afterHtml, ''),
+    compareHtml.replace(registryAttribute.afterHtml, registryAttribute.afterHtml + registryAttribute.afterHtml),
+    compareHtml.replace(registryAttribute.afterHtml, registryAttribute.afterHtml.replace('microsoft', 'unexpected-company')),
+    compareHtml.replace(/href="([^"]+)"/, (_, url) => `href="${url}#unexpected"`),
+    compareHtml + ' ',
+  ]) {
+    assert.notEqual(changed, compareHtml, 'diagnostic negative fixture mutates real bytes');
+    assert.throws(() => restoreDiagnosticRegistryAttribute(changed), /registry attribute|complete diagnostic raw SHA/);
+  }
+  const normalizedNonFinancialHtml = normalizeViteAssetFingerprints(previousDiagnosticHtml.replace(financialPayloadRe, '$1$2'));
   assert.equal(Buffer.byteLength(normalizedNonFinancialHtml), 327_875, 'human UX review adds 190 B of explicit comparison-order and legend markup to the v08 non-financial HTML');
   assert.equal(
-    nonFinancialDigest(compareHtml),
+    nonFinancialDigest(previousDiagnosticHtml),
     '09b3f701b72f5d59e6a7fc0e38e2268f2fdd779348492f3f78ad25a87e08df4a',
     'Compare non-financial HTML changes only for the declared comparison-order legend; the scoped Vite fingerprint normalization remains unchanged',
   );
@@ -2082,15 +2114,15 @@ if (process.argv.includes('--dist')) {
   assert.equal(fifteenthBatchCompareSizeContract.growthLimitRatio, thirteenthBatchCompareSizeContract.growthLimitRatio, 'v15 retains the diagnostic +5% ratio');
   assert.equal(Math.floor(fifteenthBatchCompareSizeContract.acceptedRawBytes * fifteenthBatchCompareSizeContract.growthLimitRatio), fifteenthBatchCompareSizeContract.maximumRawBytes, 'v15 maximum derives from measured output');
   assert.equal(fifteenthBatchCompareSizeContract.acceptedRawBytes - 1_126_742, 832_010 - 798_940, 'historical v15 diagnostic growth is exactly the 24-record financial payload increment');
-  assert.equal(compareBytes - fifteenthBatchCompareSizeContract.acceptedRawBytes, Buffer.byteLength(financialPayload) - 832_010, 'v16 and v17 diagnostic growth is confined to the financial payload');
-  assert.equal(compareBytes - 1_169_129, Buffer.byteLength(financialPayload) - 841_327, 'v17 incremental growth is exactly six Aptiv records in the financial payload');
-  assert.equal(compareBytes - 1_177_281, Buffer.byteLength(financialPayload) - 849_479, 'v18 incremental growth matches only the eight-record financial payload');
-  assert.equal(compareBytes - 1_188_783, Buffer.byteLength(financialPayload) - 860_981, 'the 36 B metadata correction changes only the financial payload');
-  assert.equal(compareBytes - 1_188_819, Buffer.byteLength(financialPayload) - 861_017, 'v19 diagnostic growth is confined to the single Omron financial record');
+  assert.equal(previousDiagnosticBytes - fifteenthBatchCompareSizeContract.acceptedRawBytes, Buffer.byteLength(financialPayload) - 832_010, 'historical v16 and v17 diagnostic growth is confined to the financial payload');
+  assert.equal(previousDiagnosticBytes - 1_169_129, Buffer.byteLength(financialPayload) - 841_327, 'historical v17 incremental growth is exactly six Aptiv records in the financial payload');
+  assert.equal(previousDiagnosticBytes - 1_177_281, Buffer.byteLength(financialPayload) - 849_479, 'historical v18 incremental growth matches only the eight-record financial payload');
+  assert.equal(previousDiagnosticBytes - 1_188_783, Buffer.byteLength(financialPayload) - 860_981, 'the historical 36 B metadata correction changes only the financial payload');
+  assert.equal(previousDiagnosticBytes - 1_188_819, Buffer.byteLength(financialPayload) - 861_017, 'historical v19 diagnostic growth is confined to the single Omron financial record');
   assert.equal(1_190_368 - 1_188_819, 862_566 - 861_017, 'historical v19 single-quarter diagnostic increment remains preserved');
   assert.equal(1_321_892-1_190_368,994_090-862_566,'historical maintenance increment retained');
-  assert.equal(compareBytes, 1323530, 'metadata-corrected diagnostic output matches independently measured HTML');
-  assert.equal(compareBytes-1_321_892,Buffer.byteLength(financialPayload)-994_090,'correction byte increment is only financial provenance payload');
+  assert.equal(previousDiagnosticBytes, 1323530, 'historical metadata-corrected diagnostic output is independently reproduced by the exact registry-attribute restoration');
+  assert.equal(previousDiagnosticBytes-1_321_892,Buffer.byteLength(financialPayload)-994_090,'historical correction byte increment is only financial provenance payload');
   const assertFifteenthBatchCompareSize = bytes => {
     assert.ok(Number.isSafeInteger(bytes) && bytes >= 0, 'v15 diagnostic byte count is a non-negative integer');
     assert.ok(bytes <= fifteenthBatchCompareSizeContract.maximumRawBytes, `v15 legacy Compare HTML ${bytes} B exceeds ${fifteenthBatchCompareSizeContract.maximumRawBytes} B`);
@@ -2101,7 +2133,8 @@ if (process.argv.includes('--dist')) {
   const refreshDiagnosticContract = Object.freeze({acceptedRawBytes:1_321_892, growthLimitRatio:1.05, maximumRawBytes:1_387_986});
   assert.equal(refreshDiagnosticContract.growthLimitRatio, fifteenthBatchCompareSizeContract.growthLimitRatio);
   assert.equal(Math.floor(refreshDiagnosticContract.acceptedRawBytes*refreshDiagnosticContract.growthLimitRatio), refreshDiagnosticContract.maximumRawBytes);
-  assert.equal(compareBytes-1_190_368, Buffer.byteLength(financialPayload)-862_566, 'the complete diagnostic byte increase equals the added financial payload');
+  assert.equal(previousDiagnosticBytes-1_190_368, Buffer.byteLength(financialPayload)-862_566, 'the complete historical diagnostic byte increase equals the added financial payload');
+  assert.equal(compareBytes-1_190_368, Buffer.byteLength(financialPayload)-862_566 + registryAttribute.byteIncrease, 'the current diagnostic adds only the independently restored registry attribute to that historical financial payload');
   const assertRefreshDiagnosticSize = bytes => {
     assert.ok(Number.isSafeInteger(bytes) && bytes >= 0);
     assert.ok(bytes <= refreshDiagnosticContract.maximumRawBytes, 'refresh diagnostic HTML exceeds 1387986 B');
@@ -2431,7 +2464,7 @@ if (process.argv.includes('--dist')) {
   const allHistoryThroughTenthBatch = (await Promise.all((await readdir(new URL('../src/data/', import.meta.url)))
     .filter(file => file === 'financial-history.json' || (/^financial-history-v0[45]-batch\d+\.json$/.test(file) && !['financial-history-v05-batch16.json','financial-history-v05-batch17.json','financial-history-v05-batch18.json','financial-history-v05-batch19.json','financial-history-v05-batch20.json','financial-history-v05-batch21.json','financial-history-v05-batch22.json','financial-history-v05-batch23.json'].includes(file)))
     .sort()
-    .map(file => readJson(`../src/data/${file}`)))).flat();
+    .map(file => readJson(`../src/data/${file}`)))).flat().filter(record => supportedIds.includes(record.companyId));
   assert.equal(allHistoryThroughTenthBatch.length, 586, 'v12 runtime input includes 586 records across all batches');
   for (const [companyId, expected] of Object.entries(displayFixture.tenthBatchPrimaryFinancialRow)) {
     const records = allHistoryThroughTenthBatch.filter(record => record.companyId === companyId).sort((left, right) =>
@@ -2735,6 +2768,7 @@ if (process.argv.includes('--dist')) {
   assert.match(fragmentHtml, /class="missing">未収録<\/td>/, 'missing status is rendered outside the numeric class');
   await import('./test-financial-results-refresh-202611-v01.mjs');
   console.log(`Company Compare on-demand artifacts OK: ${compareBytes} B legacy HTML / ${Buffer.byteLength(shellHtml)} B shell / 4087975 combinations / max ${maximumCombination.ids.join('+')} ${maximumCombination.rawBytes} B raw ${maximumCombination.gzipBytes} B gzip / ${renderedMarkerButtons} Pilot markers / ${claimMarkers + relationMarkers} Pilot unique grounding entries`);
+  await import('./test-atlas-company-expansion-v01.mjs');
 }
 
 console.log(`Company Compare Evidence UI tests OK: six purpose presets / routing / URL state / 57 rendered markers / ${claimMarkerCount + relationMarkerCount} unique grounding entries / Financial 0/2/2 / semantic snapshot`);

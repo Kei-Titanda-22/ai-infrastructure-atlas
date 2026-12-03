@@ -12,6 +12,8 @@ const baselineCheckedAt = '2026-09-23';
 const readJson = async path => JSON.parse(await readFile(path, 'utf8'));
 
 const sourceManifest = await readJson(join(dataDirectory, 'source-registry-manifest.json'));
+const expansion = await readJson(join(dataDirectory, 'atlas-expansion-v01.json'));
+const registeredIds = new Set([...Object.keys(expansion.baselineCompanySha256), ...expansion.registeredCompanyIds]);
 const reviewedBlockers = await readJson(join(dataDirectory, 'financial-quarterly-blockers-refresh-202611-v01.json'));
 const sources = (await Promise.all(sourceManifest.shards.map(async shard => readJson(join(dataDirectory, shard))))).flat();
 const sourceById = new Map(sources.map(source => [source.id, source]));
@@ -35,7 +37,7 @@ const coverageEntry = company => {
     .filter(record => record.companyId === company.id)
     .sort((left, right) => left.endDate.localeCompare(right.endDate))
     .at(-1);
-  const source = sourceById.get(latest?.sourceId ?? fallbackRecord?.sourceId);
+  const source = sourceById.get(latest?.sourceId ?? fallbackRecord?.sourceId ?? company.sourceIds?.[0]);
   if (!source?.url) throw new Error(`${company.id}: no official source URL resolves from normalized history`);
   const checkedAt = quarterly.reduce((latestCheckedAt, record) => {
     const recordSource = sourceById.get(record.sourceId);
@@ -58,7 +60,13 @@ const coverageEntry = company => {
     };
   }
 
-  if (quarterly.length >= 6) {
+  // The expansion successor requires a contiguous latest window. Preserve the
+  // dated original-100 coverage contract; this is not a retrospective re-audit.
+  const latestWindow = quarterly.slice(-6);
+  const hasSixContiguousQuarters = latestWindow.length === 6 && latestWindow.every((record, index) =>
+    index === 0 || Date.parse(record.startDate) - Date.parse(latestWindow[index - 1].endDate) === 86400000);
+  const expansionCompany = expansion.registeredCompanyIds.includes(company.id);
+  if (quarterly.length >= 6 && (!expansionCompany || hasSixContiguousQuarters)) {
     return {
       companyId: company.id,
       disclosureCadence: 'quarterly',
@@ -82,7 +90,9 @@ const coverageEntry = company => {
       latestPeriodLabel: latest?.periodLabel ?? null,
       latestEndDate: latest?.endDate ?? null,
       coverageStatus: 'partial-quarterly',
-      blockerReason: reviewedBlockers.reasons[company.id] ?? '一次資料で検証済みの単独四半期は6件未満。未収録期を予想・均等割り・為替換算で補完しない。',
+      blockerReason: expansion.quarterlyBlockerReasons?.[company.id] ?? reviewedBlockers.reasons[company.id] ?? (quarterly.length >= 6
+        ? '単独四半期は6件以上あるが、最新6期に未収録または決算期変更による間隔がある。移行期間を四半期へ混ぜず、連続6期完備とは扱わない。'
+        : '一次資料で検証済みの単独四半期は6件未満。未収録期を予想・均等割り・為替換算で補完しない。'),
       officialSourceUrl: source.url,
       checkedAt,
     };
@@ -96,14 +106,16 @@ const coverageEntry = company => {
     latestPeriodLabel: null,
     latestEndDate: null,
     coverageStatus: 'needs-review',
-    blockerReason: reviewedBlockers.reasons[company.id] ?? '既存の公式通期資料はあるが、四半期開示頻度、会計基準、通貨、改訂系列の連続性をまだ確定できていない。推定値は収録しない。',
+    blockerReason: expansion.identityOnlyCompanyIds?.includes(company.id)
+      ? '公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。'
+      : expansion.quarterlyBlockerReasons?.[company.id] ?? reviewedBlockers.reasons[company.id] ?? '既存の公式通期資料はあるが、四半期開示頻度、会計基準、通貨、改訂系列の連続性をまだ確定できていない。推定値は収録しない。',
     officialSourceUrl: source.url,
     checkedAt,
   };
 };
 
 const coverage = companies.map(coverageEntry).sort((left, right) => left.companyId.localeCompare(right.companyId, 'en'));
-if (coverage.length !== 100 || new Set(coverage.map(row => row.companyId)).size !== 100) throw new Error('coverage must contain each registry company exactly once');
+if (coverage.length !== registeredIds.size || new Set(coverage.map(row => row.companyId)).size !== registeredIds.size || coverage.some(row => !registeredIds.has(row.companyId))) throw new Error('coverage must contain each baseline and explicitly registered expansion company exactly once');
 
 const statusOrder = [
   'complete-six-quarters',
@@ -126,14 +138,14 @@ const report = [
   `- Registry companies: ${coverage.length}`,
   `- Financial-history shard manifest digest: ${historyDigest}`,
   `- Complete six quarters: ${count('complete-six-quarters')}`,
-  `- Partial quarterly (1–5): ${count('partial-quarterly')}`,
+  `- Partial quarterly (fewer than six, or gaps in latest six): ${count('partial-quarterly')}`,
   `- Awaiting next reported quarter: ${count('awaiting-next-quarter')}`,
   `- Semiannual only: ${count('semiannual-only')}`,
   `- Annual only: ${count('annual-only')}`,
   `- Private/no quarterly disclosure: ${count('private-no-quarterly-disclosure')}`,
   `- Needs review: ${count('needs-review')}`,
   '',
-  '## Companies with six or more actual quarterly records',
+  '## Companies covered by the original six-record contract or the contiguous expansion successor',
   '',
   completeCompanies.length ? completeCompanies.map(id => `- ${id}`).join('\n') : '- None',
   '',

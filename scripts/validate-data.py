@@ -14,8 +14,11 @@ source_policies = json.loads((DATA / 'source-policies.json').read_text(encoding=
 v02_policies_path = DATA / 'source-policies-v02.json'
 v02_source_policies = json.loads(v02_policies_path.read_text(encoding='utf-8')) if v02_policies_path.exists() else []
 document_source_policies = json.loads((DATA / 'document-source-policies.json').read_text(encoding='utf-8'))
-all_sources = sources + v02_sources + document_sources
-all_source_policies = source_policies + v02_source_policies + document_source_policies
+expansion = json.loads((DATA / 'atlas-expansion-v01.json').read_text(encoding='utf-8'))
+expansion_sources = [row for shard in expansion['sourceShards'] for row in json.loads((DATA / shard).read_text(encoding='utf-8'))]
+all_sources = sources + v02_sources + document_sources + expansion_sources
+expansion_policies = [row for shard in expansion['policyShards'] for row in json.loads((DATA / shard).read_text(encoding='utf-8'))]
+all_source_policies = source_policies + v02_source_policies + document_source_policies + expansion_policies
 metric_definitions = json.loads((DATA / 'metric-definitions.json').read_text(encoding='utf-8'))
 sector_kpi_definitions = json.loads((DATA / 'sector-kpi-definitions.json').read_text(encoding='utf-8'))
 sector_kpis = json.loads((DATA / 'sector-kpis.json').read_text(encoding='utf-8'))

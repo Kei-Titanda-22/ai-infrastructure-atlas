@@ -1,0 +1,79 @@
+# Company Compare expansion v0.1
+
+Research cutoff: 2026-12-01 07:01:09 JST. This is an isolated local implementation, not publication approval.
+
+| Capability | Additional 100 | Total |
+| --- | ---: | ---: |
+| Company registered; selectable; ordered URL restoration; on-demand asset | 100 | 200 |
+| Financial history and primary-source links | 71 | 171 |
+| Financial records | 537 (399 quarterly, 138 annual) | 1,334 |
+| Financial originals/definition connection still pending | 29 | 29 additional issuers |
+| Complete reviewed qualitative Claim/Relation Evidence | 0 | Original 100 retained |
+
+Selection support is not a claim that all companies have complete Evidence or current six-quarter histories. The additional companies retain null human scores, null historical KPI metrics, uncollected qualitative sections, and explicit financial gaps. No Claim, Binding or financial value is synthesized. Missing originals (26 issuers) are separate from saved originals held for definition/restatement (Emerson, Hitachi, Nidec).
+
+## Data flow and presentation
+
+The original reviewed registry, default read model, source numbering, purpose presets and four-company limit remain the original regression boundary. A separate selectable registry joins the fixed additional 100 IDs. Production routes opt into the expanded read model. Each company's financial history and source links are rendered in its individual asset. The diagnostic legacy financial bridge remains scoped to the original 100; additional histories are not duplicated into its initial payload.
+
+The expanded financial table preserves each recorded raw accounting-basis label, including continuing operations and restatement qualifiers. Different labels are not normalized into comparability. Empty histories show the issuer-specific blocker. Unsupported mixed currencies/units still fail. Unreviewed qualitative fields show missing status; absence is not non-disclosure.
+
+For a free selection containing additional issuers, confirmed individual financial values and detailed histories can be read. The interface states that the selection's period, accounting-basis and business-scope comparability has not been verified. It does not claim unconditional comparability. Original preset judgments remain unchanged.
+
+Additional manifest paths are relative to the existing Compare route to avoid duplicating the site base prefix. Validation resolves every path against a non-root base and verifies the exact same-origin company URL. Existing company URLs, asset paths and schema stay unchanged.
+
+## Successor verification without weakening historical contracts
+
+- All 201 actual shell/company artifacts have a separate exact raw SHA fixture.
+- The previous Japanese-first and financial freezes are unchanged.
+- Exactly two JSON registry-array insertions restore the whole old shell SHA. Missing, duplicate and unrelated body/URL/attribute changes fail.
+- The diagnostic restoration checks the new raw SHA first, validates each additional selector object's exact hash, restores only those selector entries, the exact lead and the recorded script URL, then verifies the whole previous diagnostic SHA. This is a structural difference explanation, not raw equality.
+- The original 100-company 1–4 subset regression still inspects 4,087,975 combinations.
+- New validation checks every additional company, financial rows/source links, mixed ordered URLs, the fifth-company boundary and missing Evidence. Since asset byte sizes are positive and the maximum is four selections, shell plus the four largest of all 200 assets is an exact upper bound for every 1–4 subset. Enumerating approximately 64 million subsets adds no stronger byte bound.
+- Original real-delivery limits remain: shell 40,000 B, individual raw 100,000 B / gzip 15,000 B, maximum cold load 330,509 B.
+- Existing diagnostic upper limit remains 1,387,986 B. No capacity contract is relaxed.
+
+## Evidence and remaining work
+
+The new private evidence is under continuation-v01/cohort-18-compare. Earlier originals, commits, build logs, indices and validation-v22 remain historical evidence. New build and browser results are recorded separately in the evidence manifest; precreated Pagefind-directory pipelines are not described as successful standard npm builds.
+
+The saved corpus remains 74 issuers / 414 originals; additional Cohu alternative HTML routes returned 403 and do not increase saved-original counts. Twenty-six issuers still need an obtainable, permission-compatible original. Twenty-nine need financial registration, including three with unresolved operating-profit/restatement connections. Continuous six-quarter and latest-disclosure completion are distinct from financial registration. No exhaustive historical-name/parent review or all-200 browser QA is claimed.
+
+This change does not authorize push, PR creation, merge or publication. Collection, missing-period audit and financial registration remain open.
+
+The saved FY2026 Fabrinet10-K adds one annual record (USD million revenue4,641.097 / unadjusted operating profit462.887 / margin10.0%). Physical57/printed55 and note2physical61/printed59 were visually inspected. FY2025/FY2024 comparisons match unchanged records; quarterly gaps remain. An initial Preview search exception for the localized Cayman Islands label was recorded and corrected with an all-200 selector-country regression; pre-correction QA/builds remain separate.
+
+The actual Preview exposed a separate Japanese lookup gap: English Fabrinet returned the issuer, while its exact registered Japanese alias returned unrelated token matches. The search adapter now makes at most one additional canonical-name query for a missing exact additional-company alias, includes only a real Pagefind item with the same registered URL, and retains existing results on optional-query failure. No synthetic result is created; partial aliases do not trigger fallback; the old default/IME/collision fixtures remain. The built query map is checked for all additional100 identities. Real browser search results are recorded separately from mock unit tests and index URL/content checks.
+
+
+Current financial-gap successor: all200 selection/on-demand/ordered URL support remains. Additional91issuers expose699financial periods and9explicit gaps. Prepared74companies/148claims remain human-unreviewed; no scores/relations/full-Compare-completion are invented. New active201-artifact freeze is scripts/fixtures/company-compare-expansion-financial-gaps-v01.json; prior freezes retained. Diagnostic1384458/1387986B; exact186BID-attribute restoration reaches the prior diagnostic before original selector/script/v17gates.31company assets change versuspreviousEvidencefreeze,170including shell byteunchanged. Three held-company assets only change two exact blocker descriptions each. Four content/locator corrections follow original reading. Shared14JS/CSS/chart and all existing raw/gzip/cold-load caps retained. Buildkind, actual browser scope and remaining native/definition/calendar holds are detailed in the current Atlas expansion report and manifest.
+
+## Current continuation v15 — financial/calendar closure review candidate
+
+Fixed research cutoff remains **2026-12-01 07:01:09 JST**. New source/definition checks and Preview observations occurred **2026-12-03 JST**; inherited company review dates are not refreshed in bulk. The original100 company files/797 records, preceding699 expansion rows, all23 preceding commits and past originals/freeze/evidence are retained.
+
+Added **14 standalone quarters**: Nova2025Q1–2026Q3 (7), and AehrFY2025Q1–Q4/FY2026Q2–Q4 (7). Existing AehrFY2026Q1/FY2027Q1 and both annuals remain exact. Nova uses four native issuer releases' GAAP Total revenues/Operating income, not nonGAAP or financing income; 2025 quarters sum880577/253468USDthousand, matching annual, and2026Q1–Q3 sum778107/239854, matching9M. May14,2026 issuer publication date is not the May13 filename.
+
+Aehr's old start-date hold is resolved by the later2026-04-08 official comparative accession: BOTH revenue and operating-loss contexts explicitly start2024-11-30, whereas the earlier context usedDecember1. Existing notes/images confirm the4-4-5 calendar and Q4 annual-minus9M endpoints; the original discrepancy is preserved in private history, not normalized away. Eight historical consecutive quarters fromFY2025Q1 throughFY2026Q4 now exist. **2026-05-30–2026-06-26 is28days, not a quarter**; it is not registered. Latest six actual quarters therefore include the fiscal-transition gap and remain **partial** under the existing latest-window adjacency rule. Table11rows, graphs latest6actualquarters; Nova table9rows, graphs2025Q2–2026Q3. Negative profits and nullFCF/capex remain.
+
+Current total **1510records/191financial issuers**; new100 have713records across91issuers (532Q/181A),9explicit financial holds. Global200 coverage is176complete/3partial/0awaiting/21needs-review. Latest6continuous+atleast2annuals:81/100; any historical continuous6+2annuals:82/100 (the extra issuer is Aehr); at least2annuals90/100. These measures do not prove all issuers' latest disclosures or latest2annuals are fully collected.
+
+Native financial originals now cover98/100: **456uniqueSHA documents,386PDF/42officialHTML/28SECcompanyfactsJSON,527044970B**. New5 originals are Nova3PDF+1HTML and SiemensFY2025 German report from the official Bundestag register. Issuer PDF/HTML companies76, regulatorJSON-only22;28 separate submissions snapshots remain filing/identity metadata. Tencent/Comet archive-permission scope remains unresolved, not a non-disclosure finding. Siemens financial statements are acquired but **consolidated IFRS operating-income subtotal unresolved**: physical48/printed3 consolidated revenue78914/75930MEUR is distinct from physical120/printed3 parentHGB operating result−731/−105. Segment profit and parent results are not substituted. Exact first-publication date of that annual original remains unknown; authorization is not publication. Its government's private-download permission does not remove issuer/EQS extraction restrictions.
+
+Fresh9unregistered+11registered-deficient decisions are separately recorded. IBM/Honeywell/Rockwell consolidated vs operating(nonGAAP)/segment reconciliation, Emerson/Hitachi adjusted and financing definitions, Nidec final restatements, HOYA IFRS18 quarterly/full-year bridge, VAT six-month vs trading updates, and Japanese quarterly-copy/transition endpoints remain specific reopen conditions. No universal non-disclosure or blanket latest-period confirmation. Company former-name/parent ownership remains non-exhaustive.
+
+Prepared qualitative Evidence **76companies/152claims**: Nova and Siemens each gain one original-supported business fact and one explicitly labelled Atlas inference. Previous148 content-review/correction history retained; human-reviewed0, fully reviewed new-company CompareEvidence0. All100 new companies retain technical selection, ordered URL restoration and on-demand asset support, independently of financial and qualitative completeness.
+
+Formal npm run validate including formal secret scan succeeded. New focused checks cover14actualvalues, annual/YTD/Q4 arithmetic, later-context date agreement, rejected conflicting date/28dayquarter, negative values and unadjusted/parent/segment distinction. All779 triage decisions and87 sampled records/order remain exact; only derived digests refresh.
+
+Final591product inputs digest **73f6e52fb6ad39fc530ab8577e70a0c08da353b830331a36b437d598e42f8404**, fixed Node22.23.4/npm10.9.9/lockfile. **At the preceding, pre-locator-correction input, one real standard npm run build failed after Astro in Pagefind output mod.rs:422 with PermissionDenied, exit101**. Two separate final clean pipelines with Pagefind output directories precreated after Astro succeeded, including all downstream Compare/Japanese--dist/financial/expansion/search gates. They are NOT two standard-build successes. Linux standard validation remains a pre-publication requirement; no CI/push/publication this turn.
+
+Both final pipelines match201rawCompare artifacts,200details,410routes,205URLs/205decodedsearchfragments,14commonJS/CSS and chart script. Existing legacy100/797 and all699 earlier expansion records are exact. Compare diagnostic **1384458B / cap1387986**, unchangedSHA b8ed41c4bb82d0b5ecba08d6774f0f801cb683cab24506c480332c368a364ef0. Shell38499B unchanged. Three content-changing assets(Aehr/Nova/Siemens) plus19assets with ONLY six exact citation-number labels changed; limited restoration recovers each entire prior raw SHA, with missing/duplicate/unrelatedURL/body negative cases. Other179Compare artifacts raw exact. Only3detail pages change in independently checked financial/source/summary/actual-review-date regions;197details raw exact. No wide body/URL/attribute/fingerprint removal. Old201freeze and v17limited-shell/sevennegativecases preserved; new successor201freeze added.
+
+Capacity checks iterate ALL200assets: raw<=100000/gzip<=15000; shell<=40000; shell+largest4across200=308153<=330509. New-only largest4+shell126237. Common14JS/CSS total194815B measured separately. Explicit HTTPbody retrieval for navigation diagnostic+shell+mixed4assets+all14common totals1734106B, with fragment-only portion154833B; this is not a browser cache/wire-transfer measurement. Original capacity definitions and all limits are unchanged. Pagefind pair has entryJSON raw difference and3side-only files each;205URL/decodedcontents match, not full byte equivalence or Windows/Linux proof.
+
+Dedicated Preview4399 served672/672HTTP200 raw matches before Computer Use. Actual3width checks cover Nova/Aehr charts and tables, Siemens detail and mixed4Compare; Kioxia1024→390→360→1024 after fonts. VAT annual-only, directory query/country/sort, Atlas stage, NVMI/キオクシア search, no-match/clear/result navigation and Evidence44px/Escape/focus were operated. Observed document overflow/period-label overlap/site console errors0. Machine checks cover all91financial issuers/713rows and all200selection/assets; NOT all200browserQA. Unchangedasset/script SHA correspondence bounds inherited v14QA. Screenshots were viewed in Computer Use output, not saved as image files. Primary links were checked against rows but external targets opened0 in Preview QA. Mobile navigation/table scrolling remains intentional; no exhaustive every-text clipping claim.
+
+Private review artifacts: CURRENT-README-v15.md, company-acquisition-and-registration-ledger-v23.json, source-catalogue-v29.json, cohort-22-remaining-finance/all-100-company-adoption-gap-reopen-table-v01.md, source/period adoption JSON and final maps/QA. They are private references, not public raw original republication. No push/PR/merge/deploy;9finance holds,10latest-window+2annual gaps,24qualitative preparations and human review remain. Normal work completed where evidence permits; further adoption needs the specific source/definition/revision/copy-scope evidence listed per company rather than fabricated values.
+
+Final source-locator correction: Nova exact native GAAP table heading is **CONDENSED CONSOLIDATED STATEMENTS OF OPERATIONS**, not the earlier generic Statements of Income metadata. All7newNova proof headings were corrected; values/periods/sourceIDs unchanged. Prior validation-v01 maps/logs and adopted-v01 evidence remain historical. Authoritative final input/maps are validation-v02, digest 73f6e52fb6ad39fc530ab8577e70a0c08da353b830331a36b437d598e42f8404. Both separate precreated-directory clean pipelines and downstream gates passed again. All410HTML/14common/201Compare/200details match before/after correction, bounding reuse of the full3widthQA; final205searchcontents match and English/Japanese searches were re-operated against the corrected finaldist after672/672HTTPrawmatches. Standard Windows build was not blindly retried at the corrected input; Linux standard success remains unconfirmed.

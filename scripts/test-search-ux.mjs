@@ -1,4 +1,30 @@
 import assert from 'node:assert/strict';
+// New registered exact identities can recover a real Pagefind result when kana
+// tokenization finds only unrelated partial matches. The existing default behavior
+// and all legacy fixtures remain unchanged.
+const expansionCalls=[];
+const expansionAdapter=createPagefindSearchAdapter({
+  aliases:{'ふぁぶりねっと':'/atlas/companies/fabrinet/'},
+  exactAliasQueries:{'/atlas/companies/fabrinet/':'Fabrinet'},
+  search:async query=>{
+    expansionCalls.push(query);
+    return {results:(query==='fabrinet'
+      ? [{url:'/atlas/companies/fabrinet/',meta:{title:'Fabrinet'}},{url:'/atlas/financials/'}]
+      : [{url:'/atlas/companies/other/'}]).map(item=>({data:async()=>item}))};
+  },
+});
+const exactExpansion=await expansionAdapter.run('ファブリネット');
+assert.deepEqual(expansionCalls,['ファブリネット','ふぁぶりねっと','fabrinet']);
+assert.deepEqual(exactExpansion.results.map(r=>r.url),['/atlas/companies/fabrinet/','/atlas/companies/other/'],'only actual exact issuer is added, not unrelated English results');
+const absentAdapter=createPagefindSearchAdapter({aliases:{'ふぁぶりねっと':'/companies/fabrinet/'},exactAliasQueries:{'/companies/fabrinet/':'Fabrinet'},search:async()=>({results:[{data:async()=>({url:'/companies/other/'})}]})});
+assert.deepEqual((await absentAdapter.run('ファブリネット')).results.map(r=>r.url),['/companies/other/'],'missing indexed Company is never invented');
+const optionalFailure=createPagefindSearchAdapter({aliases:{'ふぁぶりねっと':'/companies/fabrinet/'},exactAliasQueries:{'/companies/fabrinet/':'Fabrinet'},search:async q=>{if(q==='fabrinet')throw Error('unavailable');return {results:[{data:async()=>({url:'/companies/other/'})}]};}});
+assert.equal((await optionalFailure.run('ファブリネット')).error,false,'optional canonical query failure retains original results');
+const partialCalls=[];
+const partialExpansion=createPagefindSearchAdapter({aliases:{'ふぁぶりねっと':'/companies/fabrinet/'},exactAliasQueries:{'/companies/fabrinet/':'Fabrinet'},search:async q=>{partialCalls.push(q);return{results:[]};}});
+await partialExpansion.run('ファブ');
+assert.deepEqual(partialCalls,['ファブ','ふぁぶ'],'partial aliases do not trigger a company fallback');
+console.log('Expansion exact-name fallback: real indexed URL only / no fabricated result / optional failure / partial query boundaries PASS');
 import { readdir, readFile } from 'node:fs/promises';
 import { buildSearchText, matchesSearchTokens, normalizeSearchText, searchTokens } from '../src/lib/search-normalization.ts';
 import { createSearchComboboxController } from '../src/scripts/search-combobox-controller.ts';
@@ -12,7 +38,11 @@ const companyDirectorySource = await readFile(new URL('../src/pages/companies/in
 const companyDetailSource = await readFile(new URL('../src/pages/companies/[id].astro', import.meta.url), 'utf8');
 const companyDirectoryStyles = await readFile(new URL('../src/styles/global-visual-v01.css', import.meta.url), 'utf8');
 
-assert.equal(companies.length, 100, 'the Company Search fixture covers all one hundred Companies');
+const expansion = JSON.parse(await readFile(new URL('../src/data/atlas-expansion-v01.json', import.meta.url), 'utf8'));
+const baselineIds = new Set(Object.keys(expansion.baselineCompanySha256));
+const baselineCompanies = companies.filter(company => baselineIds.has(company.id));
+assert.equal(baselineCompanies.length, 100, 'the original one hundred Company Search identities remain covered');
+assert.deepEqual(new Set(companies.map(company => company.id)), new Set([...baselineIds, ...expansion.registeredCompanyIds]), 'the successor search scope includes every registered profile exactly once');
 for (const testCase of fixture.normalization) assert.equal(normalizeSearchText(testCase.input), testCase.expected, `normalizes ${testCase.input}`);
 for (const emptyQuery of fixture.emptyQueries) assert.deepEqual(searchTokens(emptyQuery), [], 'empty input has no candidate tokens');
 assert.deepEqual(searchTokens(fixture.symbolOnlyQuery), [normalizeSearchText(fixture.symbolOnlyQuery)], 'symbols are preserved rather than discarded');
@@ -41,7 +71,8 @@ for (const testCase of fixture.companyQueries) {
 assert.equal(identities.some(company => matchesSearchTokens(company.searchText, fixture.unmatchedQuery)), false, 'unmatched input has no Company result');
 
 const directory = fixture.companyDirectory;
-assert.equal(companies.length, directory.expectedCompanyCount, 'the Company directory still renders all one hundred Companies');
+assert.equal(baselineCompanies.length, directory.expectedCompanyCount, 'the original one hundred Company directory contract is retained');
+assert.equal(companies.length, directory.expectedCompanyCount + expansion.registeredCompanyIds.length, 'the directory successor covers all registered profiles');
 assert.match(companyDirectorySource, new RegExp(`<table class="data-table ${directory.tableClass}" id="${directory.tableId}">`), 'the Company directory has the fixture-defined semantic table');
 const headerMatch = companyDirectorySource.match(/<thead><tr>([\s\S]*?)<\/tr><\/thead>/)?.[1] ?? '';
 assert.deepEqual([...headerMatch.matchAll(/<th[^>]*>([^<]+)<\/th>/g)].map(match => match[1]), directory.headers, 'the Company directory retains the exact five scan-friendly headers');
@@ -100,17 +131,18 @@ for (const testCase of directory.facilitySearchQueries) {
   assert.ok(row && matchesSearchTokens(row.searchText, testCase.query), `${testCase.kind} query ${testCase.query} remains searchable without being card content`);
 }
 for (const filter of directory.filters) {
-  const count = directoryRows.filter(row => (
+  const matchingRows = directoryRows.filter(row => (
     filter.kind === 'country' ? row.country === filter.value
       : filter.kind === 'layer' ? row.layer === filter.value
         : row.tags.includes(filter.value)
-  )).length;
-  assert.equal(count, filter.expectedCount, `${filter.kind} filter keeps its expected Company count`);
+  ));
+  assert.equal(matchingRows.filter(row => baselineIds.has(row.id)).length, filter.expectedCount, `${filter.kind} preserves the original fixture Company count`);
+  assert.ok(matchingRows.every(row => companies.some(company => company.id === row.id)), 'successor filters do not introduce unregistered rows');
 }
 for (const sortKey of directory.sortKeys) {
   const field = `sort${sortKey.charAt(0).toUpperCase()}${sortKey.slice(1)}`;
   const ascending = directoryRows.slice().sort((a, b) => a[field].localeCompare(b[field], 'ja', { numeric: true }));
-  assert.equal(ascending.length, directory.expectedCompanyCount, `${sortKey} still orders every Company table row`);
+  assert.equal(ascending.length, companies.length, `${sortKey} orders every original and successor Company table row`);
   for (let index = 1; index < ascending.length; index++) {
     assert.ok(ascending[index - 1][field].localeCompare(ascending[index][field], 'ja', { numeric: true }) <= 0, `${sortKey} ascending order remains deterministic`);
   }
@@ -237,10 +269,24 @@ if (process.argv.includes('--dist')) {
     .replace(/&(?:nbsp|#160);/gi, ' ')
     .replace(/\s+/g, ' ');
   assert.match(companyDirectoryHtml, new RegExp(`<table class="data-table ${directory.tableClass}" id="${directory.tableId}">`), 'built Company directory contains the semantic table');
-  assert.equal((companyDirectoryHtml.match(/data-company-row/g) ?? []).length, directory.expectedCompanyCount, 'built Company directory contains all one hundred table rows');
+  assert.equal((companyDirectoryHtml.match(/data-company-row/g) ?? []).length, directory.expectedCompanyCount + expansion.registeredCompanyIds.length, 'built Company directory contains the original rows and every successor registration');
   assert.doesNotMatch(companyDirectoryHtml, /company-directory-grid|company-directory-card|company-directory-facts|company-directory-tags/, 'built Company directory contains no card-grid presentation');
   for (const excluded of directory.excludedVisibleLabels) assert.doesNotMatch(visibleText, new RegExp(excluded), `${excluded} is absent from built Company directory visible text`);
   for (const testCase of directory.facilitySearchQueries) assert.doesNotMatch(visibleText, new RegExp(testCase.query), `${testCase.kind} search token is not restored as visible card content`);
 }
 
 console.log('PASS: search normalization and IME combobox contracts');
+
+if (process.argv.includes('--dist')) {
+  const html=await readFile(new URL('../dist/search/index.html',import.meta.url),'utf8');
+  const encoded=html.match(/data-company-alias-queries="([^"]*)"/)?.[1];
+  assert.ok(encoded,'built search has bounded canonical queries');
+  const decode=s=>s.replaceAll('&quot;','"').replaceAll('&#39;',"'").replaceAll('&#x27;',"'").replaceAll('&amp;','&').replaceAll('&lt;','<').replaceAll('&gt;','>');
+  const queries=JSON.parse(decode(encoded));
+  assert.deepEqual(new Set(Object.keys(queries)),new Set(expansion.registeredCompanyIds.map(id=>'/ai-infrastructure-atlas/companies/'+id+'/')));
+  for(const id of expansion.registeredCompanyIds){
+    const company=companies.find(c=>c.id===id);
+    assert.equal(queries['/ai-infrastructure-atlas/companies/'+id+'/'],company.name,id+': query is canonical identity, not a guessed keyword');
+  }
+  console.log('Generated search: exact canonical fallback queries cover all additional 100 identities; original identity/collision/IME tests retained.');
+}

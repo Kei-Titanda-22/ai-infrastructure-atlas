@@ -77,7 +77,7 @@ const applyExactAliasPin = (results: readonly PagefindItem[], query: string, ali
   return [results[index], ...results.slice(0, index), ...results.slice(index + 1)];
 };
 
-export const createPagefindSearchAdapter = ({ search, aliases }: { search: PagefindSearch; aliases: Readonly<Record<string, string>> }) => {
+export const createPagefindSearchAdapter = ({ search, aliases, exactAliasQueries = {} }: { search: PagefindSearch; aliases: Readonly<Record<string, string>>; exactAliasQueries?: Readonly<Record<string, string>> }) => {
   let revision = 0;
   let lastQuery = '';
 
@@ -103,10 +103,24 @@ export const createPagefindSearchAdapter = ({ search, aliases }: { search: Pagef
           // A supplemental kana variant is optional; retain the primary result set.
         }
       }
+      let merged = mergeResults(primaryResults, supplementalResults);
+      const exactHref = aliases[normalizeSearchText(primary)];
+      const fallback = exactHref && normalizePrimaryQuery(exactAliasQueries[exactHref]);
+      if (fallback && fallback !== primary && fallback !== supplemental
+        && !merged.some(item => canonicalUrl(item.url || '') === canonicalUrl(exactHref))) {
+        try {
+          // Only a real indexed result for the exact registered identity may be
+          // added. Do not synthesize a Company result or broaden partial aliases.
+          const candidates = await loadItems(await search(fallback));
+          merged = mergeResults(merged, candidates.filter(item => canonicalUrl(item.url || '') === canonicalUrl(exactHref)));
+        } catch {
+          // This bounded identity fallback is optional, like the kana variant.
+        }
+      }
       return {
         revision: currentRevision,
         query: primary,
-        results: applyExactAliasPin(mergeResults(primaryResults, supplementalResults), primary, aliases),
+        results: applyExactAliasPin(merged, primary, aliases),
         empty: false,
         deduped: false,
         error: false,

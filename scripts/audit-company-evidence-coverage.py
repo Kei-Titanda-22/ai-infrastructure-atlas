@@ -240,7 +240,13 @@ def markdown_cell(value: Any) -> str:
 
 
 def build_report() -> dict[str, Any]:
-    company_paths = sorted((DATA / "companies").glob("*.json"))
+    # Retain the reviewed 100-company/779-decision legacy audit as a scoped
+    # regression contract. Financial-first expansion is audited separately and
+    # never inferred to have complete Claim-level Evidence.
+    expansion_path = DATA / "atlas-expansion-v01.json"
+    expansion = load_json(expansion_path)
+    baseline_ids = set(expansion["baselineCompanySha256"])
+    company_paths = sorted(path for path in (DATA / "companies").glob("*.json") if path.stem in baseline_ids)
     companies = [load_json(path) for path in company_paths]
     companies.sort(key=lambda item: item["id"])
     company_by_id = {company["id"]: company for company in companies}
@@ -700,7 +706,12 @@ def build_report() -> dict[str, Any]:
         "schemaVersion": "0.1",
         "generatedAt": f"{data_as_of}T00:00:00Z",
         "dataAsOf": data_as_of,
-        "inputDigest": normalized_digest(input_paths),
+        "inputDigest": normalized_digest([*input_paths, expansion_path]),
+        "registryScope": {
+            "kind": "retained-100-company-evidence-regression",
+            "excludedFinancialFirstCompanyIds": expansion["registeredCompanyIds"],
+            "successorContract": "src/data/atlas-expansion-v01.json",
+        },
         "companyCount": len(company_reports),
         "categoryCount": len(CATEGORIES),
         "pairCount": len(company_reports) * len(CATEGORIES),

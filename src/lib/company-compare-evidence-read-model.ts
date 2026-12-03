@@ -1,4 +1,8 @@
 import productRegistry from '../data/product-registry-v01.json' with { type: 'json' };
+import { expansionPreparedClaims, expansionPreparedBindings, expansionPreparedDisplayById, expansionPreparedCompanyIds } from './company-compare-expansion-evidence.ts';
+import { expansionCompareCompanyIds, expansionEvidenceMissingReason } from './company-compare-expansion.ts';
+import { countryLabel } from './display-v02';
+import expansionRegistry from '../data/atlas-expansion-v01.json' with { type: 'json' };
 import technologyRegistry from '../data/technology-registry-v01.json' with { type: 'json' };
 import valueChain from '../data/value-chain.json' with { type: 'json' };
 import {
@@ -57,7 +61,7 @@ import { companyEvidence, type CompanyEvidenceBinding, type CompanyEvidenceClaim
 import { pilotCompareEvidenceProjection } from './company-compare-evidence-pilot.ts';
 import { deriveRelationVerificationPresentation, type RelationVerificationPresentation } from './company-compare-evidence-ui.ts';
 import { assessFinancialProjection } from './financial-comparison-contract.ts';
-import { financialHistory, financialMetricDefinitions } from './financial-history.ts';
+import { financialHistory, financialMetricDefinitions, unitLabel } from './financial-history.ts';
 import {
   relationEvidenceBindingById,
   relationById,
@@ -116,8 +120,8 @@ export interface CompareEvidenceRelationEntry {
   productDescription: ({ productId: string } & CompareProductDisplayDescription) | null;
 }
 
-const claimById = new Map(companyEvidence.claims.map(claim => [claim.id, claim]));
-const claimBindingById = new Map(companyEvidence.evidence.map(binding => [binding.id, binding]));
+const claimById = new Map([...companyEvidence.claims, ...expansionPreparedClaims].map(claim => [claim.id, claim]));
+const claimBindingById = new Map([...companyEvidence.evidence, ...expansionPreparedBindings].map(binding => [binding.id, binding]));
 const financialRecordById = new Map(financialHistory.map(record => [record.id, record]));
 const displayOnlyCompanies = Object.freeze([...firstBatchCompanies, ...remainingBatch1Companies, ...remainingBatch2Companies, ...remainingBatch3Companies, ...remainingBatch4Companies]);
 const displayOnlyCompanyIds = Object.freeze([...firstBatchCompanyIds, ...remainingBatch1CompanyIds, ...remainingBatch2CompanyIds, ...remainingBatch3CompanyIds, ...remainingBatch4CompanyIds]);
@@ -156,6 +160,8 @@ const resolveRequiredSource = (sourceId: string) => {
 };
 
 const resolveDisplayClaim = (claimId: string) => {
+  const preparedCopy = expansionPreparedDisplayById[claimId];
+  if (preparedCopy) return preparedCopy;
   const stageCopy = displayOnlyClaimDisplay[claimId];
   if (!stageCopy) return resolveCompareClaimDisplay(claimId);
   return { ...stageCopy, groundingIds: [claimId] };
@@ -355,7 +361,17 @@ const buildExpandedFinancial = (companyId: string) => {
   const records = financialHistory
     .filter(record => record.companyId === companyId)
     .sort((left, right) => left.endDate.localeCompare(right.endDate) || left.id.localeCompare(right.id));
-  const presentation = resolveCompareFinancialTablePresentation(records);
+  // New registrations preserve their raw basis labels, including scope/restatement
+  // qualifiers. This presentation does not declare different bases comparable.
+  const expansion = expansionCompareCompanyIds.includes(companyId);
+  const presentation = expansion ? {
+    amountUnitLabel: records.length ? unitLabel(records[0]) : '未収録',
+    accountingBasisLabel: [...new Set(records.map(record => record.accountingBasis))].join(' ／ ') || '未収録',
+    periodLabels: records.map(record => record.periodLabel),
+  } : resolveCompareFinancialTablePresentation(records);
+  if (expansion && new Set(records.map(record => `${record.currency}:${record.unit}`)).size > 1) {
+    throw new Error(`Expansion financial table has mixed currency/unit: ${companyId}`);
+  }
   return {
     presentation: {
       amountUnitLabel: presentation.amountUnitLabel,
@@ -430,15 +446,16 @@ const buildDisplayOnlyProjectionCompany = (record: (typeof displayOnlyCompanies)
   };
 };
 
-export function buildCompanyCompareEvidenceReadModel(identities: CompareEvidenceIdentity[]) {
+export function buildCompanyCompareEvidenceReadModel(identities: CompareEvidenceIdentity[], includeExpansion = false) {
   const pilotCompanyIds = [...new Set(pilotCompareEvidenceProjection.sets.flatMap(setRecord => setRecord.orderedCompanyIds))];
-  const supportedCompanyIds = [...pilotCompanyIds, ...displayOnlyCompanyIds];
+  const expansionIds = includeExpansion ? [...expansionCompareCompanyIds] : [];
+  const supportedCompanyIds = [...pilotCompanyIds, ...displayOnlyCompanyIds, ...expansionIds];
   const supportedCompanyIdSet = new Set(supportedCompanyIds);
   const identityById = new Map(identities.map(identity => [identity.id, {
     ...identity,
     displayName: companyCompareDisplayName(identity),
     displayNameParts: companyCompareDisplayNameParts(identity),
-    displayCountry: supportedCompanyIdSet.has(identity.id) ? localizeCompareLocation(identity.country) : identity.country,
+    displayCountry: expansionIds.includes(identity.id) ? countryLabel(identity.country) : supportedCompanyIdSet.has(identity.id) ? localizeCompareLocation(identity.country) : identity.country,
   }]));
   for (const companyId of supportedCompanyIds) {
     if (!identityById.has(companyId)) {
@@ -452,12 +469,32 @@ export function buildCompanyCompareEvidenceReadModel(identities: CompareEvidence
     ),
     ...displayOnlyCompanies.map(record => [record.companyId, buildDisplayOnlyProjectionCompany(record)] as const),
   ]);
+  for (const companyId of expansionIds) {
+    projectedCompanies.set(companyId, {
+      companyId,
+      dimensions: pilotCompareEvidenceProjection.policy.dimensionOrder.map(dimensionId => ({
+        dimensionId, initialClaimIds: expansionPreparedClaims.filter(claim => claim.companyId === companyId && claim.category === dimensionId).map(claim => claim.id), initialRelationIds: [], projectionStatus: expansionPreparedClaims.some(claim => claim.companyId === companyId && claim.category === dimensionId) ? 'partial' : 'missing',
+        missingState: 'not-collected', missingReason: expansionEvidenceMissingReason,
+        coverageContext: [], supplementalP2: false,
+      })),
+      evidenceTrace: {
+        companyEvidenceBindingIds: expansionPreparedBindings.filter(binding => expansionPreparedClaims.some(claim => claim.id === binding.claimId && claim.companyId === companyId)).map(binding => binding.id),
+        companyEvidenceSourceIds: [...new Set(expansionPreparedBindings.filter(binding => expansionPreparedClaims.some(claim => claim.id === binding.claimId && claim.companyId === companyId)).map(binding => binding.sourceId))],
+        relationIds: [], relationEvidenceBindingIds: [], relationSourceIds: [],
+      },
+    });
+  }
   const companies = supportedCompanyIds.map(companyId => {
     const projected = projectedCompanies.get(companyId);
     if (!projected) throw new Error(`Company Compare Evidence UI cannot resolve Projection company: ${companyId}`);
     const expandedFinancial = buildExpandedFinancial(companyId);
     return {
       identity: identityById.get(companyId)!,
+      expansionRegistration: expansionIds.includes(companyId),
+      expansionEvidencePrepared: expansionIds.includes(companyId) && expansionPreparedCompanyIds.has(companyId),
+      financialMissingReason: expansionIds.includes(companyId)
+        ? ((expansionRegistry.quarterlyBlockerReasons as Record<string, string>)[companyId] || '財務原表の確認・登録が未完了です。非開示とは判定していません。')
+        : null,
       dimensions: projected.dimensions.map(dimension => {
         const claims = dimension.initialClaimIds.map(claimId => resolveClaimEntry(claimId, companyId));
         const relations = dimension.initialRelationIds.map(relationId => resolveRelationEntry(relationId, identityById));
@@ -500,7 +537,7 @@ export function buildCompanyCompareEvidenceReadModel(identities: CompareEvidence
         setId: `${stage.setId}-${companyId}`,
         orderedCompanyIds: [companyId],
       }))]
-    : [stage]);
+    : [stage]).concat(expansionIds.map(companyId => ({ setId: `expansion-${companyId}`, orderedCompanyIds: [companyId] })));
   const firstBatchFinancialProjection = assessFinancialProjection(
     firstBatchFinancialSelections,
     ['operatingMargin', 'revenueGrowth'],
@@ -542,6 +579,10 @@ export function buildCompanyCompareEvidenceReadModel(identities: CompareEvidence
         && firstBatchSourceGroups.slice(0, index).every(previous => !previous.has(sourceId)))
       .sort()),
   ];
+  // Append only. Existing reviewed source numbers remain byte-stable.
+  const additionalSourceIds = [...collectUsedSourceIds(companies.filter(company => company.expansionRegistration))]
+    .filter(sourceId => !orderedSourceIds.includes(sourceId)).sort();
+  orderedSourceIds.push(...additionalSourceIds);
   const sourceNumberById = Object.fromEntries(
     orderedSourceIds.map((sourceId, index) => [sourceId, index + 1]),
   );

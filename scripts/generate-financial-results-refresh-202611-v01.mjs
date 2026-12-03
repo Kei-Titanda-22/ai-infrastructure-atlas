@@ -8,11 +8,30 @@ import { latestNormalizedFinancialRecord } from '../src/lib/financial-comparison
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = async path => JSON.parse(await readFile(join(root, path), 'utf8'));
-export async function loadFinancialModule() {
+export async function loadFinancialModule(companyIds) {
   let source = await readFile(join(root, 'src/lib/financial-history.ts'), 'utf8');
   const imports = [...source.matchAll(/^import (\w+) from '\.\.\/data\/([^']+)';$/gm)];
   for (const [statement, name, path] of imports) source = source.replace(statement, `const ${name} = ${JSON.stringify(await read('src/data/' + path))};`);
-  return import('data:text/javascript;base64,' + Buffer.from(stripTypeScriptTypes(source)).toString('base64'));
+  const module = await import('data:text/javascript;base64,' + Buffer.from(stripTypeScriptTypes(source)).toString('base64'));
+  if (!companyIds) return module;
+  // A dated audit retains its explicitly declared issuer scope after registry
+  // expansion. The production loader and the additive expansion gate stay full.
+  const ids = new Set(companyIds);
+  const financialHistory = module.financialHistory.filter(record => ids.has(record.companyId));
+  const getFinancialHistory = (companyId, periodType) => financialHistory
+    .filter(record => record.companyId === companyId && (!periodType || record.periodType === periodType))
+    .sort((a, b) => a.endDate.localeCompare(b.endDate));
+  return {
+    ...module, financialHistory, getFinancialHistory,
+    getLatestFinancialRecord: companyId => getFinancialHistory(companyId).at(-1),
+    financialCoverage: () => ({
+      companies: new Set(financialHistory.map(record => record.companyId)).size,
+      periods: financialHistory.length,
+      quarterly: financialHistory.filter(record => record.periodType === 'quarterly').length,
+      annual: financialHistory.filter(record => record.periodType === 'annual').length,
+      verifiedMetrics: financialHistory.reduce((count, record) => count + Object.values(record.metrics).filter(metric => metric.status === 'verified').length, 0),
+    }),
+  };
 }
 export function recordDigest(records) {
   const canonical = value => Array.isArray(value) ? value.map(canonical) : value && typeof value === 'object'
@@ -23,8 +42,9 @@ export function recordDigest(records) {
 export async function generate() {
   const input = await read('src/data/financial-results-refresh-202611-v01.json');
   const batch = await read('src/data/financial-history-v05-batch23.json');
-  const coverage = await read('src/data/financial-quarterly-coverage-v01.json');
-  const loader = await loadFinancialModule();
+  const auditCompanyIds = new Set(input.companies.map(row => row.companyId));
+  const coverage = (await read('src/data/financial-quarterly-coverage-v01.json')).filter(row => auditCompanyIds.has(row.companyId));
+  const loader = await loadFinancialModule(auditCompanyIds);
   assert.equal(input.companies.length, 100);
   assert.deepEqual(new Set(input.companies.map(row => row.companyId)), new Set(coverage.map(row => row.companyId)));
   assert.equal(new Set(batch.map(row => row.id)).size, batch.length);

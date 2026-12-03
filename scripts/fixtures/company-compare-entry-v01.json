@@ -1,0 +1,55 @@
+{
+  "version": "company-compare-entry-v01",
+  "previousHead": "bca8fdacff31a91378f4cd276f4cc83e4be7b901",
+  "previousFreezePath": "scripts/fixtures/company-compare-expansion-financial-closure-v01.json",
+  "previousFreezeRawSha256": "4dd0b754b5842f01c3b8940e0643603e13c38dce952d15e85488e2988d587f46",
+  "previousDiagnostic": {
+    "bytes": 1384458,
+    "sha256": "b8ed41c4bb82d0b5ecba08d6774f0f801cb683cab24506c480332c368a364ef0"
+  },
+  "diagnosticCompare": {
+    "bytes": 1385977,
+    "sha256": "d08fa0ae1bf9ce5d5a8888a751b166ed140c9bbefed362e43268ed73ed0db948",
+    "maximumBytes": 1387986
+  },
+  "transitions": [
+    {
+      "id": "compare-page-lead",
+      "before": "<p class=\"lead\" id=\"compare-page-lead\">200社から2～4社を選び、確認済みの企業情報・財務と根拠を横並びで確認します。未収録の評価や資料は欠損として表示し、期間や定義が揃わない場合は理由を表示します。</p>",
+      "after": "<p class=\"lead\" id=\"compare-page-lead\">旧100社から2～5社を選ぶ比較です。保存済みURLの企業と順序を維持します。追加企業の財務と根拠は、200社対応の根拠付き比較で確認できます。</p>",
+      "count": 1
+    },
+    {
+      "id": "compare-builder-meta",
+      "before": "<p class=\"meta\" id=\"compare-builder-meta\">3〜5社を推奨。2社でも比較できます。同じ企業の重複追加はできません。</p>",
+      "after": "<p class=\"meta\" id=\"compare-builder-meta\">旧100社から2～5社を選択できます。同じ企業の重複追加はできません。</p>",
+      "count": 1
+    },
+    {
+      "id": "legacy-evidence-entry-guidance",
+      "before": "",
+      "after": "<p class=\"meta\" id=\"compare-evidence-entry-note\"><a id=\"compare-evidence-entry\" href=\"/ai-infrastructure-atlas/compare/?view=evidence\">200社の根拠付き比較へ</a>：追加企業の財務はこちらで確認できます。上限は4社です。5社指定時は先頭4社を使用し、超過理由を表示します。</p>",
+      "count": 1
+    },
+    {
+      "id": "explicit-legacy-selector-registry",
+      "before": "",
+      "after": ",\"legacyCompanyIds\":[\"nvidia\",\"broadcom\",\"applied-materials\",\"lam-research\",\"tokyo-electron\",\"amd\",\"vertiv\",\"tsmc\",\"kioxia\",\"amphenol\",\"aptiv\",\"advantest\",\"asm-international\",\"air-liquide\",\"analog-devices\",\"abb\",\"globalfoundries\",\"micron\",\"arista\",\"bosch\",\"cadence\",\"marvell\",\"nxp\",\"renesas\",\"synopsys\",\"digital-realty\",\"ge-vernova\",\"schneider-electric\",\"ciena\",\"corning\",\"lumentum\",\"fanuc\",\"smc\",\"asml\",\"kokusai-electric\",\"screen-holdings\",\"linde\",\"shinko-electric\",\"seagate\",\"besi\",\"infineon\",\"mitsubishi-electric\",\"onsemi\",\"rohm\",\"texas-instruments\",\"eaton\",\"legrand\",\"siemens-energy\",\"cisco\",\"credo\",\"te-connectivity\",\"keyence\",\"tesla\",\"canon\",\"lasertec\",\"entegris\",\"resonac-holdings\",\"sumco\",\"western-digital\",\"disco\",\"intel\",\"monolithic-power\",\"qualcomm\",\"stmicroelectronics\",\"carrier\",\"equinix\",\"nvent\",\"trane-technologies\",\"coherent\",\"furukawa-electric\",\"denso\",\"omron\",\"yaskawa\",\"kla\",\"nikon\",\"ibiden\",\"shin-etsu-chemical\",\"sandisk\",\"amkor\",\"ajinomoto-fine-techno\",\"arm\",\"ase-technology\",\"asmpt\",\"fujikura\",\"globalwafers\",\"hanmi-semiconductor\",\"hexagon\",\"jcet\",\"johnson-controls\",\"kinsus\",\"mediatek\",\"mobileye\",\"nan-ya-pcb\",\"samsung-electronics\",\"sk-hynix\",\"smic\",\"sumitomo-electric\",\"tower-semiconductor\",\"umc\",\"unimicron\"]",
+      "count": 1
+    },
+    {
+      "id": "compare-entry-script-url-0",
+      "before": "/ai-infrastructure-atlas/_astro/compare.astro_astro_type_script_index_0_lang.Ddelppyw.js",
+      "after": "/ai-infrastructure-atlas/_astro/compare.astro_astro_type_script_index_0_lang.gQFpZwp4.js",
+      "count": 1
+    },
+    {
+      "id": "compare-entry-script-url-1",
+      "before": "/ai-infrastructure-atlas/_astro/compare.astro_astro_type_script_index_2_lang.CzbmSSE9.js",
+      "after": "/ai-infrastructure-atlas/_astro/compare.astro_astro_type_script_index_2_lang.DwxoFB5n.js",
+      "count": 1
+    }
+  ],
+  "restoredWholeDiagnosticSha256": "b8ed41c4bb82d0b5ecba08d6774f0f801cb683cab24506c480332c368a364ef0",
+  "scope": "Two mode descriptions, one explicit Evidence guidance, one original-100 registry field and recorded Compare entry script URLs only. No financial JSON fields or existing freezes are removed or changed."
+}
