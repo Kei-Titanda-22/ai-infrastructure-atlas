@@ -14,6 +14,8 @@ import {
 } from '../lib/company-compare-product-portfolios';
 import { companyCompareAssetSchemaVersion } from '../lib/company-compare-evidence-assets';
 import { deriveEvidenceFreshness } from '../lib/evidence-freshness';
+import CompanyResearch from './CompanyResearch.astro';
+import { getCompanyResearch } from '../lib/company-research';
 import CompanyDescription from './CompanyDescription.astro';
 import { getCompanyDescription } from '../lib/company-descriptions';
 
@@ -28,6 +30,7 @@ interface Props {
 
 const { company, operatingMarginReference, sourceNumberById } = Astro.props;
 const description = getCompanyDescription(company.identity.id);
+const research = getCompanyResearch(company.identity.id);
 const presentationDimensionIds = ['ai-role', 'key-products', 'technology-moat', 'capacity-roadmap', 'key-risks'];
 const sourceDimensionIds = (dimensionId: string) => dimensionId === 'ai-role'
   ? ['ai-role', 'value-chain-position']
@@ -137,15 +140,19 @@ const companyContext = {
 
   {presentationDimensionIds.map(dimensionId => {
     const dimension = presentationFor(dimensionId);
+    const researchDimension = Boolean(research && ['technology-moat', 'key-risks'].includes(dimensionId));
     const typeGroups = claimTypeGroups(dimension.claims, dimension.relations);
     return <template
       data-company-slot={dimensionId}
       data-company-label={companyContext.name}
-      data-has-content={String(dimension.hasContent || Boolean(description && ['ai-role', 'key-products'].includes(dimensionId)))}
+      data-has-content={String(dimension.hasContent || researchDimension || Boolean(description && ['ai-role', 'key-products'].includes(dimensionId)))}
     >
       <div class="evidence-company-context"><span data-company-order-label>--</span><strong aria-label={companyContext.accessibleName}>{companyContext.primaryName}{companyContext.secondaryName && <small>{companyContext.secondaryName}</small>}</strong><span class="evidence-company-context-meta">{company.identity.ticker || '非上場'} · {companyContext.country}</span></div>
       {description && dimensionId === 'ai-role' && <CompanyDescription description={description} part="role" />}
       {description && dimensionId === 'key-products' && <CompanyDescription description={description} part="products" />}
+      {research && dimensionId === 'ai-role' && <><CompanyResearch research={research} category="business" />{research.claims.some(claim => claim.category === "operations") && <CompanyResearch research={research} category="operations" />}</>}
+      {research && dimensionId === 'technology-moat' && <><CompanyResearch research={research} category="position" /><CompanyResearch research={research} category="comparison" /></>}
+      {research && dimensionId === 'key-risks' && <CompanyResearch research={research} category="risk" />}
       {dimension.hasContent ? <>
         {(typeGroups.fact || typeGroups.company || typeGroups.analysis) && <div class="evidence-epistemic-notes">
           {typeGroups.fact && <span>事実</span>}
@@ -326,7 +333,7 @@ const companyContext = {
             })}
           </div>;
         })}
-      </> : <p class="evidence-missing">{description && ['ai-role', 'key-products'].includes(dimensionId) ? '追加の比較審査は未実施です。上記の基本説明とは別に管理しています。' : (missingLabels[dimension.missingState] ?? '未収録')}</p>}
+      </> : !researchDimension && <p class="evidence-missing">{description && ['ai-role', 'key-products'].includes(dimensionId) ? '追加の比較審査は未実施です。上記の基本説明とは別に管理しています。' : (missingLabels[dimension.missingState] ?? '未収録')}</p>}
     </template>;
   })}
 

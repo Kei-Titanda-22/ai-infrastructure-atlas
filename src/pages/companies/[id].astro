@@ -5,6 +5,8 @@ import CompanyFinancialAuditTable from '../../components/CompanyFinancialAuditTa
 import DisplayTerminologyHelper from '../../components/DisplayTerminologyHelper.astro';
 import FinancialChart from '../../components/FinancialChart.astro';
 import CompanyDescription from '../../components/CompanyDescription.astro';
+import CompanyResearch from '../../components/CompanyResearch.astro';
+import { getCompanyResearch } from '../../lib/company-research';
 import { getCompanyDescription } from '../../lib/company-descriptions';
 import { getCollection } from 'astro:content';
 import { withBase } from '../../lib/paths';
@@ -31,6 +33,7 @@ export async function getStaticPaths() {
 const { company } = Astro.props;
 const d = company.data;
 const description = getCompanyDescription(company.id);
+const research = getCompanyResearch(company.id);
 const companyName = companyDisplayNameParts(d);
 const allCompanies = await getCollection('companies');
 const metricDefinitionById = new Map(metricDefinitions.map(definition => [definition.id, definition]));
@@ -186,7 +189,8 @@ const toc = (isEvidencePilot ? [
                 {pilotMainRiskClaims.length > 0 && <section class="pilot-summary-unit pilot-risk-summary"><h3>リスク・確認点</h3>{hasAtlasAnalysis(['risks'], ['P1','P2']) && <p class="pilot-analysis-label">Atlasによる分析</p>}<CompanyEvidenceClaims claims={pilotClaims} evidence={pilotEvidence} sources={companySources} sourceNumberById={sourceNumberById} categories={['risks']} priorities={['P1','P2']} showCoverage={false} compact flattenSecondary /></section>}
               </div></>
             : description ? <CompanyDescription description={description} part="summary" /> : <p class="lead">{d.summary}</p>}
-          {description && <details class="company-financial-quality" data-description-research-status><summary>財務収録・追加調査・レビュー状況</summary><p>{d.summary}</p><p>事業説明は一次資料へ接続済み。人間レビューは未実施です。</p><p>{description.review.additionalAssessment}</p>{description.review.financialAuditNote && <p>財務監査注記：{description.review.financialAuditNote}</p>}</details>}
+          {research && <><CompanyResearch research={research} category="business" />{research.claims.some(claim => claim.category === "operations") && <CompanyResearch research={research} category="operations" />}</>}
+          {description && <details class="company-financial-quality" data-description-research-status><summary>財務収録・追加調査・レビュー状況</summary><p>{d.summary}</p><p>事業説明は一次資料へ接続済み。人間レビューは未実施です。</p>{!research && <p>{description.review.additionalAssessment}</p>}{description.review.financialAuditNote && <p>財務監査注記：{description.review.financialAuditNote}</p>}</details>}
           {isEvidencePilot && <details class="pilot-research-supplement">
             <summary>補足リサーチ</summary>
             <div class="pilot-supplement-grid">
@@ -233,7 +237,8 @@ const toc = (isEvidencePilot ? [
         {!isEvidencePilot && <section class="company-section" id="advantages">
           <div class="section-classification analysis-label">分析</div>
           <h2>競争優位</h2>
-          {description && d.strengths.length === 0 && <p>競争優位の追加評価は未実施です。基本的な事業・製品の説明とは分けて扱います。</p>}
+          {research && <CompanyResearch research={research} category="position" />}
+          {!research && description && d.strengths.length === 0 && <p>競争優位の追加評価は未実施です。基本的な事業・製品の説明とは分けて扱います。</p>}
           <ul class="research-list">{d.strengths.map(item => <li>{item}</li>)}</ul>
         </section>}
 
@@ -316,9 +321,9 @@ const toc = (isEvidencePilot ? [
           </section>
         )}
 
-        {!isEvidencePilot && <section class="company-section" id="competitors"><div class="section-classification">比較対象</div><h2>競合</h2>{peers.length ? <div class="link-list">{peers.map(peer => { const peerName = companyDisplayNameParts(peer.data); return <a class="text-link" href={withBase(`companies/${peer.id}/`)} aria-label={peerName.accessibleName}>{peerName.visualName}</a>; })}</div> : <p>競合関係は一次資料の確認後に追加します。</p>}</section>}
+        {!isEvidencePilot && <section class="company-section" id="competitors"><div class="section-classification">比較対象</div><h2>{research ? "製品・市場の比較対象" : "競合"}</h2>{research && <CompanyResearch research={research} category="comparison" />}{peers.length ? <div class="link-list">{peers.map(peer => { const peerName = companyDisplayNameParts(peer.data); return <a class="text-link" href={withBase(`companies/${peer.id}/`)} aria-label={peerName.accessibleName}>{peerName.visualName}</a>; })}</div> : !research && <p>競合関係は一次資料の確認後に追加します。</p>}</section>}
 
-        {!isEvidencePilot && <section class="company-section" id="risks"><div class="section-classification analysis-label">分析</div><h2>リスク・確認点</h2>{description && d.risks.length === 0 && <p>個別リスクの追加評価は未実施です。リスクがないという判定ではありません。</p>}<ul class="research-list">{d.risks.map(item => <li>{item}</li>)}</ul></section>}
+        {!isEvidencePilot && <section class="company-section" id="risks"><div class="section-classification analysis-label">分析</div><h2>リスク・確認点</h2>{research && <CompanyResearch research={research} category="risk" />}{!research && description && d.risks.length === 0 && <p>個別リスクの追加評価は未実施です。リスクがないという判定ではありません。</p>}<ul class="research-list">{d.risks.map(item => <li>{item}</li>)}</ul></section>}
 
         <section class="company-section" id="sources">{!isEvidencePilot && <div class="section-classification">参考文献</div>}<h2>出典</h2>{isEvidencePilot ? <>
           <ol class="source-bibliography">
