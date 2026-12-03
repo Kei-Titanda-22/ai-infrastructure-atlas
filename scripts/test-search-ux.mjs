@@ -103,7 +103,7 @@ assert.doesNotMatch(rowTemplate, /d\.aiRole|company-index-sites|company-director
 for (const excluded of directory.excludedVisibleLabels) {
   assert.doesNotMatch(rowTemplate, new RegExp(excluded), `${excluded} is not rendered inside a Company table row or its accessible descendants`);
 }
-assert.match(companyDetailSource, /<dt>最終確認日<\/dt>/, 'Company detail pages retain the last-reviewed display');
+assert.match(companyDetailSource, /<span class="company-last-reviewed">最終確認日 \{d\.lastReviewed\}<\/span>/, 'Company detail pages show the source review date in the shared header');
 assert.match(companyDetailSource, /<th>拠点<\/th>/, 'Company detail pages retain facilities');
 
 const facilitiesByCompany = new Map();
