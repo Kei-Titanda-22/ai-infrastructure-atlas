@@ -1,7 +1,7 @@
 import assert from 'node:assert/strict';
 import { createHash } from 'node:crypto';
 import { research as contract, restoreResearchArtifact } from './lib/company-description-contract.mjs';
-import { readFileSync } from 'node:fs';
+import { readFileSync, readdirSync } from 'node:fs';
 
 const root = new URL('../', import.meta.url);
 const read = path => readFileSync(new URL(path, root), 'utf8');
@@ -13,24 +13,35 @@ const seenStatements = new Set();
 const required = ['business', 'operations', 'position', 'comparison', 'risk'];
 const readOutput = process.argv.includes('--dist');
 const verifyProfileLayout = (html, id) => {
-  const nav = html.match(/<nav class="pilot-section-nav shell"[^>]*>([\s\S]*?)<\/nav>/)?.[1];
+  const nav = html.match(/<nav class="pilot-section-nav shell"[^>]*>([\s\S]*?)<\/nav>/);
   assert.ok(nav, id + ': horizontal section navigation');
-  const links = [...nav.matchAll(/href="#([^"]+)"/g)].map(([, target]) => target);
-  assert.deepEqual(links, [
-    'research', ...(html.includes('id="facilities"') ? ['facilities'] : []), 'financials', 'sources',
-  ], id + ': research, optional facilities, financials and bibliography in the same order');
   const sections = [...html.matchAll(/<section class="company-section" id="([^"]+)"/g)].map(([, target]) => target);
-  assert.deepEqual(sections.filter(target => links.includes(target)), links, id + ': navigation targets match the page order');
+  assert.deepEqual(sections, [
+    'research', ...(sections.includes('evidence') ? ['evidence'] : []),
+    ...(sections.includes('facilities') ? ['facilities'] : []), 'financials', 'sources',
+  ], id + ': common section order');
+  const links = [...nav[1].matchAll(/href="#([^"]+)"/g)].map(([, target]) => target);
+  assert.deepEqual(links, sections.filter(target => target !== 'evidence'), id + ': navigation targets match the page order');
   assert.doesNotMatch(html, /<(?:aside|nav) class="company-(?:sidebar|toc)"/, id + ': no separate sidebar layout');
-  assert.match(html, /class="pilot-hero-thesis"/, id + ': business overview in the header');
-  const researchHtml = html.slice(html.indexOf('id="research"'), html.indexOf('id="financials"'));
+  const overview = html.search(/class="pilot-hero-thesis"/);
+  const researchStart = html.indexOf('id="research"');
+  assert.ok(overview >= 0 && overview < nav.index && nav.index < researchStart, id + ': overview, navigation, then research');
+  const researchHtml = html.slice(researchStart, html.indexOf('id="financials"'));
   const headings = [...researchHtml.matchAll(/<h3>(AIインフラでの位置|競争優位|主要製品・技術|リスク・確認点)<\/h3>/g)].map(([, title]) => title);
   assert.deepEqual(headings.slice(0, 4), ['AIインフラでの位置', '競争優位', '主要製品・技術', 'リスク・確認点'], id + ': common research sections');
   assert.match(researchHtml, /<details class="pilot-research-supplement">/, id + ': supplemental research is expandable');
   assert.match(html, /<h2>財務・主要KPI<\/h2>/, id + ': consistent financial section');
   assert.match(html, /<ol class="source-bibliography">/, id + ': numbered bibliography');
 };
-if (readOutput) verifyProfileLayout(read('dist/companies/broadcom/index.html'), 'broadcom');
+if (readOutput) {
+  // Company IDs follow the collection's JSON paths, including future additions.
+  const companyIds = readdirSync(new URL('src/data/companies/', root), { recursive: true })
+    .filter(path => path.endsWith('.json'))
+    .map(path => path.replaceAll('\\', '/').slice(0, -5));
+  assert.ok(companyIds.length > 0);
+  for (const id of companyIds) verifyProfileLayout(read('dist/companies/' + id + '/index.html'), id);
+  console.log('Permanent company profile layout verified:', companyIds.length, 'companies');
+}
 let claimCount = 0;
 const shards = data('company-evidence-manifest.json').shards.map(data);
 const bindings = new Map(shards.flatMap(s => s.evidence).map(e => [e.id, e]));
@@ -76,7 +87,6 @@ for (const row of research.companies) {
     read('dist/evidence-fragments/company-compare-evidence-v01/' + id + '/index.html'),
   ] : [];
   if (readOutput) {
-    verifyProfileLayout(outputs[0], id);
     for (const target of ['overview', 'position', 'products', 'advantages', 'competitors', 'risks']) {
       assert.equal(outputs[0].split('id="' + target + '"').length, 2, id + ': retains incoming link #' + target);
     }
