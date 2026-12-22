@@ -14,7 +14,7 @@ const readJson = async path => JSON.parse(await readFile(path, 'utf8'));
 const expansion = await readJson(join(dataDirectory, 'atlas-expansion-v01.json'));
 const baselineCompanyIds = new Set(Object.keys(expansion.baselineCompanySha256));
 const companies = (await Promise.all((await readdir(join(dataDirectory, 'companies'))).filter(file => file.endsWith('.json')).sort().map(file => readJson(join(dataDirectory, 'companies', file))))).filter(row => baselineCompanyIds.has(row.id));
-const coverage = (await readJson(join(dataDirectory, 'financial-quarterly-coverage-v01.json'))).filter(row => baselineCompanyIds.has(row.companyId));
+const currentCoverage = (await readJson(join(dataDirectory, 'financial-quarterly-coverage-v01.json'))).filter(row => baselineCompanyIds.has(row.companyId));
 const historyFileNames = (await readdir(dataDirectory))
   .filter(file => file === 'financial-history.json' || /^financial-history-v0[45]-batch\d+\.json$/.test(file))
   .sort();
@@ -26,8 +26,12 @@ const allHistory = (await Promise.all(historyFileNames.map(file => readJson(join
 const refreshBatch = await readJson(join(dataDirectory, 'financial-history-v05-batch23.json'));
 const refreshIds = new Set(refreshBatch.map(record => record.id));
 const refreshedCompanies = new Set(refreshBatch.map(record => record.companyId));
-const history = allHistory.filter(record => !refreshIds.has(record.id));
-assert.equal(allHistory.length, 797, 'current loader retains 715 and adds 82 verified maintenance records');
+const decemberBatch = await readJson(join(dataDirectory, 'financial-history-v05-batch25.json'));
+const decemberIds = new Set(decemberBatch.map(record => record.id));
+const previousRows = await readJson(join(root, 'scripts/fixtures/financial-refresh-20261222-predecessor.json'));
+const coverage = currentCoverage.map(row => previousRows.find(previous => previous.companyId === row.companyId) ?? row);
+const history = allHistory.filter(record => !refreshIds.has(record.id) && !decemberIds.has(record.id));
+assert.equal(allHistory.filter(record => !decemberIds.has(record.id)).length, 797, 'retain the November snapshot');
 
 assert.equal(companies.length, 100, 'registry contains 100 companies');
 assert.equal(coverage.length, 100, 'coverage contains 100 companies');
@@ -40,7 +44,7 @@ const quarterlyByCompany = new Map(companies.map(company => [company.id, []]));
 for (const record of history) if (record.periodType === 'quarterly') quarterlyByCompany.get(record.companyId)?.push(record);
 for (const records of quarterlyByCompany.values()) records.sort((left, right) => left.endDate.localeCompare(right.endDate));
 
-for (const row of coverage) {
+for (const row of currentCoverage) {
   const quarterly = allHistory.filter(record => record.companyId === row.companyId && record.periodType === 'quarterly').sort((a,b) => a.endDate.localeCompare(b.endDate));
   assert.equal(row.actualQuarterCount, quarterly.length, `${row.companyId}: actual count derives from records`);
   assert.equal(row.targetQuarterCount, 6, `${row.companyId}: target is six actual quarters`);

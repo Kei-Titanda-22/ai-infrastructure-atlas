@@ -9,7 +9,9 @@ const batch=await read('src/data/financial-history-v05-batch23.json');
 const sources=await read('src/data/document-sources-v05-batch23.json');
 const policies=await read('src/data/document-source-policies-v05-batch23.json');
 const audit=await read('src/data/financial-results-refresh-202611-v01.json');
-const loader=await loadFinancialModule(audit.companies.map(row=>row.companyId));
+const companyIds = audit.companies.map(row => row.companyId);
+const decemberBatch = await read('src/data/financial-history-v05-batch25.json');
+const loader = await loadFinancialModule(companyIds, new Set(decemberBatch.map(record => record.id)));
 // Adopted primary-table values, independently reviewable without generated HTML.
 const adopted = [
   [
@@ -663,10 +665,11 @@ const generated=await generate();
 for(const [path,text] of generated.outputs)assert.equal(await readFile(new URL('../'+path,import.meta.url),'utf8'),text,path+': official generator freshness');
 assert.deepEqual([generated.result.counts.completeSixQuarters,generated.result.counts.partialQuarterly,generated.result.counts.awaiting,generated.result.counts.needsReview],[95,1,0,4]);
 if(process.argv.includes('--dist')){
+ const currentLoader = await loadFinancialModule(companyIds);
  const html=await readFile(new URL('../dist/financials/index.html',import.meta.url),'utf8');
  const decode=s=>s.replaceAll('&quot;','"').replaceAll('&#39;',"'").replaceAll('&amp;','&').replaceAll('&lt;','<').replaceAll('&gt;','>');
  for(const row of audit.companies){
-  const history=loader.getFinancialHistory(row.companyId);
+  const history=currentLoader.getFinancialHistory(row.companyId);
   const quarters=history.filter(r=>r.periodType==='quarterly');
   const current=quarters.length?quarters.slice(-6):history.filter(r=>r.periodType==='annual');
   const section=html.match(new RegExp(`<section class="financial-company" data-financial-company="${row.companyId}"[\\s\\S]*?<\\/section>`))?.[0];
@@ -675,10 +678,10 @@ if(process.argv.includes('--dist')){
   const detailSection=detail.match(/<section class="company-section" id="financials">[\s\S]*?<\/section>/)?.[0];
   assert.ok(detailSection,row.companyId+': detail financial section');
   if(history.length){
-   const latest=latestNormalizedFinancialRecord(row.companyId,loader.financialHistory);
+   const latest=latestNormalizedFinancialRecord(row.companyId,currentLoader.financialHistory);
    const currentSummary=decode(detailSection.match(/<p class="section-intro" data-current-financial-result>[\s\S]*?<\/p>/)?.[0]??'');
    assert.ok(currentSummary.includes(latest.periodLabel),row.companyId+': detail latest selection matches Compare contract');
-   for(const metric of ['revenue','operatingProfit','operatingMargin'])assert.ok(currentSummary.includes(loader.formatFinancialMetric(latest,metric)),row.companyId+': detail current '+metric);
+   for(const metric of ['revenue','operatingProfit','operatingMargin'])assert.ok(currentSummary.includes(currentLoader.formatFinancialMetric(latest,metric)),row.companyId+': detail current '+metric);
   }
   for(const [context,rendered] of [['financials',section],['detail',detailSection]]){
    const trends=[...rendered.matchAll(/data-financial-trend data-series="([^"]+)" data-metric-id="([^"]+)"/g)];
@@ -688,7 +691,7 @@ if(process.argv.includes('--dist')){
      const annualFigures=[...rendered.matchAll(/<figure class="financial-chart financial-chart--annual">[\s\S]*?<\/figure>/g)];
      const figure=annualFigures[metricIndex]?.[0]??'';
      assert.deepEqual([...figure.matchAll(/<span class="financial-annual-period">([^<]+)<\/span>/g)].map(m=>decode(m[1])),current.map(r=>r.periodLabel),row.companyId+': annual periods');
-     assert.deepEqual([...figure.matchAll(/class="financial-annual-value" title="([^"]+)"/g)].map(m=>decode(m[1])),current.map(record=>loader.formatFinancialMetric(record,metric)+(metric==='operatingMargin'?'':`（${loader.unitLabel(record)}）`)),row.companyId+': annual values');
+     assert.deepEqual([...figure.matchAll(/class="financial-annual-value" title="([^"]+)"/g)].map(m=>decode(m[1])),current.map(record=>currentLoader.formatFinancialMetric(record,metric)+(metric==='operatingMargin'?'':`（${currentLoader.unitLabel(record)}）`)),row.companyId+': annual values');
      continue;
     }
     const points=JSON.parse(decode(trends.find(m=>m[2]===metric)?.[1]??'null'));
@@ -707,6 +710,6 @@ if(process.argv.includes('--dist')){
    }
   }
  }
- console.log('Generated HTML: all 100 companies, both graph series, all 797 table rows and new source links PASS (machine check, not browser QA)');
+ console.log('Generated HTML: all 100 companies, both graph series, all loaded table rows and new source links PASS (machine check, not browser QA)');
 }
 console.log('Results refresh: 100 loader histories, 82 primary-table values, derivations, old records, partial/recency separation PASS');

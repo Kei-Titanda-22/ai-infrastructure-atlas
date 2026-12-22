@@ -26,7 +26,8 @@ for (const [path, expected] of Object.entries(contract.baselineFinancialShardSha
 }
 assert.equal(companies.length, 200);
 assert.equal(batch.length, 713);
-assert.equal(financialHistory.length, 1510);
+const decemberBatch = await read('src/data/financial-history-v05-batch25.json');
+assert.equal(financialHistory.length, 1510 + decemberBatch.length);
 assert.equal(new Set(financialHistory.map(r => r.companyId)).size, 191);
 assert.equal(coverage.length, 200);
 assert.deepEqual(new Set(coverage.map(r => r.companyId)), new Set([...Object.keys(contract.baselineCompanySha256), ...contract.registeredCompanyIds]));
@@ -512,7 +513,8 @@ if (process.argv.includes('--dist')) {
     }
     verifiedRows += history.length;
   }
-  assert.equal(verifiedRows, batch.length);
+  const expansionAdditions = decemberBatch.filter(row => contract.registeredCompanyIds.includes(row.companyId));
+  assert.equal(verifiedRows, batch.length + expansionAdditions.length);
   console.log(`Expansion generated HTML: ${contract.financiallyRegisteredCompanyIds.length} financial companies / ${verifiedRows} history rows / both latest-quarter series; ${contract.identityOnlyCompanyIds.length} identity-only profiles without fabricated graphs PASS (machine check).`);
 }
 

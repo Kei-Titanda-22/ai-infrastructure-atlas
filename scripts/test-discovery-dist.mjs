@@ -80,7 +80,8 @@ try {
   await server.close();
 }
 const financialCount = new Set(history.map(r => r.companyId)).size;
-assert.deepEqual([financialCount, history.length], [191, 1510]);
+const decemberBatch = JSON.parse(read('src/data/financial-history-v05-batch25.json'));
+assert.deepEqual([financialCount, history.length], [191, 1510 + decemberBatch.length]);
 for (const [title, count] of [['収録企業', rows.size + '社'], ['決算収録企業', financialCount + '社'], ['決算収録期間', history.length.toLocaleString('ja-JP') + '件']]) {
   assert.ok(home.includes('<dt>' + title + '</dt><dd>' + count + '</dd>'), title);
 }
@@ -88,4 +89,4 @@ for (const pr of [211,212,213,214]) assert.ok(home.includes('/pull/' + pr + '"')
 const fox = rows.get('hon-hai');
 for (const name of ['鴻海', 'ホンハイ', 'Foxconn', '2317']) assert.ok(fox.search.includes(normalizeSearchText(name)));
 assert.ok(!rows.get('daikin').tags.includes(canonical('液冷')), 'air conditioning does not imply liquid cooling');
-console.log('Discovery HTML verified: 100 additional companies, 61 definitions and destinations, 200 directory rows, 191 financial companies / 1510 records.');
+console.log(`Discovery HTML verified: 100 additional companies, 61 definitions and destinations, 200 directory rows, ${financialCount} financial companies / ${history.length} records.`);

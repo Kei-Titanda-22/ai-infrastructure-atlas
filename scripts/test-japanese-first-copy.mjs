@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { restoreFinanceRefresh } from './lib/discovery-presentation-contract.mjs';
 import { restoreLegacyCompareShell } from './lib/company-compare-expansion-contract.mjs';
 import { createHash } from 'node:crypto';
 import { readdirSync, readFileSync } from 'node:fs';
@@ -213,7 +214,10 @@ assert.deepEqual(
 );
 
 const evidenceManifest = readJson('../src/data/company-evidence-manifest.json');
-const evidenceClaims = evidenceManifest.shards.flatMap(shard => readJson(`../src/data/${shard}`).claims);
+// Keep the dated terminology audit scoped to its original Claim set.
+const evidenceClaims = evidenceManifest.shards
+  .filter(shard => shard !== 'company-evidence-finance-refresh-20261222.json')
+  .flatMap(shard => readJson(`../src/data/${shard}`).claims);
 const claimById = new Map(evidenceClaims.map(claim => [claim.id, claim]));
 assert.equal(claimById.size, 1_062, 'the frozen canonical Claim set remains complete');
 
@@ -1424,7 +1428,7 @@ if (process.argv.includes('--dist')) {
   assert.throws(() => restoreV17ShellToV16(shellHtml.replace('data-detail="summary"', 'data-detail="expanded"')), /reproduces the v16 shell SHA/, 'an unrelated attribute change fails');
   const nonFinancialShaByPath = Object.fromEntries(expectedArtifactPaths.map(path => {
     const fileHtml = readFileSync(new URL(path, artifactRoot), 'utf8');
-    const rawHtml = path === 'index.html' ? restoreLegacyCompareShell(fileHtml) : fileHtml;
+    const rawHtml = path === 'index.html' ? restoreLegacyCompareShell(fileHtml) : restoreFinanceRefresh(path, Buffer.from(fileHtml)).toString();
     assert.equal(sha256Text(rawHtml), activeFreeze.sha256ByPath[path], `${path}: active raw SHA is checked before the independent historical restoration`);
     const html = restoreExpansionFreshnessToRefresh(path, rawHtml);
     const financialTemplates = [...html.matchAll(financialTemplateRe)];

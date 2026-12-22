@@ -1,4 +1,4 @@
-import { discoveryChanges } from './lib/discovery-presentation-contract.mjs';
+import { discoveryChanges, financeRefreshChanges } from './lib/discovery-presentation-contract.mjs';
 import './test-atlas-expansion-evidence-v01.mjs';
 import './test-company-descriptions.mjs';
 import { restoreDescriptionArtifact } from './lib/company-description-contract.mjs';
@@ -86,7 +86,10 @@ for (const id of registry.registeredCompanyIds) {
   const over = parseEvidenceCompareSearch('?view=evidence&ids='+[...new Set([id,...ids])].slice(0,5).join(','),ids,ids);
   assert.equal(over.selectedIds.length,4); assert.ok(over.issues.some(issue=>issue.code==='limit'));
 }
-assert.equal(financialCompanies,91); assert.equal(periods,713);
+const decemberBatch = await read('src/data/financial-history-v05-batch25.json');
+const expansionAdditions = decemberBatch.filter(row => registry.registeredCompanyIds.includes(row.companyId));
+assert.equal(financialCompanies, 91);
+assert.equal(periods, 713 + expansionAdditions.length);
 if (process.argv.includes('--dist')) {
   const root = new URL('../dist/evidence-fragments/company-compare-evidence-v01/',import.meta.url);
   const html = await readFile(new URL('index.html',root),'utf8');
@@ -133,7 +136,12 @@ if (process.argv.includes('--dist')) {
       assert.equal((text.match(/data-company-compare-asset/g)||[]).length,1);
       const table=text.match(/<tbody>([\s\S]*?)<\/tbody>/);
       const company=model.companies.find(c=>c.identity.id===id);
-      assert.equal((table?.[1].match(/<tr\b/g)||[]).length,company.expandedFinancial.length,id+': all recorded periods');
+      const additions = expansionAdditions.filter(row => row.companyId === id);
+      assert.equal((table?.[1].match(/<tr\b/g)||[]).length,company.expandedFinancial.length - additions.length,id+': predecessor recorded periods');
+      const currentHtml = await readOriginalFile(new URL(path, root), 'utf8');
+      const currentTable = currentHtml.match(/<tbody>([\s\S]*?)<\/tbody>/)?.[1];
+      assert.equal((currentTable?.match(/<tr\b/g) ?? []).length, company.expandedFinancial.length, id + ': current recorded periods');
+      for (const row of additions) assert.ok(currentTable.includes(row.periodLabel), row.id + ': current Compare period');
       assert.ok(!/data-relation-id=/.test(text),id+': no invented relation');
       assert.deepEqual(new Set([...text.matchAll(/data-claim-id="([^"]+)"/g)].map(m=>m[1])),new Set(preparedById.get(id)?.claims.map(c=>c.id)||[]));
       if(preparedById.has(id))assert.ok(text.includes('一次資料をAIが確認・人間レビュー未実施'));
@@ -173,8 +181,8 @@ if (process.argv.includes('--dist')) {
   assert.ok(worst<=size.maximumColdLoadRawBytes,'all 200-company cold-load combinations bounded by four largest assets');
   const compare=await readFile(new URL('../dist/compare/index.html',import.meta.url));
   assert.ok(compare.length<=1_387_986,'existing diagnostic cap');
-  assert.equal(compare.length,discoveryChanges.compare.bytes);
-  assert.equal(rawSha(compare),discoveryChanges.compare.sha256);
+  assert.equal(compare.length,discoveryChanges.compare.bytes + financeRefreshChanges.compare.changes.reduce((delta, [, current, previous]) => delta + Buffer.byteLength(current) - Buffer.byteLength(previous), 0));
+  assert.equal(rawSha(compare),financeRefreshChanges.compare.sha256);
   const data=JSON.parse(compare.toString().match(/<script id="compare-data" type="application\/json">([\s\S]*?)<\/script>/)[1]);
   assert.deepEqual(new Set(data.companies.map(c=>c.id)),new Set(ids));
   for(const company of data.companies) assert.doesNotThrow(()=>compareSelectionCountryLabel(company),company.id+': every selector country renders');

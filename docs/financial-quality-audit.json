@@ -1,8 +1,8 @@
 {
   "schemaVersion": 2,
   "classificationRuleVersion": 8,
-  "dataAsOf": "2026-12-03",
-  "inputDigestSha256": "2b32c3c2ccf30fcc6466a57a1000e50f4c27965badda2e955e87a5baae3f5849",
+  "dataAsOf": "2026-12-22",
+  "inputDigestSha256": "cb1ed55d3263f735ba6c6208cb58870726b99ff2a884ba25574ded23e7ab4324",
   "inputs": {
     "historyFiles": [
       "src/data/financial-history.json",
@@ -65,7 +65,8 @@
       "src/data/financial-history-v05-batch21.json",
       "src/data/financial-history-v05-batch22.json",
       "src/data/financial-history-v05-batch23.json",
-      "src/data/financial-history-v05-batch24.json"
+      "src/data/financial-history-v05-batch24.json",
+      "src/data/financial-history-v05-batch25.json"
     ],
     "companyFiles": 200,
     "cashFlowOverrides": 12
@@ -134,16 +135,16 @@
   },
   "summary": {
     "companies": 191,
-    "periods": 1510,
-    "metrics": 7550,
+    "periods": 1526,
+    "metrics": 7630,
     "metricStatusCounts": {
-      "verified": 4887,
+      "verified": 4935,
       "source-linked": 3,
       "needs-review": 0,
-      "missing": 2660
+      "missing": 2692
     },
     "missingReasonCounts": {
-      "not-collected": 2660,
+      "not-collected": 2692,
       "primary-source-unchecked": 0,
       "not-calculable": 0,
       "not-disclosed": 0,
@@ -153,7 +154,7 @@
       "both-present": 181,
       "fcf-missing-only": 0,
       "capex-missing-only": 0,
-      "both-missing": 1329
+      "both-missing": 1345
     },
     "capexDefinitions": {
       "gross-productive-assets-cash-purchases": 8,
@@ -164,25 +165,25 @@
       "broader-non-current-assets": 4,
       "net-capex": 28,
       "reit-or-real-estate-investment": 13,
-      "not-collected": 1318,
+      "not-collected": 1334,
       "unclassified": 0
     },
     "operatingProfitDefinitions": {
-      "direct-gaap-ifrs-operating-income": 1211,
+      "direct-gaap-ifrs-operating-income": 1225,
       "ebit": 2,
       "reconstructed-operating-income": 26,
       "source-linked": 1,
-      "special-case": 270
+      "special-case": 272
     },
     "adjustedNonGaapFcfAssessments": {
       "atlas-formula-aligned": 8,
       "atlas-definition-difference": 0,
       "unresolved": 0,
-      "not-applicable": 1502
+      "not-applicable": 1518
     },
     "specialFlags": {
       "goodwill-impairment": 10,
-      "discontinued-operations": 33,
+      "discontinued-operations": 35,
       "non-consolidated-subsidiary": 2,
       "reit": 9,
       "reconstructed-operating-income": 26,
@@ -207,7 +208,7 @@
       "fcf-capex-scope-mismatch": 0,
       "derived-single-quarter": 28,
       "unclassified-capex-definition": 0,
-      "special-operating-profit-definition": 270
+      "special-operating-profit-definition": 272
     }
   },
   "actionQueues": {
@@ -1193,18 +1194,18 @@
       "companyId": "analog-devices",
       "name": "Analog Devices",
       "japaneseName": "Analog Devices（アナログ・デバイセズ）",
-      "periods": 6,
+      "periods": 8,
       "metricStatusCounts": {
-        "verified": 22,
+        "verified": 28,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 8
+        "missing": 12
       },
       "cashFlowCoverage": {
         "both-present": 2,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 4
+        "both-missing": 6
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -1215,11 +1216,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 2,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 4,
+        "not-collected": 6,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 5,
+        "direct-gaap-ifrs-operating-income": 7,
         "ebit": 0,
         "reconstructed-operating-income": 1,
         "source-linked": 0,
@@ -1229,7 +1230,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 6
+        "not-applicable": 8
       },
       "specialFlags": [
         "reconstructed-operating-income",
@@ -1970,18 +1971,18 @@
       "companyId": "broadcom",
       "name": "Broadcom",
       "japaneseName": "Broadcom（ブロードコム）",
-      "periods": 6,
+      "periods": 8,
       "metricStatusCounts": {
-        "verified": 24,
+        "verified": 30,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 6
+        "missing": 10
       },
       "cashFlowCoverage": {
         "both-present": 3,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 3
+        "both-missing": 5
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -1992,11 +1993,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 3,
+        "not-collected": 5,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 6,
+        "direct-gaap-ifrs-operating-income": 8,
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
@@ -2006,7 +2007,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 6
+        "not-applicable": 8
       },
       "specialFlags": [
         "ppe-only"
@@ -2334,18 +2335,18 @@
       "companyId": "ciena",
       "name": "Ciena",
       "japaneseName": "Ciena（シエナ）",
-      "periods": 6,
+      "periods": 8,
       "metricStatusCounts": {
-        "verified": 18,
+        "verified": 24,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 12
+        "missing": 16
       },
       "cashFlowCoverage": {
         "both-present": 0,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 6
+        "both-missing": 8
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -2356,11 +2357,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 6,
+        "not-collected": 8,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 6,
+        "direct-gaap-ifrs-operating-income": 8,
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
@@ -2370,7 +2371,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 6
+        "not-applicable": 8
       },
       "specialFlags": []
     },
@@ -2695,18 +2696,18 @@
       "companyId": "credo",
       "name": "Credo",
       "japaneseName": "Credo（クレド）",
-      "periods": 9,
+      "periods": 10,
       "metricStatusCounts": {
-        "verified": 31,
+        "verified": 34,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 14
+        "missing": 16
       },
       "cashFlowCoverage": {
         "both-present": 2,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 7
+        "both-missing": 8
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -2717,11 +2718,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 7,
+        "not-collected": 8,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 9,
+        "direct-gaap-ifrs-operating-income": 10,
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
@@ -2731,7 +2732,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 9
+        "not-applicable": 10
       },
       "specialFlags": [
         "ppe-only"
@@ -4232,18 +4233,18 @@
       "companyId": "hp-inc",
       "name": "HP Inc.",
       "japaneseName": "エイチピー",
-      "periods": 8,
+      "periods": 10,
       "metricStatusCounts": {
-        "verified": 24,
+        "verified": 30,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 16
+        "missing": 20
       },
       "cashFlowCoverage": {
         "both-present": 0,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 8
+        "both-missing": 10
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -4254,7 +4255,7 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 8,
+        "not-collected": 10,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
@@ -4262,13 +4263,13 @@
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
-        "special-case": 8
+        "special-case": 10
       },
       "adjustedNonGaapFcfAssessments": {
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 8
+        "not-applicable": 10
       },
       "specialFlags": [
         "special-operating-profit-definition"
@@ -4682,18 +4683,18 @@
       "companyId": "jabil",
       "name": "Jabil Inc.",
       "japaneseName": "ジェイビル",
-      "periods": 8,
+      "periods": 9,
       "metricStatusCounts": {
-        "verified": 24,
+        "verified": 27,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 16
+        "missing": 18
       },
       "cashFlowCoverage": {
         "both-present": 0,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 8
+        "both-missing": 9
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -4704,11 +4705,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 8,
+        "not-collected": 9,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 0,
+        "direct-gaap-ifrs-operating-income": 1,
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
@@ -4718,7 +4719,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 8
+        "not-applicable": 9
       },
       "specialFlags": [
         "special-operating-profit-definition"
@@ -5508,18 +5509,18 @@
       "companyId": "marvell",
       "name": "Marvell Technology",
       "japaneseName": "Marvell Technology（マーベル・テクノロジー）",
-      "periods": 6,
+      "periods": 7,
       "metricStatusCounts": {
-        "verified": 18,
+        "verified": 21,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 12
+        "missing": 14
       },
       "cashFlowCoverage": {
         "both-present": 0,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 6
+        "both-missing": 7
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -5530,11 +5531,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 6,
+        "not-collected": 7,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 6,
+        "direct-gaap-ifrs-operating-income": 7,
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
@@ -5544,7 +5545,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 6
+        "not-applicable": 7
       },
       "specialFlags": []
     },
@@ -5640,18 +5641,18 @@
       "companyId": "micron",
       "name": "Micron Technology",
       "japaneseName": "Micron Technology（マイクロン・テクノロジー）",
-      "periods": 7,
+      "periods": 9,
       "metricStatusCounts": {
-        "verified": 23,
+        "verified": 29,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 12
+        "missing": 16
       },
       "cashFlowCoverage": {
         "both-present": 1,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 6
+        "both-missing": 8
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -5662,11 +5663,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 6,
+        "not-collected": 8,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 6,
+        "direct-gaap-ifrs-operating-income": 8,
         "ebit": 0,
         "reconstructed-operating-income": 1,
         "source-linked": 0,
@@ -5676,7 +5677,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 7
+        "not-applicable": 9
       },
       "specialFlags": [
         "reconstructed-operating-income",
@@ -6642,18 +6643,18 @@
       "companyId": "oracle",
       "name": "Oracle Corporation",
       "japaneseName": "オラクル",
-      "periods": 9,
+      "periods": 10,
       "metricStatusCounts": {
-        "verified": 27,
+        "verified": 30,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 18
+        "missing": 20
       },
       "cashFlowCoverage": {
         "both-present": 0,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 9
+        "both-missing": 10
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -6664,11 +6665,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 0,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 9,
+        "not-collected": 10,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 0,
+        "direct-gaap-ifrs-operating-income": 1,
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
@@ -6678,7 +6679,7 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 9
+        "not-applicable": 10
       },
       "specialFlags": [
         "special-operating-profit-definition"
@@ -7953,18 +7954,18 @@
       "companyId": "synopsys",
       "name": "Synopsys",
       "japaneseName": "Synopsys（シノプシス）",
-      "periods": 8,
+      "periods": 10,
       "metricStatusCounts": {
-        "verified": 28,
+        "verified": 34,
         "source-linked": 0,
         "needs-review": 0,
-        "missing": 12
+        "missing": 16
       },
       "cashFlowCoverage": {
         "both-present": 2,
         "fcf-missing-only": 0,
         "capex-missing-only": 0,
-        "both-missing": 6
+        "both-missing": 8
       },
       "capexDefinitions": {
         "gross-productive-assets-cash-purchases": 0,
@@ -7975,11 +7976,11 @@
         "broader-non-current-assets": 0,
         "net-capex": 2,
         "reit-or-real-estate-investment": 0,
-        "not-collected": 6,
+        "not-collected": 8,
         "unclassified": 0
       },
       "operatingProfitDefinitions": {
-        "direct-gaap-ifrs-operating-income": 8,
+        "direct-gaap-ifrs-operating-income": 10,
         "ebit": 0,
         "reconstructed-operating-income": 0,
         "source-linked": 0,
@@ -7989,9 +7990,10 @@
         "atlas-formula-aligned": 0,
         "atlas-definition-difference": 0,
         "unresolved": 0,
-        "not-applicable": 8
+        "not-applicable": 10
       },
       "specialFlags": [
+        "discontinued-operations",
         "net-basis-capex"
       ]
     },
@@ -12399,6 +12401,58 @@
       ]
     },
     {
+      "id": "analog-devices-fy2026-20261222",
+      "companyId": "analog-devices",
+      "periodType": "annual",
+      "periodLabel": "FY2026",
+      "endDate": "2026-10-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "analog-devices-q4-fy2026-20261222",
+      "companyId": "analog-devices",
+      "periodType": "quarterly",
+      "periodLabel": "Q4 FY2026",
+      "endDate": "2026-10-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "applied-materials-q2-fy2025",
       "companyId": "applied-materials",
       "periodType": "quarterly",
@@ -15844,6 +15898,58 @@
       "specialFlags": []
     },
     {
+      "id": "broadcom-fy2026-20261222",
+      "companyId": "broadcom",
+      "periodType": "annual",
+      "periodLabel": "FY2026",
+      "endDate": "2026-11-01",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "broadcom-q4-fy2026-20261222",
+      "companyId": "broadcom",
+      "periodType": "quarterly",
+      "periodLabel": "Q4 FY2026",
+      "endDate": "2026-11-01",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "cadence-fy2024",
       "companyId": "cadence",
       "periodType": "annual",
@@ -17567,6 +17673,58 @@
       "periodType": "quarterly",
       "periodLabel": "Q3 FY2026",
       "endDate": "2026-08-01",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "ciena-fy2026-20261222",
+      "companyId": "ciena",
+      "periodType": "annual",
+      "periodLabel": "FY2026",
+      "endDate": "2026-10-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "ciena-q4-fy2026-20261222",
+      "companyId": "ciena",
+      "periodType": "quarterly",
+      "periodLabel": "Q4 FY2026",
+      "endDate": "2026-10-31",
       "metricStatuses": {
         "revenue": "verified",
         "operatingProfit": "verified",
@@ -19465,6 +19623,32 @@
       "periodType": "quarterly",
       "periodLabel": "Q1 FY2027",
       "endDate": "2026-08-01",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "credo-q2-fy2027-20261222",
+      "companyId": "credo",
+      "periodType": "quarterly",
+      "periodLabel": "Q2 FY2027",
+      "endDate": "2026-10-31",
       "metricStatuses": {
         "revenue": "verified",
         "operatingProfit": "verified",
@@ -26741,6 +26925,62 @@
       ]
     },
     {
+      "id": "hp-inc-fy2026-20261222",
+      "companyId": "hp-inc",
+      "periodType": "annual",
+      "periodLabel": "FY2026",
+      "endDate": "2026-10-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
+    },
+    {
+      "id": "hp-inc-q4-fy2026-20261222",
+      "companyId": "hp-inc",
+      "periodType": "quarterly",
+      "periodLabel": "Q4 FY2026",
+      "endDate": "2026-10-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "special-case",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "special-operating-profit-definition"
+      ]
+    },
+    {
       "id": "hubbell-annual-2024-12-31-expansion-v01",
       "companyId": "hubbell",
       "periodType": "annual",
@@ -28935,6 +29175,32 @@
       "specialFlags": [
         "special-operating-profit-definition"
       ]
+    },
+    {
+      "id": "jabil-q1-fy2027-20261222",
+      "companyId": "jabil",
+      "periodType": "quarterly",
+      "periodLabel": "Q1 FY2027",
+      "endDate": "2026-11-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
     },
     {
       "id": "japan-aviation-electronics-annual-2025-03-31-expansion-v01",
@@ -32985,6 +33251,32 @@
       "specialFlags": []
     },
     {
+      "id": "marvell-q3-fy2027-20261222",
+      "companyId": "marvell",
+      "periodType": "quarterly",
+      "periodLabel": "Q3 FY2027",
+      "endDate": "2026-10-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "mediatek-fy2024",
       "companyId": "mediatek",
       "periodType": "annual",
@@ -33604,11 +33896,63 @@
       ]
     },
     {
+      "id": "micron-fy2026-20261222",
+      "companyId": "micron",
+      "periodType": "annual",
+      "periodLabel": "FY2026",
+      "endDate": "2026-09-03",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
       "id": "micron-q4-fy2026",
       "companyId": "micron",
       "periodType": "quarterly",
       "periodLabel": "Q4 FY2026",
       "endDate": "2026-09-03",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
+    },
+    {
+      "id": "micron-q1-fy2027-20261222",
+      "companyId": "micron",
+      "periodType": "quarterly",
+      "periodLabel": "Q1 FY2027",
+      "endDate": "2026-12-03",
       "metricStatuses": {
         "revenue": "verified",
         "operatingProfit": "verified",
@@ -38312,6 +38656,32 @@
       "specialFlags": [
         "special-operating-profit-definition"
       ]
+    },
+    {
+      "id": "oracle-q2-fy2027-20261222",
+      "companyId": "oracle",
+      "periodType": "quarterly",
+      "periodLabel": "Q2 FY2027",
+      "endDate": "2026-11-30",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": []
     },
     {
       "id": "pegatron-annual-2024-12-31-expansion-v01",
@@ -44236,6 +44606,62 @@
       "cashFlowInputsStatus": "not-applicable",
       "fcfCapexScopeMismatchReasons": [],
       "specialFlags": []
+    },
+    {
+      "id": "synopsys-fy2026-20261222",
+      "companyId": "synopsys",
+      "periodType": "annual",
+      "periodLabel": "FY2026",
+      "endDate": "2026-10-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "discontinued-operations"
+      ]
+    },
+    {
+      "id": "synopsys-q4-fy2026-20261222",
+      "companyId": "synopsys",
+      "periodType": "quarterly",
+      "periodLabel": "Q4 FY2026",
+      "endDate": "2026-10-31",
+      "metricStatuses": {
+        "revenue": "verified",
+        "operatingProfit": "verified",
+        "operatingMargin": "verified",
+        "freeCashFlow": "not-collected",
+        "capex": "not-collected"
+      },
+      "missingMetrics": [
+        "freeCashFlow",
+        "capex"
+      ],
+      "cashFlowCoverage": "both-missing",
+      "capexDefinition": "not-collected",
+      "operatingProfitDefinition": "direct-gaap-ifrs-operating-income",
+      "adjustedNonGaapFcfAssessment": "not-applicable",
+      "adjustedNonGaapFcfAssessmentReasons": [],
+      "cashFlowInputsStatus": "not-applicable",
+      "fcfCapexScopeMismatchReasons": [],
+      "specialFlags": [
+        "discontinued-operations"
+      ]
     },
     {
       "id": "te-connectivity-fy2024",

@@ -1,8 +1,8 @@
 # Financial quarterly coverage v0.1
 
-- Checked at: 2026-12-03
+- Checked at: 2026-12-22
 - Registry companies: 200
-- Financial-history shard manifest digest: 23f267581e970850a564c0f84ab16e9d6919702b5a2f39edb9ea47854665ee8d
+- Financial-history shard manifest digest: 04154ddb02ff2cc2c29e2a949702211bf0e7518b6ca596a137e6b7a15e7cf966
 - Complete six quarters: 176
 - Partial quarterly (fewer than six, or gaps in latest six): 3
 - Awaiting next reported quarter: 0
@@ -212,7 +212,7 @@
 | american-tower | quarterly | 6 / 6 | Q end 2026-09-30 (2026-09-30) | complete-six-quarters | — | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0001053507.json) |
 | amkor | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://ir.amkor.com/news-releases/news-release-details/amkor-technology-reports-financial-results-third-quarter-2026) |
 | amphenol | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://investors.amphenol.com/news-and-events/news-details/2026/Amphenol-Reports-Record-Third-Quarter-2026-Results-and-Announces-Dividend-Increase-and-New-Stock-Repurchase-Program/default.aspx) |
-| analog-devices | quarterly | 6 / 6 | Q3 FY2026 (2026-08-01) | complete-six-quarters | — | [official](https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fiscal-third-quarter-2026) |
+| analog-devices | quarterly | 7 / 6 | Q4 FY2026 (2026-10-31) | complete-six-quarters | — | [official](https://investor.analog.com/news-releases/news-release-details/analog-devices-reports-record-fourth-quarter-and-fiscal-2026) |
 | applied-materials | quarterly | 7 / 6 | Q4 FY2026 (2026-10-25) | complete-six-quarters | — | [official](https://investor.appliedmaterials.com/news-releases/news-release-details/applied-materials-announces-fourth-quarter-and-fiscal-year-2026) |
 | applied-optoelectronics | quarterly | 6 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://investors.ao-inc.com/2026-11-05-Applied-Optoelectronics-Reports-Third-Quarter-2026-Results) |
 | aptiv | quarterly | 7 / 6 | Q1 2026 (2026-03-31) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/1521332/000152133226000048/aptv-20260331.htm) |
@@ -229,7 +229,7 @@
 | belden | quarterly | 6 / 6 | Q end 2026-09-27 (2026-09-27) | complete-six-quarters | — | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0000913142.json) |
 | besi | quarterly | 8 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.besi.com/fileadmin/user_upload/PR_Q3-2026.pdf) |
 | bosch | needs-review | 0 / 6 | — (—) | needs-review | Robert Bosch GmbHの確認済み2026年半期開示は6か月値で、EBIT from operationsは既存年次の未調整営業利益と別定義。単独3か月の連結売上高・未調整営業利益、または同一系列の累計両端は原表未確認。インド上場Bosch Limitedは別発行体として除外する。 | [official](https://assets.bosch.com/media/global/bosch_group/our_figures/pdf/bosch-annual-report-2025.pdf) |
-| broadcom | quarterly | 6 / 6 | Q3 FY2026 (2026-08-02) | complete-six-quarters | — | [official](https://investors.broadcom.com/node/64671/pdf) |
+| broadcom | quarterly | 7 / 6 | Q4 FY2026 (2026-11-01) | complete-six-quarters | — | [official](https://investors.broadcom.com/news-releases/news-release-details/broadcom-inc-announces-fourth-quarter-and-fiscal-year-2026) |
 | cadence | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://newsroom.cadence.com/press-releases/press-release-details/2026/Cadence-Reports-Third-Quarter-2026-Financial-Results/default.aspx) |
 | camtek | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://cdn.camtek.com/wp-content/uploads/Q32026.pdf) |
 | canon | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://global.canon/en/ir/results/2026/rslt2026q3-s.pdf) |
@@ -237,7 +237,7 @@
 | celestica | quarterly | 6 / 6 | Q end 2026-09-30 (2026-09-30) | complete-six-quarters | — | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0001030894.json) |
 | chipbond | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.chipbond.com.tw/upload/media/investor/%E8%B2%A1%E5%8B%99%E8%B3%87%E8%A8%8A/115%E5%B9%B4%E8%B2%A1%E5%A0%B1/115%E5%B9%B4%E8%B2%A1%E5%A0%B1_EN/%E9%A0%8E%E9%82%A6%E7%A7%91%E6%8A%80%E5%90%88%E4%BD%B5%E8%8B%B1%E6%96%87.2026%E5%90%88%E4%BD%B5%E7%AC%AC%E4%B8%89%E5%AD%A3.FS.AllReport(%E5%90%AB%E9%99%84%E8%A8%BB%E9%99%84%E8%A1%A8).ENG.IFRS.pdf) |
 | chipmos | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=8150&year=115) |
-| ciena | quarterly | 6 / 6 | Q3 FY2026 (2026-08-01) | complete-six-quarters | — | [official](https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Third-Quarter-2026-Financial-Results/default.aspx) |
+| ciena | quarterly | 7 / 6 | Q4 FY2026 (2026-10-31) | complete-six-quarters | — | [official](https://investor.ciena.com/news/news-details/2026/Ciena-Reports-Fiscal-Fourth-Quarter-2026-and-Year-End-Financial-Results/) |
 | cisco | quarterly | 7 / 6 | Q1 FY2027 (2026-10-24) | complete-six-quarters | — | [official](https://investor.cisco.com/news/news-details/2026/CISCO-REPORTS-FIRST-QUARTER-EARNINGS/default.aspx) |
 | cognex | quarterly | 7 / 6 | 2026 Q3 (2026-10-04) | complete-six-quarters | — | [official](https://s2.q4cdn.com/773500753/files/doc_earnings/2026/q3/earnings-result/cognex-press-release-q3-26.pdf) |
 | coherent | quarterly | 7 / 6 | Q1 FY2027 (2026-09-30) | complete-six-quarters | — | [official](https://ir.coherent.com/news-releases/news-release-details/coherent-corp-reports-first-quarter-fiscal-2027-results) |
@@ -246,7 +246,7 @@
 | comfort-systems-usa | quarterly | 8 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://investors.comfortsystemsusa.com/node/18736/pdf) |
 | compal | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.compal.com/en-us/ir/consolidated-finance-statement/2026-q3/%E4%BB%81%E5%AF%B6115Q3%E6%84%8F%E8%A6%8B%E6%AE%B5%E5%90%88%E4%BD%B5%E5%9B%9B%E8%A1%A8_1110%E8%8B%B1.pdf) |
 | corning | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/24741/000002474126000273/glw-20261027xex99xq32026.htm) |
-| credo | quarterly | 7 / 6 | Q1 FY2027 (2026-08-01) | complete-six-quarters | — | [official](https://investors.credosemi.com/news-events/news/news-details/2026/Credo-Technology-Group-Holding-Ltd-Reports-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx) |
+| credo | quarterly | 8 / 6 | Q2 FY2027 (2026-10-31) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/1807794/000162828026076748/crdo-20261031.htm) |
 | dai-nippon-printing | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.global.dnp/content/dam/dnp-global/pdf/en/ir/library/result/dnp_e_26Q2fin.pdf) |
 | daikin | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.daikin.com/-/media/Project/Daikin/daikin_com/investor/data/kessan/2027/2Q_brief_report_en_full-pdf.pdf?rev=-1&hash=0C29537BF242CF57CB182372CCFF4436) |
 | dell-technologies | quarterly | 6 / 6 | FY2027 Q3 (2026-10-30) | complete-six-quarters | — | [official](https://investors.delltechnologies.com/news-events/press-releases/detail/1665/dell-technologies-delivers-third-quarter-fiscal-2027-financial-results) |
@@ -283,7 +283,7 @@
 | honeywell | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/ISRPG12PN4EIEOEMW547) |
 | horiba | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://static.horiba.com/fileadmin/Horiba/Company/Investor_Relations/IR_Library/Financial_Statements/2022-/20261113_FS_en_02_7Vl.pdf) |
 | hoya | quarterly | 4 / 6 | FY2026 Q2 (2026-09-30) | partial-quarterly | 一次資料で検証済みの単独四半期は6件未満。未収録期を予想・均等割り・為替換算で補完しない。 | [official](https://ssl4.eir-parts.net/doc/7741/tdnet/2901247/00.pdf) |
-| hp-inc | quarterly | 6 / 6 | Q end 2026-07-31 (2026-07-31) | complete-six-quarters | — | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0000047217.json) |
+| hp-inc | quarterly | 7 / 6 | Q4 FY2026 (2026-10-31) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/47217/000004721726000054/hp103126exhibit991q426.htm) |
 | hubbell | quarterly | 6 / 6 | Q end 2026-09-30 (2026-09-30) | complete-six-quarters | — | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0000048898.json) |
 | ibiden | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.ibiden.com/ir/items/tannshinn2026Q2.pdf) |
 | ibm | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records?filter%5Bentity.legalName%5D=International+Business+Machines+Corporation&page%5Bsize%5D=10) |
@@ -294,7 +294,7 @@
 | inventec | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=2356&year=115) |
 | ipg-photonics | quarterly | 6 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://investor.ipgphotonics.com/news/news-details/2026/IPG-Photonics-Announces-Third-Quarter-2026-Financial-Results/default.aspx) |
 | iron-mountain | quarterly | 6 / 6 | Q end 2026-09-30 (2026-09-30) | complete-six-quarters | — | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0001020569.json) |
-| jabil | quarterly | 6 / 6 | Q end 2026-08-31 (2026-08-31) | complete-six-quarters | — | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0000898293.json) |
+| jabil | quarterly | 7 / 6 | Q1 FY2027 (2026-11-30) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/898293/000162828026079456/jbl-20261216ex991.htm) |
 | japan-aviation-electronics | quarterly | 6 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://contents.xj-storage.jp/xcontents/AS06160/a66e3791/ba33/4b63/b6c4/d230d83654fd/140120261027557028.pdf) |
 | jcet | quarterly | 9 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://static.cninfo.com.cn/finalpage/2026-10-23/1225617213.PDF) |
 | johnson-controls | quarterly | 7 / 6 | FY2026 Q4 (2026-09-30) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/833444/000083344426000101/q4exh991xq4fy26earningsrel.htm) |
@@ -312,10 +312,10 @@
 | linde | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://assets.linde.com/-/media/global/corporate/corporate/documents/press-releases/2026/linde-3q26-earnings-release-tables.pdf) |
 | lite-on | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.liteon.com/upload/media/%E8%B2%A1%E5%A0%B1/%E5%85%89%E5%AF%B62026Q3%E5%90%88%E4%BD%B5%E8%B2%A1%E5%A0%B1.pdf) |
 | lumentum | quarterly | 7 / 6 | Q1 FY2027 (2026-09-26) | complete-six-quarters | — | [official](https://www.investor.lumentum.com/financial-news-releases/news-details/2026/Lumentum-Announces-First-Quarter-of-Fiscal-Year-2027-Financial-Results/default.aspx) |
-| marvell | quarterly | 6 / 6 | Q2 FY2027 (2026-08-01) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000025/mrvl-20260801.htm) |
+| marvell | quarterly | 7 / 6 | Q3 FY2027 (2026-10-31) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/1835632/000183563226000034/mrvl-20261031.htm) |
 | mediatek | quarterly | 7 / 6 | Q3 2026 (2026-09-30) | complete-six-quarters | — | [official](https://www.mediatek.com/hubfs/MediaTek-Assets/Pdfs/Financial%20Reports/2026/Q3%20Consolidated%20Report.pdf) |
 | meta-platforms | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://s21.q4cdn.com/399680738/files/content_files/Meta-09-30-2026-Exhibit-99-1_FINAL.pdf) |
-| micron | quarterly | 7 / 6 | Q4 FY2026 (2026-09-03) | complete-six-quarters | — | [official](https://investors.micron.com/news/press-release/2026/Micron-Technology-Inc--Reports-Record-Fiscal-Fourth-Quarter-and-Full-Year-2026-Results/default.aspx) |
+| micron | quarterly | 8 / 6 | Q1 FY2027 (2026-12-03) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/723125/000072312526000044/mu-20261203.htm) |
 | microsoft | quarterly | 6 / 6 | FY2027 Q1 (2026-09-30) | complete-six-quarters | — | [official](https://www.microsoft.com/en-us/Investor/earnings/FY-2027-Q1/press-release-webcast) |
 | mitsubishi-chemical-group | quarterly | 6 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.mcgc.com/english/ir/pdf/02778/03022.pdf) |
 | mitsubishi-electric | quarterly | 7 / 6 | FY2027 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://www.mitsubishielectric.co.jp/ja/pr/2026/pdf/1030_co1-1.pdf) |
@@ -338,7 +338,7 @@
 | omron | quarterly | 2 / 6 | FY2025 Q2 (2025-09-30) | partial-quarterly | DMBを非継続事業へ再分類したUS GAAP系列をFY2025 Q1・Q2の2四半期まで部分収録。FY2025 Q2は2026-11-10公表の移行調整表のUS GAAP半期比較値から同系列Q1を差し引いた。FY2025 Q3以降の接続可能な四半期、およびFY2026のIFRS系列との明示的な系列管理・再表示は未解決。公式移行調整資料は存在し、単位表示は保留理由ではない。 | [official](https://www.omron.com/global/en/assets/file/ir/irlib/20261110_financial_results.pdf) |
 | onsemi | quarterly | 7 / 6 | Q3 2026 (2026-10-02) | complete-six-quarters | — | [official](https://investor.onsemi.com/news-releases/news-release-details/onsemi-reports-third-quarter-2026-results) |
 | onto-innovation | quarterly | 7 / 6 | FY2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://s24.q4cdn.com/480160064/files/doc_news/Onto-Innovation-Reports-2026-Third-Quarter-Results-2026.pdf) |
-| oracle | quarterly | 7 / 6 | Q end 2026-08-31 (2026-08-31) | complete-six-quarters | — | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0001341439.json) |
+| oracle | quarterly | 8 / 6 | Q2 FY2027 (2026-11-30) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/1341439/000119312526497485/orcl-20261130.htm) |
 | pegatron | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://www.pegatroncorp.com/media/20261114030808587_3Q2026%20Consolicated%20Financial%20Report%20EN.pdf) |
 | powell-industries | quarterly | 6 / 6 | Q end 2026-09-30 (2026-09-30) | complete-six-quarters | — | [official](https://data.sec.gov/api/xbrl/companyfacts/CIK0000080420.json) |
 | powertech-technology | quarterly | 7 / 6 | 2026 Q3 (2026-09-30) | complete-six-quarters | — | [official](https://doc.twse.com.tw/server-java/t57sb01?step=1&colorchg=1&seamon=&mtype=A&co_id=6239&year=115) |
@@ -369,7 +369,7 @@
 | sumitomo-chemical | needs-review | 0 / 6 | — (—) | needs-review | 公式の2026年3月期有価証券報告書と前期比較列で連結年次2件を確認。単独四半期の原表・同年度累計差分の両端と改訂系列は未確定。年次を四半期へ配分せず、2026年の最新半期・四半期まで確認済みとは扱わない。 | [official](https://info.gbiz.go.jp/hojin/edinetDownload?docId=S100YAUO) |
 | sumitomo-electric | quarterly | 7 / 6 | FY2026 Q2 (2026-09-30) | complete-six-quarters | — | [official](https://sumitomoelectric.com/jp/sites/japan/files/2026-10/download_documents/2026_2m.pdf) |
 | super-micro-computer | quarterly | 6 / 6 | FY2027 Q1 (2026-09-30) | complete-six-quarters | — | [official](https://s204.q4cdn.com/707617056/files/content_files/FQ127-Exhibit-99-1.pdf) |
-| synopsys | quarterly | 6 / 6 | Q3 FY2026 (2026-07-31) | complete-six-quarters | — | [official](https://investor.synopsys.com/news/news-details/2026/Synopsys-Posts-Financial-Results-for-Third-Quarter-Fiscal-Year-2026/) |
+| synopsys | quarterly | 7 / 6 | Q4 FY2026 (2026-10-31) | complete-six-quarters | — | [official](https://www.sec.gov/Archives/edgar/data/883241/000119312526491035/d165275dex991.htm) |
 | te-connectivity | quarterly | 7 / 6 | Q4 FY2026 (2026-09-25) | complete-six-quarters | — | [official](https://investors.te.com/news-releases/press-release-details/2026/TE-Connectivity-delivers-12-sales-increase-and-over-20-EPS-growth-in-fiscal-fourth-quarter/) |
 | tencent | needs-review | 0 / 6 | — (—) | needs-review | 公式の発行体JSONで法人を確認。損益JSONは保存済みだが、累計・連結区分、単位と原表の対応、単独四半期の両端を未確定のため財務値は未収録。確認日は法人・coverage判定の日であり、財務数値の検証日ではない。未取得を非開示とは扱わない。 | [official](https://api.gleif.org/api/v1/lei-records/254900N4SLUMW4XUYY11) |
 | teradyne | quarterly | 7 / 6 | 2026 Q3 (2026-09-27) | complete-six-quarters | — | [official](https://investors.teradyne.com/news-events/press-releases/detail/455/teradyne-reports-third-quarter-2026-results) |
