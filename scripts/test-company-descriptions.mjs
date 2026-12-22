@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
 import { createHash } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
+import { financeRefreshChanges } from './lib/discovery-presentation-contract.mjs';
 import { activeAssetShas, restoreDescriptionArtifact } from './lib/company-description-contract.mjs';
 const root = new URL('../', import.meta.url);
 const read = path => JSON.parse(readFileSync(new URL(path, root), 'utf8'));
@@ -87,7 +88,7 @@ if(process.argv.includes('--dist')) {
   const cap=read('scripts/fixtures/company-compare-on-demand-size-v01.json');
   const sizes=[];
   for(const[path,expected]of Object.entries(activeAssetShas)) {
-    const bytes=readFileSync(new URL(base+path,root));assert.equal(sha(bytes),expected,path+': active exact SHA');
+    const bytes=readFileSync(new URL(base+path,root));assert.equal(sha(bytes),financeRefreshChanges[path]?.sha256 ?? expected,path+': active exact SHA');
     if(path!=='index.html'){assert.ok(bytes.length<=cap.maximumCompanyAssetRawBytes,path);assert.ok(gzipSync(bytes).length<=cap.maximumCompanyAssetGzipBytes,path);sizes.push(bytes.length);}
     const id=path.split('/')[0]; const d=registry.companies.find(c=>c.companyId===id);
     if(!d)continue;

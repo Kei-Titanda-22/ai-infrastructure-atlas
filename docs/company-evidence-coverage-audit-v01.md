@@ -1,7 +1,7 @@
 # 100-company Company Evidence Coverage Audit v0.1
 
-- Data as of: `2026-12-03`
-- Input digest: `sha256:33dd8c6173e856f596d23ee01d6c8fc37a8aa5bdf5ee6cde71e0f9813cb4ab44`
+- Data as of: `2026-12-22`
+- Input digest: `sha256:22e4503fe8dde44484658891d9df607b7c8e2426c3a3f0e0537d435aeb829b18`
 - Scope: 100 companies × 11 categories = 1,100 pairs
 - Company Evidence enrichment: **Arm / ASML only**
 - This is a coverage audit, not a Company Evaluation Score.
@@ -73,9 +73,9 @@ A/B/C/D/Eを別集計した結果：
 
 ## Source quality
 
-- Registry records / unique Sources: 1300 / 1298
+- Registry records / unique Sources: 1317 / 1315
 - Company `sourceIds` references / resolved: 121 / 121
-- Financial Source references / resolved: 546 / 546
+- Financial Source references / resolved: 558 / 558
 - Orphan Source references: 0
 - Company/source mismatches: 0
 - Compatible duplicate Source IDs: 2
@@ -86,17 +86,17 @@ A/B/C/D/Eを別集計した結果：
 
 ### Locator audit
 
-Bindings 1063 / valid Locators 1063 / missing 0 / invalid 0。
+Bindings 1064 / valid Locators 1064 / missing 0 / invalid 0。
 
 | Locator field | Uses |
 | --- | ---: |
 | `page` | 230 |
-| `section` | 1014 |
-| `heading` | 1048 |
+| `section` | 1015 |
+| `heading` | 1049 |
 | `table` | 2 |
 | `note` | 0 |
 | `anchor` | 0 |
-| `quotedLabel` | 1035 |
+| `quotedLabel` | 1036 |
 
 ## Pilot baseline
 
@@ -235,7 +235,7 @@ Legacy contentとcompany-level一次Sourceがあり、Claim-level Evidence Bindi
 | Lumentum（ルメンタム） | L4 | 4 | 7 | 0 | 1 | 11 | 11 | 11 | C |
 | Marvell Technology（マーベル・テクノロジー） | L4 | 3 | 6 | 2 | 1 | 9 | 9 | 9 | A |
 | MediaTek（メディアテック） | L4 | 3 | 6 | 2 | 1 | 9 | 9 | 9 | A |
-| Micron Technology（マイクロン・テクノロジー） | L4 | 3 | 8 | 0 | 2 | 11 | 11 | 11 | B |
+| Micron Technology（マイクロン・テクノロジー） | L4 | 3 | 8 | 0 | 2 | 12 | 12 | 12 | B |
 | 三菱電機 | L4 | 3 | 8 | 0 | 1 | 11 | 11 | 11 | B |
 | Mobileye（モービルアイ） | L4 | 3 | 6 | 2 | 1 | 9 | 9 | 9 | A |
 | Monolithic Power Systems（モノリシック・パワー・システムズ） | L4 | 3 | 6 | 2 | 1 | 9 | 9 | 9 | A |

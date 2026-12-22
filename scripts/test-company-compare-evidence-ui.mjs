@@ -1,6 +1,8 @@
 import assert from 'node:assert/strict';
 import './test-company-compare-expansion-v01.mjs';
+import './test-financial-refresh-20261222.mjs';
 import { restoreLegacyCompareShell, restoreLegacyDiagnosticCompare } from './lib/company-compare-expansion-contract.mjs';
+import { restoreFinanceRefresh } from './lib/discovery-presentation-contract.mjs';
 import { createHash } from 'node:crypto';
 import { readFile, readdir } from 'node:fs/promises';
 import {
@@ -1773,7 +1775,7 @@ if (process.argv.includes('--dist')) {
   const supportedIds = [...evidenceCompareSupportedCompanyIds];
   const assetHtmlById = Object.fromEntries(await Promise.all(supportedIds.map(async companyId => [
     companyId,
-    await readFile(new URL(`../dist/evidence-fragments/company-compare-evidence-v01/${companyId}/index.html`, import.meta.url), 'utf8'),
+    restoreFinanceRefresh(`${companyId}/index.html`, await readFile(new URL(`../dist/evidence-fragments/company-compare-evidence-v01/${companyId}/index.html`, import.meta.url))).toString(),
   ])));
   const forbiddenEnglishUiLabel = /<(?:h[1-6]|dt|label)[^>]*>\s*(?:Value Chain|Scope|freshness|compute|interconnect|system|software|switch|networking)\s*</i;
   assert.doesNotMatch(compareHtml, forbiddenEnglishUiLabel, 'built Compare UI does not use untranslated field labels');
@@ -2462,7 +2464,7 @@ if (process.argv.includes('--dist')) {
     assert.ok(financialTemplate.includes('一次資料を開く'), `${companyId}: primary row links its official source`);
   }
   const allHistoryThroughTenthBatch = (await Promise.all((await readdir(new URL('../src/data/', import.meta.url)))
-    .filter(file => file === 'financial-history.json' || (/^financial-history-v0[45]-batch\d+\.json$/.test(file) && !['financial-history-v05-batch16.json','financial-history-v05-batch17.json','financial-history-v05-batch18.json','financial-history-v05-batch19.json','financial-history-v05-batch20.json','financial-history-v05-batch21.json','financial-history-v05-batch22.json','financial-history-v05-batch23.json'].includes(file)))
+    .filter(file => file === 'financial-history.json' || (/^financial-history-v0[45]-batch\d+\.json$/.test(file) && !['financial-history-v05-batch16.json','financial-history-v05-batch17.json','financial-history-v05-batch18.json','financial-history-v05-batch19.json','financial-history-v05-batch20.json','financial-history-v05-batch21.json','financial-history-v05-batch22.json','financial-history-v05-batch23.json','financial-history-v05-batch25.json'].includes(file)))
     .sort()
     .map(file => readJson(`../src/data/${file}`)))).flat().filter(record => supportedIds.includes(record.companyId));
   assert.equal(allHistoryThroughTenthBatch.length, 586, 'v12 runtime input includes 586 records across all batches');
@@ -2745,8 +2747,9 @@ if (process.argv.includes('--dist')) {
     assert.equal((expandedFinancialHtml.match(new RegExp(`${label}<br>（百万円）`, 'g')) ?? []).length, 1, `${label}: Tokyo Electron exposes the continuous accessible unit label`);
   }
   const orderedPilotCompanyIds = [...fixture.setCompanyIds['set-a'], ...fixture.setCompanyIds['set-b']];
+  const successorRecordIds = new Set((await readJson('../src/data/financial-history-v05-batch25.json')).map(record => record.id));
   const orderedFinancialRecords = orderedPilotCompanyIds.flatMap(companyId => currentFinancialHistory
-    .filter(record => record.companyId === companyId)
+    .filter(record => record.companyId === companyId && !successorRecordIds.has(record.id))
     .sort((left, right) => left.endDate.localeCompare(right.endDate) || left.id.localeCompare(right.id)));
   const displayedPeriods = [...expandedFinancialHtml.matchAll(/<th class="period" scope="row">([^<]+)<\/th>/g)].map(match => match[1]);
   assert.deepEqual(displayedPeriods, orderedFinancialRecords.map(record => formatCompareFinancialPeriodLabel(record.periodLabel)), 'display period labels preserve canonical Company, date, and ID order');

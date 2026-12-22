@@ -8,16 +8,16 @@ import { latestNormalizedFinancialRecord } from '../src/lib/financial-comparison
 
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..');
 const read = async path => JSON.parse(await readFile(join(root, path), 'utf8'));
-export async function loadFinancialModule(companyIds) {
+export async function loadFinancialModule(companyIds, excludedRecordIds = new Set()) {
   let source = await readFile(join(root, 'src/lib/financial-history.ts'), 'utf8');
   const imports = [...source.matchAll(/^import (\w+) from '\.\.\/data\/([^']+)';$/gm)];
   for (const [statement, name, path] of imports) source = source.replace(statement, `const ${name} = ${JSON.stringify(await read('src/data/' + path))};`);
   const module = await import('data:text/javascript;base64,' + Buffer.from(stripTypeScriptTypes(source)).toString('base64'));
-  if (!companyIds) return module;
+  if (!companyIds && !excludedRecordIds.size) return module;
   // A dated audit retains its explicitly declared issuer scope after registry
   // expansion. The production loader and the additive expansion gate stay full.
-  const ids = new Set(companyIds);
-  const financialHistory = module.financialHistory.filter(record => ids.has(record.companyId));
+  const ids = companyIds ? new Set(companyIds) : null;
+  const financialHistory = module.financialHistory.filter(record => (!ids || ids.has(record.companyId)) && !excludedRecordIds.has(record.id));
   const getFinancialHistory = (companyId, periodType) => financialHistory
     .filter(record => record.companyId === companyId && (!periodType || record.periodType === periodType))
     .sort((a, b) => a.endDate.localeCompare(b.endDate));
@@ -43,8 +43,12 @@ export async function generate() {
   const input = await read('src/data/financial-results-refresh-202611-v01.json');
   const batch = await read('src/data/financial-history-v05-batch23.json');
   const auditCompanyIds = new Set(input.companies.map(row => row.companyId));
-  const coverage = (await read('src/data/financial-quarterly-coverage-v01.json')).filter(row => auditCompanyIds.has(row.companyId));
-  const loader = await loadFinancialModule(auditCompanyIds);
+  const addedLater = await read('src/data/financial-history-v05-batch25.json');
+  const predecessor = await read('scripts/fixtures/financial-refresh-20261222-predecessor.json');
+  const coverage = (await read('src/data/financial-quarterly-coverage-v01.json'))
+    .filter(row => auditCompanyIds.has(row.companyId))
+    .map(row => predecessor.find(previous => previous.companyId === row.companyId) ?? row);
+  const loader = await loadFinancialModule(auditCompanyIds, new Set(addedLater.map(record => record.id)));
   assert.equal(input.companies.length, 100);
   assert.deepEqual(new Set(input.companies.map(row => row.companyId)), new Set(coverage.map(row => row.companyId)));
   assert.equal(new Set(batch.map(row => row.id)).size, batch.length);

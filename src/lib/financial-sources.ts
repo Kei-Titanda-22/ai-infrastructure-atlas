@@ -1,3 +1,4 @@
+import decemberFinancialSources from '../data/document-sources-v05-batch25.json';
 import expansionSources from '../data/document-sources-v05-batch24.json';
 import sources from '../data/sources.json';
 import v02Sources from '../data/sources-v02.json';
@@ -61,6 +62,7 @@ import financialResultsRefreshSources from '../data/document-sources-v05-batch23
 
 export const financialSources = [
   ...expansionSources,
+  ...decemberFinancialSources,
   ...sources,
   ...v02Sources,
   ...documentSources,
